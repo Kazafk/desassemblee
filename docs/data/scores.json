@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-16",
+    "updated": "2026-11-30",
     "sources": [
       "API CLAIR — votes AN (sessions 14-17)",
       "Chapel Hill Expert Survey, vagues 2014/2019/2024 (chesdata.eu)"
@@ -467,13 +467,13 @@
         },
         {
           "year": 2024,
-          "score": -6.47,
+          "score": -6.5,
           "source": "pca_session_global",
           "scope": "solennels",
           "r2": 0.925,
           "ci": [
-            -7.15,
-            -6.09
+            -7.22,
+            -6.15
           ]
         },
         {
@@ -528,14 +528,14 @@
         },
         {
           "year": 2026,
-          "score": -6.48,
+          "score": -6.56,
           "source": "pca_calibrated",
           "scope": "solennels",
           "r2": 0.911,
-          "n_scrutins": 49,
+          "n_scrutins": 51,
           "ci": [
-            -7.15,
-            -6.08
+            -7.32,
+            -6.21
           ]
         },
         {
@@ -543,10 +543,10 @@
           "score": -6.52,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.944,
-          "n_scrutins": 4948,
+          "r2": 0.945,
+          "n_scrutins": 5228,
           "ci": [
-            -6.59,
+            -6.58,
             -6.45
           ]
         },
@@ -555,12 +555,12 @@
           "score": -5.41,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.96,
-          "n_scrutins": 4948,
+          "r2": 0.959,
+          "n_scrutins": 5228,
           "axis": "galtan",
           "ci": [
             -5.47,
-            -5.35
+            -5.34
           ]
         },
         {
@@ -568,11 +568,11 @@
           "score": -7.03,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.91,
-          "n_scrutins": 4948,
+          "r2": 0.911,
+          "n_scrutins": 5228,
           "axis": "lrecon",
           "ci": [
-            -7.11,
+            -7.09,
             -6.96
           ]
         }
@@ -1285,13 +1285,13 @@
         },
         {
           "year": 2024,
-          "score": -6.2,
+          "score": -6.23,
           "source": "pca_session_global",
           "scope": "solennels",
           "r2": 0.925,
           "ci": [
-            -6.56,
-            -5.84
+            -6.63,
+            -5.78
           ]
         },
         {
@@ -1346,52 +1346,52 @@
         },
         {
           "year": 2026,
-          "score": -6.04,
+          "score": -6.11,
           "source": "pca_calibrated",
           "scope": "solennels",
           "r2": 0.911,
-          "n_scrutins": 49,
+          "n_scrutins": 51,
           "ci": [
-            -6.56,
-            -5.07
+            -6.6,
+            -5.24
           ]
         },
         {
           "year": 2026,
-          "score": -5.0,
+          "score": -5.04,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.944,
-          "n_scrutins": 4948,
+          "r2": 0.945,
+          "n_scrutins": 5228,
           "ci": [
-            -5.12,
-            -4.89
+            -5.16,
+            -4.93
           ]
         },
         {
           "year": 2026,
-          "score": -4.61,
+          "score": -4.64,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.96,
-          "n_scrutins": 4948,
+          "r2": 0.959,
+          "n_scrutins": 5228,
           "axis": "galtan",
           "ci": [
-            -4.7,
-            -4.52
+            -4.72,
+            -4.55
           ]
         },
         {
           "year": 2026,
-          "score": -5.25,
+          "score": -5.29,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.91,
-          "n_scrutins": 4948,
+          "r2": 0.911,
+          "n_scrutins": 5228,
           "axis": "lrecon",
           "ci": [
-            -5.39,
-            -5.13
+            -5.42,
+            -5.15
           ]
         }
       ]
@@ -2103,13 +2103,13 @@
         },
         {
           "year": 2024,
-          "score": -4.94,
+          "score": -4.88,
           "source": "pca_session_global",
           "scope": "solennels",
           "r2": 0.925,
           "ci": [
-            -5.53,
-            -3.92
+            -5.43,
+            -4.0
           ]
         },
         {
@@ -2164,14 +2164,14 @@
         },
         {
           "year": 2026,
-          "score": -5.05,
+          "score": -4.91,
           "source": "pca_calibrated",
           "scope": "solennels",
           "r2": 0.911,
-          "n_scrutins": 49,
+          "n_scrutins": 51,
           "ci": [
-            -5.87,
-            -3.62
+            -5.64,
+            -3.35
           ]
         },
         {
@@ -2179,10 +2179,10 @@
           "score": -5.44,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.944,
-          "n_scrutins": 4948,
+          "r2": 0.945,
+          "n_scrutins": 5228,
           "ci": [
-            -5.53,
+            -5.52,
             -5.36
           ]
         },
@@ -2191,24 +2191,24 @@
           "score": -5.16,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.96,
-          "n_scrutins": 4948,
+          "r2": 0.959,
+          "n_scrutins": 5228,
           "axis": "galtan",
           "ci": [
-            -5.24,
+            -5.22,
             -5.09
           ]
         },
         {
           "year": 2026,
-          "score": -5.38,
+          "score": -5.37,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.91,
-          "n_scrutins": 4948,
+          "r2": 0.911,
+          "n_scrutins": 5228,
           "axis": "lrecon",
           "ci": [
-            -5.48,
+            -5.46,
             -5.28
           ]
         }
@@ -2671,13 +2671,13 @@
         },
         {
           "year": 2024,
-          "score": -6.56,
+          "score": -6.57,
           "source": "pca_session_global",
           "scope": "solennels",
           "r2": 0.925,
           "ci": [
-            -7.04,
-            -6.2
+            -6.89,
+            -6.22
           ]
         },
         {
@@ -2732,52 +2732,52 @@
         },
         {
           "year": 2026,
-          "score": -6.54,
+          "score": -6.55,
           "source": "pca_calibrated",
           "scope": "solennels",
           "r2": 0.911,
-          "n_scrutins": 49,
+          "n_scrutins": 51,
           "ci": [
-            -7.01,
-            -6.18
+            -6.95,
+            -6.1
           ]
         },
         {
           "year": 2026,
-          "score": -6.59,
+          "score": -6.58,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.944,
-          "n_scrutins": 4948,
+          "r2": 0.945,
+          "n_scrutins": 5228,
           "ci": [
-            -6.64,
-            -6.53
+            -6.63,
+            -6.52
           ]
         },
         {
           "year": 2026,
-          "score": -5.67,
+          "score": -5.66,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.96,
-          "n_scrutins": 4948,
+          "r2": 0.959,
+          "n_scrutins": 5228,
           "axis": "galtan",
           "ci": [
-            -5.72,
-            -5.62
+            -5.71,
+            -5.6
           ]
         },
         {
           "year": 2026,
-          "score": -6.84,
+          "score": -6.83,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.91,
-          "n_scrutins": 4948,
+          "r2": 0.911,
+          "n_scrutins": 5228,
           "axis": "lrecon",
           "ci": [
-            -6.89,
-            -6.78
+            -6.88,
+            -6.76
           ]
         }
       ]
@@ -3458,13 +3458,13 @@
         },
         {
           "year": 2024,
-          "score": 2.36,
+          "score": 2.4,
           "source": "pca_session_global",
           "scope": "solennels",
           "r2": 0.925,
           "ci": [
-            1.42,
-            3.2
+            1.34,
+            3.19
           ]
         },
         {
@@ -3519,26 +3519,26 @@
         },
         {
           "year": 2026,
-          "score": 2.37,
+          "score": 2.44,
           "source": "pca_calibrated",
           "scope": "solennels",
           "r2": 0.911,
-          "n_scrutins": 49,
+          "n_scrutins": 51,
           "ci": [
-            1.39,
-            3.4
+            1.45,
+            3.32
           ]
         },
         {
           "year": 2026,
-          "score": 0.91,
+          "score": 0.94,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.944,
-          "n_scrutins": 4948,
+          "r2": 0.945,
+          "n_scrutins": 5228,
           "ci": [
-            0.76,
-            1.06
+            0.81,
+            1.09
           ]
         },
         {
@@ -3546,25 +3546,25 @@
           "score": -1.31,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.96,
-          "n_scrutins": 4948,
+          "r2": 0.959,
+          "n_scrutins": 5228,
           "axis": "galtan",
           "ci": [
             -1.44,
-            -1.16
+            -1.18
           ]
         },
         {
           "year": 2026,
-          "score": 1.42,
+          "score": 1.47,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.91,
-          "n_scrutins": 4948,
+          "r2": 0.911,
+          "n_scrutins": 5228,
           "axis": "lrecon",
           "ci": [
-            1.28,
-            1.56
+            1.35,
+            1.59
           ]
         }
       ]
@@ -4026,13 +4026,13 @@
         },
         {
           "year": 2024,
-          "score": 3.21,
+          "score": 3.24,
           "source": "pca_session_global",
           "scope": "solennels",
           "r2": 0.925,
           "ci": [
-            2.4,
-            3.83
+            2.43,
+            3.86
           ]
         },
         {
@@ -4087,39 +4087,39 @@
         },
         {
           "year": 2026,
-          "score": 3.49,
+          "score": 3.54,
           "source": "pca_calibrated",
           "scope": "solennels",
           "r2": 0.911,
-          "n_scrutins": 49,
+          "n_scrutins": 51,
           "ci": [
-            2.68,
-            4.05
+            2.74,
+            4.03
           ]
         },
         {
           "year": 2026,
-          "score": 1.78,
+          "score": 1.77,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.944,
-          "n_scrutins": 4948,
+          "r2": 0.945,
+          "n_scrutins": 5228,
           "ci": [
-            1.71,
-            1.85
+            1.69,
+            1.83
           ]
         },
         {
           "year": 2026,
-          "score": -0.95,
+          "score": -0.98,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.96,
-          "n_scrutins": 4948,
+          "r2": 0.959,
+          "n_scrutins": 5228,
           "axis": "galtan",
           "ci": [
-            -1.02,
-            -0.88
+            -1.06,
+            -0.91
           ]
         },
         {
@@ -4127,11 +4127,11 @@
           "score": 2.57,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.91,
-          "n_scrutins": 4948,
+          "r2": 0.911,
+          "n_scrutins": 5228,
           "axis": "lrecon",
           "ci": [
-            2.51,
+            2.5,
             2.62
           ]
         }
@@ -4574,13 +4574,13 @@
         },
         {
           "year": 2024,
-          "score": 2.38,
+          "score": 2.42,
           "source": "pca_session_global",
           "scope": "solennels",
           "r2": 0.925,
           "ci": [
-            1.35,
-            3.37
+            1.44,
+            3.42
           ]
         },
         {
@@ -4635,14 +4635,14 @@
         },
         {
           "year": 2026,
-          "score": 2.59,
+          "score": 2.69,
           "source": "pca_calibrated",
           "scope": "solennels",
           "r2": 0.911,
-          "n_scrutins": 49,
+          "n_scrutins": 51,
           "ci": [
-            1.46,
-            3.77
+            1.44,
+            3.8
           ]
         },
         {
@@ -4650,11 +4650,11 @@
           "score": 2.07,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.944,
-          "n_scrutins": 4948,
+          "r2": 0.945,
+          "n_scrutins": 5228,
           "ci": [
             2.0,
-            2.13
+            2.14
           ]
         },
         {
@@ -4662,12 +4662,12 @@
           "score": -0.79,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.96,
-          "n_scrutins": 4948,
+          "r2": 0.959,
+          "n_scrutins": 5228,
           "axis": "galtan",
           "ci": [
-            -0.86,
-            -0.71
+            -0.87,
+            -0.72
           ]
         },
         {
@@ -4675,11 +4675,11 @@
           "score": 2.89,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.91,
-          "n_scrutins": 4948,
+          "r2": 0.911,
+          "n_scrutins": 5228,
           "axis": "lrecon",
           "ci": [
-            2.83,
+            2.84,
             2.94
           ]
         }
@@ -5261,13 +5261,13 @@
         },
         {
           "year": 2024,
-          "score": 3.94,
+          "score": 3.95,
           "source": "pca_session_global",
           "scope": "solennels",
           "r2": 0.925,
           "ci": [
-            3.48,
-            4.18
+            3.5,
+            4.22
           ]
         },
         {
@@ -5322,48 +5322,48 @@
         },
         {
           "year": 2026,
-          "score": 3.74,
+          "score": 3.77,
           "source": "pca_calibrated",
           "scope": "solennels",
           "r2": 0.911,
-          "n_scrutins": 49,
+          "n_scrutins": 51,
           "ci": [
-            2.95,
-            4.1
+            3.05,
+            4.12
           ]
         },
         {
           "year": 2026,
-          "score": 2.83,
+          "score": 2.86,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.944,
-          "n_scrutins": 4948,
+          "r2": 0.945,
+          "n_scrutins": 5228,
           "ci": [
-            2.76,
-            2.9
+            2.79,
+            2.94
           ]
         },
         {
           "year": 2026,
-          "score": 0.16,
+          "score": 0.2,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.96,
-          "n_scrutins": 4948,
+          "r2": 0.959,
+          "n_scrutins": 5228,
           "axis": "galtan",
           "ci": [
-            0.08,
-            0.23
+            0.1,
+            0.27
           ]
         },
         {
           "year": 2026,
-          "score": 3.11,
+          "score": 3.12,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.91,
-          "n_scrutins": 4948,
+          "r2": 0.911,
+          "n_scrutins": 5228,
           "axis": "lrecon",
           "ci": [
             3.06,
@@ -6079,12 +6079,12 @@
         },
         {
           "year": 2024,
-          "score": 5.13,
+          "score": 5.11,
           "source": "pca_session_global",
           "scope": "solennels",
           "r2": 0.925,
           "ci": [
-            4.36,
+            4.37,
             5.97
           ]
         },
@@ -6140,52 +6140,52 @@
         },
         {
           "year": 2026,
-          "score": 5.21,
+          "score": 5.14,
           "source": "pca_calibrated",
           "scope": "solennels",
           "r2": 0.911,
-          "n_scrutins": 49,
+          "n_scrutins": 51,
           "ci": [
-            4.13,
-            6.12
+            4.15,
+            6.11
           ]
         },
         {
           "year": 2026,
-          "score": 5.69,
+          "score": 5.67,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.944,
-          "n_scrutins": 4948,
+          "r2": 0.945,
+          "n_scrutins": 5228,
           "ci": [
-            5.58,
-            5.81
+            5.56,
+            5.78
           ]
         },
         {
           "year": 2026,
-          "score": 3.87,
+          "score": 3.84,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.96,
-          "n_scrutins": 4948,
+          "r2": 0.959,
+          "n_scrutins": 5228,
           "axis": "galtan",
           "ci": [
-            3.73,
-            4.02
+            3.69,
+            4.0
           ]
         },
         {
           "year": 2026,
-          "score": 3.76,
+          "score": 3.75,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.91,
-          "n_scrutins": 4948,
+          "r2": 0.911,
+          "n_scrutins": 5228,
           "axis": "lrecon",
           "ci": [
-            3.68,
-            3.83
+            3.67,
+            3.81
           ]
         }
       ]
@@ -6397,13 +6397,13 @@
         },
         {
           "year": 2024,
-          "score": 5.66,
+          "score": 5.62,
           "source": "pca_session_global",
           "scope": "solennels",
           "r2": 0.925,
           "ci": [
-            4.67,
-            6.51
+            4.48,
+            6.44
           ]
         },
         {
@@ -6458,35 +6458,35 @@
         },
         {
           "year": 2026,
-          "score": 5.23,
+          "score": 5.15,
           "source": "pca_calibrated",
           "scope": "solennels",
           "r2": 0.911,
-          "n_scrutins": 49,
+          "n_scrutins": 51,
           "ci": [
-            3.86,
-            6.02
+            3.94,
+            6.04
           ]
         },
         {
           "year": 2026,
-          "score": 7.34,
+          "score": 7.36,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.944,
-          "n_scrutins": 4948,
+          "r2": 0.945,
+          "n_scrutins": 5228,
           "ci": [
-            7.27,
-            7.41
+            7.29,
+            7.43
           ]
         },
         {
           "year": 2026,
-          "score": 7.04,
+          "score": 7.05,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.96,
-          "n_scrutins": 4948,
+          "r2": 0.959,
+          "n_scrutins": 5228,
           "axis": "galtan",
           "ci": [
             6.98,
@@ -6495,15 +6495,15 @@
         },
         {
           "year": 2026,
-          "score": 2.88,
+          "score": 2.89,
           "source": "pca_calibrated",
           "scope": "tous",
-          "r2": 0.91,
-          "n_scrutins": 4948,
+          "r2": 0.911,
+          "n_scrutins": 5228,
           "axis": "lrecon",
           "ci": [
-            2.82,
-            2.95
+            2.83,
+            2.96
           ]
         }
       ]
