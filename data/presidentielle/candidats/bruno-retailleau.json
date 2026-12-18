@@ -1,0 +1,393 @@
+{
+  "slug": "bruno-retailleau",
+  "nom": "Bruno Retailleau",
+  "parti": "Les Républicains",
+  "parti_court": "LR",
+  "groupe_an": "lr",
+  "statut": "investi",
+  "statut_date": "2026-04-19",
+  "statut_source": {
+    "url": "https://www.franceinfo.fr/politique/les-republicains/presidentielle-2027-bruno-retailleau-largement-designe-candidat-par-les-adherents-du-parti-les-republicains_7949957.html",
+    "titre": "Présidentielle 2027 : Bruno Retailleau largement désigné candidat par les adhérents du parti Les Républicains",
+    "editeur": "franceinfo"
+  },
+  "statut_note": "Candidature annoncée le 12 février 2026 ; désigné le 19 avril 2026 par un vote des adhérents LR, sans primaire (score rapporté entre 73,4 % et 74 % selon les sources). En décembre 2026, il plaide pour un candidat unique à droite tout en maintenant sa candidature.",
+  "programme_officiel": null,
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "bruno-retailleau-economie-01",
+      "axe": "economie",
+      "theme": "Finances publiques",
+      "resume": "Plan de 197 milliards d'euros d'économies cumulées jusqu'en 2032, visant un déficit public sous 3 % en 2031 sans hausse d'impôts.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Baisse massive des dépenses publiques sans hausse d'impôts : marqueur fort du pôle libéral.",
+      "source": {
+        "url": "https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de",
+        "titre": "Face à une France \"quasiment en faillite\", Bruno Retailleau présente un plan d'économies de 197 milliards d'euros sur cinq ans",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-economie-02",
+      "axe": "economie",
+      "theme": "Fonction publique",
+      "resume": "Non-remplacement de 400 000 fonctionnaires partant à la retraite d'ici 2032, dans le cadre de 96 milliards d'euros d'économies sur l'État.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Réduction du nombre de fonctionnaires, critère explicite du pôle +2.",
+      "source": {
+        "url": "https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de",
+        "titre": "Face à une France \"quasiment en faillite\", Bruno Retailleau présente un plan d'économies de 197 milliards d'euros sur cinq ans",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-economie-03",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Âge minimal de départ à 63 ans avec décote, et taux plein à 65 ans.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Recul de l'âge du taux plein à 65 ans : recul de l'âge de la retraite, marqueur du pôle +2.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20260922-retraites-retailleau-veut-instaurer-un-%C3%A2ge-minimal-de-d%C3%A9part-%C3%A0-63-ans-le-taux-plein-%C3%A0-65",
+        "titre": "Retraites : Retailleau veut instaurer un âge minimal de départ à 63 ans, le taux plein à 65",
+        "editeur": "France 24 (AFP)",
+        "type": "declaration",
+        "date": "2026-09-22"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-economie-04",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Introduction d'un étage de retraite par capitalisation pour les jeunes entrant sur le marché du travail, devant représenter à terme environ un quart de leur pension.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Capitalisation : critère explicite du pôle +2.",
+      "source": {
+        "url": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65",
+        "titre": "Retraites: Bruno Retailleau veut un âge minimal de départ à 63 ans et un taux plein à 65 ans",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-economie-05",
+      "axe": "economie",
+      "theme": "Temps de travail",
+      "resume": "Sortie des 35 heures : suppression des cotisations sociales salariales et patronales à partir de la 36e heure.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Fin de la durée légale de 35 heures et baisse de cotisations : dérégulation du temps de travail.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/la-fete-est-finie-bruno-retailleau-veut-supprimer-les-35-heures-inciter-a-la-reprise-dactivite-et-plafonner-les-aides-sociales-pour-relancer-lemploi",
+        "titre": "« La fête est finie » : Bruno Retailleau veut supprimer les 35 heures, inciter à la reprise d’activité et plafonner les aides sociales pour relancer l’emploi",
+        "editeur": "Public Sénat",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-economie-06",
+      "axe": "economie",
+      "theme": "Aides sociales",
+      "resume": "Création d'un « compte social unique » plafonnant le cumul des aides sociales à 70 % du Smic.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Plafonnement des aides sociales : baisse des minima, sans suppression de dispositifs.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/la-fete-est-finie-bruno-retailleau-veut-supprimer-les-35-heures-inciter-a-la-reprise-dactivite-et-plafonner-les-aides-sociales-pour-relancer-lemploi",
+        "titre": "« La fête est finie » : Bruno Retailleau veut supprimer les 35 heures, inciter à la reprise d’activité et plafonner les aides sociales pour relancer l’emploi",
+        "editeur": "Public Sénat",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-societe-01",
+      "axe": "societe",
+      "theme": "Nationalité",
+      "resume": "Suppression du droit du sol, soumise aux Français par référendum.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Restriction de l'accès à la nationalité : marqueur fort du pôle national.",
+      "source": {
+        "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-retailleau-veut-supprimer-le-droit-du-sol-par-referendum-0c0ec992-abc7-11f1-8801-66f16947434c",
+        "titre": "Présidentielle : Retailleau veut supprimer le droit du sol par référendum",
+        "editeur": "Ouest-France",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-societe-02",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Accès des étrangers aux aides sociales conditionné à cinq ans de résidence légale et de travail, et réduction de l'immigration légale.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Condition de durée de séjour pour les prestations et restriction de l'immigration.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/je-serai-le-protecteur-des-travailleurs-pas-des-profiteurs-bruno-retailleau-defend-un-durcissement-des-aides-sociales-963669",
+        "titre": "«Je serai le protecteur des travailleurs, pas des profiteurs» : Bruno Retailleau défend un durcissement des aides sociales",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-societe-03",
+      "axe": "societe",
+      "theme": "Justice des mineurs",
+      "resume": "Abaissement de la majorité pénale à 15 ans et courtes peines d'emprisonnement dès le premier délit grave, dans des établissements spécifiques.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Durcissement pénal visant les mineurs : marqueur du pôle autoritaire.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/en-direct-droit-du-sol-immigration-ecole-ce-quil-faut-retenir-de-lentretien-de-bruno-retailleau-dans-objectif-elysee-2027-1064093",
+        "titre": "En direct - Droit du sol, immigration, école... Ce qu'il faut retenir de l'entretien de Bruno Retailleau dans \"Objectif Élysée 2027\"",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-societe-04",
+      "axe": "societe",
+      "theme": "Justice pénale",
+      "resume": "Peines minimales obligatoires pour les agressions contre des policiers, gendarmes ou pompiers.",
+      "citation": "peines minimales dès lors qu'on touche à un uniforme",
+      "direction": 2,
+      "justification": "Peines minimales obligatoires : durcissement pénal.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/objectif-elysee-2027-sil-est-elu-bruno-retailleau-souhaite-instaurer-des-peines-minimales-1064336",
+        "titre": "Objectif Élysée 2027 : s'il est élu, Bruno Retailleau souhaite instaurer des «peines minimales»",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-societe-05",
+      "axe": "societe",
+      "theme": "Justice pénale",
+      "resume": "Suppression du juge de l'application des peines et construction de 40 000 places de prison supplémentaires.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Durcissement de l'exécution des peines et extension du parc carcéral.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "editeur": "Public Sénat",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-societe-06",
+      "axe": "societe",
+      "theme": "Ordre public",
+      "resume": "Inscription dans la Constitution d'une « Charte de l'ordre républicain » pouvant comporter des peines minimales pour certains crimes et délits graves, la rétention de sûreté et la lutte contre le séparatisme religieux.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Constitutionnalisation de principes d'ordre et de durcissement pénal.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+        "titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle",
+        "editeur": "Public Sénat",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-societe-07",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Application immédiate et intégrale du règlement européen sur les retours, avec des centres de retour hors de l'Union européenne, en commençant par Mayotte et la Guyane.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Externalisation des retours d'étrangers : restriction de l'immigration.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-europe-01",
+      "axe": "europe",
+      "theme": "Primauté du droit",
+      "resume": "Interdire aux autorités françaises d'appliquer les règles européennes et les arrêts de la Cour de justice de l'UE contraires à la Constitution ou hors des compétences de l'Union, sous le contrôle du Conseil constitutionnel ; une sortie de l'UE est exclue.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Primauté de la Constitution nationale et non-application de normes européennes : critère du pôle souverainiste, bien que la sortie de l'UE soit écartée.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-europe-02",
+      "axe": "europe",
+      "theme": "Énergie",
+      "resume": "Opposition au paquet européen sur les réseaux et défense du droit des États à fixer leur propre mix énergétique.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Maintien d'une compétence nationale face à une initiative européenne, sans rupture avec les traités.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-europe-03",
+      "axe": "europe",
+      "theme": "Commerce et agriculture",
+      "resume": "Davantage de clauses de réciprocité dans les accords commerciaux de l'UE et enveloppes nationales garanties sur sept ans au sein de la PAC.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Garantie d'enveloppes nationales dans une politique commune : inflexion vers les États.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-europe-04",
+      "axe": "europe",
+      "theme": "Numérique et industrie",
+      "resume": "Préférence européenne, dérogation expérimentale de trois ans au RGPD et au règlement sur l'IA pour des projets stratégiques, exceptions ciblées au droit de la concurrence.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Mesure ambivalente : préférence européenne (sens de l'intégration) et dérogations à des règlements européens (sens inverse).",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Énergie",
+      "resume": "Fin du financement public de l'éolien et du photovoltaïque, priorité donnée au nucléaire.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Arrêt du soutien public à des énergies renouvelables ; la partie nucléaire n'est pas codée.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/economiquement-vertueuse-ecologiquement-responsable-bruno-retailleau-clarifie-la-position-des-republicains-sur-les-energies-renouvelables-762050",
+        "titre": "«Économiquement vertueuse, écologiquement responsable» : Bruno Retailleau clarifie la position des Républicains sur les énergies renouvelables",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Logement",
+      "resume": "Gel de dix ans des nouvelles normes de construction de logements, avec abandon des durcissements prévus de la réglementation RE2020.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Recul de normes environnementales programmées.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-ecologie-03",
+      "axe": "ecologie",
+      "theme": "Agriculture",
+      "resume": "Limiter les contraintes réglementaires agricoles, soutenir les textes européens de simplification et refuser que les exigences environnementales de la PAC 2028-2034 imposent davantage aux agriculteurs français qu'à leurs voisins.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Allègement de normes environnementales agricoles, sans suppression d'objectifs.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-institutions-01",
+      "axe": "institutions",
+      "theme": "Référendum",
+      "resume": "Élargir l'article 11 de la Constitution à l'ensemble du domaine de la loi et abaisser le seuil de signatures du référendum d'initiative partagée d'environ 5 millions à 2,5 millions ; texte soumis à référendum à la rentrée 2027.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Extension du référendum et accès facilité à l'initiative partagée, sans changement de régime.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+        "titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle",
+        "editeur": "Public Sénat",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "bruno-retailleau-institutions-02",
+      "axe": "institutions",
+      "theme": "Conseil constitutionnel",
+      "resume": "Après la censure d'une loi par le Conseil constitutionnel, permettre au président de la République de soumettre la disposition au référendum ou au Parlement réuni en Congrès.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Nouveau pouvoir du président face au juge constitutionnel (renforcement de l'exécutif), tempéré par le recours au vote populaire.",
+      "source": {
+        "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+        "titre": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+        "editeur": "Les Républicains",
+        "type": "declaration",
+        "date": "2026-09-02"
+      },
+      "verification": "non_verifiee"
+    }
+  ]
+}

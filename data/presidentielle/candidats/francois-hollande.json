@@ -1,0 +1,155 @@
+{
+  "slug": "francois-hollande",
+  "nom": "François Hollande",
+  "parti": "Parti socialiste",
+  "parti_court": "PS",
+  "groupe_an": "ps",
+  "statut": "pressenti",
+  "statut_date": "2026-12-16",
+  "statut_source": {
+    "url": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
+    "titre": "'Il faut qu'il y ait un rassemblement large': François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann",
+    "editeur": "LCP"
+  },
+  "statut_note": "Non candidat à ce stade (BFMTV, 16 décembre 2026) : il dit qu'il se prononcera fin janvier 2027 et renoncerait si Raphaël Glucksmann rassemble largement. Les sources divergent sur l'échéance annoncée (« en décembre » en septembre, « janvier ou février » le 28 novembre, « fin janvier » le 16 décembre). Il n'a pas participé à la primaire PS. Ses positions proviennent de son livre « Unir » (septembre 2026), qui n'est pas un programme présidentiel.",
+  "programme_officiel": null,
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "francois-hollande-economie-01",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Âge légal de départ à la retraite fixé autour de 63 ans au 1er janvier 2028, puis allongement progressif de la durée de cotisation en fonction de l'espérance de vie, confié aux partenaires sociaux.",
+      "citation": "au 1er janvier 2028, l'âge légal sera aux alentours de 63 ans",
+      "direction": 0,
+      "justification": "Âge légal inférieur aux 64 ans de la réforme de 2023 mais allongement de la durée de cotisation : mesure ambivalente sur l'axe.",
+      "source": {
+        "url": "https://www.ouest-france.fr/politique/francois-hollande/francois-hollande-propose-la-retraite-a-63-ans-et-un-allongement-progressif-de-la-duree-de-cotisation-252d03e6-a193-11f1-a9be-af36b8f2f435",
+        "titre": "François Hollande propose la retraite à 63 ans et un allongement progressif de la durée de cotisation",
+        "editeur": "Ouest-France",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "francois-hollande-economie-02",
+      "axe": "economie",
+      "theme": "Pensions",
+      "resume": "Limitation à 1 % pendant cinq ans de l'indexation des pensions de retraite, dans le cadre d'un plan pluriannuel de rétablissement des comptes publics.",
+      "citation": "limiter à 1 % pendant cinq ans l'indexation des pensions",
+      "direction": 1,
+      "justification": "Maîtrise de la dépense publique par sous-indexation des pensions : sens du pôle libéral, sans rupture.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+        "titre": "Présidentielle: François Hollande propose la retraite à 63 ans et dira 'en décembre' s'il est candidat",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "francois-hollande-economie-03",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Introduction d'une part de capitalisation dans le système de retraite.",
+      "citation": null,
+      "direction": 1,
+      "justification": "La capitalisation relève du pôle libéral ; ici en complément de la répartition, donc sans rupture.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+        "titre": "Présidentielle: François Hollande propose la retraite à 63 ans et dira 'en décembre' s'il est candidat",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "francois-hollande-economie-04",
+      "axe": "economie",
+      "theme": "Cotisations et TVA",
+      "resume": "Baisse des cotisations sociales des salariés, financée par une contribution sur une partie des grosses successions et par une hausse progressive du taux normal de TVA de 20 % à 24 %, avec exception pour l'alimentation et l'énergie.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Combine une taxation accrue des successions (pôle redistributif) et un transfert de cotisations vers la TVA (pôle libéral) : mesure ambivalente.",
+      "source": {
+        "url": "https://www.ici.fr/pays-de-la-loire/sarthe-72/le-mans/j-ai-toujours-ete-bien-accueilli-au-mans-francois-hollande-presente-son-livre-programme-a-la-librairie-thuard-9269566",
+        "titre": "\"J'ai toujours été bien accueilli au Mans\" : François Hollande présente son livre programme à la librairie Thuard",
+        "editeur": "ICI (Radio France)",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "francois-hollande-economie-05",
+      "axe": "economie",
+      "theme": "Fiscalité du patrimoine",
+      "resume": "Refus de la taxe Zucman telle que proposée, mais mise à contribution des patrimoines supérieurs à 10 millions d'euros.",
+      "citation": "une mise à contribution des patrimoines supérieurs à 10 millions d'euros",
+      "direction": -1,
+      "justification": "Hausse de l'imposition des plus hauts patrimoines, d'ampleur moindre que la taxe Zucman : inflexion redistributive.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/francois-hollande/notre-devoir-c-est-d-etre-pret-pas-officiellement-candidat-a-la-presidentielle-francois-hollande-publie-un-livre-avec-plus-de-80-propositions_8164793.html",
+        "titre": "\"Notre devoir, c'est d'être prêt\" : pas officiellement candidat à la présidentielle, François Hollande publie un livre avec plus de 80 propositions",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "francois-hollande-economie-06",
+      "axe": "economie",
+      "theme": "Entreprises",
+      "resume": "Baisse des impôts de production, financée par une réduction des aides aux entreprises.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Baisse d'impôts compensée par une baisse de dépenses d'intervention : sens du pôle libéral, sans rupture.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20260903-pr%C3%A9sidentielle-hollande-fait-ses-propositions-pour-s%C3%A9duire-jusqu-au-centre",
+        "titre": "Présidentielle: Hollande fait ses propositions pour séduire jusqu'au centre",
+        "editeur": "France 24 (AFP)",
+        "type": "presse",
+        "date": "2026-09-03"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "francois-hollande-societe-01",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Resserrement des règles du regroupement familial (critères non détaillés dans les sources consultées).",
+      "citation": null,
+      "direction": 1,
+      "justification": "Restriction d'une voie d'immigration légale : sens du pôle restrictif, sans rupture.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/il-na-pas-besoin-que-glucksmann-trebuche-francois-hollande-lorgne-sur-le-centre-pour-revenir-dans-le-jeu",
+        "titre": "« Il n'a pas besoin que Glucksmann trébuche » : François Hollande lorgne sur le centre pour revenir dans le jeu",
+        "editeur": "Public Sénat",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "francois-hollande-institutions-01",
+      "axe": "institutions",
+      "theme": "Mode de scrutin",
+      "resume": "Signataire, avec soixante-dix élus, d'un appel à instaurer la proportionnelle aux prochaines élections législatives ; il dit avoir changé d'avis sur ce mode de scrutin.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Soutien à la proportionnelle sans autre réforme institutionnelle : sens du pôle de transformation, sans rupture.",
+      "source": {
+        "url": "https://www.franceinfo.fr/elections/legislatives/elections-legislatives-soixante-dix-elus-dont-francois-hollande-elisabeth-borne-et-raphael-glucksmann-reclament-la-proportionnelle_7792037.html",
+        "titre": "Elections législatives : 70 élus dont François Hollande, Elisabeth Borne et Raphaël Glucksmann réclament la proportionnelle",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "slug": "fabien-roussel",
+  "nom": "Fabien Roussel",
+  "parti": "Parti communiste français",
+  "parti_court": "PCF",
+  "groupe_an": "gdr",
+  "statut": "investi",
+  "statut_date": "2026-09-06",
+  "statut_source": {
+    "url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+    "titre": "Fabien Roussel officiellement candidat du PCF à l’élection présidentielle de 2027",
+    "editeur": "LCP"
+  },
+  "statut_note": "Désigné par un vote des adhérents du PCF du 3 au 6 septembre 2026 (72,06 % pour, selon le PCF) ; candidature officialisée le 6 septembre 2026 au journal de TF1.",
+  "programme_officiel": {
+    "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+    "titre": "Nos propositions — Fabien Roussel",
+    "date": null
+  },
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "fabien-roussel-economie-01",
+      "axe": "economie",
+      "theme": "Salaires",
+      "resume": "Porter le SMIC à 2 200 euros brut par mois.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Hausse forte des minima salariaux.",
+      "source": {
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "titre": "Nos propositions — Fabien Roussel",
+        "editeur": "fabienroussel2027.fr",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-economie-02",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Abroger la réforme de 2023 et rétablir la retraite à taux plein à 60 ans.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Retraite plus tôt : marqueur fort du pôle redistributif.",
+      "source": {
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "titre": "Nos propositions — Fabien Roussel",
+        "editeur": "fabienroussel2027.fr",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-economie-03",
+      "axe": "economie",
+      "theme": "Salaires",
+      "resume": "Indexer les salaires et les pensions sur l'inflation (échelle mobile).",
+      "citation": null,
+      "direction": -2,
+      "justification": "Indexation générale imposée par la loi : interventionnisme fort.",
+      "source": {
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "titre": "Nos propositions — Fabien Roussel",
+        "editeur": "fabienroussel2027.fr",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-economie-04",
+      "axe": "economie",
+      "theme": "Nationalisations",
+      "resume": "Nationaliser TotalEnergies.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Nationalisation, citée au pôle −2 du barème.",
+      "source": {
+        "url": "https://www.fabienroussel2027.fr/posts/MV7Nj0WcUIi8nG3s2Mx5R/a-avion-fabien-roussel-a-reuni-plus-de-3-000-personnes-pour-son-premier-meeting-national",
+        "titre": "À Avion, Fabien Roussel a réuni plus de 3 000 personnes pour son premier meeting national",
+        "editeur": "fabienroussel2027.fr",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-economie-05",
+      "axe": "economie",
+      "theme": "Santé",
+      "resume": "Faire rembourser intégralement les soins par la Sécurité sociale.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Extension de la dépense socialisée : hausse des dépenses publiques.",
+      "source": {
+        "url": "https://www.fabienroussel2027.fr/posts/MV7Nj0WcUIi8nG3s2Mx5R/a-avion-fabien-roussel-a-reuni-plus-de-3-000-personnes-pour-son-premier-meeting-national",
+        "titre": "À Avion, Fabien Roussel a réuni plus de 3 000 personnes pour son premier meeting national",
+        "editeur": "fabienroussel2027.fr",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-economie-06",
+      "axe": "economie",
+      "theme": "Énergie",
+      "resume": "Baisser de 30 % les prix du gaz et de l'électricité.",
+      "citation": "Diminution de 30 % des prix du gaz et de l'électricité",
+      "direction": -1,
+      "justification": "Baisse administrée des prix ; mécanisme non précisé dans l'extrait, d'où −1 plutôt que −2.",
+      "source": {
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "titre": "Nos propositions — Fabien Roussel",
+        "editeur": "fabienroussel2027.fr",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-societe-01",
+      "axe": "societe",
+      "theme": "Sécurité",
+      "resume": "Créer 60 000 postes de policiers, gendarmes et douaniers de proximité, notamment contre le narcotrafic, dans un plan sécurité chiffré à un milliard d'euros.",
+      "citation": "60 000 postes de \"policiers, gendarmes et douaniers\" de proximité, pour lutter notamment contre le narcotrafic",
+      "direction": 1,
+      "justification": "Renforcement des effectifs de sécurité, orienté vers la proximité : inflexion vers le pôle ordre, sans durcissement pénal.",
+      "source": {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+        "titre": "Présidentielle 2027 : Fabien Roussel propose la mise en place de 60 000 \"policiers, gendarmes et douaniers\" de proximité",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-societe-02",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Régulariser tous les sans-papiers qui travaillent.",
+      "citation": "tous les sans-papiers qui travaillent",
+      "direction": -1,
+      "justification": "Régularisation, limitée aux travailleurs : va vers le pôle ouvert sans régularisation générale. Déclaration antérieure à la campagne 2027 (date non établie).",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/immigration-fabien-roussel-propose-la-regularisation-de-tous-les-travailleurs-sans",
+        "titre": "Immigration : Fabien Roussel propose la régularisation de tous les travailleurs sans papiers",
+        "editeur": "Public Sénat",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-societe-03",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Abroger la circulaire Retailleau sur l'admission au séjour et ouvrir un débat au Parlement (position du PCF, janvier 2025).",
+      "citation": null,
+      "direction": -1,
+      "justification": "Opposition à un texte restrictif : inflexion vers le pôle ouvert. Position du parti qu'il dirige.",
+      "source": {
+        "url": "https://www.pcf.fr/circulaire_retailleau",
+        "titre": "Circulaire Retailleau : le PCF demande l’abrogation et l’ouverture d’un débat au parlement !",
+        "editeur": "Site du PCF",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-europe-01",
+      "axe": "europe",
+      "theme": "Traités",
+      "resume": "Mettre fin à l'ordre maastrichtien et au pacte de stabilité, remplacés par un pacte pour le progrès social et la transition écologique financé par des investissements équivalents à 6 % du PIB de l'UE.",
+      "citation": "mettre définitivement fin à l'ordre maastrichtien et au pacte de stabilité",
+      "direction": -1,
+      "justification": "Remise en cause des règles des traités, mais dans un cadre européen maintenu avec investissement commun : −1.",
+      "source": {
+        "url": "https://www.pcf.fr/retour_sur_le_forum_europeen_des_forces_de_gauche_et_ecologistes",
+        "titre": "Retour sur le forum européen des forces de gauche et écologistes",
+        "editeur": "Site du PCF",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-europe-02",
+      "axe": "europe",
+      "theme": "Défense",
+      "resume": "Sortir la France de l'OTAN, geler les budgets militaires et défendre une sécurité européenne indépendante fondée sur la coopération.",
+      "citation": "Fabien Roussel propose de geler les budgets militaires. Il propose donc que la France sorte de l'OTAN",
+      "direction": -1,
+      "justification": "Sortie d'une alliance intégrée et refus d'une défense intégrée ; ne porte pas directement sur les traités de l'UE.",
+      "source": {
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "titre": "Nos propositions — Fabien Roussel",
+        "editeur": "fabienroussel2027.fr",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Climat",
+      "resume": "Appliquer un plan climat fixant une trajectoire jusqu'en 2050 : sortie des énergies fossiles, neutralité carbone, doublement de la production d'électricité décarbonée.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Planification climatique avec sortie des fossiles à l'horizon 2050, sans accélération par rapport aux objectifs existants.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html",
+        "titre": "Fabien Roussel affirme que le PCF est \"la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050\"",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Nucléaire",
+      "resume": "Relancer le nucléaire en complément des renouvelables : construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Le nucléaire n'est pas codé sur l'axe (protocole) : direction 0.",
+      "source": {
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "titre": "Nos propositions — Fabien Roussel",
+        "editeur": "fabienroussel2027.fr",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-ecologie-03",
+      "axe": "ecologie",
+      "theme": "Rénovation des logements",
+      "resume": "Réaliser 1 million de rénovations d'ampleur par an et poser 2 millions de pompes à chaleur par an, en portant le budget de l'ANAH de 4 à 30 milliards d'euros par an à terme.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Investissement public massif de transition, sans interdiction ni contrainte.",
+      "source": {
+        "url": "https://www.pcf.fr/budget_de_l_anah_2027_une_catastrophe_pour_le_climat_et_le_pouvoir_d_achat",
+        "titre": "Budget de l’ANAH 2027 : une catastrophe pour le climat et le pouvoir d'achat.",
+        "editeur": "Site du PCF",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "fabien-roussel-institutions-01",
+      "axe": "institutions",
+      "theme": "Parlement",
+      "resume": "Supprimer l'article 49.3 de la Constitution.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Limitation d'une prérogative de l'exécutif, sans changement de régime. Source non confrontée : la déclaration figure dans un texte du site du PCF dont l'URL exacte n'a pas pu être établie avec certitude.",
+      "source": {
+        "url": "https://www.pcf.fr/retraites_le_combat_continue_construisons_une_autre_majorite_politique",
+        "titre": "Déclaration de Fabien Roussel - Retraites : le combat continue ! Construisons une autre majorité politique !",
+        "editeur": "Site du PCF",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    }
+  ]
+}

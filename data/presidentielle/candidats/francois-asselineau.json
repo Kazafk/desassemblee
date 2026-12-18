@@ -1,0 +1,139 @@
+{
+  "slug": "francois-asselineau",
+  "nom": "François Asselineau",
+  "parti": "Union populaire républicaine",
+  "parti_court": "UPR",
+  "groupe_an": null,
+  "statut": "declare",
+  "statut_date": "2026-03-21",
+  "statut_source": {
+    "url": "https://www.upr.fr/drp/les-19-ans-de-lupr-discours-de-francois-asselineau/",
+    "titre": "Les 19 ans de l'UPR - Discours de François Asselineau",
+    "editeur": "UPR"
+  },
+  "statut_note": "Lancement formel de la campagne le 21 mars 2026 lors des 19 ans de l'UPR ; plusieurs sites datent la première annonce de candidature du 31 août 2023. N'avait pas réuni les 500 parrainages en 2022. Le site de l'UPR indique que le programme présidentiel 2027 « sera publié prochainement » : les mesures ci-dessous proviennent surtout des programmes antérieurs du parti et de résumés non confrontés.",
+  "programme_officiel": null,
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "francois-asselineau-europe-01",
+      "axe": "europe",
+      "theme": "Sortie de l'UE",
+      "resume": "Propose la sortie de la France de l'Union européenne par l'activation de l'article 50 du traité sur l'Union européenne, ainsi que la sortie de l'OTAN.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Sortie de l'UE : marqueur fort du pôle souverainiste.",
+      "source": {
+        "url": "https://upr.fr/notre-programme",
+        "titre": "UPR - Notre programme",
+        "editeur": "UPR",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "francois-asselineau-europe-02",
+      "axe": "europe",
+      "theme": "Sortie de l'euro",
+      "resume": "Propose la sortie de l'euro et le rétablissement du franc.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Abandon de la monnaie unique : rupture souverainiste, −2.",
+      "source": {
+        "url": "https://upr.fr/notre-programme",
+        "titre": "UPR - Notre programme",
+        "editeur": "UPR",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "francois-asselineau-economie-01",
+      "axe": "economie",
+      "theme": "Monnaie et capitaux",
+      "resume": "Propose le contrôle des mouvements de capitaux et le retour à la possibilité pour la Banque de France de financer directement le Trésor.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Contrôle des capitaux et financement monétaire de l'État : fort interventionnisme, −2.",
+      "source": {
+        "url": "https://upr.fr/notre-programme",
+        "titre": "UPR - Notre programme",
+        "editeur": "UPR",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "francois-asselineau-economie-02",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Le programme retraites de l'UPR prévoit le maintien du système par répartition, à inscrire dans la Constitution, le refus de la capitalisation et le gel de la durée de cotisation et de l'âge légal.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Défense de la répartition et refus de tout recul de l'âge : va dans le sens du pôle interventionniste sans mesure nouvelle de rupture, −1. Texte antérieur à la campagne 2027.",
+      "source": {
+        "url": "https://upr.fr/communiques-de-presse/le-programme-de-francois-asselineau-pour-les-retraites/",
+        "titre": "UPR - Le programme de François Asselineau pour les Retraites",
+        "editeur": "UPR",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "francois-asselineau-societe-01",
+      "axe": "societe",
+      "theme": "Nationalité",
+      "resume": "Lors d'une réunion publique consacrée à l'immigration, propose de réformer le droit du sol pour réserver la nationalité française à ceux qui la détiennent déjà et à leurs descendants.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Restriction de l'accès à la nationalité : va dans le sens du pôle national ; +1 faute de précision sur le dispositif. Texte non daté dans les résultats.",
+      "source": {
+        "url": "https://www.upr.fr/drp/reunion-publique-de-francois-asselineau-a-toulouse-que-faire-face-au-defi-migratoire/",
+        "titre": "Réunion publique de François Asselineau à Toulouse : « Que faire face au défi migratoire ? »",
+        "editeur": "UPR",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "francois-asselineau-institutions-01",
+      "axe": "institutions",
+      "theme": "RIC et révision constitutionnelle",
+      "resume": "Le programme 2022 de l'UPR prévoit la création du référendum d'initiative citoyenne et l'obligation d'un référendum pour toute révision de la Constitution.",
+      "citation": null,
+      "direction": 2,
+      "justification": "RIC et référendum constitutionnel obligatoire : marqueurs de transformation démocratique. Programme de 2022, le programme 2027 n'étant pas publié.",
+      "source": {
+        "url": "https://upr.fr/notre-programme/programme-2022",
+        "titre": "UPR - Programme 2022",
+        "editeur": "UPR",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "francois-asselineau-institutions-02",
+      "axe": "institutions",
+      "theme": "Collectivités et présidence",
+      "resume": "Propose de réduire le nombre de régions et de conseillers régionaux, de diviser par deux le nombre de conseillers départementaux (par référendum) et de réduire de moitié le budget de la présidence de la République.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Réduction des moyens de la présidence et recours au référendum, sans changement de régime : +1.",
+      "source": {
+        "url": "https://upr.fr/notre-programme",
+        "titre": "UPR - Notre programme",
+        "editeur": "UPR",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    }
+  ],
+  "famille": "divers"
+}

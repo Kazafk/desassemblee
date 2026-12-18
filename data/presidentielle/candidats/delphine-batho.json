@@ -1,0 +1,228 @@
+{
+  "slug": "delphine-batho",
+  "nom": "Delphine Batho",
+  "parti": "Génération Écologie",
+  "parti_court": "GE",
+  "groupe_an": null,
+  "statut": "investi",
+  "statut_date": "2026-06-06",
+  "statut_source": {
+    "url": "https://www.ici.fr/nouvelle-aquitaine/deux-sevres-79/delphine-batho-officiellement-investie-par-generation-ecologie-pour-la-presidentielle-de-2027-3649308",
+    "titre": "Delphine Batho officiellement investie par Génération Écologie pour la présidentielle de 2027",
+    "editeur": "ICI (Radio France)"
+  },
+  "statut_note": "Candidature annoncée le 25 novembre 2025, investiture par la convention nationale de Génération Écologie le 6 juin 2026 ; collecte des 500 parrainages en cours, sans chiffre publié.",
+  "programme_officiel": {
+    "url": "https://www.delphinebatho.fr/priorites/",
+    "titre": "Priorités de Delphine Batho",
+    "date": null
+  },
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "delphine-batho-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Pesticides",
+      "resume": "Sortie des pesticides en cinq ans, avec retrait immédiat des autorisations des pesticides cancérigènes, mutagènes, reprotoxiques et perturbateurs endocriniens.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Interdiction générale à échéance courte : marqueur fort du pôle écologie de rupture.",
+      "source": {
+        "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+        "titre": "La pleine santé : santé environnementale",
+        "editeur": "Site de campagne de Delphine Batho",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "delphine-batho-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Agriculture",
+      "resume": "Conditionnement des aides agricoles à l'agroécologie.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Conditionnalité environnementale des aides : sens du pôle écologique, sans interdiction.",
+      "source": {
+        "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+        "titre": "La pleine santé : santé environnementale",
+        "editeur": "Site de campagne de Delphine Batho",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "delphine-batho-ecologie-03",
+      "axe": "ecologie",
+      "theme": "Décroissance",
+      "resume": "Réduction de la consommation d'énergie et de matières premières (décroissance), présentée comme la stratégie à suivre face à l'urgence climatique.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Sobriété assumée comme objectif central de réduction des consommations : marqueur fort du pôle écologie de rupture.",
+      "source": {
+        "url": "https://www.generationecologie.fr/2026/06/22/quelle-politique-energetique-pour-la-france/",
+        "titre": "Quelle politique énergétique pour la France ?",
+        "editeur": "Génération Écologie",
+        "type": "declaration",
+        "date": "2026-06-22"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "delphine-batho-ecologie-04",
+      "axe": "ecologie",
+      "theme": "Planification",
+      "resume": "Programmation budgétaire pluriannuelle, sur le modèle des lois de programmation militaire, pour la sortie des énergies fossiles, l'adaptation au changement climatique et la souveraineté écologique.",
+      "citation": "pluriannualité budgétaire pour la sortie des énergies fossiles, l'adaptation au changement climatique et la souveraineté écologique",
+      "direction": 2,
+      "justification": "Planification budgétaire de la sortie des fossiles : marqueur du pôle écologie de rupture selon le barème.",
+      "source": {
+        "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+        "titre": "République terrestre et écologie",
+        "editeur": "Site de campagne de Delphine Batho",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "delphine-batho-ecologie-05",
+      "axe": "ecologie",
+      "theme": "Indicateurs",
+      "resume": "Remplacement du PIB comme boussole de l'action publique par l'empreinte écologique et un indice de santé sociale.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Changement d'indicateur de pilotage au détriment de l'objectif de croissance : sens du pôle écologique, sans contrainte directe.",
+      "source": {
+        "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+        "titre": "République terrestre et écologie",
+        "editeur": "Site de campagne de Delphine Batho",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "delphine-batho-economie-01",
+      "axe": "economie",
+      "theme": "Protection sociale",
+      "resume": "Création d'une « sécurité sociale climatique ».",
+      "citation": null,
+      "direction": -1,
+      "justification": "Nouvelle protection sociale publique : sens du pôle interventionniste ; contenu et financement non détaillés dans l'extrait.",
+      "source": {
+        "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+        "titre": "Sécurité climatique : transition énergétique et paix",
+        "editeur": "Site de campagne de Delphine Batho",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "delphine-batho-economie-02",
+      "axe": "economie",
+      "theme": "Sécurité civile",
+      "resume": "Loi de programmation budgétaire pour la sécurité civile et création d'un ministère dédié à la résilience, à la protection civile et aux urgences.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Engagement de dépenses publiques nouvelles et création d'une administration : inflexion vers le pôle interventionniste.",
+      "source": {
+        "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+        "titre": "République terrestre et écologie",
+        "editeur": "Site de campagne de Delphine Batho",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "delphine-batho-societe-01",
+      "axe": "societe",
+      "theme": "Culture",
+      "resume": "Inscription de la liberté de création dans la Constitution.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Consécration constitutionnelle d'une liberté : droit nouveau, sens du pôle libertaire sans rupture.",
+      "source": {
+        "url": "https://www.delphinebatho.fr/priorites/la-beaute-pour-vivre-mieux/",
+        "titre": "Nature, paysages et cadre de vie",
+        "editeur": "Site de campagne de Delphine Batho",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "delphine-batho-europe-01",
+      "axe": "europe",
+      "theme": "Défense européenne",
+      "resume": "Soutien à l'effort de défense pour construire une Europe de la défense autonome sur le plan stratégique, complété par une « dissuasion civile » fondée sur la réduction des dépendances (position de Génération Écologie).",
+      "citation": "nous estimons vital l'effort de défense pour construire une Europe de la défense autonome sur le plan stratégique",
+      "direction": 1,
+      "justification": "Soutien à une défense européenne autonome, sans transfert de compétence détaillé : sens du pôle intégration.",
+      "source": {
+        "url": "https://www.generationecologie.fr/2025/12/10/oui-la-defense-contre-les-menaces-du-nouveau-yalta-des-predateurs/",
+        "titre": "Oui à la défense contre les menaces du nouveau Yalta des prédateurs",
+        "editeur": "Génération Écologie",
+        "type": "declaration",
+        "date": "2025-12-10"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "delphine-batho-europe-02",
+      "axe": "europe",
+      "theme": "Ukraine et défense",
+      "resume": "Participation à l'effort de défense du pays et de l'Europe et défense de l'Ukraine ; fin de la dépendance aux énergies fossiles vis-à-vis des États-Unis et de la Russie (position de Génération Écologie).",
+      "citation": null,
+      "direction": 1,
+      "justification": "Engagement dans un effort de défense à l'échelle européenne : sens du pôle intégration, sans mesure institutionnelle.",
+      "source": {
+        "url": "https://www.generationecologie.fr/2025/03/05/ni-trump-ni-poutine-en-tant-quecologistes-nous-prendrons-toute-notre-part-a-leffort-de-defense-du-pays-et-de-leurope/",
+        "titre": "Ni Trump, ni Poutine : en tant qu'écologistes, nous prendrons toute notre part à l'effort de défense du pays et de l'Europe",
+        "editeur": "Génération Écologie",
+        "type": "declaration",
+        "date": "2025-03-05"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "delphine-batho-institutions-01",
+      "axe": "institutions",
+      "theme": "Présidence",
+      "resume": "Fin du présidentialisme et de la concentration des pouvoirs à l'Élysée, avec revalorisation du Parlement et des corps intermédiaires.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Limitation des pouvoirs présidentiels affichée, sans dispositif précis dans l'extrait : sens du pôle de transformation.",
+      "source": {
+        "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+        "titre": "République terrestre et écologie",
+        "editeur": "Site de campagne de Delphine Batho",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "delphine-batho-institutions-02",
+      "axe": "institutions",
+      "theme": "Démocratie directe et locale",
+      "resume": "Mise en place d'un référendum d'initiative citoyenne et pouvoirs accrus pour les maires.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Le RIC est un marqueur du pôle de transformation démocratique dans le barème.",
+      "source": {
+        "url": "https://www.ici.fr/emissions/l-invite-de-ici-poitou/delphine-batho-candidate-en-2027-les-francaises-aspirent-a-des-idees-nouvelles-et-a-des-forces-nouvelles-6628651",
+        "titre": "Présidentielle : \"Les Français aspirent à des idées et à des forces nouvelles\", estime Delphine Batho, candidate",
+        "editeur": "ICI (Radio France)",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    }
+  ],
+  "famille": "gauche"
+}

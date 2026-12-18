@@ -1,0 +1,262 @@
+{
+  "slug": "dominique-de-villepin",
+  "nom": "Dominique de Villepin",
+  "parti": "La France humaniste",
+  "parti_court": "LFH",
+  "groupe_an": null,
+  "statut": "declare",
+  "statut_date": "2026-11-20",
+  "statut_source": {
+    "url": "https://www.publicsenat.fr/actualites/politique/dominique-de-villepin-annonce-sa-candidature-a-lelection-presidentielle-une-decision-lourde-et-difficile-declare-t-il",
+    "titre": "Dominique de Villepin annonce sa candidature à l’élection présidentielle : « Une décision lourde et difficile », déclare-t-il",
+    "editeur": "Public Sénat"
+  },
+  "statut_note": "Candidature annoncée le 20 novembre 2026 avec un programme de 258 propositions ; les 500 parrainages ne sont pas encore réunis. Des sites agrégateurs lui prêtent des positions contradictoires (âge de la retraite, OTAN) qui n'ont pas été retenues.",
+  "programme_officiel": {
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+    "titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027",
+    "date": "2026-11-20"
+  },
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "dominique-de-villepin-economie-01",
+      "axe": "economie",
+      "theme": "Fiscalité du patrimoine",
+      "resume": "Rétablir un impôt sur la fortune, avec un barème proche de celui de 2016, visant les 1 % les plus riches.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Hausse de l'imposition du capital : marqueur du pôle redistributif.",
+      "source": {
+        "url": "https://lafrancehumaniste.fr/programme/economie.html",
+        "titre": "Programme économique de Dominique de Villepin : 20 propositions",
+        "editeur": "lafrancehumaniste.fr (site du mouvement)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "dominique-de-villepin-economie-02",
+      "axe": "economie",
+      "theme": "Fiscalité",
+      "resume": "Supprimer progressivement l'ensemble des niches fiscales et sociales, ramener la fiscalité à neuf grands impôts et refondre la CSG.",
+      "citation": null,
+      "direction": -1,
+      "justification": "La suppression des niches accroît les prélèvements effectifs ; présentée comme une « abolition des privilèges ».",
+      "source": {
+        "url": "https://lafrancehumaniste.fr/programme/economie.html",
+        "titre": "Programme économique de Dominique de Villepin : 20 propositions",
+        "editeur": "lafrancehumaniste.fr (site du mouvement)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "dominique-de-villepin-economie-03",
+      "axe": "economie",
+      "theme": "Finances publiques",
+      "resume": "Ramener le déficit public sous 3 % du PIB d'ici 2031.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Objectif de réduction du déficit, sans rupture.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+        "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "dominique-de-villepin-economie-04",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Pas d'âge de départ proposé : commission d'experts et de citoyens, conférence sociale tripartite et convention citoyenne, puis débat parlementaire et référendum en avril 2028.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Aucune orientation de fond arrêtée : position médiane.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+        "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "dominique-de-villepin-economie-05",
+      "axe": "economie",
+      "theme": "Fiscalité des retraités",
+      "resume": "Retirer l'abattement fiscal de 10 % aux retraités les plus aisés et le conserver pour les plus modestes.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Hausse d'impôt ciblée sur les hauts revenus.",
+      "source": {
+        "url": "https://www.economiematin.fr/retraites-abattement-fiscal-10-pour-cent-dominique-de-villepin",
+        "titre": "Abattement fiscal des retraités : la proposition de Villepin",
+        "editeur": "Économie Matin",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "dominique-de-villepin-societe-01",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Élaborer un « livre blanc de l'immigration » (conférence d'experts, conférence sociale, convention citoyenne, débat parlementaire) débouchant sur une loi de programmation pluriannuelle.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Mesure de méthode, sans orientation restrictive ou ouverte.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+        "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "dominique-de-villepin-societe-02",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Créer un statut d'enregistrement biométrique pour les étrangers sans titre de séjour et une agence dédiée aux migrations.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Mesure d'organisation, ni régularisation ni restriction explicite.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+        "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "dominique-de-villepin-societe-03",
+      "axe": "societe",
+      "theme": "Laïcité",
+      "resume": "Défendre une « laïcité ouverte » et créer une commission de sages sur la lutte contre l'antisémitisme, le racisme et l'islamophobie.",
+      "citation": "Défense d'une laïcité ouverte.",
+      "direction": -1,
+      "justification": "Refus d'un durcissement de la laïcité : inflexion vers le pôle ouvert.",
+      "source": {
+        "url": "https://lafrancehumaniste.fr/programme/institutions.html",
+        "titre": "Projet institutions : 20 propositions de Dominique de Villepin",
+        "editeur": "lafrancehumaniste.fr (site du mouvement)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "dominique-de-villepin-societe-04",
+      "axe": "societe",
+      "theme": "Sécurité",
+      "resume": "Créer une agence de renseignement contre le narcotrafic sur le modèle de la DEA américaine.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Renforcement de l'appareil répressif.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+        "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "dominique-de-villepin-europe-01",
+      "axe": "europe",
+      "theme": "Défense",
+      "resume": "Créer un conseil de sécurité européen réunissant l'Allemagne, l'Espagne, la France, l'Italie et la Pologne, engagés à voter ensemble au Conseil.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Approfondissement de la coopération de défense, sur un mode intergouvernemental.",
+      "source": {
+        "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+        "titre": "Le moment européen : manifeste pour une Europe souveraine — La France Humaniste",
+        "editeur": "lafrancehumaniste.fr (site du mouvement)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "dominique-de-villepin-europe-02",
+      "axe": "europe",
+      "theme": "Dissuasion",
+      "resume": "Mieux prendre en compte les intérêts de sécurité européens dans la dissuasion nucléaire française, dans le cadre de ce conseil de sécurité européen.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Dimension européenne donnée à la défense nationale, sans transfert de compétence.",
+      "source": {
+        "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+        "titre": "Le moment européen : manifeste pour une Europe souveraine — La France Humaniste",
+        "editeur": "lafrancehumaniste.fr (site du mouvement)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "dominique-de-villepin-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Climat",
+      "resume": "Fixer un prix au carbone en France et inscrire l'objectif de neutralité carbone.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Instrument de prix et objectif climatique, sans interdiction.",
+      "source": {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+        "titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027",
+        "editeur": "lafrancehumaniste.fr (site du mouvement)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "dominique-de-villepin-institutions-01",
+      "axe": "institutions",
+      "theme": "Référendum",
+      "resume": "Organiser des référendums réguliers et créer un référendum d'initiative citoyenne déclenché par 5 millions de signatures.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Élargissement de la démocratie directe, avec un seuil élevé.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+        "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "dominique-de-villepin-institutions-02",
+      "axe": "institutions",
+      "theme": "Droit de vote",
+      "resume": "Abaisser le droit de vote à 16 ans.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Extension du corps électoral.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+        "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    }
+  ],
+  "famille": "divers"
+}

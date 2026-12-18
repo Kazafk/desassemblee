@@ -1,0 +1,380 @@
+{
+  "slug": "jean-luc-melenchon",
+  "nom": "Jean-Luc Mélenchon",
+  "parti": "La France insoumise",
+  "parti_court": "LFI",
+  "groupe_an": "lfi",
+  "statut": "declare",
+  "statut_date": "2026-05-03",
+  "statut_source": {
+    "url": "https://lcp.fr/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851",
+    "titre": "Présidentielle : jean-Luc Mélenchon officialise sa candidature pour 2027",
+    "editeur": "LCP"
+  },
+  "statut_note": "Candidature annoncée au 20 heures de TF1 le 3 mai 2026, après approbation de sa désignation par les élus de LFI le même jour ; le NPA-L'Anticapitaliste a annoncé fin juin 2026 soutenir sa candidature.",
+  "programme_officiel": {
+    "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/DOSSIER-DE-PRESSE_0611_PROGRAMME_ST.pdf",
+    "titre": "L'Avenir en commun, édition 2026 — dossier de presse de la convention programme",
+    "date": "2026-11-07"
+  },
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "jean-luc-melenchon-economie-01",
+      "axe": "economie",
+      "theme": "Salaires",
+      "resume": "Porter le SMIC à 1 700 euros net et indexer les salaires sur l'inflation.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Hausse des minima et indexation générale des salaires : marqueur fort du pôle interventionniste.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "titre": "Chapitre 2 : Partager les richesses",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-economie-02",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Abroger la réforme de 2023 puis ramener, à terme, la retraite à 60 ans à taux plein avec 40 annuités.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Retraite plus tôt : marqueur fort du pôle redistributif.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-economie-03",
+      "axe": "economie",
+      "theme": "Prix",
+      "resume": "Bloquer les prix de l'énergie, des carburants et d'un panier de produits de première nécessité.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Blocage des prix, explicitement cité au pôle −2 du barème.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "titre": "Les accords de coalition",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-economie-04",
+      "axe": "economie",
+      "theme": "Héritage",
+      "resume": "Plafonner l'héritage à 12 millions d'euros et exonérer les héritages inférieurs à 150 000 euros.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Plafonnement des successions : hausse de rupture de la fiscalité du capital.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "titre": "Chapitre 2 : Partager les richesses",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-economie-05",
+      "axe": "economie",
+      "theme": "Fiscalité",
+      "resume": "Rétablir un ISF incluant un volet climatique, passer l'impôt sur le revenu à 14 tranches, supprimer la flat tax et instaurer la taxe Zucman.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Hausse des impôts sur le capital et les hauts revenus.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-economie-06",
+      "axe": "economie",
+      "theme": "Dette publique",
+      "resume": "« Geler » la part de la dette publique détenue par la BCE et modifier le traité européen pour que la BCE puisse acheter de la dette sans passer par les banques privées.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Financement monétaire de la dépense publique : va dans le sens interventionniste, sans mesure de redistribution directe.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-societe-01",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Régularisations larges : marqueur du pôle ouvert.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "titre": "Les accords de coalition",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "jean-luc-melenchon-societe-02",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Abroger les dernières lois sur l'asile et l'immigration ainsi que la circulaire Retailleau, et rétablir la carte de séjour de dix ans comme titre de référence.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Abrogation de textes restrictifs et titre de séjour long : pôle ouvert.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "titre": "Les accords de coalition",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "jean-luc-melenchon-societe-03",
+      "axe": "societe",
+      "theme": "Police",
+      "resume": "Dissoudre certaines unités comme la BRAV-M et remplacer l'IGPN et l'IGGN par un organisme indépendant rattaché au Défenseur des droits.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Limitation des pouvoirs de police et contrôle externe : pôle libertaire.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "titre": "Les accords de coalition",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-societe-04",
+      "axe": "societe",
+      "theme": "Drogues",
+      "resume": "Légaliser le cannabis récréatif (consommation, production, vente) sous monopole d'État et confier la politique des drogues au ministère de la Santé.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Légalisation : dépénalisation, marqueur du pôle libertaire. Source : édition 2025 du programme.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme2025/livre/chapitre15/s3/",
+        "titre": "Addictions et drogues : il faut changer de stratégie",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-europe-01",
+      "axe": "europe",
+      "theme": "Traités",
+      "resume": "Renégocier les traités européens avec référendum sur les nouveaux textes (plan A) ; à défaut, appliquer le programme au niveau national en désobéissant aux règles jugées bloquantes (plan B).",
+      "citation": null,
+      "direction": -2,
+      "justification": "Désobéissance aux traités : marqueur fort du pôle souverainiste. Source : édition 2025 du programme.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme2025/livre/chapitre17/",
+        "titre": "Chapitre 17 : Europe",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-europe-02",
+      "axe": "europe",
+      "theme": "Règles européennes",
+      "resume": "Instaurer un moratoire, voté par le Parlement, sur certaines règles européennes.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Suspension nationale de règles européennes, limitée à « certaines règles » : inflexion souverainiste.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-europe-03",
+      "axe": "europe",
+      "theme": "Défense",
+      "resume": "Retirer la France de l'OTAN et rejeter l'objectif de 5 % du PIB consacré à la défense.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Sortie d'une alliance militaire intégrée au nom de l'indépendance nationale ; ne porte pas directement sur les traités de l'UE.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Climat et énergie",
+      "resume": "Réduire les émissions de 65 % d'ici 2033, sortir des énergies fossiles avant 2050 et atteindre 100 % d'énergies renouvelables au plus tard en 2060.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Sortie planifiée des fossiles et objectifs climatiques rehaussés : écologie de rupture.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/",
+        "titre": "Chapitre 3 : Les grands chantiers de la bifurcation écologique",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Nucléaire",
+      "resume": "Ne pas prolonger les centrales nucléaires au-delà de 60 ans et abandonner le programme EPR2.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Le nucléaire n'est pas codé sur l'axe (protocole) : direction 0.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/",
+        "titre": "Chapitre 3 : Les grands chantiers de la bifurcation écologique",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-ecologie-03",
+      "axe": "ecologie",
+      "theme": "Transport aérien",
+      "resume": "Interdire les vols de nuit entre 23 h et 6 h.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Interdiction ciblée à motif environnemental et sanitaire : va dans le sens du pôle sans rupture.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-ecologie-04",
+      "axe": "ecologie",
+      "theme": "Agriculture",
+      "resume": "Sortir du modèle des fermes-usines et bloquer les importations contenant les pesticides interdits.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Interdictions et sortie d'un modèle productif : écologie de rupture.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme/plans-investissement/restauration-nature",
+        "titre": "Restauration de la nature",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-institutions-01",
+      "axe": "institutions",
+      "theme": "VIe République",
+      "resume": "Convoquer par référendum (article 11) une Assemblée constituante chargée de rédiger la Constitution d'une 6e République, soumise ensuite au vote populaire.",
+      "citation": null,
+      "direction": 2,
+      "justification": "VIe République : marqueur fort de la transformation démocratique.",
+      "source": {
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/",
+        "titre": "Chapitre 1 : Le pouvoir au peuple",
+        "editeur": "melenchon2027.fr (La France insoumise)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-institutions-02",
+      "axe": "institutions",
+      "theme": "Parlement",
+      "resume": "Élire l'Assemblée nationale à la proportionnelle et supprimer l'article 49.3.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Proportionnelle et limitation des prérogatives de l'exécutif.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-institutions-03",
+      "axe": "institutions",
+      "theme": "Référendum d'initiative citoyenne",
+      "resume": "Créer un référendum d'initiative citoyenne permettant de proposer ou supprimer une loi, de modifier la Constitution ou de révoquer des élus.",
+      "citation": null,
+      "direction": 2,
+      "justification": "RIC, y compris révocatoire : marqueur du pôle +2.",
+      "source": {
+        "url": "https://programme.lafranceinsoumise.fr/programme-version-courte/",
+        "titre": "Le programme de Jean-Luc Mélenchon en version courte",
+        "editeur": "La France insoumise",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-luc-melenchon-institutions-04",
+      "axe": "institutions",
+      "theme": "Pétitions",
+      "resume": "Obliger l'Assemblée nationale à débattre des pétitions ayant recueilli plus de 500 000 signatures.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Droit de pétition renforcé : ajustement dans le sens de la participation.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    }
+  ]
+}

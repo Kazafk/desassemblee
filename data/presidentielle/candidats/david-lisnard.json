@@ -1,0 +1,364 @@
+{
+  "slug": "david-lisnard",
+  "nom": "David Lisnard",
+  "parti": "Nouvelle Énergie",
+  "parti_court": "NE",
+  "groupe_an": null,
+  "statut": "declare",
+  "statut_date": "2026-03-31",
+  "statut_source": {
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-david-lisnard-maire-de-cannes-annonce-sa-candidature-et-quitte-officiellement-les-lr",
+    "titre": "Présidentielle 2027 : David Lisnard, maire de Cannes, annonce sa candidature et quitte officiellement les LR",
+    "editeur": "Public Sénat"
+  },
+  "statut_note": "A annoncé sa candidature et son départ des Républicains le 31 mars 2026 ; se dit favorable à une primaire ouverte de la droite.",
+  "programme_officiel": {
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+    "titre": "Le programme pour 2027",
+    "date": null
+  },
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "david-lisnard-economie-01",
+      "axe": "economie",
+      "theme": "Finances publiques",
+      "resume": "Ramener la dépense publique sous 50 % du PIB en dix ans, avec environ 200 milliards d'euros d'économies annuelles à terme, dont 80 milliards la première année.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Baisse massive de la dépense publique : marqueur fort du pôle libéral.",
+      "source": {
+        "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-les-depenses-publiques/",
+        "titre": "Quel candidat à la présidentielle 2027 veut réduire les dépenses publiques ?",
+        "editeur": "Nouvelle Énergie",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-economie-02",
+      "axe": "economie",
+      "theme": "Fonction publique",
+      "resume": "Non-remplacement d'une partie des départs de fonctionnaires, en commençant par les fonctions administratives ; 450 000 suppressions de postes selon franceinfo (400 000 selon d'autres sources).",
+      "citation": null,
+      "direction": 2,
+      "justification": "Réduction du nombre de fonctionnaires, critère explicite du pôle +2.",
+      "source": {
+        "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html",
+        "titre": "Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-economie-03",
+      "axe": "economie",
+      "theme": "Fiscalité",
+      "resume": "Baisse de trois points de la CSG sur les revenus d'activité et suppression de la C3S et de la CVAE.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Baisse de prélèvements sur le travail et les entreprises.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+        "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "david-lisnard-economie-04",
+      "axe": "economie",
+      "theme": "Temps de travail",
+      "resume": "Sortie du cadre des 35 heures.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Fin de la durée légale de 35 heures : dérégulation du temps de travail.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+        "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "david-lisnard-economie-05",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Création d'un étage de retraite par capitalisation obligatoire et individuel, au-dessus d'un socle par répartition conservé ; libre choix de l'âge de départ en fonction des droits acquis.",
+      "citation": "obligatoire et individuel, adossé à la croissance",
+      "direction": 2,
+      "justification": "Capitalisation : critère explicite du pôle +2.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+        "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-economie-06",
+      "axe": "economie",
+      "theme": "Droit du travail",
+      "resume": "Réécriture du Code du travail et création d'un contrat de travail unique fusionnant CDI et CDD, avec des droits croissant selon l'ancienneté.",
+      "citation": "un contrat de travail unique",
+      "direction": 2,
+      "justification": "Refonte du droit du travail dans le sens de la flexibilité : dérégulation.",
+      "source": {
+        "url": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html",
+        "titre": "Le Code du travail \"protège surtout le chômage\", estime David Lisnard dans \"L'Heure de vérité\" sur France 2",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-economie-07",
+      "axe": "economie",
+      "theme": "Santé",
+      "resume": "Confier les remboursements de soins à des organismes privés en s'inspirant du modèle néerlandais, et supprimer les agences régionales de santé.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Ouverture de l'assurance maladie à des opérateurs privés : marqueur fort du pôle libéral.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20261210-s%C3%A9cu-ouverte-au-priv%C3%A9-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-pr%C3%A9cise-son-programme",
+        "titre": "Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme",
+        "editeur": "France 24 (AFP)",
+        "type": "declaration",
+        "date": "2026-12-10"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-societe-01",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Division par huit du nombre de titres de séjour délivrés, quotas de main-d'œuvre qualifiée, regroupement familial conditionné à des ressources et à des tests d'intégration, retrait du titre de séjour après six mois de chômage.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Forte restriction de l'immigration légale.",
+      "source": {
+        "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
+        "titre": "Que propose David Lisnard sur l’immigration ?",
+        "editeur": "Nouvelle Énergie",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-societe-02",
+      "axe": "societe",
+      "theme": "Nationalité",
+      "resume": "Fin de l'automaticité du droit du sol.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Restriction de l'accès à la nationalité.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-devant-15-000-personnes-reunies-a-lyon-david-lisnard-denonce-la-violence-et-le-neoracisme-de-lextreme-gauche-et-se-pose-en-candidat-du-bon-sens",
+        "titre": "Présidentielle 2027 : devant 15 000 personnes réunies à Lyon, David Lisnard dénonce « la violence et le néoracisme » de l'extrême gauche et se pose en « candidat du bon sens »",
+        "editeur": "Public Sénat",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "david-lisnard-societe-03",
+      "axe": "societe",
+      "theme": "Nationalité",
+      "resume": "Extension de la déchéance de nationalité aux binationaux récemment naturalisés auteurs de délits graves et répétés.",
+      "citation": "J'assume pleinement la question de la déchéance de nationalité pour les délinquants récemment binationaux.",
+      "direction": 2,
+      "justification": "Déchéance de nationalité étendue : marqueur fort du pôle autoritaire/national.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur",
+        "titre": "Présidentielle 2027: David Lisnard remet la question de la \"déchéance de nationalité\" sur la table",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-societe-04",
+      "axe": "societe",
+      "theme": "Justice pénale",
+      "resume": "Rétablissement de peines planchers pour les récidivistes, fin des réductions de peine automatiques, majorité pénale abaissée à 16 ans et comparution immédiate étendue à partir de 13 ans pour les faits graves.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Durcissement pénal, y compris pour les mineurs.",
+      "source": {
+        "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+        "titre": "Sécurité : le programme pour 2027",
+        "editeur": "Nouvelle Énergie",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-europe-01",
+      "axe": "europe",
+      "theme": "Institutions européennes",
+      "resume": "Négocier avec les autres États membres un « Traité de démocratisation de l'Europe » révisant l'équilibre institutionnel (Commission, Cour de justice, BCE).",
+      "citation": null,
+      "direction": -1,
+      "justification": "Rééquilibrage au profit des États par la voie d'une renégociation des traités, sans désobéissance.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-europe-02",
+      "axe": "europe",
+      "theme": "Primauté du droit",
+      "resume": "Permettre aux citoyens d'« arbitrer par référendum » en cas de blocage lié à des règles supranationales, ce qui suppose de revoir en partie la hiérarchie des normes.",
+      "citation": "arbitrer par référendum",
+      "direction": -2,
+      "justification": "Remise en cause de la primauté des règles supranationales : critère du pôle souverainiste.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-europe-03",
+      "axe": "europe",
+      "theme": "Méthode",
+      "resume": "« Europe des projets » : coopérations volontaires entre États (spatial, données, énergie décarbonée, IA) plutôt que fédération.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Préférence pour l'intergouvernemental et refus du fédéralisme, sans retrait de compétences.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-europe-04",
+      "axe": "europe",
+      "theme": "Asile",
+      "resume": "Négocier une dérogation aux règles européennes communes en matière d'asile, sur le modèle du Danemark.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Retour d'une compétence au niveau national par dérogation négociée.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Transports",
+      "resume": "Suppression des zones à faibles émissions (ZFE) par la loi dès l'arrivée au pouvoir.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Suppression d'une restriction environnementale citée par le barème.",
+      "source": {
+        "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-zones-a-faibles-emissions-zfe/",
+        "titre": "Quel candidat à la présidentielle 2027 veut supprimer les zones à faibles émissions (ZFE) ?",
+        "editeur": "Nouvelle Énergie",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Urbanisme",
+      "resume": "Rejet de l'objectif de zéro artificialisation nette (ZAN).",
+      "citation": null,
+      "direction": -1,
+      "justification": "Recul d'un objectif environnemental cité par le barème ; modalités non précisées dans l'extrait.",
+      "source": {
+        "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/",
+        "titre": "Quel candidat à la présidentielle 2027 défend une écologie pragmatique et non punitive ?",
+        "editeur": "Nouvelle Énergie",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-ecologie-03",
+      "axe": "ecologie",
+      "theme": "Énergie",
+      "resume": "Relance du nucléaire : prolongation des réacteurs existants jusqu'à 60 ans, nouveaux EPR, mini-réacteurs ; éolien et solaire laissés au choix local pour l'autoconsommation.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Nucléaire non codé sur l'axe, conformément au protocole.",
+      "source": {
+        "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-construire-de-nouveaux-reacteurs-nucleaires/",
+        "titre": "Quel candidat à la présidentielle 2027 veut construire de nouveaux réacteurs nucléaires ?",
+        "editeur": "Nouvelle Énergie",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-institutions-01",
+      "axe": "institutions",
+      "theme": "Organisation territoriale",
+      "resume": "Remplacer départements et régions par une cinquantaine de provinces dotées d'un pouvoir réglementaire local, d'une autonomie fiscale et de compétences exclusives, après référendum constitutionnel.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Décentralisation forte limitant le pouvoir central, sans changement de régime.",
+      "source": {
+        "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-remplacer-les-departements-et-les-regions/",
+        "titre": "Quel candidat à la présidentielle 2027 veut remplacer les départements et les régions ?",
+        "editeur": "Nouvelle Énergie",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "david-lisnard-institutions-02",
+      "axe": "institutions",
+      "theme": "Référendum",
+      "resume": "Élargir l'article 11 de la Constitution pour consulter les Français sur l'immigration ou la justice pénale des mineurs, et réforme constitutionnelle permettant de passer outre par référendum des décisions du Conseil constitutionnel.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Ambivalent : extension du référendum, mais à l'initiative de l'exécutif et au détriment du contrôle constitutionnel.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+        "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    }
+  ],
+  "famille": "droite"
+}

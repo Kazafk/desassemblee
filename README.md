@@ -57,6 +57,28 @@ Chaque score annuel est accompagné d'un **intervalle de confiance à 95 %** obt
 
 ---
 
+## Présidentielle 2027 — les programmes sur la carte
+
+**[→ Voir la page](https://kazafk.github.io/desassemblee/presidentielle/)**
+
+Une seconde page place les candidats à la présidentielle 2027 sur les mêmes axes, à partir
+de leurs **programmes et prises de position**, relevés mesure par mesure avec leur source.
+
+```
+Fiches candidats (JSON, sourcées)  ──►  validation  ──►  scores par axe + IC  ──►  candidats.json
+                                                              ▲
+                              scores de votes et CHES du parti (docs/data/scores.json)
+```
+
+- **Données** : `data/presidentielle/candidats/<slug>.json`, une fiche par candidat (déclaré, pressenti, retiré). Chaque mesure porte une source, une date, un niveau de vérification et un codage de −2 à +2 sur un axe (économie, société, Europe, écologie, institutions).
+- **Règles** : `data/presidentielle/PROTOCOLE.md` — sources admises, barème de codage, format. C'est le document à suivre (ou à donner à un agent) pour toute mise à jour.
+- **Construction** : `python scripts/build_presidentielle.py` valide les fiches (refus de toute mesure sans source), calcule les scores et écrit `docs/presidentielle/data/candidats.json`. `--check` valide sans écrire.
+- **Mise à jour** : modifier ou ajouter une fiche, relancer le script, committer. L'historique git fait office de journal des changements. Le workflow hebdomadaire reconstruit le fichier pour y reporter les derniers scores de votes ; il ne modifie jamais les fiches.
+
+Le score de programme est un **codage éditorial assisté par IA**, reproductible et contestable mesure par mesure ; il n'a pas le statut statistique des scores de votes, et les deux ne sont pas strictement comparables.
+
+---
+
 ## Structure du projet
 
 ```

@@ -1,0 +1,177 @@
+{
+  "slug": "florian-philippot",
+  "nom": "Florian Philippot",
+  "parti": "Les Patriotes",
+  "parti_court": "LP",
+  "groupe_an": null,
+  "statut": "declare",
+  "statut_date": "2026-05-09",
+  "statut_source": {
+    "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-souverainiste-florian-philippot-annonce-sa-candidature-a-l-elysee_7993346.html",
+    "titre": "Le souverainiste Florian Philippot annonce sa candidature à l'élection présidentielle de 2027",
+    "editeur": "franceinfo"
+  },
+  "statut_note": "Candidature annoncée le 9 mai 2026 sur France 2 ; il s'est dit prêt à se retirer au profit d'une candidature souverainiste plus rassembleuse, en citant Philippe de Villiers. N'avait obtenu qu'un parrainage en 2022.",
+  "programme_officiel": {
+    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+    "titre": "Grandes orientations pour un projet patriote — édition 2026-2027",
+    "date": null
+  },
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "florian-philippot-europe-01",
+      "axe": "europe",
+      "theme": "Sortie de l'UE",
+      "resume": "Le projet des Patriotes fait de la sortie de la France de l'Union européenne (Frexit) sa mesure centrale.",
+      "citation": "Le Frexit est ainsi la clé de voûte du projet des Patriotes",
+      "direction": -2,
+      "justification": "Sortie de l'UE : marqueur fort du pôle souverainiste.",
+      "source": {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote — édition 2026-2027",
+        "editeur": "Les Patriotes",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "florian-philippot-europe-02",
+      "axe": "europe",
+      "theme": "Sortie de l'euro",
+      "resume": "Le projet prévoit la sortie de l'euro par une loi instaurant un nouveau franc, avec conversion automatique des comptes et des contrats.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Abandon de la monnaie unique : rupture souverainiste, −2.",
+      "source": {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote — édition 2026-2027",
+        "editeur": "Les Patriotes",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "florian-philippot-europe-03",
+      "axe": "europe",
+      "theme": "Schengen et CEDH",
+      "resume": "La profession de foi des Patriotes aux européennes de 2024 prévoit de sortir de l'espace Schengen et de la Convention européenne des droits de l'homme.",
+      "citation": "Sortir de l'espace Schengen et de la CEDH",
+      "direction": -2,
+      "justification": "Sortie de dispositifs européens communs : rupture souverainiste, −2.",
+      "source": {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2024/05/PF_europe%CC%81ennes.pdf",
+        "titre": "L'Europe ça suffit ! (profession de foi, élections européennes 2024)",
+        "editeur": "Les Patriotes",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "florian-philippot-societe-01",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Le projet vise un retour à des flux d'immigration extrêmement limités, la reconduite à la frontière des personnes sans titre de séjour et une exigence d'assimilation pour les étrangers.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Quasi-arrêt de l'immigration et assimilation exigée : marqueur fort du pôle national.",
+      "source": {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2025/09/lespatriotes_projet.pdf",
+        "titre": "Grandes orientations pour un projet patriote",
+        "editeur": "Les Patriotes",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "florian-philippot-economie-01",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Le projet propose de baisser l'âge de départ à la retraite ; la charte du parti prévoit de pérenniser la retraite par répartition.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Départ plus précoce, sans âge précisé dans l'extrait : va dans le sens du pôle interventionniste, −1.",
+      "source": {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2025/09/lespatriotes_projet.pdf",
+        "titre": "Grandes orientations pour un projet patriote",
+        "editeur": "Les Patriotes",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "florian-philippot-economie-02",
+      "axe": "economie",
+      "theme": "Services publics",
+      "resume": "La profession de foi de 2024 entend défendre le service public et refuser la privatisation de la santé, des retraites et de l'hôpital.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Refus des privatisations et défense des services publics : −1.",
+      "source": {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2024/05/PF_europe%CC%81ennes.pdf",
+        "titre": "L'Europe ça suffit ! (profession de foi, élections européennes 2024)",
+        "editeur": "Les Patriotes",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "florian-philippot-economie-03",
+      "axe": "economie",
+      "theme": "Protectionnisme",
+      "resume": "Défend un protectionnisme économique favorisant les entreprises nationales.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Intervention de l'État sur les échanges : inflexion interventionniste, −1.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/florian-philippot/",
+        "titre": "Florian Philippot (LP) - Candidat à l'élection présidentielle 2027",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "florian-philippot-institutions-01",
+      "axe": "institutions",
+      "theme": "RIC",
+      "resume": "Le projet veut créer le référendum d'initiative citoyenne sur tout sujet et l'inscrire dans la Constitution.",
+      "citation": null,
+      "direction": 2,
+      "justification": "RIC en toutes matières : marqueur de transformation démocratique du barème.",
+      "source": {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2025/09/lespatriotes_projet.pdf",
+        "titre": "Grandes orientations pour un projet patriote",
+        "editeur": "Les Patriotes",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "florian-philippot-institutions-02",
+      "axe": "institutions",
+      "theme": "Parrainages",
+      "resume": "Veut remplacer les parrainages d'élus requis pour la présidentielle par un parrainage citoyen.",
+      "citation": "parrainage citoyen",
+      "direction": 1,
+      "justification": "Ouverture de l'accès à la candidature par les citoyens, sans changement de régime : +1.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/presidentielle-2027-florian-philippot-veut-remplacer-les-parrainages-des-elus-par-un-parrainage-citoyen-1222157",
+        "titre": "Présidentielle 2027 : Florian Philippot veut remplacer les parrainages des élus par un «parrainage citoyen»",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    }
+  ],
+  "famille": "divers"
+}

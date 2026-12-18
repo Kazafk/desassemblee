@@ -1,0 +1,121 @@
+"""Tests du pipeline présidentielle (python -m unittest discover -s scripts -p "test_*.py")."""
+import copy
+import random
+import unittest
+
+import build_presidentielle as bp
+
+FICHE = {
+    "slug": "jeanne-test",
+    "nom": "Jeanne Test",
+    "parti": "Parti test",
+    "groupe_an": None,
+    "statut": "declare",
+    "statut_date": "2026-05-12",
+    "statut_source": {"url": "https://exemple.fr/annonce"},
+    "programme_officiel": None,
+    "maj": "2026-12-18",
+    "mesures": [
+        {
+            "id": f"jeanne-test-eco-{i}",
+            "axe": "economie",
+            "resume": "Mesure d'essai.",
+            "citation": None,
+            "direction": d,
+            "source": {"url": "https://exemple.fr/p", "type": "programme", "date": None},
+            "verification": "non_verifiee",
+        }
+        for i, d in enumerate([-2, -2, -1, 0])
+    ],
+}
+
+
+class TestValidation(unittest.TestCase):
+    def test_fiche_conforme(self):
+        self.assertEqual(bp.valider(FICHE, "jeanne-test.json"), [])
+
+    def _erreurs(self, modif):
+        c = copy.deepcopy(FICHE)
+        modif(c)
+        return bp.valider(c, "jeanne-test.json")
+
+    def test_mesure_sans_source_refusee(self):
+        self.assertTrue(self._erreurs(lambda c: c["mesures"][0].pop("source")))
+
+    def test_url_invalide_refusee(self):
+        self.assertTrue(self._erreurs(lambda c: c["mesures"][0]["source"].update(url="exemple.fr")))
+
+    def test_source_interdite_refusee(self):
+        self.assertTrue(self._erreurs(
+            lambda c: c["mesures"][0]["source"].update(url="https://fr.wikipedia.org/wiki/X")))
+
+    def test_direction_hors_bareme_refusee(self):
+        self.assertTrue(self._erreurs(lambda c: c["mesures"][0].update(direction=3)))
+        self.assertTrue(self._erreurs(lambda c: c["mesures"][0].update(direction=0.5)))
+
+    def test_citation_sans_verification_refusee(self):
+        self.assertTrue(self._erreurs(lambda c: c["mesures"][0].update(citation="« texte »")))
+
+    def test_statut_non_source_refuse(self):
+        self.assertTrue(self._erreurs(lambda c: c.pop("statut_source")))
+
+    def test_date_fantaisiste_refusee(self):
+        self.assertTrue(self._erreurs(lambda c: c.update(statut_date="mai 2026")))
+        self.assertTrue(self._erreurs(lambda c: c.update(statut_date="2026-02-31")))
+
+    def test_slug_different_du_fichier(self):
+        self.assertTrue(bp.valider(FICHE, "autre.json"))
+
+
+class TestScores(unittest.TestCase):
+    def test_echelle(self):
+        rng = random.Random(0)
+        self.assertEqual(bp.score_axe([2, 2, 2], rng)["score"], 10)
+        self.assertEqual(bp.score_axe([-2, -2, -2], rng)["score"], -10)
+        self.assertEqual(bp.score_axe([-2, 0, 2], rng)["score"], 0)
+
+    def test_seuil_minimal(self):
+        self.assertIsNone(bp.score_axe([2, 2], random.Random(0)))
+
+    def test_intervalle_encadre_le_score(self):
+        s = bp.score_axe([-2, -1, -1, 0, 1, -2, -1], random.Random(0))
+        self.assertLessEqual(s["ci"][0], s["score"])
+        self.assertGreaterEqual(s["ci"][1], s["score"])
+
+    def test_scores_candidat(self):
+        s = bp.scores_candidat(FICHE["mesures"], FICHE["slug"])
+        self.assertEqual(s["economie"]["score"], -6.25)
+        self.assertIsNone(s["societe"])
+        self.assertIsNone(s["general"])          # il faut économie ET société
+        self.assertEqual(s, bp.scores_candidat(FICHE["mesures"], FICHE["slug"]))  # reproductible
+
+
+class TestCouchesParti(unittest.TestCase):
+    SCORES = {"parties": [{
+        "slug": "xx", "name": "Parti X", "name_short": "X", "color": "#000", "family": "centre",
+        "scores": [
+            {"year": 2024, "score": 1.0, "source": "ches_anchor"},
+            {"year": 2025, "score": 2.0, "source": "pca_calibrated", "scope": "tous", "ci": [1, 3]},
+            {"year": 2026, "score": 2.5, "source": "pca_calibrated", "scope": "tous", "ci": [2, 3]},
+            {"year": 2026, "score": 9.9, "source": "pca_calibrated", "scope": "solennels"},
+            {"year": 2026, "score": -1.0, "source": "pca_calibrated", "scope": "tous", "axis": "galtan"},
+        ],
+    }]}
+
+    def test_dernier_score_tous_scrutins(self):
+        p = bp.couches_parti(self.SCORES)["xx"]
+        self.assertEqual(p["votes"]["general"]["score"], 2.5)
+        self.assertEqual(p["votes"]["societe"]["score"], -1.0)
+        self.assertEqual(p["experts"]["general"]["score"], 1.0)
+
+    def test_construire(self):
+        c = copy.deepcopy(FICHE)
+        c["groupe_an"] = "xx"
+        data = bp.construire([c], self.SCORES)
+        self.assertEqual(data["meta"]["n_mesures"], 4)
+        self.assertEqual(data["candidats"][0]["parti_couches"]["nom_court"], "X")
+        self.assertEqual(data["candidats"][0]["verification_bilan"]["non_verifiee"], 4)
+
+
+if __name__ == "__main__":
+    unittest.main()

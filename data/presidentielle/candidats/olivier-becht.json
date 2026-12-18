@@ -1,0 +1,88 @@
+{
+  "slug": "olivier-becht",
+  "nom": "Olivier Becht",
+  "parti": "Sans étiquette (« Projet France »)",
+  "parti_court": "SE",
+  "groupe_an": null,
+  "statut": "declare",
+  "statut_date": "2026-09-24",
+  "statut_source": {
+    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-olivier-becht-ancien-ministre-du-commerce-exterieur-est-candidat-a-lelection-21252890-b800-11f1-b8f7-5b3ca074ea4b",
+    "titre": "Présidentielle 2027 : Olivier Becht, ancien ministre du Commerce extérieur, est candidat à l’élection",
+    "editeur": "Ouest-France"
+  },
+  "statut_note": "Député du Haut-Rhin et ancien ministre du Commerce extérieur, candidat depuis le 24 septembre 2026, se réclame de l'« extrême centre ». Les sources divergent sur sa présence dans les sondages (franceinfo : « scores modestes » ; d'autres sites : non testé). Aucun programme officiel trouvé : positions tirées de la presse.",
+  "programme_officiel": null,
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "olivier-becht-economie-01",
+      "axe": "economie",
+      "theme": "Protection sociale",
+      "resume": "« Nouveau contrat social » universel financé par l'impôt plutôt que par les cotisations.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Changement de mode de financement sans orientation nette vers plus ou moins de redistribution.",
+      "source": {
+        "url": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/je-suis-lucide-je-ne-suis-pas-le-favori-olivier-becht-depute-du-haut-rhin-declare-sa-candidature-a-l-election-presidentielle-3422486.html",
+        "titre": "\"Je suis lucide, je ne suis pas le favori\", Olivier Becht, député du Haut-Rhin, déclare sa candidature à l'élection présidentielle",
+        "editeur": "France 3 Grand Est (franceinfo)",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "olivier-becht-societe-01",
+      "axe": "societe",
+      "theme": "Justice pénale",
+      "resume": "Créer des « centres de redressement et de réparation » encadrés par d'anciens militaires, en alternative à la prison classique.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Réponse d'ordre à la délinquance, sans durcissement des peines.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-11-12/presidentielle-2027-defenseur-dune-refonte-radicale-du-systeme-le-candidat",
+        "titre": "Présidentielle 2027 : défenseur d’une «refonte radicale du système», le candidat Olivier Becht entame son tour de France ce jeudi",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-11-12"
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "olivier-becht-institutions-01",
+      "axe": "institutions",
+      "theme": "Organisation territoriale",
+      "resume": "Instaurer un « fédéralisme à la française ».",
+      "citation": null,
+      "direction": 1,
+      "justification": "Transfert de pouvoirs vers les territoires : transformation institutionnelle sans changement de régime.",
+      "source": {
+        "url": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/je-suis-lucide-je-ne-suis-pas-le-favori-olivier-becht-depute-du-haut-rhin-declare-sa-candidature-a-l-election-presidentielle-3422486.html",
+        "titre": "\"Je suis lucide, je ne suis pas le favori\", Olivier Becht, député du Haut-Rhin, déclare sa candidature à l'élection présidentielle",
+        "editeur": "France 3 Grand Est (franceinfo)",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "olivier-becht-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Énergie",
+      "resume": "Baisser le prix de l'électricité et produire en France des carburants de synthèse décarbonés.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Mesure tournée à la fois vers le pouvoir d'achat et la décarbonation : médiane.",
+      "source": {
+        "url": "https://www.franceinfo.fr/economie/automobile/essence/hausse-des-prix-des-carburants-le-depute-olivier-becht-propose-d-agir-sur-le-prix-de-l-electricite_8202695.html",
+        "titre": "Hausse des prix des carburants : le député Olivier Becht propose d'agir sur le prix de l'électricité",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    }
+  ],
+  "famille": "centre"
+}

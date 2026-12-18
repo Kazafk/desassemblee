@@ -1,0 +1,380 @@
+{
+  "slug": "gabriel-attal",
+  "nom": "Gabriel Attal",
+  "parti": "Renaissance",
+  "parti_court": "RE",
+  "groupe_an": "renaissance",
+  "statut": "declare",
+  "statut_date": "2026-05-22",
+  "statut_source": {
+    "url": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-officialise-sa-candidature-436721",
+    "titre": "Présidentielle 2027: Gabriel Attal officialise sa candidature",
+    "editeur": "LCP"
+  },
+  "statut_note": "Candidature officialisée le 22 mai 2026 à Mur-de-Barrez (Aveyron). Selon LCP, il a ensuite pris acte de l'impossibilité d'une primaire de la droite et du centre et maintenu sa candidature. Sur les retraites, certains sites tiers lui attribuent un maintien de l'âge légal à 64 ans, alors que son site de campagne affiche la suppression de l'âge légal : c'est le site de campagne qui est retenu.",
+  "programme_officiel": {
+    "url": "https://attalpresident.fr/programme",
+    "titre": "Mon programme pour la présidentielle",
+    "date": null
+  },
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "gabriel-attal-economie-01",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Supprimer l'âge légal de départ au profit de la seule durée de cotisation, avec décote et surcote, et ajouter un pilier de capitalisation.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Mesure ambivalente sur l'âge (ni recul ni avancée fixés) mais introduction d'une part de capitalisation : inflexion libérale.",
+      "source": {
+        "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+        "titre": "Retraites : supprimer l'âge légal au profit de la durée de cotisation",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-economie-02",
+      "axe": "economie",
+      "theme": "Finances publiques",
+      "resume": "Réaliser 150 milliards d'euros d'économies sur le quinquennat.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Baisse massive de la dépense publique.",
+      "source": {
+        "url": "https://www.francemag.fr/article/4314/gabriel-attal-promet-150-milliards-d-euros-d-economies-sur-cinq-ans",
+        "titre": "Gabriel Attal promet 150 milliards d’euros d’économies sur cinq ans",
+        "editeur": "France Mag",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-economie-03",
+      "axe": "economie",
+      "theme": "Pouvoir d'achat",
+      "resume": "« Droit au brut » : supprimer la CSG sur les revenus du travail, financée par des économies de dépenses (CNews rapporte une version limitée aux salaires inférieurs à 3 000 euros).",
+      "citation": null,
+      "direction": 1,
+      "justification": "Baisse de prélèvements sur le travail compensée par des économies.",
+      "source": {
+        "url": "https://attalpresident.fr/programme",
+        "titre": "Mon programme pour la présidentielle",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "gabriel-attal-economie-04",
+      "axe": "economie",
+      "theme": "Fonction publique",
+      "resume": "Réduire de 100 000 le nombre d'agents de l'État, sans licenciement.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Réduction du nombre de fonctionnaires, d'ampleur limitée et par départs non remplacés.",
+      "source": {
+        "url": "https://attalpresident.fr/programme",
+        "titre": "Mon programme pour la présidentielle",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "gabriel-attal-economie-05",
+      "axe": "economie",
+      "theme": "Droit du travail",
+      "resume": "Remplacer le Code du travail par une « Constitution du travail » courte rédigée par les partenaires sociaux et supprimer le plafond légal d'heures supplémentaires.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Dérégulation du droit du travail.",
+      "source": {
+        "url": "https://attalpresident.fr/programme/travail-salaires",
+        "titre": "Travail et salaires : les propositions d'Attal",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "gabriel-attal-societe-01",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Fixer des quotas migratoires limitatifs, révisés tous les deux ans et votés par le Parlement.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Encadrement quantitatif de l'immigration, sans objectif de réduction chiffré.",
+      "source": {
+        "url": "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises",
+        "titre": "Définir des quotas migratoires révisés tous les deux ans",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-societe-02",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Système à points inspiré du Canada et « préférence travail » inscrite dans la Constitution, avec réduction de l'immigration familiale et étudiante.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Restriction sélective de l'immigration.",
+      "source": {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/quotas-limitatifs-pour-l-immigration-presence-dans-les-medias-de-la-sphere-bollore-gabriel-attal-profite-t-il-de-l-ete-pour-ancrer-sa-campagne-presidentielle-a-droite_8137157.html",
+        "titre": "\"Quotas limitatifs\" pour l'immigration, présence dans les médias de la sphère Bolloré… Gabriel Attal profite-t-il de l'été pour ancrer sa campagne présidentielle à droite ?",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "gabriel-attal-societe-03",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Empêcher qu'un État de l'espace Schengen décide seul de régularisations massives.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Limitation des régularisations.",
+      "source": {
+        "url": "https://attalpresident.fr/programme/mesures/schengen-aucune-regularisation-massive-seul",
+        "titre": "Aucune régularisation massive décidée seul dans l'espace Schengen",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-societe-04",
+      "axe": "societe",
+      "theme": "Laïcité",
+      "resume": "Contrôler les financements étrangers des lieux de culte dès 1 000 euros et dissoudre plus rapidement les associations qui refusent les lois de la République.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Renforcement du contrôle au nom de la laïcité et de l'ordre public.",
+      "source": {
+        "url": "https://attalpresident.fr/programme",
+        "titre": "Mon programme pour la présidentielle",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "gabriel-attal-societe-05",
+      "axe": "societe",
+      "theme": "Justice",
+      "resume": "Recruter 3 000 magistrats et greffiers et construire prisons et centres de rétention par une loi d'urgence.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Renforcement de la chaîne pénale et de la rétention.",
+      "source": {
+        "url": "https://attalpresident.fr/programme",
+        "titre": "Mon programme pour la présidentielle",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "gabriel-attal-societe-06",
+      "axe": "societe",
+      "theme": "Justice pénale",
+      "resume": "Supprimer le juge de l'application des peines et réécrire le Code de procédure pénale.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Durcissement de l'exécution des peines.",
+      "source": {
+        "url": "https://attalpresident.fr/actualites/dans-le-jdd-gabriel-attal-veut-proposer-la-plus-grande-reforme-institutionnelle-depuis-1958",
+        "titre": "Gabriel Attal propose une grande réforme institutionnelle",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-europe-01",
+      "axe": "europe",
+      "theme": "Fédéralisme",
+      "resume": "« États-Unis d'Europe » : saut fédéral économique, technologique et écologique porté par un noyau de pays volontaires, avec un président élu au suffrage universel à l'échelle du continent.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Fédéralisme assumé : marqueur fort du pôle intégration.",
+      "source": {
+        "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "titre": "Gabriel Attal et les États-Unis d'Europe",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-europe-02",
+      "axe": "europe",
+      "theme": "Défense",
+      "resume": "Instaurer une préférence européenne dans la commande publique de défense.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Intégration industrielle de défense.",
+      "source": {
+        "url": "https://attalpresident.fr/programme/mesures/preference-europeenne-defense",
+        "titre": "Une préférence européenne dans la commande publique de défense",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-europe-03",
+      "axe": "europe",
+      "theme": "Défense",
+      "resume": "Créer un « dôme de fer » européen contre les missiles et les drones avec une coalition de pays volontaires.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Capacité de défense commune, hors cadre à vingt-sept.",
+      "source": {
+        "url": "https://attalpresident.fr/programme/mesures/dome-de-fer-europeen",
+        "titre": "Créer un dôme de fer européen contre les missiles et les drones",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-europe-04",
+      "axe": "europe",
+      "theme": "Défense",
+      "resume": "Créer une agence européenne pour les projets de recherche avancée de défense.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Nouvelle structure européenne commune.",
+      "source": {
+        "url": "https://attalpresident.fr/programme/mesures/darpa-europeenne",
+        "titre": "Créer une Agence européenne pour les projets de recherche avancée de défense",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-europe-05",
+      "axe": "europe",
+      "theme": "Budget européen",
+      "resume": "Dette commune européenne pour financer l'adaptation climatique et planification écologique à l'échelle européenne.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Nouvelles ressources et compétences communes de l'UE.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "gabriel-attal-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Climat",
+      "resume": "Réduire de moitié les émissions de gaz à effet de serre en dix ans, par le nucléaire et les énergies renouvelables.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Objectif climatique ambitieux, sans interdiction ni sobriété contraignante.",
+      "source": {
+        "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions",
+        "titre": "Réduire de moitié les émissions de GES en dix ans",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Énergies fossiles",
+      "resume": "Ramener la part des énergies fossiles dans la consommation de 60 % à 30 % en 2035, puis à zéro en 2050.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Trajectoire de sortie des fossiles à l'horizon 2050, sans accélération de rupture.",
+      "source": {
+        "url": "https://attalpresident.fr/programme",
+        "titre": "Mon programme pour la présidentielle",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "gabriel-attal-ecologie-03",
+      "axe": "ecologie",
+      "theme": "Nucléaire",
+      "resume": "Mettre en chantier 14 nouveaux réacteurs nucléaires.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Nucléaire : non codé sur l'axe selon le protocole.",
+      "source": {
+        "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+        "titre": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "gabriel-attal-institutions-01",
+      "axe": "institutions",
+      "theme": "Référendum",
+      "resume": "Instaurer une journée référendaire annuelle sur les grands choix du pays et faciliter les référendums locaux.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Élargissement de la démocratie directe sans changement de régime.",
+      "source": {
+        "url": "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle",
+        "titre": "Référendum annuel : la proposition",
+        "editeur": "attalpresident.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "gabriel-attal-institutions-02",
+      "axe": "institutions",
+      "theme": "Parlement",
+      "resume": "Réduire le nombre de parlementaires à 350 députés et 200 sénateurs, dans une réforme institutionnelle soumise au vote des Français.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Réforme d'ampleur mais sans effet univoque sur l'équilibre exécutif/Parlement : codée médiane.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-08-02/decentralisation-justice-immigration-gabriel-attal-promet-la-plus-grande-reforme",
+        "titre": "Décentralisation, justice, immigration... Gabriel Attal promet «la plus grande réforme institutionnelle depuis 1958» s'il est élu",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-08-02"
+      },
+      "verification": "extrait_recherche"
+    }
+  ]
+}
