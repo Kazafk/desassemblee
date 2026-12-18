@@ -19,8 +19,8 @@
       "id": "raphael-glucksmann-economie-01",
       "axe": "economie",
       "theme": "Salaires et successions",
-      "resume": "Baisse de la CSG sur les salaires inférieurs à 4 000 euros nets (gain annoncé de 80 à 150 euros par mois), financée par une taxation des successions supérieures à environ 2 millions d'euros, pour un rendement annoncé de 15 milliards d'euros.",
-      "citation": null,
+      "resume": "Hausse des salaires financée par une taxation accrue des 1 % d'héritages les plus importants (successions au-delà de 2 millions d'euros selon son équipe), pour un rendement annoncé de 15 milliards d'euros reversés sur la fiche de paie.",
+      "citation": "En taxant davantage les méga-héritages, les 1% les plus gros, 99% des héritages ne seront pas affectés , détaille le candidat Place Publique . Ça nous permettra de récupérer 15 milliards d'euros que nous transfèrerons directement sur la fiche de paie des travailleurs français",
       "direction": -1,
       "justification": "Hausse de la fiscalité sur les gros héritages au profit des salaires : redistribution par l'impôt sur le capital, sans rupture (compensée par une baisse de prélèvement sur le travail).",
       "source": {
@@ -28,16 +28,17 @@
         "titre": "Augmenter les salaires en taxant les plus gros héritages, la proposition de Raphaël Glucksmann est-elle réaliste ?",
         "editeur": "franceinfo",
         "type": "presse",
-        "date": null
+        "date": "2026-08-25"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne mentionne ni la CSG, ni le seuil de 4 000 euros nets, ni le gain de 80 à 150 euros par mois ; la baisse de la CSG sur les salaires (sans seuil ni montant) figure sur la page LCP du débat du Medef (source de raphael-glucksmann-economie-03)."
     },
     {
       "id": "raphael-glucksmann-economie-02",
       "axe": "economie",
       "theme": "Retraites",
-      "resume": "Abrogation de la réforme des retraites de 2023 et nouvelle réforme fondée sur la pénibilité, sans âge légal de départ chiffré à ce stade ; il s'oppose au retour à la retraite à 60 ans.",
-      "citation": null,
+      "resume": "Abrogation de la réforme des retraites de 2023 et meilleure prise en compte de la pénibilité, sans âge légal de départ fixé à ce stade.",
+      "citation": "Pour le moment, Raphaël Glucksmann (Place publique) n'est pas rentré dans le détail de son projet de réforme, évitant de fixer un âge légal de départ. Devant le Medef, il s'est de nouveau engagé à abroger la réforme des retraites de 2023, et à davantage tenir compte de la pénibilité du travail.",
       "direction": -1,
       "justification": "Abrogation du recul de l'âge légal (sens du pôle interventionniste) mais refus de la retraite à 60 ans et annonce d'une autre réforme : inflexion, pas rupture.",
       "source": {
@@ -45,16 +46,17 @@
         "titre": "Présidentielle: que proposent les candidats à l'Élysée sur les retraites?",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-09-16"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La page ne dit pas qu'il s'oppose au retour à la retraite à 60 ans ; article mis à jour le 23/09/2026."
     },
     {
       "id": "raphael-glucksmann-economie-03",
       "axe": "economie",
       "theme": "Finances publiques",
       "resume": "Engagement à financer les hausses de salaires sans réduction du modèle social et sans aggravation de la dette.",
-      "citation": null,
+      "citation": "Le candidat social-démocrate Raphaël Glucksmann a promis jeudi de ne pas financer la hausse des salaires \"par la casse du modèle social\", ni \"par l'aggravation de la dette\", lors du débat organisé par le Medef.",
       "direction": 0,
       "justification": "Double engagement (maintien des dépenses sociales, pas d'endettement supplémentaire) : position médiane sur l'axe.",
       "source": {
@@ -62,9 +64,9 @@
         "titre": "Présidentielle 2027: ce qu'il faut retenir du débat entre les candidats devant le Medef",
         "editeur": "LCP",
         "type": "declaration",
-        "date": null
+        "date": "2026-08-27"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue"
     },
     {
       "id": "raphael-glucksmann-economie-04",
@@ -122,7 +124,7 @@
       "axe": "societe",
       "theme": "Jeunesse",
       "resume": "Service civique obligatoire de dix mois pour les jeunes.",
-      "citation": null,
+      "citation": "Raphaël Glucksmann propose également d'instaurer un service civique obligatoire de dix mois pour toutes les jeunes Français.",
       "direction": 1,
       "justification": "Obligation nouvelle à visée de cohésion civique : inflexion vers le pôle de l'ordre, sans motif identitaire ni pénal.",
       "source": {
@@ -132,14 +134,15 @@
         "type": "presse",
         "date": "2026-05-26"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Page antérieure à la déclaration de candidature (livre de mai 2026) ; la dimension militaire resterait volontaire."
     },
     {
       "id": "raphael-glucksmann-societe-04",
       "axe": "societe",
       "theme": "Immigration",
       "resume": "Refus de l'objectif d'« immigration zéro », jugé ni souhaitable ni possible (livre « Nous avons encore envie »).",
-      "citation": null,
+      "citation": "Non, l'immigration zéro n'est ni souhaitable, ni possible. Et non, s'installer en France n'est pas un droit universel",
       "direction": -1,
       "justification": "Rejet explicite d'une politique de fermeture, sans annonce de droits nouveaux : inflexion vers le pôle ouvert.",
       "source": {
@@ -149,7 +152,8 @@
         "type": "presse",
         "date": "2026-05-26"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La citation complète ajoute que s'installer en France « n'est pas un droit universel »."
     },
     {
       "id": "raphael-glucksmann-societe-05",
@@ -172,8 +176,8 @@
       "id": "raphael-glucksmann-europe-01",
       "axe": "europe",
       "theme": "Défense européenne",
-      "resume": "Grand emprunt commun européen pour financer la défense ; le montant de 500 milliards d'euros avancé en 2025 n'est pas confirmé pour le programme 2027.",
-      "citation": null,
+      "resume": "Emprunt commun européen de 500 milliards d'euros pour la défense, proposé dans une tribune de février 2025 ; la mesure reste à confirmer dans son programme pour 2027.",
+      "citation": "il proposait de \" lancer un emprunt commun de 500 milliards d’euros pour la défense européenne \", avec une priorité donnée aux équipements produits en Europe. Une mesure qui reste à confirmer dans son programme pour la présidentielle 2027.",
       "direction": 2,
       "justification": "Endettement commun et défense financée à l'échelle de l'UE : marqueur fort du pôle intégration.",
       "source": {
@@ -181,16 +185,17 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-08"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Selon la page, c'est la mesure elle-même (et pas seulement son montant) qui reste à confirmer ; le « grand emprunt commun, sans montant précisé » cité ailleurs dans la page relève du volet écologique."
     },
     {
       "id": "raphael-glucksmann-europe-02",
       "axe": "europe",
       "theme": "Institutions européennes",
-      "resume": "Fin du droit de veto au Conseil de l'UE, notamment en matière de défense et de fiscalité, dans la perspective d'une Europe fédérale.",
-      "citation": null,
+      "resume": "Extension du vote à la majorité qualifiée au Conseil de l'UE (fin de l'unanimité), notamment en politique étrangère et en matière fiscale, dans la perspective d'une Europe plus fédérale ; les questions militaires resteraient un cas particulier.",
+      "citation": "d'étendre le vote à la majorité qualifiée au sein du Conseil de l’UE. Notamment en politique étrangère et en matière fiscale, où l'unanimité reste largement la règle.",
       "direction": 2,
       "justification": "Abandon de l'unanimité et fédéralisme revendiqué : marqueur fort du pôle intégration.",
       "source": {
@@ -198,16 +203,17 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-08"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page cite la politique étrangère et la fiscalité, et précise que « les questions militaires resteraient un cas particulier » : la défense n'est donc pas visée comme le dit le résumé."
     },
     {
       "id": "raphael-glucksmann-europe-03",
       "axe": "europe",
       "theme": "Budget européen",
       "resume": "« Saut fédéral » : hausse des ressources propres de l'Union européenne et des investissements communs.",
-      "citation": null,
+      "citation": "Il propose ainsi une hausse conséquente des ressources propres de l’UE",
       "direction": 2,
       "justification": "Nouvelles ressources propres de l'UE : marqueur du pôle intégration selon le barème.",
       "source": {
@@ -215,16 +221,17 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-08"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page qualifie l'ensemble de « saut fédéral de la construction européenne » et mentionne des investissements communs pour l'industrie, la défense et la transition écologique."
     },
     {
       "id": "raphael-glucksmann-europe-04",
       "axe": "europe",
       "theme": "Ukraine",
       "resume": "Saisie des avoirs russes gelés au profit de l'Ukraine, en complément d'un prêt commun européen pour les industries de défense.",
-      "citation": null,
+      "citation": "Raphaël Glucksmann défend également l’idée d’un prêt commun européen de 500 milliards d’euros pour investir dans les industries de défense européennes.",
       "direction": 1,
       "justification": "Action commune européenne renforcée en politique étrangère : sens du pôle intégration, sans transfert de compétence.",
       "source": {
@@ -232,9 +239,10 @@
         "titre": "Aide à l'Ukraine : que proposent les candidats à la présidentielle ?",
         "editeur": "Public Sénat",
         "type": "presse",
-        "date": null
+        "date": "2026-11-16"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La saisie des 210 milliards d'avoirs publics russes gelés figure dans le paragraphe précédent de la page."
     },
     {
       "id": "raphael-glucksmann-ecologie-01",
@@ -257,8 +265,8 @@
       "id": "raphael-glucksmann-ecologie-02",
       "axe": "ecologie",
       "theme": "Investissement",
-      "resume": "Plan de 200 milliards d'euros d'investissements publics sur le quinquennat avec l'objectif de « sortie des énergies fossiles », dont la rénovation thermique des bâtiments.",
-      "citation": null,
+      "resume": "Plan de 200 milliards d'euros d'investissements publics sur le quinquennat pour financer une « révolution écologique » visant la « sortie des énergies fossiles ».",
+      "citation": "Raphaël Glucksmann a annoncé un plan de 200 milliards d'euros d'investissements publics sur le quinquennat pour financer son projet de \"révolution écologique\", dont il présentait lundi les \"100 premiers jours\" pour engager la \"sortie des énergies fossiles\".",
       "direction": 1,
       "justification": "Programmation d'investissements publics orientée vers la sortie des fossiles, sans interdiction ni sobriété contraignante.",
       "source": {
@@ -266,16 +274,17 @@
         "titre": "Présidentielle : Glucksmann prévoit 200 milliards d'investissements pour sa \"révolution écologique\"",
         "editeur": "L'Info durable",
         "type": "presse",
-        "date": null
+        "date": "2026-11-09"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne mentionne pas la rénovation thermique des bâtiments."
     },
     {
       "id": "raphael-glucksmann-ecologie-03",
       "axe": "ecologie",
       "theme": "Énergies renouvelables",
       "resume": "Plus que doubler la production d'énergies renouvelables d'ici 2035.",
-      "citation": null,
+      "citation": "qui prévoit de \"plus que doubler la production d'énergie renouvelable d'ici 2035\", mais aussi de \"pérenniser l'énergie nucléaire\"",
       "direction": 1,
       "justification": "Accélération des renouvelables : ajustement dans le sens du pôle écologique.",
       "source": {
@@ -283,9 +292,9 @@
         "titre": "Présidentielle : Glucksmann prévoit 200 milliards d'investissements pour sa \"révolution écologique\"",
         "editeur": "L'Info durable",
         "type": "presse",
-        "date": null
+        "date": "2026-11-09"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "raphael-glucksmann-ecologie-04",
@@ -309,7 +318,7 @@
       "axe": "institutions",
       "theme": "Mode de scrutin",
       "resume": "Adoption de la proportionnelle aux élections législatives dès le début du mandat, avant toute dissolution de l'Assemblée nationale ; modalités (intégrale ou partielle) non précisées.",
-      "citation": null,
+      "citation": "Raphaël Glucksmann, s'il est élu président, fera voter la proportionnelle avant de dissoudre l'Assemblée nationale",
       "direction": 1,
       "justification": "Changement de mode de scrutin allant vers la transformation démocratique, sans proportionnelle intégrale annoncée ni changement de République.",
       "source": {
@@ -317,9 +326,10 @@
         "titre": "Présidentielle 2027: Raphaël Glucksmann promet la proportionnelle avant de dissoudre l'Assemblée",
         "editeur": "LCP",
         "type": "declaration",
-        "date": null
+        "date": "2026-12-07"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page indique « sitôt élu président » et « avant toute élection législative » ; elle relève que les modalités (intégrale ou partielle) font débat entre forces politiques."
     },
     {
       "id": "raphael-glucksmann-institutions-02",

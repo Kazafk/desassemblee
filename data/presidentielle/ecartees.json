@@ -1,0 +1,162 @@
+[
+ {
+  "id": "anasse-kazib-economie-04",
+  "candidat": "Anasse Kazib",
+  "axe": "economie",
+  "resume": "Exproprier sans indemnité ni rachat TotalEnergies et les entreprises aéronautiques liées à l'armement, et accorder une augmentation générale des salaires de 500 euros.",
+  "url": "https://www.revolutionpermanente.fr/S-affronter-au-patronat-radicalise-a-Toulouse-Revolution-Permanente-lance-la-campagne-d-Anasse",
+  "motif": "absente",
+  "note": "Le compte rendu de l'assemblée de Toulouse n'énonce ni expropriation sans indemnité de TotalEnergies ou de l'aéronautique, ni hausse générale de 500 euros ; il évoque seulement le « débat sur la nationalisation de Total » pour critiquer LFI.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "anasse-kazib-societe-02",
+  "candidat": "Anasse Kazib",
+  "axe": "societe",
+  "resume": "Ouvrir les frontières et fermer les centres de rétention.",
+  "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France",
+  "motif": "absente",
+  "note": "La page (appel aux assemblées ouvertes) ne mentionne ni ouverture des frontières ni fermeture des centres de rétention.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "anasse-kazib-societe-03",
+  "candidat": "Anasse Kazib",
+  "axe": "societe",
+  "resume": "Abroger l'ensemble des lois qualifiées d'autoritaires et racistes, « de la loi de 2004 à la loi séparatisme ».",
+  "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France",
+  "motif": "absente",
+  "note": "La page ne mentionne aucune abrogation de lois (ni loi de 2004, ni loi séparatisme).",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "anasse-kazib-societe-04",
+  "candidat": "Anasse Kazib",
+  "axe": "societe",
+  "resume": "Dissoudre immédiatement les corps spéciaux de police (BAC, BRAV, CRS…) et interdire les armes dites non létales.",
+  "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France",
+  "motif": "absente",
+  "note": "La page ne mentionne ni dissolution de corps de police (BAC, BRAV, CRS) ni interdiction d'armes non létales.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "anasse-kazib-europe-01",
+  "candidat": "Anasse Kazib",
+  "axe": "europe",
+  "resume": "Rejette l'Union européenne, qualifiée d'« Europe du patronat » fondée sur le réarmement, et lui oppose une Europe des travailleurs et des peuples.",
+  "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France",
+  "motif": "absente",
+  "note": "La page ne dit rien de l'Union européenne ; elle n'évoque que « l'impérialisme français ».",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "dominique-de-villepin-societe-02",
+  "candidat": "Dominique de Villepin",
+  "axe": "societe",
+  "resume": "Créer un statut d'enregistrement biométrique pour les étrangers sans titre de séjour et une agence dédiée aux migrations.",
+  "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+  "motif": "absente",
+  "note": "L'article LCP ne mentionne ni enregistrement biométrique ni agence dédiée aux migrations.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "dominique-de-villepin-societe-04",
+  "candidat": "Dominique de Villepin",
+  "axe": "societe",
+  "resume": "Créer une agence de renseignement contre le narcotrafic sur le modèle de la DEA américaine.",
+  "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+  "motif": "absente",
+  "note": "L'article LCP ne mentionne ni narcotrafic ni agence sur le modèle de la DEA.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "gabriel-attal-societe-02",
+  "candidat": "Gabriel Attal",
+  "axe": "societe",
+  "resume": "Système à points inspiré du Canada et « préférence travail » inscrite dans la Constitution, avec réduction de l'immigration familiale et étudiante.",
+  "url": "https://www.franceinfo.fr/elections/presidentielle/quotas-limitatifs-pour-l-immigration-presence-dans-les-medias-de-la-sphere-bollore-gabriel-attal-profite-t-il-de-l-ete-pour-ancrer-sa-campagne-presidentielle-a-droite_8137157.html",
+  "motif": "absente",
+  "note": "L'article franceinfo ne mentionne que les « quotas limitatifs » ; ni système à points, ni Canada, ni « préférence travail », ni immigration familiale ou étudiante.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "gabriel-attal-ecologie-02",
+  "candidat": "Gabriel Attal",
+  "axe": "ecologie",
+  "resume": "Ramener la part des énergies fossiles dans la consommation de 60 % à 30 % en 2035, puis à zéro en 2050.",
+  "url": "https://attalpresident.fr/programme",
+  "motif": "absente",
+  "note": "La page /programme ne contient aucun chiffre sur la part des énergies fossiles (ni 60 %, ni 30 %, ni 2035/2050) ; seul le titre « Réduire notre dépendance énergétique » s'en approche.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "gabriel-attal-ecologie-03",
+  "candidat": "Gabriel Attal",
+  "axe": "ecologie",
+  "resume": "Mettre en chantier 14 nouveaux réacteurs nucléaires.",
+  "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+  "motif": "absente",
+  "note": "L'article ne prête à Gabriel Attal aucun chiffre de 14 réacteurs : il mentionne un investissement dans le nucléaire et les renouvelables, la recherche sur la fusion et la valorisation des déchets nucléaires.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "marine-le-pen-europe-01",
+  "candidat": "Marine Le Pen",
+  "axe": "europe",
+  "resume": "Veut que la Constitution française l'emporte sur le droit européen, un texte européen contraire à la Constitution n'ayant alors pas d'application en France.",
+  "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+  "motif": "absente",
+  "note": "L'article de Toute l'Europe ne mentionne ni la Constitution française ni la primauté du droit national sur le droit européen ; il traite de l'« Europe des nations », de la contribution au budget de l'UE, de l'Ukraine, des normes, de la préférence dans la commande publique et de l'électricité.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "nathalie-arthaud-economie-02",
+  "candidat": "Nathalie Arthaud",
+  "axe": "economie",
+  "resume": "Interdire les licenciements.",
+  "url": "https://www.lutte-ouvriere.org/portail/revue-de-presse/nathalie-arthaud-candidature-revolutionnaire-2027-face-recomposition-gauche-194900.html",
+  "motif": "absente",
+  "note": "L'entretien (Lyon Bondy Blog, repris par le portail de Lutte ouvrière) ne mentionne pas l'interdiction des licenciements ; il porte sur le sens de la candidature, les parrainages, la gauche et le RN.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "nathalie-arthaud-economie-03",
+  "candidat": "Nathalie Arthaud",
+  "axe": "economie",
+  "resume": "Revenir à la retraite à 60 ans.",
+  "url": "https://www.lutte-ouvriere.org/portail/revue-de-presse/nathalie-arthaud-candidature-revolutionnaire-2027-face-recomposition-gauche-194900.html",
+  "motif": "absente",
+  "note": "L'entretien (Lyon Bondy Blog, repris par le portail de Lutte ouvrière) ne mentionne pas la retraite à 60 ans ; il porte sur le sens de la candidature, les parrainages, la gauche et le RN.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "nathalie-arthaud-economie-04",
+  "candidat": "Nathalie Arthaud",
+  "axe": "economie",
+  "resume": "Exproprier les grands groupes et abolir le secret des affaires.",
+  "url": "https://www.lutte-ouvriere.org/portail/revue-de-presse/nathalie-arthaud-candidature-revolutionnaire-2027-face-recomposition-gauche-194900.html",
+  "motif": "absente",
+  "note": "L'entretien (Lyon Bondy Blog, repris par le portail de Lutte ouvrière) ne mentionne pas l'expropriation des grands groupes ni l'abolition du secret des affaires ; il porte sur le sens de la candidature, les parrainages, la gauche et le RN.",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "nicolas-dupont-aignan-societe-01",
+  "candidat": "Nicolas Dupont-Aignan",
+  "axe": "societe",
+  "resume": "Annonce cinq référendums durant le quinquennat, dont un sur le contrôle migratoire et un sur la sécurité et le code pénal.",
+  "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/",
+  "motif": "absente",
+  "note": "Le discours du 19 septembre 2026 ne mentionne pas cinq référendums ni leurs thèmes ; ils figurent sur l'autre page du lot, debout-la-france.fr « Je suis candidat pour… » (25 septembre 2025) : « je convoquerai cinq référendums », dont « Sécurité et nouveau code pénal » et « Contrôle migratoire ».",
+  "date_ecart": "2026-12-18"
+ },
+ {
+  "id": "olivier-becht-economie-01",
+  "candidat": "Olivier Becht",
+  "axe": "economie",
+  "resume": "« Nouveau contrat social » universel financé par l'impôt plutôt que par les cotisations.",
+  "url": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/je-suis-lucide-je-ne-suis-pas-le-favori-olivier-becht-depute-du-haut-rhin-declare-sa-candidature-a-l-election-presidentielle-3422486.html",
+  "motif": "absente",
+  "note": "Cette page (France 3, déclaration de candidature) ne mentionne pas le « nouveau contrat social » ni son financement ; la position figure en revanche sur la page CNEWS du 12/11/2026 (source de olivier-becht-societe-01) : contrat social universel financé « par l'impôt » et non « par les cotisations ».",
+  "date_ecart": "2026-12-18"
+ }
+]

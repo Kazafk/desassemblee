@@ -37,7 +37,7 @@
       "axe": "economie",
       "theme": "Pensions",
       "resume": "Limitation à 1 % pendant cinq ans de l'indexation des pensions de retraite, dans le cadre d'un plan pluriannuel de rétablissement des comptes publics.",
-      "citation": "limiter à 1 % pendant cinq ans l'indexation des pensions",
+      "citation": "\"limiter à 1% pendant cinq ans l'indexation des pensions, ce qui procurerait un gain équivalent au report d'un an de l'âge de départ\"",
       "direction": 1,
       "justification": "Maîtrise de la dépense publique par sous-indexation des pensions : sens du pôle libéral, sans rupture.",
       "source": {
@@ -45,16 +45,16 @@
         "titre": "Présidentielle: François Hollande propose la retraite à 63 ans et dira 'en décembre' s'il est candidat",
         "editeur": "LCP",
         "type": "declaration",
-        "date": null
+        "date": "2026-08-27"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "francois-hollande-economie-03",
       "axe": "economie",
       "theme": "Retraites",
       "resume": "Introduction d'une part de capitalisation dans le système de retraite.",
-      "citation": null,
+      "citation": "\"ajouter une part de capitalisation\" contrôlée par les partenaires sociaux.",
       "direction": 1,
       "justification": "La capitalisation relève du pôle libéral ; ici en complément de la répartition, donc sans rupture.",
       "source": {
@@ -62,16 +62,17 @@
         "titre": "Présidentielle: François Hollande propose la retraite à 63 ans et dira 'en décembre' s'il est candidat",
         "editeur": "LCP",
         "type": "declaration",
-        "date": null
+        "date": "2026-08-27"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La part de capitalisation serait contrôlée par les partenaires sociaux."
     },
     {
       "id": "francois-hollande-economie-04",
       "axe": "economie",
       "theme": "Cotisations et TVA",
-      "resume": "Baisse des cotisations sociales des salariés, financée par une contribution sur une partie des grosses successions et par une hausse progressive du taux normal de TVA de 20 % à 24 %, avec exception pour l'alimentation et l'énergie.",
-      "citation": null,
+      "resume": "Baisse des cotisations sociales des salariés, accompagnée d'une hausse de la TVA de 20 % à 24 %, sauf pour l'alimentation et l'énergie.",
+      "citation": "Il veut baisser les cotisations sociales des travailleurs tout en augmentant la TVA de 20 % à 24 % (sauf pour l'alimentation et l'énergie).",
       "direction": 0,
       "justification": "Combine une taxation accrue des successions (pôle redistributif) et un transfert de cotisations vers la TVA (pôle libéral) : mesure ambivalente.",
       "source": {
@@ -79,16 +80,17 @@
         "titre": "\"J'ai toujours été bien accueilli au Mans\" : François Hollande présente son livre programme à la librairie Thuard",
         "editeur": "ICI (Radio France)",
         "type": "presse",
-        "date": null
+        "date": "2026-11-02"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La contribution sur les grosses successions ne figure pas sur cette page (ICI) ; elle figure dans l'article LCP du 27 août 2026, également dans le lot."
     },
     {
       "id": "francois-hollande-economie-05",
       "axe": "economie",
       "theme": "Fiscalité du patrimoine",
       "resume": "Refus de la taxe Zucman telle que proposée, mais mise à contribution des patrimoines supérieurs à 10 millions d'euros.",
-      "citation": "une mise à contribution des patrimoines supérieurs à 10 millions d'euros",
+      "citation": "le refus de la taxe Zucman, mais de nouveaux impôts pour les plus gros patrimoines - plus précisément une mise à contribution des patrimoines supérieurs à 10 millions d’euros.",
       "direction": -1,
       "justification": "Hausse de l'imposition des plus hauts patrimoines, d'ampleur moindre que la taxe Zucman : inflexion redistributive.",
       "source": {
@@ -96,9 +98,9 @@
         "titre": "\"Notre devoir, c'est d'être prêt\" : pas officiellement candidat à la présidentielle, François Hollande publie un livre avec plus de 80 propositions",
         "editeur": "franceinfo",
         "type": "presse",
-        "date": null
+        "date": "2026-08-27"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "francois-hollande-economie-06",
@@ -122,7 +124,7 @@
       "axe": "societe",
       "theme": "Immigration",
       "resume": "Resserrement des règles du regroupement familial (critères non détaillés dans les sources consultées).",
-      "citation": null,
+      "citation": "Le recul de l’âge légal de départ à la retraite à 63 ans, le resserrement des conditions du regroupement familial ou encore son opposition à la taxe Zucman témoignent de ce positionnement.",
       "direction": 1,
       "justification": "Restriction d'une voie d'immigration légale : sens du pôle restrictif, sans rupture.",
       "source": {
@@ -130,16 +132,16 @@
         "titre": "« Il n'a pas besoin que Glucksmann trébuche » : François Hollande lorgne sur le centre pour revenir dans le jeu",
         "editeur": "Public Sénat",
         "type": "presse",
-        "date": null
+        "date": "2026-12-17"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "francois-hollande-institutions-01",
       "axe": "institutions",
       "theme": "Mode de scrutin",
-      "resume": "Signataire, avec soixante-dix élus, d'un appel à instaurer la proportionnelle aux prochaines élections législatives ; il dit avoir changé d'avis sur ce mode de scrutin.",
-      "citation": null,
+      "resume": "Signataire, avec soixante-dix élus, d'une tribune réclamant la proportionnelle aux prochaines élections législatives.",
+      "citation": "Soixante-dix élus dont François Hollande, Elisabeth Borne et Raphaël Glucksmann réclament la proportionnelle lors des prochaines législatives, dans un texte publié dans La Tribune dimanche , le 8 février.",
       "direction": 1,
       "justification": "Soutien à la proportionnelle sans autre réforme institutionnelle : sens du pôle de transformation, sans rupture.",
       "source": {
@@ -147,9 +149,10 @@
         "titre": "Elections législatives : 70 élus dont François Hollande, Elisabeth Borne et Raphaël Glucksmann réclament la proportionnelle",
         "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-02-08"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne dit pas qu'il a changé d'avis sur ce mode de scrutin."
     }
   ]
 }

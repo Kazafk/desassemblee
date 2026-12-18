@@ -20,7 +20,7 @@
       "axe": "economie",
       "theme": "Finances publiques",
       "resume": "Plan de 197 milliards d'euros d'économies cumulées jusqu'en 2032, visant un déficit public sous 3 % en 2031 sans hausse d'impôts.",
-      "citation": null,
+      "citation": "a dévoilé ce lundi un plan d'économies cumulées de 197 milliards d'euros \"jusqu'en 2032\", qui permettrait, selon lui, au déficit public de passer sous la barre des 3% dès 2031 \"sans augmentation d'impôts\"",
       "direction": 2,
       "justification": "Baisse massive des dépenses publiques sans hausse d'impôts : marqueur fort du pôle libéral.",
       "source": {
@@ -28,16 +28,16 @@
         "titre": "Face à une France \"quasiment en faillite\", Bruno Retailleau présente un plan d'économies de 197 milliards d'euros sur cinq ans",
         "editeur": "LCP",
         "type": "declaration",
-        "date": null
+        "date": "2026-10-12"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "bruno-retailleau-economie-02",
       "axe": "economie",
       "theme": "Fonction publique",
       "resume": "Non-remplacement de 400 000 fonctionnaires partant à la retraite d'ici 2032, dans le cadre de 96 milliards d'euros d'économies sur l'État.",
-      "citation": null,
+      "citation": "Son plan de redressement passe par des économies de 96 milliards pour l'Etat \"en faisant mieux et moins cher\", avec notamment le non-remplacement d'ici 2032 de 400.000 fonctionnaires partis à la retraite",
       "direction": 2,
       "justification": "Réduction du nombre de fonctionnaires, critère explicite du pôle +2.",
       "source": {
@@ -45,9 +45,9 @@
         "titre": "Face à une France \"quasiment en faillite\", Bruno Retailleau présente un plan d'économies de 197 milliards d'euros sur cinq ans",
         "editeur": "LCP",
         "type": "declaration",
-        "date": null
+        "date": "2026-10-12"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "bruno-retailleau-economie-03",
@@ -71,7 +71,7 @@
       "axe": "economie",
       "theme": "Retraites",
       "resume": "Introduction d'un étage de retraite par capitalisation pour les jeunes entrant sur le marché du travail, devant représenter à terme environ un quart de leur pension.",
-      "citation": null,
+      "citation": "il a expliqué vouloir que cela \"représente à peu près un quart, soit 25 à 30% des retraites des jeunes qui rentrent sur le marché du travail\"",
       "direction": 2,
       "justification": "Capitalisation : critère explicite du pôle +2.",
       "source": {
@@ -79,16 +79,17 @@
         "titre": "Retraites: Bruno Retailleau veut un âge minimal de départ à 63 ans et un taux plein à 65 ans",
         "editeur": "LCP",
         "type": "declaration",
-        "date": null
+        "date": "2026-09-23"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page précise « à peu près un quart, soit 25 à 30% », « dans un premier temps »."
     },
     {
       "id": "bruno-retailleau-economie-05",
       "axe": "economie",
       "theme": "Temps de travail",
-      "resume": "Sortie des 35 heures : suppression des cotisations sociales salariales et patronales à partir de la 36e heure.",
-      "citation": null,
+      "resume": "Sortie des 35 heures : temps de travail annualisé porté de 1 607 à 1 623 heures, et « zéro cotisation et zéro impôt » pour le salarié et l'entreprise sur les heures au-delà de 1 607 heures, hormis CSG et CRDS.",
+      "citation": "Au-delà de ce seuil de 1607 heures, le patron des LR défend l’idée d’appliquer « zéro cotisation et zéro impôt » pour les salariés et l’entreprise, hormis CSG et CRDS.",
       "direction": 2,
       "justification": "Fin de la durée légale de 35 heures et baisse de cotisations : dérégulation du temps de travail.",
       "source": {
@@ -96,16 +97,17 @@
         "titre": "« La fête est finie » : Bruno Retailleau veut supprimer les 35 heures, inciter à la reprise d’activité et plafonner les aides sociales pour relancer l’emploi",
         "editeur": "Public Sénat",
         "type": "declaration",
-        "date": null
+        "date": "2026-01-07"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page parle d'un seuil annuel de 1 607 heures (et non de la 36e heure), d'une exonération de cotisations et d'impôt hors CSG-CRDS ; propositions présentées comme président de LR en janvier 2026, avant sa candidature."
     },
     {
       "id": "bruno-retailleau-economie-06",
       "axe": "economie",
       "theme": "Aides sociales",
       "resume": "Création d'un « compte social unique » plafonnant le cumul des aides sociales à 70 % du Smic.",
-      "citation": null,
+      "citation": "L’idée, c’est de plafonner (l’ensemble des aides) à 70 % du Smic",
       "direction": 1,
       "justification": "Plafonnement des aides sociales : baisse des minima, sans suppression de dispositifs.",
       "source": {
@@ -113,9 +115,10 @@
         "titre": "« La fête est finie » : Bruno Retailleau veut supprimer les 35 heures, inciter à la reprise d’activité et plafonner les aides sociales pour relancer l’emploi",
         "editeur": "Public Sénat",
         "type": "declaration",
-        "date": null
+        "date": "2026-01-07"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Propositions présentées comme président de LR en janvier 2026."
     },
     {
       "id": "bruno-retailleau-societe-01",
@@ -189,8 +192,8 @@
       "id": "bruno-retailleau-societe-05",
       "axe": "societe",
       "theme": "Justice pénale",
-      "resume": "Suppression du juge de l'application des peines et construction de 40 000 places de prison supplémentaires.",
-      "citation": null,
+      "resume": "Suppression des juges de l'application des peines et soumission des grandes orientations de la politique pénale à référendum.",
+      "citation": "Il veut supprimer les juges d’application des peines et soumettre les grandes orientations de la politique pénale à référendum.",
       "direction": 2,
       "justification": "Durcissement de l'exécution des peines et extension du parc carcéral.",
       "source": {
@@ -198,16 +201,17 @@
         "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
         "editeur": "Public Sénat",
         "type": "declaration",
-        "date": null
+        "date": "2026-11-12"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Les 40 000 places de prison ne figurent pas sur la page ; le chiffre de 40 000 y concerne des recrutements de surveillants pénitentiaires proposés par Éric Zemmour."
     },
     {
       "id": "bruno-retailleau-societe-06",
       "axe": "societe",
       "theme": "Ordre public",
-      "resume": "Inscription dans la Constitution d'une « Charte de l'ordre républicain » pouvant comporter des peines minimales pour certains crimes et délits graves, la rétention de sûreté et la lutte contre le séparatisme religieux.",
-      "citation": null,
+      "resume": "Inscription dans la Constitution d'une « Charte de l'ordre républicain » pouvant comporter des peines minimales pour certains crimes et délits graves, la rétention de sûreté, et renforçant les règles sur la laïcité, la nationalité et l'immigration.",
+      "citation": "La future Charte de l’ordre républicain pourrait inscrire dans la Constitution des dispositions relatives aux peines minimales pour certains crimes et délits graves, au renforcement de la sécurité dans les établissements pénitentiaires",
       "direction": 2,
       "justification": "Constitutionnalisation de principes d'ordre et de durcissement pénal.",
       "source": {
@@ -215,16 +219,17 @@
         "titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle",
         "editeur": "Public Sénat",
         "type": "declaration",
-        "date": null
+        "date": "2026-09-03"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne mentionne pas le « séparatisme religieux » : elle parle de laïcité, de nationalité et d'immigration."
     },
     {
       "id": "bruno-retailleau-societe-07",
       "axe": "societe",
       "theme": "Immigration",
-      "resume": "Application immédiate et intégrale du règlement européen sur les retours, avec des centres de retour hors de l'Union européenne, en commençant par Mayotte et la Guyane.",
-      "citation": null,
+      "resume": "Application immédiate et intégrale du règlement européen sur les retours, avec négociation dans les 100 premiers jours de centres de retour hors de l'Union européenne : un premier en Afrique de l'Est pour Mayotte, puis un deuxième pour la Guyane.",
+      "citation": "Bruno Retailleau souhaite négocier, dans les 100 premiers jours de son mandat, l'ouverture d'un premier centre en Afrique de l'Est pour Mayotte, puis d'un deuxième pour la Guyane.",
       "direction": 2,
       "justification": "Externalisation des retours d'étrangers : restriction de l'immigration.",
       "source": {
@@ -232,16 +237,17 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Précision : les centres seraient situés dans des pays tiers (le premier en Afrique de l'Est) et destinés à Mayotte puis à la Guyane."
     },
     {
       "id": "bruno-retailleau-europe-01",
       "axe": "europe",
       "theme": "Primauté du droit",
       "resume": "Interdire aux autorités françaises d'appliquer les règles européennes et les arrêts de la Cour de justice de l'UE contraires à la Constitution ou hors des compétences de l'Union, sous le contrôle du Conseil constitutionnel ; une sortie de l'UE est exclue.",
-      "citation": null,
+      "citation": "Faire interdiction au Parlement, aux juridictions et à toute administration d'appliquer les règlements, les directives et les jurisprudences de la Cour de justice de l'Union dans deux cas seulement : lorsqu'ils sont contraires à la Constitution",
       "direction": -2,
       "justification": "Primauté de la Constitution nationale et non-application de normes européennes : critère du pôle souverainiste, bien que la sortie de l'UE soit écartée.",
       "source": {
@@ -249,16 +255,16 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "bruno-retailleau-europe-02",
       "axe": "europe",
       "theme": "Énergie",
       "resume": "Opposition au paquet européen sur les réseaux et défense du droit des États à fixer leur propre mix énergétique.",
-      "citation": null,
+      "citation": "Il entend notamment s'opposer au paquet législatif sur les réseaux européens et défendre le droit des États membres à déterminer leur propre mix énergétique",
       "direction": -1,
       "justification": "Maintien d'une compétence nationale face à une initiative européenne, sans rupture avec les traités.",
       "source": {
@@ -266,16 +272,16 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "bruno-retailleau-europe-03",
       "axe": "europe",
       "theme": "Commerce et agriculture",
       "resume": "Davantage de clauses de réciprocité dans les accords commerciaux de l'UE et enveloppes nationales garanties sur sept ans au sein de la PAC.",
-      "citation": null,
+      "citation": "Il souhaite un budget agricole avec des enveloppes nationales garanties sur sept ans",
       "direction": -1,
       "justification": "Garantie d'enveloppes nationales dans une politique commune : inflexion vers les États.",
       "source": {
@@ -283,16 +289,17 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Les clauses de réciprocité figurent dans un autre passage : « imposer davantage de clauses de réciprocité dans tous les accords commerciaux européens »."
     },
     {
       "id": "bruno-retailleau-europe-04",
       "axe": "europe",
       "theme": "Numérique et industrie",
       "resume": "Préférence européenne, dérogation expérimentale de trois ans au RGPD et au règlement sur l'IA pour des projets stratégiques, exceptions ciblées au droit de la concurrence.",
-      "citation": null,
+      "citation": "Il propose notamment un régime de dérogation expérimental de trois ans au règlement général sur la protection des données (RGPD) et au règlement européen sur l'intelligence artificielle ( AI Act ) pour certains projets stratégiques.",
       "direction": 0,
       "justification": "Mesure ambivalente : préférence européenne (sens de l'intégration) et dérogations à des règlements européens (sens inverse).",
       "source": {
@@ -300,9 +307,10 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La préférence européenne y est décrite pour les secteurs critiques de la défense reposant sur l'IA."
     },
     {
       "id": "bruno-retailleau-ecologie-01",
@@ -326,7 +334,7 @@
       "axe": "ecologie",
       "theme": "Logement",
       "resume": "Gel de dix ans des nouvelles normes de construction de logements, avec abandon des durcissements prévus de la réglementation RE2020.",
-      "citation": null,
+      "citation": "Son objectif est notamment de geler les nouvelles normes sur la construction des logements pendant dix ans, en renonçant aux durcissements de la réglementation environnementale européenne RE2020, prévus en 2028 et 2031.",
       "direction": -2,
       "justification": "Recul de normes environnementales programmées.",
       "source": {
@@ -334,16 +342,16 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "bruno-retailleau-ecologie-03",
       "axe": "ecologie",
       "theme": "Agriculture",
       "resume": "Limiter les contraintes réglementaires agricoles, soutenir les textes européens de simplification et refuser que les exigences environnementales de la PAC 2028-2034 imposent davantage aux agriculteurs français qu'à leurs voisins.",
-      "citation": null,
+      "citation": "Il mise aussi sur une mise en œuvre des exigences environnementales de la PAC 2028-2034 de manière à ne pas imposer aux agriculteurs français davantage de contraintes qu'à leurs voisins européens.",
       "direction": -1,
       "justification": "Allègement de normes environnementales agricoles, sans suppression d'objectifs.",
       "source": {
@@ -351,16 +359,16 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "bruno-retailleau-institutions-01",
       "axe": "institutions",
       "theme": "Référendum",
       "resume": "Élargir l'article 11 de la Constitution à l'ensemble du domaine de la loi et abaisser le seuil de signatures du référendum d'initiative partagée d'environ 5 millions à 2,5 millions ; texte soumis à référendum à la rentrée 2027.",
-      "citation": null,
+      "citation": "Le nombre de signatures nécessaires pour engager la procédure serait ramené à environ 2,5 millions, contre près de 5 millions actuellement.",
       "direction": 1,
       "justification": "Extension du référendum et accès facilité à l'initiative partagée, sans changement de régime.",
       "source": {
@@ -368,16 +376,16 @@
         "titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle",
         "editeur": "Public Sénat",
         "type": "declaration",
-        "date": null
+        "date": "2026-09-03"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "bruno-retailleau-institutions-02",
       "axe": "institutions",
       "theme": "Conseil constitutionnel",
       "resume": "Après la censure d'une loi par le Conseil constitutionnel, permettre au président de la République de soumettre la disposition au référendum ou au Parlement réuni en Congrès.",
-      "citation": null,
+      "citation": "À l’avenir, lorsque le Conseil constitutionnel censurera une loi votée par le Parlement, le président de la République pourra donner la parole au peuple français pour censurer la censure. Soit par référendum, soit en réunissant le Parlement en congrès.",
       "direction": -1,
       "justification": "Nouveau pouvoir du président face au juge constitutionnel (renforcement de l'exécutif), tempéré par le recours au vote populaire.",
       "source": {
@@ -387,7 +395,7 @@
         "type": "declaration",
         "date": "2026-09-02"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue"
     }
   ]
 }

@@ -24,7 +24,7 @@
       "axe": "economie",
       "theme": "Salaires",
       "resume": "Son programme économique prévoit de porter le SMIC à 1 600 euros nets et vise la relocalisation d'un million d'emplois.",
-      "citation": null,
+      "citation": "Nicolas Dupont-Aignan préconise également d’augmenter le Smic à 1.600 euros nets en compensant cette hausse «par une baisse proportionnelle des cotisations salariales pour ne pas pénaliser les entreprises».",
       "direction": -1,
       "justification": "Hausse du salaire minimum : va dans le sens du pôle interventionniste sans rupture, −1.",
       "source": {
@@ -34,14 +34,15 @@
         "type": "presse",
         "date": "2026-11-12"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La hausse serait compensée par une baisse des cotisations salariales ; la page cite aussi « relocaliser 1 million d’emplois et en créer un autre million »."
     },
     {
       "id": "nicolas-dupont-aignan-economie-02",
       "axe": "economie",
       "theme": "Retraites",
-      "resume": "Ne souhaite pas modifier l'âge de départ et propose un fonds public doté de 10 000 euros par enfant à la naissance ; un autre compte rendu lui attribue un départ à 62 ans et neuf mois avec un complément par capitalisation.",
-      "citation": null,
+      "resume": "Veut maintenir l'indexation des pensions sur l'inflation et propose que l'État place 10 000 euros à la naissance de chaque Français dans un fonds public, capital accessible à 60 ans comme complément de retraite ; la page ne lui attribue pas d'âge légal de départ.",
+      "citation": "Pour les générations futures, il propose que l’État place 10.000 euros à la naissance de chaque Français dans un fonds public.",
       "direction": 0,
       "justification": "Dotation publique (pôle −) placée en capitalisation (pôle +), âge inchangé : position ambivalente, 0.",
       "source": {
@@ -51,7 +52,8 @@
         "type": "presse",
         "date": "2026-10-03"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne dit pas qu'il refuse de modifier l'âge de départ et ne mentionne aucun départ à 62 ans et neuf mois ni « autre compte rendu »."
     },
     {
       "id": "nicolas-dupont-aignan-economie-03",
@@ -74,8 +76,8 @@
       "id": "nicolas-dupont-aignan-economie-04",
       "axe": "economie",
       "theme": "Logement",
-      "resume": "Son livret « 30 mesures pour une France de propriétaires » prévoit la vente du parc HLM à ses occupants.",
-      "citation": null,
+      "resume": "Son livret « 30 mesures pour une France de propriétaires » prévoit la vente du parc HLM.",
+      "citation": "Il défend également la vente du parc HLM, l’expulsion des locataires en cas de délinquance, la mise en place de critères d’attribution des logements sociaux.",
       "direction": 1,
       "justification": "Cession de patrimoine public au profit de la propriété privée : inflexion libérale, +1.",
       "source": {
@@ -85,31 +87,15 @@
         "type": "presse",
         "date": "2026-12-13"
       },
-      "verification": "extrait_recherche"
-    },
-    {
-      "id": "nicolas-dupont-aignan-societe-01",
-      "axe": "societe",
-      "theme": "Immigration et sécurité",
-      "resume": "Annonce cinq référendums durant le quinquennat, dont un sur le contrôle migratoire et un sur la sécurité et le code pénal.",
-      "citation": null,
-      "direction": 1,
-      "justification": "Affichage d'un durcissement migratoire et pénal par référendum, contenu non détaillé dans l'extrait : +1.",
-      "source": {
-        "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/",
-        "titre": "Libérons la France ! · Discours de rentrée de Nicolas Dupont-Aignan",
-        "editeur": "dupontaignan.fr (site de campagne)",
-        "type": "programme",
-        "date": null
-      },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne précise pas que la vente se ferait aux occupants."
     },
     {
       "id": "nicolas-dupont-aignan-societe-02",
       "axe": "societe",
       "theme": "Justice",
       "resume": "Propose l'interdiction des syndicats de magistrats qu'il qualifie de politisés.",
-      "citation": null,
+      "citation": "Nous supprimerons les syndicats politisés de magistrats et renforcerons le nombre de ceux spécialisés dans la lutte anti-corruption.",
       "direction": 1,
       "justification": "Restriction d'une liberté syndicale au nom de l'ordre : va dans le sens du pôle autoritaire, +1.",
       "source": {
@@ -117,16 +103,17 @@
         "titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France !",
         "editeur": "Debout la France",
         "type": "programme",
-        "date": null
+        "date": "2025-09-25"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page est datée du 25 septembre 2025 et rend compte d'un meeting du « samedi 8 mars »."
     },
     {
       "id": "nicolas-dupont-aignan-europe-01",
       "axe": "europe",
       "theme": "Sortie de l'UE",
       "resume": "Propose la sortie de la France de l'Union européenne et se présente comme le seul candidat à la défendre.",
-      "citation": "Je serai le seul candidat qui propose de sortir de l'Union européenne",
+      "citation": "\"Je serai le seul candidat qui propose de sortir de cette prison qu'est l'Union européenne\", a affirmé, samedi 19 septembre sur franceinfo, Nicolas Dupont-Aignan",
       "direction": -2,
       "justification": "Sortie de l'UE : marqueur fort du pôle souverainiste.",
       "source": {
@@ -134,16 +121,17 @@
         "titre": "\"Je serai le seul candidat qui propose de sortir de l'Union européenne\", dit Nicolas Dupont-Aignan, qui se lance dans sa quatrième campagne présidentielle",
         "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-09-19"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La citation_actuelle correspond au titre de la page ; dans le corps, la phrase est « sortir de cette prison qu'est l'Union européenne »."
     },
     {
       "id": "nicolas-dupont-aignan-europe-02",
       "axe": "europe",
       "theme": "Financements et droits de douane",
-      "resume": "Veut couper les financements versés à l'Union européenne et rétablir des droits de douane nationaux.",
-      "citation": null,
+      "resume": "Veut mettre fin au financement de l'Union européenne, renégocier les traités de libre-échange et instaurer des droits de douane sur les importations déloyales.",
+      "citation": "– Fin du financement de l’Union européenne et renégociation des traités de libre-échange.",
       "direction": -2,
       "justification": "Fin de la contribution et de la politique commerciale commune : rupture souverainiste, −2.",
       "source": {
@@ -151,16 +139,17 @@
         "titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France !",
         "editeur": "Debout la France",
         "type": "programme",
-        "date": null
+        "date": "2025-09-25"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page parle de « droits de douane sur les importations déloyales », non de droits de douane nationaux généraux ; page datée du 25 septembre 2025."
     },
     {
       "id": "nicolas-dupont-aignan-europe-03",
       "axe": "europe",
       "theme": "Marché de l'électricité",
       "resume": "Promet une baisse de 30 % du prix de l'électricité en sortant du marché européen de l'électricité.",
-      "citation": null,
+      "citation": "Je veux baisser le prix de l'électricité de 30 % en sortant du marché européen, c'est concret.",
       "direction": -1,
       "justification": "Retour d'une compétence au niveau national : −1.",
       "source": {
@@ -170,14 +159,14 @@
         "type": "declaration",
         "date": "2026-06-02"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "nicolas-dupont-aignan-ecologie-01",
       "axe": "ecologie",
       "theme": "Artificialisation des sols",
       "resume": "Son livret logement prévoit la fin de l'objectif de zéro artificialisation nette (ZAN).",
-      "citation": null,
+      "citation": "Le président de Debout la France est en faveur de la fin de l’objectif ZAN, de l’abandon des interdictions liées au DPE",
       "direction": -2,
       "justification": "Suppression d'une restriction environnementale citée par le barème (ZAN) : −2.",
       "source": {
@@ -187,7 +176,7 @@
         "type": "presse",
         "date": "2026-12-13"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "nicolas-dupont-aignan-ecologie-02",
@@ -210,8 +199,8 @@
       "id": "nicolas-dupont-aignan-institutions-01",
       "axe": "institutions",
       "theme": "Référendums et RIC",
-      "resume": "Veut convoquer cinq référendums durant le quinquennat et instaurer un référendum d'initiative citoyenne constituant.",
-      "citation": null,
+      "resume": "Veut instaurer un RIC à partir d'un million de signatures, un RIC constituant, la reconnaissance du vote blanc et le recours au référendum de l'article 11 dans tous les domaines.",
+      "citation": "Enfin, il souhaite renforcer la démocratie directe avec un RIC à partir d’un million de signatures, un RIC constituant et la reconnaissance du vote blanc.",
       "direction": 2,
       "justification": "RIC constituant : marqueur de transformation démocratique du barème.",
       "source": {
@@ -219,9 +208,10 @@
         "titre": "Libérons la France ! · Discours de rentrée de Nicolas Dupont-Aignan",
         "editeur": "dupontaignan.fr (site de campagne)",
         "type": "programme",
-        "date": null
+        "date": "2026-09-19"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Les cinq référendums ne figurent pas dans ce discours ; ils figurent sur la page debout-la-france.fr du 25 septembre 2025."
     }
   ],
   "famille": "divers"

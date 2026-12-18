@@ -54,7 +54,7 @@
       "axe": "economie",
       "theme": "Retraites — âge de départ",
       "resume": "Présente une réforme des retraites prévoyant un départ entre 60 et 62 ans par paliers, avec un durcissement des conditions de validation des trimestres.",
-      "citation": null,
+      "citation": "La candidate du Rassemblement national promet un départ à 60 ou 62 ans, un durcissement des règles d’acquisition des droits et la création d’un pilier de capitalisation obligatoire.",
       "direction": -1,
       "justification": "Retour à un âge de départ plus précoce que les 64 ans en vigueur (pôle −), tempéré par le durcissement des règles d'acquisition des droits : −1.",
       "source": {
@@ -62,16 +62,17 @@
         "titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
         "editeur": "Public Sénat",
         "type": "presse",
-        "date": null
+        "date": "2026-11-17"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page détaille cinq paliers de 60 à 62 ans par tranches de six mois et une validation de trimestre exigeant au moins un mi-temps."
     },
     {
       "id": "marine-le-pen-economie-04",
       "axe": "economie",
       "theme": "Retraites — capitalisation",
       "resume": "La même réforme crée un pilier de capitalisation obligatoire, avec l'objectif d'un fonds de près de 900 milliards d'euros en une génération.",
-      "citation": null,
+      "citation": "L’objectif affiché est de constituer un fonds de « quasi 900 milliards d’euros en une génération ».",
       "direction": 1,
       "justification": "Introduction d'une part de capitalisation, sans abandon de la répartition : inflexion vers le pôle libéral, +1.",
       "source": {
@@ -79,9 +80,9 @@
         "titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
         "editeur": "Public Sénat",
         "type": "presse",
-        "date": null
+        "date": "2026-11-17"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "marine-le-pen-economie-05",
@@ -105,7 +106,7 @@
       "axe": "economie",
       "theme": "Fiscalité des retraités",
       "resume": "Annonce des amendements du RN au budget 2027, dont un pour rétablir totalement l'abattement fiscal de 10 % des retraités.",
-      "citation": "rétablir totalement",
+      "citation": "L'un des amendements proposés par le RN visera ainsi à \"rétablir totalement\" l'abattement fiscal de 10% des retraités, aujourd'hui plafonné à 4 439 euros.",
       "direction": 1,
       "justification": "Refus d'une hausse d'impôt sur le revenu : va dans le sens d'une moindre fiscalité, sans rupture, +1.",
       "source": {
@@ -113,16 +114,16 @@
         "titre": "Budget 2027 : Marine Le Pen annonce que le RN déposera \"deux amendements\", dont un pour \"rétablir totalement\" l'abattement fiscal des retraités",
         "editeur": "franceinfo",
         "type": "texte_parlementaire",
-        "date": null
+        "date": "2026-12-08"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "marine-le-pen-economie-07",
       "axe": "economie",
       "theme": "Audiovisuel public",
       "resume": "Le projet outre-mer du RN mentionne la privatisation de l'audiovisuel public, en précisant qu'elle ne concernera pas les chaînes du réseau « La Première ».",
-      "citation": null,
+      "citation": "La privatisation de l’audiovisuel public",
       "direction": 1,
       "justification": "Privatisation d'un service public : inflexion libérale, +1.",
       "source": {
@@ -132,14 +133,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "PDF en colonnes : la phrase complète (« La privatisation de l’audiovisuel public ne concernera pas les chaînes de télévision et de radio du réseau « La Première » détenu par France Télévisions. ») est coupée par la mise en page. Document non daté ; le dernier fait qu'il cite est du 12 décembre 2021, ce qui le rattache à la campagne 2022."
     },
     {
       "id": "marine-le-pen-societe-01",
       "axe": "societe",
       "theme": "Priorité nationale",
-      "resume": "Place la « priorité nationale » (accès des Français à l'emploi, au logement et aux aides sociales) au cœur de son programme présidentiel.",
-      "citation": "la priorité nationale",
+      "resume": "Place la « priorité nationale » au cœur de son discours de rentrée et de son programme présidentiel : priorité aux Français pour le logement social et aides personnelles au logement (APL) réservées aux Français.",
+      "citation": "Au cœur de ses propositions, Marine Le Pen a promis d’appliquer ce principe controversé au logement social, l’un des “grands chantiers” de son potentiel quinquennat.",
       "direction": 2,
       "justification": "Préférence nationale : marqueur fort du pôle autoritaire/national.",
       "source": {
@@ -147,16 +149,17 @@
         "titre": "Marine Le Pen fait sa rentrée politique à Hénin-Beaumont et met \"la priorité nationale\" au cœur de son programme pour la présidentielle de 2027",
         "editeur": "France 3 Hauts-de-France",
         "type": "declaration",
-        "date": null
+        "date": "2026-09-13"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page n'applique la priorité nationale qu'au logement social et aux APL ; l'emploi et les autres aides sociales n'y sont pas mentionnés."
     },
     {
       "id": "marine-le-pen-societe-02",
       "axe": "societe",
       "theme": "Nationalité et Constitution",
       "resume": "Veut soumettre au référendum une réforme constitutionnelle incluant la priorité nationale et la fin du droit du sol ; le président du Conseil constitutionnel a contesté la possibilité juridique de cette voie.",
-      "citation": null,
+      "citation": "La quadruple candidate promet qu'en cas d'accession à l'Elysée, elle consultera les électeurs pour instaurer la préférence nationale et abroger le droit du sol. Mais le président du Conseil constitutionnel a déclaré que la loi ne le lui permet pas",
       "direction": 2,
       "justification": "Suppression du droit du sol et inscription de la priorité nationale dans la Constitution : mesures de rupture du pôle national.",
       "source": {
@@ -164,16 +167,17 @@
         "titre": "Présidentielle 2027 : Richard Ferrand balaie la promesse de Marine Le Pen d'une révision de la Constitution par référendum",
         "editeur": "franceinfo",
         "type": "presse",
-        "date": null
+        "date": "2026-10-13"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page emploie le terme « préférence nationale », non « priorité nationale »."
     },
     {
       "id": "marine-le-pen-societe-03",
       "axe": "societe",
       "theme": "Laïcité et signes religieux",
-      "resume": "Veut interdire le voile islamique dans l'espace public de manière progressive.",
-      "citation": "«interdire le voile» islamique «de manière progressive»",
+      "resume": "Veut interdire le voile islamique « de manière progressive » : la mesure serait incluse dans un référendum, puis étendue par décret aux universités, aux sorties scolaires, aux fédérations sportives et aux bâtiments publics.",
+      "citation": "Marine Le Pen a indiqué mercredi vouloir \"interdire le voile\" islamique \"de manière progressive\" si elle remporte la présidentielle, en commençant par un décret ciblant \"les universités, les sorties scolaires, les fédérations sportives (et) les bâtiments publics\".",
       "direction": 2,
       "justification": "Interdiction à motif religieux étendue à l'espace public : marqueur fort du pôle autoritaire/national.",
       "source": {
@@ -183,7 +187,8 @@
         "type": "declaration",
         "date": "2026-09-16"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page CNews ne parle pas d'« espace public » : l'objectif énoncé est d'« interdire le voile », en commençant par les lieux énumérés."
     },
     {
       "id": "marine-le-pen-societe-04",
@@ -206,8 +211,8 @@
       "id": "marine-le-pen-societe-05",
       "axe": "societe",
       "theme": "Éloignement",
-      "resume": "Propose l'expulsion des délinquants étrangers.",
-      "citation": null,
+      "resume": "Propose de longue date (« historiquement », selon franceinfo) d'expulser les délinquants étrangers.",
+      "citation": "Elle propose historiquement d'instaurer une préférence nationale accordant une priorité aux Français pour l'emploi, le logement et les aides sociales, de supprimer le droit du sol, d'expulser les délinquants étrangers",
       "direction": 1,
       "justification": "Durcissement de la politique d'éloignement : +1.",
       "source": {
@@ -217,31 +222,15 @@
         "type": "presse",
         "date": null
       },
-      "verification": "extrait_recherche"
-    },
-    {
-      "id": "marine-le-pen-europe-01",
-      "axe": "europe",
-      "theme": "Primauté du droit national",
-      "resume": "Veut que la Constitution française l'emporte sur le droit européen, un texte européen contraire à la Constitution n'ayant alors pas d'application en France.",
-      "citation": null,
-      "direction": -2,
-      "justification": "Primauté du droit national sur le droit de l'Union : marqueur souverainiste du barème.",
-      "source": {
-        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
-        "titre": "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen",
-        "editeur": "Toute l'Europe",
-        "type": "presse",
-        "date": null
-      },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La source est la page thématique « Marine Le Pen » de franceinfo (liste d'articles) : la position n'y figure que dans le texte de présentation, non daté, sans déclaration ni mesure précise."
     },
     {
       "id": "marine-le-pen-europe-02",
       "axe": "europe",
       "theme": "Budget de l'UE",
-      "resume": "Le RN prévoit de réduire la contribution de la France au budget de l'Union européenne (plusieurs milliards d'euros d'économies inscrits dans son contre-budget).",
-      "citation": null,
+      "resume": "Le RN propose de réduire la contribution de la France au budget de l'Union européenne ; son porte-parole Laurent Jacobelli évoquait cinq milliards d'euros par an (septembre 2025, à propos du budget 2026).",
+      "citation": "Pour faire des économies en 2026, le parti de Marine le Pen propose de réduire la contribution française au budget de l’Union européenne.",
       "direction": -1,
       "justification": "Réduction de la participation financière à l'UE sans sortie des traités : −1.",
       "source": {
@@ -249,16 +238,17 @@
         "titre": "Vrai ou faux. La France peut-elle diminuer sa contribution au budget européen, comme l'affirme le RN ?",
         "editeur": "franceinfo",
         "type": "presse",
-        "date": null
+        "date": "2025-09-16"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page date du 16/09/2025 et porte sur le budget 2026 ; elle ne mentionne pas de contre-budget. La page Toute l'Europe du 17/12/2026 (même lot) indique que le contre-budget 2027 du RN vise près de 8,9 milliards d'euros d'économies sur la contribution française."
     },
     {
       "id": "marine-le-pen-europe-03",
       "axe": "europe",
       "theme": "Marché de l'électricité",
-      "resume": "Veut sortir des règles du marché européen de l'électricité ou les renégocier pour que la France fixe son propre prix intérieur.",
-      "citation": null,
+      "resume": "Veut renégocier avec les autres États membres les règles européennes de fixation des prix de l'électricité pour que la France détermine son propre prix intérieur.",
+      "citation": "elle précise vouloir renégocier avec les autres États membres les règles de fixation des prix afin que la France puisse déterminer son propre prix intérieur de l'électricité.",
       "direction": -1,
       "justification": "Retour d'une compétence au niveau national : −1.",
       "source": {
@@ -266,9 +256,10 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-17"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La page ne parle que de renégociation, pas d'une sortie des règles du marché européen de l'électricité."
     },
     {
       "id": "marine-le-pen-europe-04",
@@ -309,7 +300,7 @@
       "axe": "ecologie",
       "theme": "ZFE",
       "resume": "Le groupe RN qu'elle préside a défendu à l'Assemblée nationale une proposition de loi de suppression des zones à faibles émissions, non adoptée lors de sa niche parlementaire.",
-      "citation": null,
+      "citation": "La proposition de loi du Rassemblement national visant à \"abroger les zones à faibles émissions-mobilités\" (ZFE) n'a pas été adoptée lors de la journée réservée aux textes du groupe de Marine Le Pen, ce jeudi 8 octobre, dans l'hémicycle de l'Assemblée nationale.",
       "direction": -2,
       "justification": "Suppression d'une restriction environnementale citée par le barème (ZFE) : −2.",
       "source": {
@@ -317,16 +308,17 @@
         "titre": "ZFE: le RN ne parvient pas à faire voter leur suppression lors de sa niche parlementaire et dénonce des \"manœuvres d'obstruction\"",
         "editeur": "LCP",
         "type": "texte_parlementaire",
-        "date": null
+        "date": "2026-10-09"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Le texte n'a pas été rejeté par un vote : l'examen a été interrompu à minuit, fin de la niche parlementaire."
     },
     {
       "id": "marine-le-pen-ecologie-03",
       "axe": "ecologie",
       "theme": "Nucléaire",
       "resume": "Le RN défend une relance du nucléaire et critique la programmation pluriannuelle de l'énergie (PPE3), qu'il juge trop favorable à l'éolien et au photovoltaïque.",
-      "citation": null,
+      "citation": "Enfin, cette PPE3 n’est nullement un plan de relance du nucléaire ou de l’hydroélectricité, mais bien une accélération des énergies intermittentes éoliennes et photovoltaïques en accord avec la Commission européenne et les lobbies qui s’enrichissent sur le dos des Français.",
       "direction": 0,
       "justification": "Nucléaire : non codé sur l'axe écologie selon le protocole (direction 0).",
       "source": {
@@ -334,9 +326,10 @@
         "titre": "Alors que la France pourrait être un paradis énergétique, le Gouvernement nous promet l'enfer avec la PPE3",
         "editeur": "Rassemblement national",
         "type": "declaration",
-        "date": null
+        "date": "2026-02-12"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Communiqué du RN daté du 12 février 2026."
     },
     {
       "id": "marine-le-pen-institutions-01",

@@ -20,7 +20,7 @@
       "axe": "economie",
       "theme": "Finances publiques",
       "resume": "Réduire les dépenses publiques de 20 milliards d'euros par an pendant cinq ans et baisser le nombre de fonctionnaires.",
-      "citation": null,
+      "citation": "Xavier Bertrand veut réduire de 20 milliards d’euros par an les dépenses publiques pendant cinq ans, et baisser le nombre de fonctionnaires.",
       "direction": 1,
       "justification": "Baisse des dépenses et des effectifs publics, d'ampleur graduelle.",
       "source": {
@@ -28,16 +28,17 @@
         "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne [L'Opinion]",
         "editeur": "Nous France (reprise de L'Opinion)",
         "type": "presse",
-        "date": null
+        "date": "2026-08-19"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Article de L'Opinion repris sur le site de Nous France ; Xavier Bertrand n'était alors pas candidat déclaré."
     },
     {
       "id": "xavier-bertrand-economie-02",
       "axe": "economie",
       "theme": "Retraites",
-      "resume": "Ajouter un étage de capitalisation obligatoire au régime de base, dont la gestion serait confiée aux partenaires sociaux.",
-      "citation": null,
+      "resume": "Ajouter un étage de capitalisation obligatoire et confier la gestion du régime de base aux partenaires sociaux.",
+      "citation": "Outre l’ajout d’un étage de capitalisation obligatoire, il souhaite confier la gestion du régime de base aux partenaires sociaux.",
       "direction": 1,
       "justification": "Capitalisation (sens du pôle libéral) en complément d'un régime de base maintenu et géré paritairement.",
       "source": {
@@ -45,16 +46,17 @@
         "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne [L'Opinion]",
         "editeur": "Nous France (reprise de L'Opinion)",
         "type": "presse",
-        "date": null
+        "date": "2026-08-19"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Selon la page, c'est la gestion du régime de base (et non de l'étage de capitalisation) qui serait confiée aux partenaires sociaux."
     },
     {
       "id": "xavier-bertrand-economie-03",
       "axe": "economie",
       "theme": "Retraites",
       "resume": "Travailler plus longtemps si l'espérance de vie augmente, sans âge précisé, avec possibilité de départ anticipé assorti d'une décote.",
-      "citation": null,
+      "citation": "Si on vit plus longtemps, il faut accepter de travailler plus longtemps, de repousser l’âge légal",
       "direction": 1,
       "justification": "Recul de l'âge de départ dans son principe, non chiffré.",
       "source": {
@@ -62,16 +64,17 @@
         "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne [L'Opinion]",
         "editeur": "Nous France (reprise de L'Opinion)",
         "type": "presse",
-        "date": null
+        "date": "2026-08-19"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ajoute qu'il veut abaisser l'âge auquel les femmes ne subissent plus de décote."
     },
     {
       "id": "xavier-bertrand-economie-04",
       "axe": "economie",
       "theme": "Retraites",
       "resume": "Refus de la désindexation des pensions de retraite envisagée par le gouvernement dans le budget.",
-      "citation": null,
+      "citation": "Pas question en revanche, de désindexer les pensions comme l’envisage le gouvernement pour boucler son budget.",
       "direction": -1,
       "justification": "Maintien du niveau des pensions contre une mesure d'économie.",
       "source": {
@@ -79,16 +82,16 @@
         "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne [L'Opinion]",
         "editeur": "Nous France (reprise de L'Opinion)",
         "type": "presse",
-        "date": null
+        "date": "2026-08-19"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue"
     },
     {
       "id": "xavier-bertrand-economie-05",
       "axe": "economie",
       "theme": "Fiscalité",
       "resume": "Baisse de l'impôt sur le revenu pour les premières tranches.",
-      "citation": null,
+      "citation": "une baisse de l’impôt sur le revenu « pour les premières tranches",
       "direction": 1,
       "justification": "Baisse d'impôt ciblée sur les revenus modestes et moyens : inflexion.",
       "source": {
@@ -96,16 +99,16 @@
         "titre": "Xavier Bertrand se présente comme le « candidat des classes moyennes », contre « les extrêmes » (AFP)",
         "editeur": "Nous France (reprise de l'AFP)",
         "type": "presse",
-        "date": null
+        "date": "2025-10-25"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "xavier-bertrand-economie-06",
       "axe": "economie",
       "theme": "Retraites",
       "resume": "En 2025, il plaide pour une réforme des retraites fondée sur la durée de cotisation plutôt que sur l'âge de départ.",
-      "citation": null,
+      "citation": "Le président des Hauts-de-France a proposé, sans attendre 2027, « une autre réforme des retraites » qui prenne en compte la durée de cotisation plutôt que l’âge de départ",
       "direction": 0,
       "justification": "Changement de critère sans direction nette sur l'axe.",
       "source": {
@@ -113,16 +116,16 @@
         "titre": "Xavier Bertrand se présente comme le « candidat des classes moyennes », contre « les extrêmes » (AFP)",
         "editeur": "Nous France (reprise de l'AFP)",
         "type": "presse",
-        "date": null
+        "date": "2025-10-25"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "xavier-bertrand-societe-01",
       "axe": "societe",
       "theme": "Immigration",
       "resume": "Instauration de quotas migratoires.",
-      "citation": null,
+      "citation": "Il préconise par ailleurs la mise en place de « quotas migratoires",
       "direction": 1,
       "justification": "Restriction de l'immigration dans son principe ; pas de modalités dans la source de 2025.",
       "source": {
@@ -130,9 +133,9 @@
         "titre": "Xavier Bertrand se présente comme le « candidat des classes moyennes », contre « les extrêmes » (AFP)",
         "editeur": "Nous France (reprise de l'AFP)",
         "type": "presse",
-        "date": null
+        "date": "2025-10-25"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "xavier-bertrand-societe-02",
@@ -156,7 +159,7 @@
       "axe": "societe",
       "theme": "Justice pénale",
       "resume": "Position de 2021 : abaissement de la majorité pénale à 15 ans, peines minimales automatiques et 20 000 places de prison supplémentaires.",
-      "citation": null,
+      "citation": "Ainsi, Xavier Bertrand met un point d’honneur à construire de nouvelles places de prison, \" une priorité nationale \". L’objectif : 20 000 places de prison supplémentaires.",
       "direction": 2,
       "justification": "Durcissement pénal ; position ancienne, non reconfirmée en 2026 dans les sources trouvées.",
       "source": {
@@ -164,9 +167,10 @@
         "titre": "Peine minimale, places de prison, majorité pénale : les propositions sécuritaires de Xavier Bertrand à Saint-Quentin",
         "editeur": "France 3 Hauts-de-France",
         "type": "declaration",
-        "date": null
+        "date": "2021-09-15"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page parle de peines minimales « obligatoires » pour les crimes et délits les plus graves ; elle date de la campagne de 2021."
     },
     {
       "id": "xavier-bertrand-ecologie-01",
@@ -190,7 +194,7 @@
       "axe": "ecologie",
       "theme": "Énergie",
       "resume": "Favorable au nucléaire et à de nouveaux réacteurs ; refus de ramener la part du nucléaire à 50 % (position antérieure à 2025).",
-      "citation": "Je ne descendrai pas la part du nucléaire à 50%",
+      "citation": "\"Je ne descendrai pas la part du nucléaire à 50%. Jamais on n'aurait dû fermer Fessenheim, c'est une folie. Il y a de nouveaux réacteurs nucléaires qui doivent être lancés\"",
       "direction": 0,
       "justification": "Nucléaire non codé sur l'axe, conformément au protocole.",
       "source": {
@@ -198,16 +202,17 @@
         "titre": "VIDEO. Énergie : \"Je ne descendrai pas la part du nucléaire à 50%\", assure Xavier Bertrand",
         "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2021-10-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Déclaration de 2021 (campagne pour la présidentielle de 2022)."
     },
     {
       "id": "xavier-bertrand-institutions-01",
       "axe": "institutions",
       "theme": "Mandat présidentiel",
-      "resume": "Septennat unique non renouvelable, soumis aux Français par référendum ; il dit vouloir mettre fin à l'« hyperprésidence ».",
-      "citation": null,
+      "resume": "Septennat unique non renouvelable, proposé aux Français par référendum.",
+      "citation": "Par voie référendaire, il veut proposer aux Français le septennat unique.",
       "direction": 1,
       "justification": "Limitation du pouvoir présidentiel (mandat unique) sans changement de régime.",
       "source": {
@@ -215,9 +220,10 @@
         "titre": "« Je n’ai pas le profil d’une prise de guerre, je trace ma route » : le pari de Xavier Bertrand pour s’imposer comme candidat de la droite et du centre (Le Figaro)",
         "editeur": "Nous France (reprise du Figaro)",
         "type": "presse",
-        "date": null
+        "date": "2026-08-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Le terme « hyperprésidence » ne figure pas sur cette page (il figure dans l'article de L'Opinion du 19 août 2026 repris par Nous France)."
     },
     {
       "id": "xavier-bertrand-institutions-02",

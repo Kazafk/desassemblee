@@ -24,7 +24,7 @@
       "axe": "economie",
       "theme": "Salaires",
       "resume": "Porter le SMIC à 1 700 euros net et indexer les salaires sur l'inflation.",
-      "citation": null,
+      "citation": "Porter immédiatement le SMIC mensuel à 1 700 euros net et indexer les salaires sur l’inflation dans le privé comme dans la fonction publique",
       "direction": -2,
       "justification": "Hausse des minima et indexation générale des salaires : marqueur fort du pôle interventionniste.",
       "source": {
@@ -34,14 +34,14 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "jean-luc-melenchon-economie-02",
       "axe": "economie",
       "theme": "Retraites",
-      "resume": "Abroger la réforme de 2023 puis ramener, à terme, la retraite à 60 ans à taux plein avec 40 annuités.",
-      "citation": null,
+      "resume": "Restaurer, à terme, le droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisation.",
+      "citation": "Proposant de restaurer, à terme, le \"droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations\"",
       "direction": -2,
       "justification": "Retraite plus tôt : marqueur fort du pôle redistributif.",
       "source": {
@@ -49,16 +49,17 @@
         "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-11-06"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "L'abrogation de la réforme de 2023 ne figure pas sur cette page (article LCP) ; seule la retraite à 60 ans « à terme » y est."
     },
     {
       "id": "jean-luc-melenchon-economie-03",
       "axe": "economie",
       "theme": "Prix",
       "resume": "Bloquer les prix de l'énergie, des carburants et d'un panier de produits de première nécessité.",
-      "citation": null,
+      "citation": "Nous bloquerons les prix de l’énergie, du carburant et d’un panier de produits de première nécessité.",
       "direction": -2,
       "justification": "Blocage des prix, explicitement cité au pôle −2 du barème.",
       "source": {
@@ -66,16 +67,17 @@
         "titre": "Les accords de coalition",
         "editeur": "melenchon2027.fr (La France insoumise)",
         "type": "programme",
-        "date": null
+        "date": "2026-12-01"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page est le protocole d'accord LFI–Les Écologistes publié sur le site de campagne ; la date vient de page_date_detectee, elle n'apparaît pas dans le texte."
     },
     {
       "id": "jean-luc-melenchon-economie-04",
       "axe": "economie",
       "theme": "Héritage",
       "resume": "Plafonner l'héritage à 12 millions d'euros et exonérer les héritages inférieurs à 150 000 euros.",
-      "citation": null,
+      "citation": "Augmenter les droits de succession sur les plus hauts patrimoines en comptabilisant l’ensemble des dons et héritages reçus tout au long de la vie ; créer un héritage maximal de 12 millions d’euros",
       "direction": -2,
       "justification": "Plafonnement des successions : hausse de rupture de la fiscalité du capital.",
       "source": {
@@ -85,14 +87,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "L'exonération figure à la ligne suivante de la page : « Exonérer de droits de succession les héritages inférieurs à 150 000 euros »."
     },
     {
       "id": "jean-luc-melenchon-economie-05",
       "axe": "economie",
       "theme": "Fiscalité",
       "resume": "Rétablir un ISF incluant un volet climatique, passer l'impôt sur le revenu à 14 tranches, supprimer la flat tax et instaurer la taxe Zucman.",
-      "citation": null,
+      "citation": "rétablissement d'un ISF \"incluant un volet climatique\", impôt sur le revenu progressif à 14 tranches, suppression de la flat tax",
       "direction": -2,
       "justification": "Hausse des impôts sur le capital et les hauts revenus.",
       "source": {
@@ -100,16 +103,17 @@
         "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-11-06"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page précise ensuite que la taxe Zucman « est conservée »."
     },
     {
       "id": "jean-luc-melenchon-economie-06",
       "axe": "economie",
       "theme": "Dette publique",
       "resume": "« Geler » la part de la dette publique détenue par la BCE et modifier le traité européen pour que la BCE puisse acheter de la dette sans passer par les banques privées.",
-      "citation": null,
+      "citation": "la \"proposition\" de modifier le traité de fonctionnement de l'Union européenne (TFUE) et du statut de la BCE \"pour lui permettre d'acheter de la dette publique sans passer par les banques privées\"",
       "direction": -1,
       "justification": "Financement monétaire de la dépense publique : va dans le sens interventionniste, sans mesure de redistribution directe.",
       "source": {
@@ -117,16 +121,17 @@
         "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-11-06"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Le gel de la part de dette détenue par la BCE figure au paragraphe précédent de la page."
     },
     {
       "id": "jean-luc-melenchon-societe-01",
       "axe": "societe",
       "theme": "Immigration",
       "resume": "Régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers.",
-      "citation": null,
+      "citation": "nous régulariserons les travailleur·ses, les étudiant·es et les parents d’enfants scolarisés sans-papiers.",
       "direction": -2,
       "justification": "Régularisations larges : marqueur du pôle ouvert.",
       "source": {
@@ -134,16 +139,17 @@
         "titre": "Les accords de coalition",
         "editeur": "melenchon2027.fr (La France insoumise)",
         "type": "programme",
-        "date": null
+        "date": "2026-12-01"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Source : protocole d'accord LFI–Les Écologistes ; date issue de page_date_detectee."
     },
     {
       "id": "jean-luc-melenchon-societe-02",
       "axe": "societe",
       "theme": "Immigration",
-      "resume": "Abroger les dernières lois sur l'asile et l'immigration ainsi que la circulaire Retailleau, et rétablir la carte de séjour de dix ans comme titre de référence.",
-      "citation": null,
+      "resume": "Abroger les dernières lois sur l'asile et l'immigration, la circulaire Retailleau et l'ensemble des textes criminalisant les personnes étrangères et les personnes solidaires.",
+      "citation": "en abrogeant les dernières lois sur l’asile et l’immigration, la circulaire Retailleau et l’ensemble des textes criminalisant les personnes étrangères et les personnes solidaires.",
       "direction": -2,
       "justification": "Abrogation de textes restrictifs et titre de séjour long : pôle ouvert.",
       "source": {
@@ -151,16 +157,17 @@
         "titre": "Les accords de coalition",
         "editeur": "melenchon2027.fr (La France insoumise)",
         "type": "programme",
-        "date": null
+        "date": "2026-12-01"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Le rétablissement de la carte de séjour de dix ans ne figure pas sur cette page."
     },
     {
       "id": "jean-luc-melenchon-societe-03",
       "axe": "societe",
       "theme": "Police",
       "resume": "Dissoudre certaines unités comme la BRAV-M et remplacer l'IGPN et l'IGGN par un organisme indépendant rattaché au Défenseur des droits.",
-      "citation": null,
+      "citation": "Nous remplacerons l’Inspection Générale de la Police Nationale (IGPN) et l’Inspection Générale de la Gendarmerie Nationale (IGGN) par un nouvel organisme indépendant rattaché au Défenseur des droits.",
       "direction": -2,
       "justification": "Limitation des pouvoirs de police et contrôle externe : pôle libertaire.",
       "source": {
@@ -168,9 +175,10 @@
         "titre": "Les accords de coalition",
         "editeur": "melenchon2027.fr (La France insoumise)",
         "type": "programme",
-        "date": null
+        "date": "2026-12-01"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page dit aussi : « Nous dissoudrons certaines unités de police comme la BRAV-M. »"
     },
     {
       "id": "jean-luc-melenchon-societe-04",
@@ -211,7 +219,7 @@
       "axe": "europe",
       "theme": "Règles européennes",
       "resume": "Instaurer un moratoire, voté par le Parlement, sur certaines règles européennes.",
-      "citation": null,
+      "citation": "Les insoumis proposent cette fois un moratoire, voté par le Parlement français, sur la \"libre circulation sans limite des marchandises et des capitaux\"",
       "direction": -1,
       "justification": "Suspension nationale de règles européennes, limitée à « certaines règles » : inflexion souverainiste.",
       "source": {
@@ -219,16 +227,16 @@
         "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-11-06"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "jean-luc-melenchon-europe-03",
       "axe": "europe",
       "theme": "Défense",
-      "resume": "Retirer la France de l'OTAN et rejeter l'objectif de 5 % du PIB consacré à la défense.",
-      "citation": null,
+      "resume": "Retirer immédiatement la France du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même, et rejeter l'objectif de 5 % du PIB consacré aux dépenses de défense.",
+      "citation": "Le programme présidentiel de LFI prévoit, comme en 2022, un retrait \"immédiat\" du commandement intégré de l'Otan, mais aussi \"par étapes, de l'organisation elle-même\".",
       "direction": -1,
       "justification": "Sortie d'une alliance militaire intégrée au nom de l'indépendance nationale ; ne porte pas directement sur les traités de l'UE.",
       "source": {
@@ -236,16 +244,17 @@
         "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-11-06"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page distingue un retrait immédiat du commandement intégré et un retrait par étapes de l'organisation."
     },
     {
       "id": "jean-luc-melenchon-ecologie-01",
       "axe": "ecologie",
       "theme": "Climat et énergie",
-      "resume": "Réduire les émissions de 65 % d'ici 2033, sortir des énergies fossiles avant 2050 et atteindre 100 % d'énergies renouvelables au plus tard en 2060.",
-      "citation": null,
+      "resume": "Atteindre 100 % d'énergies renouvelables au plus tard en 2060, en organisant d'abord la sortie des énergies fossiles avant 2050.",
+      "citation": "Atteindre le 100 % d’énergies renouvelables au plus tard en 2060, en commençant par organiser la sortie des énergies fossiles avant 2050",
       "direction": 2,
       "justification": "Sortie planifiée des fossiles et objectifs climatiques rehaussés : écologie de rupture.",
       "source": {
@@ -255,14 +264,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "L'objectif de −65 % d'émissions d'ici 2033 ne figure pas sur cette page du programme (il est rapporté par l'article LCP du 6 novembre 2026)."
     },
     {
       "id": "jean-luc-melenchon-ecologie-02",
       "axe": "ecologie",
       "theme": "Nucléaire",
       "resume": "Ne pas prolonger les centrales nucléaires au-delà de 60 ans et abandonner le programme EPR2.",
-      "citation": null,
+      "citation": "Planifier la fermeture progressive des centrales nucléaires existantes en ne prolongeant pas au-delà de 60 ans leur durée de vie et arrêter le programme de nouveau nucléaire (EPR2)",
       "direction": 0,
       "justification": "Le nucléaire n'est pas codé sur l'axe (protocole) : direction 0.",
       "source": {
@@ -272,14 +282,14 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "jean-luc-melenchon-ecologie-03",
       "axe": "ecologie",
       "theme": "Transport aérien",
       "resume": "Interdire les vols de nuit entre 23 h et 6 h.",
-      "citation": null,
+      "citation": "une interdiction des \"vols de nuit dans tous les aéroports français entre 23 heures et 6 heures\"",
       "direction": 1,
       "justification": "Interdiction ciblée à motif environnemental et sanitaire : va dans le sens du pôle sans rupture.",
       "source": {
@@ -287,16 +297,16 @@
         "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-11-06"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "jean-luc-melenchon-ecologie-04",
       "axe": "ecologie",
       "theme": "Agriculture",
       "resume": "Sortir du modèle des fermes-usines et bloquer les importations contenant les pesticides interdits.",
-      "citation": null,
+      "citation": "Planifier la réduction progressive des doses d’engrais et de pesticides, interdire immédiatement les plus dangereux (glyphosate, néonicotinoïdes) et l’importation de productions qui en contiennent",
       "direction": 2,
       "justification": "Interdictions et sortie d'un modèle productif : écologie de rupture.",
       "source": {
@@ -304,16 +314,17 @@
         "titre": "Restauration de la nature",
         "editeur": "melenchon2027.fr (La France insoumise)",
         "type": "programme",
-        "date": null
+        "date": "2026-12-08"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page dit aussi « nous sortirons donc du modèle des fermes-usines » ; les pesticides visés sont ceux que le programme interdirait (glyphosate, néonicotinoïdes). Date issue de page_date_detectee."
     },
     {
       "id": "jean-luc-melenchon-institutions-01",
       "axe": "institutions",
       "theme": "VIe République",
       "resume": "Convoquer par référendum (article 11) une Assemblée constituante chargée de rédiger la Constitution d'une 6e République, soumise ensuite au vote populaire.",
-      "citation": null,
+      "citation": "Convoquer un référendum (article 11) pour engager le processus constituant et décider des modalités de composition de l’Assemblée constituante",
       "direction": 2,
       "justification": "VIe République : marqueur fort de la transformation démocratique.",
       "source": {
@@ -323,14 +334,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Ligne suivante de la page : « Le projet de Constitution proposé par la Constituante sera soumis à référendum après ses travaux »."
     },
     {
       "id": "jean-luc-melenchon-institutions-02",
       "axe": "institutions",
       "theme": "Parlement",
       "resume": "Élire l'Assemblée nationale à la proportionnelle et supprimer l'article 49.3.",
-      "citation": null,
+      "citation": "La France insoumise propose toujours d'élire l'Assemblée nationale au scrutin proportionnel et de supprimer les procédures de \"votes forcés\" comme l'article 49.3 de la Constitution.",
       "direction": 2,
       "justification": "Proportionnelle et limitation des prérogatives de l'exécutif.",
       "source": {
@@ -338,33 +350,34 @@
         "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-11-06"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "jean-luc-melenchon-institutions-03",
       "axe": "institutions",
       "theme": "Référendum d'initiative citoyenne",
-      "resume": "Créer un référendum d'initiative citoyenne permettant de proposer ou supprimer une loi, de modifier la Constitution ou de révoquer des élus.",
-      "citation": null,
+      "resume": "Instaurer un référendum d'initiative citoyenne permettant de révoquer des élus, de proposer ou d'abroger une loi et de modifier la Constitution.",
+      "citation": "Instaurer le référendum d’initiative citoyenne (RIC), par lequel les citoyens qui réunissent suffisamment de signatures peuvent révoquer des élus, proposer ou abroger une loi et modifier la Constitution",
       "direction": 2,
       "justification": "RIC, y compris révocatoire : marqueur du pôle +2.",
       "source": {
-        "url": "https://programme.lafranceinsoumise.fr/programme-version-courte/",
-        "titre": "Le programme de Jean-Luc Mélenchon en version courte",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/",
+        "titre": "Fonder la 6e République — chapitre 1",
         "editeur": "La France insoumise",
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Source remplacée après lecture : la page citée à l'origine ne portait pas la mesure."
     },
     {
       "id": "jean-luc-melenchon-institutions-04",
       "axe": "institutions",
       "theme": "Pétitions",
       "resume": "Obliger l'Assemblée nationale à débattre des pétitions ayant recueilli plus de 500 000 signatures.",
-      "citation": null,
+      "citation": "l'Avenir en commun prévoit d'obliger l'Assemblée nationale à débattre des pétitions qui ont recueilli plus de 500 000 signatures.",
       "direction": 1,
       "justification": "Droit de pétition renforcé : ajustement dans le sens de la participation.",
       "source": {
@@ -372,9 +385,9 @@
         "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-11-06"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     }
   ]
 }

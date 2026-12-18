@@ -28,9 +28,9 @@
         "titre": "Budget 2027 : \"Nous sommes conscients du risque que ferait courir la chute d'un gouvernement à quelques semaines du premier tour de l'élection présidentielle\", assure Jordan Bardella",
         "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-12-07"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "jordan-bardella-economie-02",
@@ -53,8 +53,8 @@
       "id": "jordan-bardella-economie-03",
       "axe": "economie",
       "theme": "Retraites — âge légal",
-      "resume": "Vise un retour de l'âge légal de départ à 62 ans, voire 60 ans, en conditionnant le calendrier à un audit des comptes publics.",
-      "citation": null,
+      "resume": "En juin 2024 (campagne des législatives), veut abaisser l'âge légal de départ à 60 ans pour les salariés ayant commencé à travailler avant 20 ans et cotisé 40 ans, et vise 62 ans au-delà, selon une progressivité conditionnée aux marges budgétaires révélées par un audit des finances publiques.",
+      "citation": "Jordan Bardella a répété sa volonté de vouloir abaisser l’âge légal de départ à 60 ans pour les salariés qui ont commencé à travailler avant 20 ans, et qui ont cotisé durant 40 ans.",
       "direction": -1,
       "justification": "Retour à un âge de départ plus précoce, mais conditionné et non daté : −1.",
       "source": {
@@ -62,16 +62,17 @@
         "titre": "Retraites, fiscalité, main d'œuvre d'étrangère, coût du programme : Jordan Bardella face aux inquiétudes du patronat",
         "editeur": "Public Sénat",
         "type": "presse",
-        "date": null
+        "date": "2024-06-20"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La page date du 20 juin 2024 (législatives anticipées), non de la campagne 2027 ; le départ à 60 ans y est limité aux carrières longues."
     },
     {
       "id": "jordan-bardella-economie-04",
       "axe": "economie",
       "theme": "Fiscalité des entreprises",
-      "resume": "Après son déjeuner avec le Medef, le RN (par son porte-parole Laurent Jacobelli) réaffirme l'engagement de baisser les impôts de production et de supprimer intégralement la CVAE.",
-      "citation": "Nous sommes pro-business, nous avons bien conscience que la France a besoin de ses entreprises",
+      "resume": "Avant le déjeuner de Jordan Bardella avec le Medef (20 avril 2026), le porte-parole du RN Laurent Jacobelli affirme que le parti baissera les impôts de production et allégera la pression des normes.",
+      "citation": "en leur disant que nous allons baisser ces impôts, nous allons alléger les taux fiscaux et la pression des normes pour enfin avoir des entreprises plus compétitives.",
       "direction": 1,
       "justification": "Baisse des impôts de production : va dans le sens du pôle libéral sans rupture, +1. Position du parti qu'il préside, exprimée par son porte-parole.",
       "source": {
@@ -81,14 +82,15 @@
         "type": "declaration",
         "date": "2026-04-20"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne mentionne pas la CVAE ni sa suppression ; l'entretien a lieu avant le déjeuner et les propos sont ceux de Laurent Jacobelli, non de Jordan Bardella."
     },
     {
       "id": "jordan-bardella-societe-01",
       "axe": "societe",
       "theme": "Immigration — accord avec Reform UK",
       "resume": "Signe le 4 septembre 2026, au congrès de Reform UK, un protocole symbolique sur l'immigration avec Nigel Farage, qu'il présente comme prévoyant l'arrêt de l'immigration clandestine en France.",
-      "citation": null,
+      "citation": "Le président du Rassemblement national (RN) a symboliquement signé, vendredi 4 septembre, un accord sur l'immigration avec son allié anti-européen lors du congrès du parti Reform UK au Royaume-Uni.",
       "direction": 1,
       "justification": "Affichage d'un objectif de restriction de l'immigration, par un texte sans portée juridique : +1.",
       "source": {
@@ -96,16 +98,17 @@
         "titre": "On vous résume la passe d'armes entre Jordan Bardella et ses adversaires après la signature d'un accord sur l'immigration avec Nigel Farage",
         "editeur": "franceinfo",
         "type": "presse",
-        "date": null
+        "date": "2026-09-06"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page cite aussi Bardella : « Ce protocole prévoit l'arrêt de l'immigration clandestine en France », et le contenu du texte signé (renvoi vers la France des migrants interceptés dans les eaux britanniques)."
     },
     {
       "id": "jordan-bardella-societe-02",
       "axe": "societe",
       "theme": "Frontières",
-      "resume": "Défend une « double frontière » : refoulement systématique des bateaux de migrants arrivant dans l'espace européen et libre circulation dans Schengen réservée aux seuls ressortissants européens (programme du RN aux européennes de 2024, dont il était tête de liste).",
-      "citation": null,
+      "resume": "Défend une « double frontière » : une frontière européenne assurant le refoulement des bateaux de migrants et le renvoi des personnes dans leur pays de départ, et une frontière nationale limitant la libre circulation dans Schengen aux seuls ressortissants européens (programme du RN aux européennes de 2024, dont il était tête de liste).",
+      "citation": "une première frontière européenne assurant « le refoulement des bateaux de migrants et le renvoi des personnes dans leur pays de départ »",
       "direction": 2,
       "justification": "Refoulement systématique et restriction de la libre circulation : marqueur fort du pôle national.",
       "source": {
@@ -113,16 +116,17 @@
         "titre": "Immigration, économie, institutions : que propose le Rassemblement national dans son programme pour les élections européennes ?",
         "editeur": "Public Sénat",
         "type": "presse",
-        "date": null
+        "date": "2024-06-09"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Le mot « systématique » ne figure pas sur la page. Article du 9 juin 2024 (élections européennes)."
     },
     {
       "id": "jordan-bardella-europe-01",
       "axe": "europe",
       "theme": "Appartenance à l'UE",
       "resume": "Déclare que le RN ne souhaite pas sortir de l'Union européenne s'il gagne les élections.",
-      "citation": "Si nous gagnons les élections, nous ne souhaitons pas sortir de l'Union européenne",
+      "citation": "Jordan Bardella rappelle : «Si nous gagnons les élections, nous ne souhaitons pas sortir de l’Union européenne».",
       "direction": 0,
       "justification": "Refus de la sortie de l'UE sans proposition d'intégration supplémentaire : position médiane, 0.",
       "source": {
@@ -132,14 +136,15 @@
         "type": "declaration",
         "date": "2026-09-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Déclaration faite au congrès de Reform UK à Birmingham (direct CNews)."
     },
     {
       "id": "jordan-bardella-europe-02",
       "axe": "europe",
       "theme": "Pacte asile et migration",
       "resume": "S'oppose au Pacte européen sur la migration et l'asile.",
-      "citation": null,
+      "citation": "Parmi les vives critiques formulées par Jordan Bardella sur le bilan d’Ursula von der Leyen, le chef de file du RN fustige notamment l’adoption d’un pacte asile et migration",
       "direction": -1,
       "justification": "Opposition à une politique commune européenne : inflexion souverainiste, −1.",
       "source": {
@@ -147,16 +152,17 @@
         "titre": "Immigration, économie, institutions : que propose le Rassemblement national dans son programme pour les élections européennes ?",
         "editeur": "Public Sénat",
         "type": "presse",
-        "date": null
+        "date": "2024-06-09"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Article du 9 juin 2024 (programme du RN aux élections européennes), non de la campagne 2027."
     },
     {
       "id": "jordan-bardella-ecologie-01",
       "axe": "ecologie",
       "theme": "Pacte vert",
-      "resume": "Pendant la campagne européenne de 2024, demande la fin du Pacte vert européen, dont il juge les ambitions irréalistes pour les agriculteurs.",
-      "citation": null,
+      "resume": "Aux européennes de 2024, la liste RN conduite par Jordan Bardella s'oppose aux différents textes du Pacte vert européen, dénonçant une « écologie punitive » qui aggrave l'inflation ; elle rejette aussi l'interdiction de vente des véhicules thermiques neufs en 2035.",
+      "citation": "Sur le plan écologique, le parti s’oppose aux différents textes du Pacte vert européen, dénonçant une « écologie punitive (…) qui aggrave l’inflation des prix du quotidien ».",
       "direction": -2,
       "justification": "Abandon du cadre européen des objectifs climatiques : −2.",
       "source": {
@@ -164,9 +170,10 @@
         "titre": "Immigration, économie, institutions : que propose le Rassemblement national dans son programme pour les élections européennes ?",
         "editeur": "Public Sénat",
         "type": "presse",
-        "date": null
+        "date": "2024-06-09"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La page ne parle ni de « fin » du Pacte vert ni d'ambitions jugées irréalistes pour les agriculteurs ; la position est attribuée au parti et à sa liste."
     }
   ]
 }

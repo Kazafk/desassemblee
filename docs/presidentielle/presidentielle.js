@@ -171,6 +171,7 @@ function renderSummary() {
       `<div class="pr-tile"><span class="pr-tile-value">${v}</span><span class="pr-tile-label">${l}</span></div>`).join("")}</div>
      <p class="pr-verif-line">Vérification des ${m.n_mesures} mesures :
        ${Object.entries(bilan).map(([k, n]) => `<span class="pr-verif v-${k}">${VERIFS[k]}</span> ${n}`).join(" · ")}.
+       ${m.n_non_comptees ? `${m.n_non_comptees} mesures issues de médias à ligne engagée ne sont pas comptées dans les scores.` : ""}
        <a href="#methode">Ce que cela veut dire</a></p>`;
   $("updateDate").textContent = "Données au " + fmtDate(m.donnees_au) +
     (m.scores_partis_au ? " · votes au " + fmtDate(m.scores_partis_au) : "");
@@ -468,7 +469,10 @@ function htmlMesure(m, avecAxe) {
       <p class="pr-mesure-text">${esc(m.resume)}</p>
       ${m.citation ? `<blockquote class="pr-quote">${esc(m.citation)}</blockquote>` : ""}
       ${m.justification ? `<p class="pr-justif">Codage : ${esc(m.justification)}</p>` : ""}
+      ${m.note_verification ? `<p class="pr-justif">À la lecture de la source : ${esc(m.note_verification)}</p>` : ""}
       <p class="pr-source">
+        ${m.prudence ? `<span class="pr-verif v-prudence">média engagé : ${esc(m.prudence)}</span>` : ""}
+        ${m.comptee === false ? `<span class="pr-verif v-noncomptee">non comptée dans le score</span>` : ""}
         <span class="pr-verif v-${esc(m.verification)}">${esc(VERIFS[m.verification] || m.verification)}</span>
         ${esc(SOURCE_TYPES[s.type] || s.type || "Source")} ·
         <a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.titre || s.url)}</a>${s.editeur ? " — " + esc(s.editeur) : ""} ·
@@ -506,7 +510,8 @@ function renderFiche() {
   const parAxe = AXES_MESURES.map((a) => {
     const ms = c.mesures.filter((m) => m.axe === a);
     if (!ms.length) return "";
-    return `<h4>${AXES[a].nom} <span class="pr-muted">${ms.length} mesure${ms.length > 1 ? "s" : ""}</span></h4>
+    const nc = ms.filter((m) => m.comptee === false).length;
+    return `<h4>${AXES[a].nom} <span class="pr-muted">${ms.length} mesure${ms.length > 1 ? "s" : ""}${nc ? `, dont ${nc} non comptée${nc > 1 ? "s" : ""}` : ""}</span></h4>
             <ul class="pr-mesures">${ms.map((m) => htmlMesure(m, false)).join("")}</ul>`;
   }).join("");
   $("fiche").innerHTML = `

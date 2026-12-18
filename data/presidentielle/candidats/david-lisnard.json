@@ -24,7 +24,7 @@
       "axe": "economie",
       "theme": "Finances publiques",
       "resume": "Ramener la dépense publique sous 50 % du PIB en dix ans, avec environ 200 milliards d'euros d'économies annuelles à terme, dont 80 milliards la première année.",
-      "citation": null,
+      "citation": "David Lisnard vise une dépense publique sous 50 % du PIB en dix ans, contre 57,5 % aujourd’hui selon lui. Il documente 200 milliards d’euros d’économies par an, soit environ sept points de PIB, dont 80 milliards dès la première année, et dit viser 300 milliards.",
       "direction": 2,
       "justification": "Baisse massive de la dépense publique : marqueur fort du pôle libéral.",
       "source": {
@@ -32,16 +32,17 @@
         "titre": "Quel candidat à la présidentielle 2027 veut réduire les dépenses publiques ?",
         "editeur": "Nouvelle Énergie",
         "type": "programme",
-        "date": null
+        "date": "2026-10-03"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page porte seulement « Mis à jour le 27 novembre 2026 » ; la date rendue est page_date_detectee. Les 200 milliards par an sont visés « à la fin du quinquennat »."
     },
     {
       "id": "david-lisnard-economie-02",
       "axe": "economie",
       "theme": "Fonction publique",
-      "resume": "Non-remplacement d'une partie des départs de fonctionnaires, en commençant par les fonctions administratives ; 450 000 suppressions de postes selon franceinfo (400 000 selon d'autres sources).",
-      "citation": null,
+      "resume": "Suppression de postes de fonctionnaires, présentée en meeting comme l'un de ses « fondamentaux » (la page ne donne ni chiffre ni modalités).",
+      "citation": "il enfonce le clou sur ses fondamentaux : suppression de fonctionnaires, retraite par capitalisation et allègement des règles sur le travail.",
       "direction": 2,
       "justification": "Réduction du nombre de fonctionnaires, critère explicite du pôle +2.",
       "source": {
@@ -49,16 +50,17 @@
         "titre": "Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton",
         "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-12-13"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Cette page franceinfo ne contient ni le chiffre de 450 000 ni le non-remplacement des départs ; « 450.000 postes d'agents en moins à la fin du quinquennat » figure sur la page LCP du 14/12/2026 (lcp.fr, 446793) et le non-remplacement des départs, à commencer par les fonctions administratives, sur la page Nouvelle Énergie « réduire les dépenses publiques »."
     },
     {
       "id": "david-lisnard-economie-03",
       "axe": "economie",
       "theme": "Fiscalité",
       "resume": "Baisse de trois points de la CSG sur les revenus d'activité et suppression de la C3S et de la CVAE.",
-      "citation": null,
+      "citation": "Une diminution de la CSG des actifs de trois points pour augmenter le salaire net de chaque actif",
       "direction": 2,
       "justification": "Baisse de prélèvements sur le travail et les entreprises.",
       "source": {
@@ -66,16 +68,17 @@
         "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-12-14"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La suppression de la C3S et de la CVAE figure sur une autre ligne de la même page."
     },
     {
       "id": "david-lisnard-economie-04",
       "axe": "economie",
       "theme": "Temps de travail",
       "resume": "Sortie du cadre des 35 heures.",
-      "citation": null,
+      "citation": "La sortie du \"carcan rigide\" des 35 heures",
       "direction": 2,
       "justification": "Fin de la durée légale de 35 heures : dérégulation du temps de travail.",
       "source": {
@@ -83,16 +86,16 @@
         "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-12-14"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue"
     },
     {
       "id": "david-lisnard-economie-05",
       "axe": "economie",
       "theme": "Retraites",
       "resume": "Création d'un étage de retraite par capitalisation obligatoire et individuel, au-dessus d'un socle par répartition conservé ; libre choix de l'âge de départ en fonction des droits acquis.",
-      "citation": "obligatoire et individuel, adossé à la croissance",
+      "citation": "Un étage de capitalisation \"obligatoire et individuel, adossé à la croissance\"",
       "direction": 2,
       "justification": "Capitalisation : critère explicite du pôle +2.",
       "source": {
@@ -100,16 +103,16 @@
         "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-12-14"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "david-lisnard-economie-06",
       "axe": "economie",
       "theme": "Droit du travail",
-      "resume": "Réécriture du Code du travail et création d'un contrat de travail unique fusionnant CDI et CDD, avec des droits croissant selon l'ancienneté.",
-      "citation": "un contrat de travail unique",
+      "resume": "Réécriture du Code du travail et création d'un contrat de travail unique issu de la fusion du CDI et du CDD.",
+      "citation": "Il a proposé de réécrire le Code du travail et d'instaurer \"un contrat de travail unique\", issu de la fusion du CDI et du CDD",
       "direction": 2,
       "justification": "Refonte du droit du travail dans le sens de la flexibilité : dérégulation.",
       "source": {
@@ -117,9 +120,10 @@
         "titre": "Le Code du travail \"protège surtout le chômage\", estime David Lisnard dans \"L'Heure de vérité\" sur France 2",
         "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-12-10"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne mentionne pas de droits croissant selon l'ancienneté."
     },
     {
       "id": "david-lisnard-economie-07",
@@ -142,8 +146,8 @@
       "id": "david-lisnard-societe-01",
       "axe": "societe",
       "theme": "Immigration",
-      "resume": "Division par huit du nombre de titres de séjour délivrés, quotas de main-d'œuvre qualifiée, regroupement familial conditionné à des ressources et à des tests d'intégration, retrait du titre de séjour après six mois de chômage.",
-      "citation": null,
+      "resume": "Division par huit du nombre de titres de séjour délivrés, quotas de main-d'œuvre qualifiée, regroupement familial conditionné à des ressources et à des tests d'intégration.",
+      "citation": "Le volet « Maîtriser notre peuplement » prévoit de diviser par huit la délivrance de titres de séjour, de fixer des quotas de main-d’œuvre qualifiée, de conditionner le regroupement familial à des critères de ressources et à des tests d’intégration",
       "direction": 2,
       "justification": "Forte restriction de l'immigration légale.",
       "source": {
@@ -151,33 +155,35 @@
         "titre": "Que propose David Lisnard sur l’immigration ?",
         "editeur": "Nouvelle Énergie",
         "type": "programme",
-        "date": null
+        "date": "2026-08-03"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Le retrait du titre de séjour après six mois de chômage ne figure pas sur cette page (il figure sur la page LCP du 14/12/2026). La page porte « Mis à jour le 27 novembre 2026 » ; date rendue = page_date_detectee."
     },
     {
       "id": "david-lisnard-societe-02",
       "axe": "societe",
       "theme": "Nationalité",
-      "resume": "Fin de l'automaticité du droit du sol.",
-      "citation": null,
+      "resume": "Mettre fin à l'automaticité du droit du sol.",
+      "citation": "mettre fin à l’automaticité du droit du sol",
       "direction": 2,
       "justification": "Restriction de l'accès à la nationalité.",
       "source": {
-        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-devant-15-000-personnes-reunies-a-lyon-david-lisnard-denonce-la-violence-et-le-neoracisme-de-lextreme-gauche-et-se-pose-en-candidat-du-bon-sens",
-        "titre": "Présidentielle 2027 : devant 15 000 personnes réunies à Lyon, David Lisnard dénonce « la violence et le néoracisme » de l'extrême gauche et se pose en « candidat du bon sens »",
+        "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
+        "titre": "Que propose David Lisnard sur l’immigration ?",
         "editeur": "Public Sénat",
-        "type": "declaration",
+        "type": "programme",
         "date": null
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Source remplacée après lecture : la page citée à l'origine ne portait pas la mesure."
     },
     {
       "id": "david-lisnard-societe-03",
       "axe": "societe",
       "theme": "Nationalité",
       "resume": "Extension de la déchéance de nationalité aux binationaux récemment naturalisés auteurs de délits graves et répétés.",
-      "citation": "J'assume pleinement la question de la déchéance de nationalité pour les délinquants récemment binationaux.",
+      "citation": "Ce que je dis, c'est que cet article 25 peut et doit être étendu à des actes criminels et délictuels répétitifs et graves pour qu'une personne qui soit en acquisition de la nationalité française ait une période probatoire de respect des lois de la République",
       "direction": 2,
       "justification": "Déchéance de nationalité étendue : marqueur fort du pôle autoritaire/national.",
       "source": {
@@ -185,16 +191,16 @@
         "titre": "Présidentielle 2027: David Lisnard remet la question de la \"déchéance de nationalité\" sur la table",
         "editeur": "LCP",
         "type": "declaration",
-        "date": null
+        "date": "2026-12-16"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "david-lisnard-societe-04",
       "axe": "societe",
       "theme": "Justice pénale",
       "resume": "Rétablissement de peines planchers pour les récidivistes, fin des réductions de peine automatiques, majorité pénale abaissée à 16 ans et comparution immédiate étendue à partir de 13 ans pour les faits graves.",
-      "citation": null,
+      "citation": "Nous voulons abaisser la majorité pénale à 16 ans, inverser le principe de l’excuse de minorité dès 13 ans, créer un nouveau délit d’instrumentalisation de mineur, mettre en place des internats disciplinaires fermés, étendre la comparution immédiate dès 13 ans pour les cas graves",
       "direction": 2,
       "justification": "Durcissement pénal, y compris pour les mineurs.",
       "source": {
@@ -204,14 +210,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Peines planchers et suppression des réductions de peine automatiques figurent au paragraphe précédent de la même page ; page non datée."
     },
     {
       "id": "david-lisnard-europe-01",
       "axe": "europe",
       "theme": "Institutions européennes",
       "resume": "Négocier avec les autres États membres un « Traité de démocratisation de l'Europe » révisant l'équilibre institutionnel (Commission, Cour de justice, BCE).",
-      "citation": null,
+      "citation": "le candidat propose de négocier avec les autres États membres un \"Traité de démocratisation de l'Europe\"",
       "direction": -1,
       "justification": "Rééquilibrage au profit des États par la voie d'une renégociation des traités, sans désobéissance.",
       "source": {
@@ -219,16 +226,16 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-14"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "david-lisnard-europe-02",
       "axe": "europe",
       "theme": "Primauté du droit",
       "resume": "Permettre aux citoyens d'« arbitrer par référendum » en cas de blocage lié à des règles supranationales, ce qui suppose de revoir en partie la hiérarchie des normes.",
-      "citation": "arbitrer par référendum",
+      "citation": "En cas de blocage lié à des règles supranationales, le candidat souhaite également permettre aux citoyens d' \"arbitrer par référendum\" . Une disposition impliquant, selon son programme, de revoir partiellement la hiérarchie des normes.",
       "direction": -2,
       "justification": "Remise en cause de la primauté des règles supranationales : critère du pôle souverainiste.",
       "source": {
@@ -236,16 +243,16 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-14"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "david-lisnard-europe-03",
       "axe": "europe",
       "theme": "Méthode",
       "resume": "« Europe des projets » : coopérations volontaires entre États (spatial, données, énergie décarbonée, IA) plutôt que fédération.",
-      "citation": null,
+      "citation": "Pour relancer la construction européenne, David Lisnard entend multiplier les coopérations \"à l'initiative des États membres volontaires\" .",
       "direction": -1,
       "justification": "Préférence pour l'intergouvernemental et refus du fédéralisme, sans retrait de compétences.",
       "source": {
@@ -253,16 +260,17 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-14"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page cite aussi : « Ni le fédéralisme ni le repli vers des États-nations isolés ne sont des solutions »."
     },
     {
       "id": "david-lisnard-europe-04",
       "axe": "europe",
       "theme": "Asile",
-      "resume": "Négocier une dérogation aux règles européennes communes en matière d'asile, sur le modèle du Danemark.",
-      "citation": null,
+      "resume": "Négocier une dérogation aux règles européennes communes en matière d'asile et d'immigration, sur le modèle du Danemark.",
+      "citation": "David Lisnard a proposé de négocier une dérogation aux règles communes de l'Union européenne en matière d'asile et d'immigration, sur le modèle du Danemark.",
       "direction": -1,
       "justification": "Retour d'une compétence au niveau national par dérogation négociée.",
       "source": {
@@ -270,16 +278,17 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-14"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Seul écart : la page vise l'asile et l'immigration, pas seulement l'asile."
     },
     {
       "id": "david-lisnard-ecologie-01",
       "axe": "ecologie",
       "theme": "Transports",
       "resume": "Suppression des zones à faibles émissions (ZFE) par la loi dès l'arrivée au pouvoir.",
-      "citation": null,
+      "citation": "David Lisnard s’engage à supprimer les zones à faibles émissions par une loi dès son arrivée au pouvoir, après la censure d’une première suppression pour cavalier législatif.",
       "direction": -2,
       "justification": "Suppression d'une restriction environnementale citée par le barème.",
       "source": {
@@ -287,16 +296,17 @@
         "titre": "Quel candidat à la présidentielle 2027 veut supprimer les zones à faibles émissions (ZFE) ?",
         "editeur": "Nouvelle Énergie",
         "type": "programme",
-        "date": null
+        "date": "2026-10-03"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page porte « Mis à jour le 16 octobre 2026 » ; date rendue = page_date_detectee."
     },
     {
       "id": "david-lisnard-ecologie-02",
       "axe": "ecologie",
       "theme": "Urbanisme",
       "resume": "Rejet de l'objectif de zéro artificialisation nette (ZAN).",
-      "citation": null,
+      "citation": "Il dénonce les règles qui bloquent des progrès écologiques, comme la réutilisation des eaux usées traitées, et rejette le zéro artificialisation nette.",
       "direction": -1,
       "justification": "Recul d'un objectif environnemental cité par le barème ; modalités non précisées dans l'extrait.",
       "source": {
@@ -304,16 +314,17 @@
         "titre": "Quel candidat à la présidentielle 2027 défend une écologie pragmatique et non punitive ?",
         "editeur": "Nouvelle Énergie",
         "type": "programme",
-        "date": null
+        "date": "2026-08-12"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page précise qu'il juge nécessaire de lutter contre l'artificialisation, mais par l'incitation à la densité ; « Mis à jour le 27 novembre 2026 », date rendue = page_date_detectee."
     },
     {
       "id": "david-lisnard-ecologie-03",
       "axe": "ecologie",
       "theme": "Énergie",
-      "resume": "Relance du nucléaire : prolongation des réacteurs existants jusqu'à 60 ans, nouveaux EPR, mini-réacteurs ; éolien et solaire laissés au choix local pour l'autoconsommation.",
-      "citation": null,
+      "resume": "Relance du nucléaire : prolongation des réacteurs existants jusqu'à 60 ans, nouveaux EPR, mini-réacteurs ; refus de faire cohabiter le nucléaire avec un second pilier fondé sur les énergies intermittentes.",
+      "citation": "Le programme de Nouvelle Énergie prévoit la prolongation des réacteurs jusqu’à 60 ans, la construction d’EPR de nouvelle génération, le déploiement de mini-réacteurs et la recherche sur le traitement des déchets par laser.",
       "direction": 0,
       "justification": "Nucléaire non codé sur l'axe, conformément au protocole.",
       "source": {
@@ -321,16 +332,17 @@
         "titre": "Quel candidat à la présidentielle 2027 veut construire de nouveaux réacteurs nucléaires ?",
         "editeur": "Nouvelle Énergie",
         "type": "programme",
-        "date": null
+        "date": "2026-08-18"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne dit rien d'un éolien ou d'un solaire laissés au choix local pour l'autoconsommation ; « Mis à jour le 27 novembre 2026 », date rendue = page_date_detectee."
     },
     {
       "id": "david-lisnard-institutions-01",
       "axe": "institutions",
       "theme": "Organisation territoriale",
-      "resume": "Remplacer départements et régions par une cinquantaine de provinces dotées d'un pouvoir réglementaire local, d'une autonomie fiscale et de compétences exclusives, après référendum constitutionnel.",
-      "citation": null,
+      "resume": "Remplacer départements et régions par une cinquantaine de provinces dotées d'un pouvoir normatif local, d'une autonomie fiscale et de compétences exclusives, après référendum constitutionnel.",
+      "citation": "David Lisnard propose de remplacer les départements et les régions par une cinquantaine de provinces, issues de leur fusion, dotées d’un vrai pouvoir normatif local, d’une autonomie fiscale et de compétences exclusives.",
       "direction": 1,
       "justification": "Décentralisation forte limitant le pouvoir central, sans changement de régime.",
       "source": {
@@ -338,16 +350,17 @@
         "titre": "Quel candidat à la présidentielle 2027 veut remplacer les départements et les régions ?",
         "editeur": "Nouvelle Énergie",
         "type": "programme",
-        "date": null
+        "date": "2026-08-18"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Seul écart : la page parle de pouvoir « normatif » local, non de pouvoir réglementaire ; « Mis à jour le 27 novembre 2026 », date rendue = page_date_detectee."
     },
     {
       "id": "david-lisnard-institutions-02",
       "axe": "institutions",
       "theme": "Référendum",
-      "resume": "Élargir l'article 11 de la Constitution pour consulter les Français sur l'immigration ou la justice pénale des mineurs, et réforme constitutionnelle permettant de passer outre par référendum des décisions du Conseil constitutionnel.",
-      "citation": null,
+      "resume": "Élargir l'article 11 de la Constitution pour consulter les Français par référendum sur l'immigration, l'organisation territoriale ou la justice pénale des mineurs, et réviser l'article 55 pour que la souveraineté populaire prime sur les arrêts de la Cour européenne des droits de l'homme.",
+      "citation": "L'élargissement de l'article 11 de la Constitution pour consulter directement par référendum les Français \"sur l'immigration, l'organisation territoriale ou la justice pénale des mineurs\"",
       "direction": 0,
       "justification": "Ambivalent : extension du référendum, mais à l'initiative de l'exécutif et au détriment du contrôle constitutionnel.",
       "source": {
@@ -355,9 +368,10 @@
         "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
         "editeur": "LCP",
         "type": "presse",
-        "date": null
+        "date": "2026-12-14"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La page LCP ne mentionne pas de référendum permettant de passer outre des décisions du Conseil constitutionnel ; cette idée figure sur la page Nouvelle Énergie consacrée aux ZFE (meeting de Saint-Raphaël, 3 juillet 2026)."
     }
   ],
   "famille": "droite"

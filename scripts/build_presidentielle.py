@@ -18,11 +18,13 @@ import re
 import sys
 from datetime import date
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).parent.parent
 SRC_DIR = ROOT / "data" / "presidentielle" / "candidats"
 SCORES_PATH = ROOT / "docs" / "data" / "scores.json"
 OUT_PATH = ROOT / "docs" / "presidentielle" / "data" / "candidats.json"
+PRUDENCE_PATH = ROOT / "data" / "presidentielle" / "medias_prudence.json"
 
 AXES = ["economie", "societe", "europe", "ecologie", "institutions"]
 STATUTS = ["declare", "investi", "pressenti", "retire", "empeche"]
@@ -129,6 +131,36 @@ def valider(c: dict, fichier: str) -> list[str]:
     return err
 
 
+def charger_prudence() -> dict:
+    """Domaines des médias à ligne engagée → nom affiché (protocole, principe 6)."""
+    if not PRUDENCE_PATH.exists():
+        return {}
+    return json.loads(PRUDENCE_PATH.read_text(encoding="utf-8")).get("domaines", {})
+
+
+def media_prudence(url: str, domaines: dict) -> str | None:
+    """Nom du média si l'URL relève d'un domaine de la liste (sous-domaines compris)."""
+    hote = (urlparse(url).hostname or "").lower()
+    for dom, nom in domaines.items():
+        if hote == dom or hote.endswith("." + dom):
+            return nom
+    return None
+
+
+def annoter_prudence(m: dict, domaines: dict) -> dict:
+    """Marque la mesure et décide si elle compte dans le score.
+
+    Une mesure sourcée par un média à ligne engagée n'est comptée que s'il s'agit
+    des propos du candidat lui-même (type « declaration ») et que la page a été lue.
+    """
+    media = media_prudence(m["source"]["url"], domaines)
+    m = dict(m)
+    m["prudence"] = media
+    m["comptee"] = media is None or (
+        m["source"]["type"] == "declaration" and m["verification"] == "source_lue")
+    return m
+
+
 def score_axe(directions: list[int], rng: random.Random) -> dict | None:
     """Moyenne des directions × 5 → [-10, +10], avec IC bootstrap à 95 %."""
     n = len(directions)
@@ -147,7 +179,7 @@ def scores_candidat(mesures: list[dict], slug: str) -> dict:
     rng = random.Random(f"presidentielle-2027:{slug}")   # reproductible
     out = {}
     for axe in AXES:
-        dirs = [m["direction"] for m in mesures if m["axe"] == axe]
+        dirs = [m["direction"] for m in mesures if m["axe"] == axe and m.get("comptee", True)]
         out[axe] = score_axe(dirs, rng)
     eco, soc = out["economie"], out["societe"]
     if eco and soc:
@@ -200,8 +232,9 @@ def charger_fiches() -> tuple[list[dict], list[str]]:
     return fiches, erreurs
 
 
-def construire(fiches: list[dict], scores_json: dict) -> dict:
+def construire(fiches: list[dict], scores_json: dict, domaines: dict | None = None) -> dict:
     partis = couches_parti(scores_json)
+    domaines = domaines or {}
     candidats = []
     for c in fiches:
         groupe = c.get("groupe_an")
@@ -211,10 +244,12 @@ def construire(fiches: list[dict], scores_json: dict) -> dict:
         couches = partis.get(groupe) if groupe else None
         famille = c.get("famille") or (
             BLOC_DE_FAMILLE.get(couches["famille"]) if couches else None) or "divers"
+        mesures = [annoter_prudence(m, domaines) for m in c["mesures"]]
         candidats.append({
             **c,
+            "mesures": mesures,
             "famille": famille,
-            "scores": scores_candidat(c["mesures"], c["slug"]),
+            "scores": scores_candidat(mesures, c["slug"]),
             "parti_couches": couches,
             "verification_bilan": verif,
         })
@@ -229,6 +264,8 @@ def construire(fiches: list[dict], scores_json: dict) -> dict:
             "min_mesures": MIN_MESURES,
             "n_candidats": len(candidats),
             "n_mesures": sum(len(c["mesures"]) for c in candidats),
+            "n_non_comptees": sum(1 for c in candidats for m in c["mesures"] if not m["comptee"]),
+            "medias_prudence": sorted(set(domaines.values())),
         },
         "candidats": candidats,
     }
@@ -242,7 +279,7 @@ def main(argv: list[str]) -> int:
         print(f"{len(erreurs)} erreur(s) : rien n'a été écrit.", file=sys.stderr)
         return 1
     scores_json = json.loads(SCORES_PATH.read_text(encoding="utf-8"))
-    data = construire(fiches, scores_json)
+    data = construire(fiches, scores_json, charger_prudence())
     if "--check" in argv:
         print(f"OK : {data['meta']['n_candidats']} fiches, {data['meta']['n_mesures']} mesures.")
         return 0
