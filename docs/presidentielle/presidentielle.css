@@ -254,3 +254,4 @@ button:focus-visible, select:focus-visible, a:focus-visible, summary:focus-visib
   .pr-registre-bloc summary { grid-template-columns: auto 1fr; }
   .pr-registre-bloc .pr-theme-apercu { display: block; grid-column: 2; white-space: normal; }
 }
+.pr-justif a { color: var(--ink); }

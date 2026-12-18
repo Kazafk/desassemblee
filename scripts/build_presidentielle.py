@@ -45,7 +45,8 @@ DOMAINES_INTERDITS = [
     "electionpresidentielle2027.com",
 ]
 
-# Registre « antisémitisme » (protocole, section dédiée) : des faits, pas un score
+# Registres factuels (protocole, section dédiée) : des faits, pas un score
+REGISTRES = ["antisemitisme", "racisme"]
 NATURES_REGISTRE = ["engagement", "condamnation", "procedure", "decision_favorable",
                     "sanction", "propos_mis_en_cause", "entourage"]
 TYPES_REGISTRE = ["texte_officiel", "programme", "declaration", "presse"]
@@ -75,16 +76,16 @@ def _date_ok(value) -> bool:
     return True
 
 
-def valider_registre(reg, e, domaines: dict) -> None:
-    """Contrôle le registre « antisémitisme » d'une fiche (e : fonction d'erreur)."""
+def valider_registre(reg, e, domaines: dict, nom: str = "antisemitisme") -> None:
+    """Contrôle un registre factuel d'une fiche (e : fonction d'erreur)."""
     if not isinstance(reg, dict) or not isinstance(reg.get("entrees"), list):
-        e("antisemitisme doit être un objet avec une liste « entrees »")
+        e(f"{nom} doit être un objet avec une liste « entrees »")
         return
     if not (isinstance(reg.get("verifie_le"), str) and _date_ok(reg["verifie_le"])):
-        e("antisemitisme.verifie_le doit être une date ISO")
+        e(f"{nom}.verifie_le doit être une date ISO")
     ids = set()
     for i, x in enumerate(reg["entrees"]):
-        ref = f"antisemitisme/{x.get('id') or i + 1}"
+        ref = f"{nom}/{x.get('id') or i + 1}"
         if not x.get("id") or x["id"] in ids:
             e(f"{ref}: id manquant ou en double")
         ids.add(x.get("id"))
@@ -183,8 +184,9 @@ def valider(c: dict, fichier: str, domaines: dict | None = None) -> list[str]:
             e(f"{ref}: source.type inconnu « {s.get('type')} »")
         if not _date_ok(s.get("date")):
             e(f"{ref}: source.date n'est pas une date ISO")
-    if c.get("antisemitisme") is not None:
-        valider_registre(c["antisemitisme"], e, domaines or {})
+    for nom in REGISTRES:
+        if c.get(nom) is not None:
+            valider_registre(c[nom], e, domaines or {}, nom)
     return err
 
 
@@ -320,7 +322,7 @@ def construire(fiches: list[dict], scores_json: dict, domaines: dict | None = No
             "scores": scores_candidat(mesures, c["slug"]),
             "parti_couches": couches,
             "verification_bilan": verif,
-            "antisemitisme_bilan": bilan_registre(c.get("antisemitisme")),
+            **{f"{nom}_bilan": bilan_registre(c.get(nom)) for nom in REGISTRES},
         })
     ordre = {s: i for i, s in enumerate(STATUTS)}
     candidats.sort(key=lambda c: (ordre[c["statut"]], c["nom"].split()[-1]))
@@ -336,8 +338,9 @@ def construire(fiches: list[dict], scores_json: dict, domaines: dict | None = No
             "n_non_comptees": sum(1 for c in candidats for m in c["mesures"] if not m["comptee"]),
             "medias_prudence": sorted(set(domaines.values())),
             "natures_registre": NATURES_REGISTRE,
-            "n_registre": sum(len((c.get("antisemitisme") or {}).get("entrees", []))
-                              for c in candidats),
+            "registres": REGISTRES,
+            "n_registre": {nom: sum(len((c.get(nom) or {}).get("entrees", []))
+                                    for c in candidats) for nom in REGISTRES},
         },
         "candidats": candidats,
     }

@@ -207,5 +207,42 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "francois-hollande-ra-01",
+        "nature": "engagement",
+        "date_fait": "2014-12-31",
+        "resume": "Président de la République, il déclare dans ses vœux du 31 décembre 2014 la lutte contre le racisme et l'antisémitisme grande cause nationale pour 2015.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "François Hollande a aussi fait de la lutte contre le racisme et l'antisémitisme une grande cause nationale",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/francois-hollande/les-voeux-de-hollande/voeux-pour-2015-francois-hollande-fait-de-la-lutte-contre-le-racisme-et-l-antisemitisme-une-grande-cause-nationale_785631.html",
+          "titre": "Ce qu'il faut retenir des vœux de François Hollande pour 2015",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2014-12-31"
+        }
+      },
+      {
+        "id": "francois-hollande-ra-02",
+        "nature": "engagement",
+        "date_fait": "2015-10-08",
+        "resume": "Au Camp des Milles, le 8 octobre 2015, il annonce avoir demandé à la garde des Sceaux un texte faisant de toute inspiration raciste une circonstance aggravante pour toute infraction. La généralisation de cette circonstance aggravante à tout crime ou délit a été opérée par la loi n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté (étude d'impact du Sénat, pjl 25-890).",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "\"J'ai demandé à la garde des Sceaux de préparer d'ici la fin de l'année un texte réformant le code pénal pour faire de toute inspiration raciste ou antisémite une circonstance aggravante pour une infraction, quelle qu'elle soit, quel qu'en soit l'auteur\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/justice/hollande-racisme-et-antisemitisme-seront-plus-durement-punis-par-la-loi_1711347.html",
+          "titre": "Hollande : racisme et antisémitisme seront plus durement punis par la loi",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2015-10-08"
+        }
+      }
+    ]
   }
 }

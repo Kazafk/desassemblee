@@ -100,5 +100,58 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "gerald-darmanin-ra-01",
+        "nature": "engagement",
+        "date_fait": "2021-03-03",
+        "resume": "Ministre de l'Intérieur, il engage puis présente en Conseil des ministres, le 3 mars 2021, le décret de dissolution de Génération identitaire, motivé par un « discours de haine incitant à la discrimination ou à la violence envers des individus en raison de leur origine, de leur race et de leur religion ». Le juge des référés du Conseil d'État a refusé de suspendre la dissolution le 3 mai 2021, la jugeant « proportionnée à la gravité des risques pour l'ordre public ».",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "\"Cette association et certains de ses militants doivent être regardés comme tenant un discours de haine incitant à la discrimination ou à la violence envers des individus en raison de leur origine, de leur race et de leur religion\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/jean-castex/gouvernement-de-jean-castex/le-groupe-d-extreme-droite-generation-identitaire-dissous-en-conseil-des-ministres-annonce-gerald-darmanin_4318225.html",
+          "titre": "Le groupe d'extrême droite Génération identitaire dissous en Conseil des ministres, annonce Gérald Darmanin",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2021-03-03"
+        }
+      },
+      {
+        "id": "gerald-darmanin-ra-02",
+        "nature": "engagement",
+        "date_fait": "2021-11-17",
+        "resume": "Il fait dissoudre par décret, le 17 novembre 2021, l'association identitaire angevine l'Alvarium, à laquelle le décret reproche un « discours de haine » incitant à la discrimination ou à la violence envers des personnes en raison de leur origine ou de leur religion.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "\"alimente un discours de haine assumé, construit sur un amalgame entre, d'une part, immigration, Français d'origine étrangère et musulmans, et d'autre part, violence et terrorisme, incitant à la discrimination ou à la violence envers des personnes en raison de leur origine ou de leur religion",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/gerald-darmanin/ultradroite-le-groupuscule-identitaire-l-alvarium-dissout-en-conseil-des-ministres_4848271.html",
+          "titre": "Ultradroite : le groupuscule identitaire l'Alvarium dissous en Conseil des ministres",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2021-11-17"
+        }
+      },
+      {
+        "id": "gerald-darmanin-ra-03",
+        "nature": "engagement",
+        "date_fait": "2023-12-06",
+        "resume": "Il présente en Conseil des ministres, le 6 décembre 2023, le décret de dissolution du groupuscule d'ultradroite Division Martel, après l'expédition menée à Romans-sur-Isère ; selon le décret, le groupe prône la violence « contre les antifas et les personnes issues de l'immigration ou présumées musulmanes ».",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "prône un combat par la violence \"contre les antifas et les personnes issues de l'immigration ou présumées musulmanes\" pour \"favoriser l'avènement d'une suprématie nationaliste et xénophobe\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attaque-de-romans-sur-isere/le-groupuscule-d-ultradroite-division-martel-a-ete-dissous-en-conseil-des-ministres-annonce-gerald-darmanin_6226548.html",
+          "titre": "Le groupuscule d'ultradroite Division Martel a été dissous en Conseil des ministres, annonce Gérald Darmanin",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2023-12-06"
+        }
+      }
+    ]
   }
 }

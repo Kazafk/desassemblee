@@ -36,5 +36,46 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "francois-ruffin-ra-01",
+        "nature": "engagement",
+        "date_fait": "2025-09-16",
+        "resume": "Premier signataire de la proposition de loi n° 1828 « visant à ajouter le prénom à la liste des critères légaux de discrimination », déposée le 16 septembre 2025 avec des députés de plusieurs groupes : elle inscrit le prénom parmi les critères de discrimination du code pénal et du code du travail, l'exposé des motifs citant les discriminations à l'embauche et au logement subies par les porteurs de prénoms à consonance maghrébine ou africaine.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Cette proposition de loi vise à combler cette lacune juridique en ajoutant le prénom à la liste des critères légaux de discrimination dans le code pénal et le code du travail.",
+        "source": {
+          "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B1828.html",
+          "titre": "Proposition de loi n° 1828 visant à ajouter le prénom à la liste des critères légaux de discrimination",
+          "editeur": "assemblee-nationale.fr",
+          "type": "texte_officiel",
+          "date": "2025-09-16"
+        }
+      },
+      {
+        "id": "francois-ruffin-ra-02",
+        "nature": "propos_mis_en_cause",
+        "date_fait": "2026-05",
+        "resume": "Sa bande dessinée « Picardie Splendor », parue le 7 mai 2026, est accusée de reproduire des clichés racistes et de le représenter en « sauveur blanc », notamment une planche où il vient en aide, dans un train, à une femme noire et à un passager qu'il perçoit comme arabe. Les critiques viennent pour une grande part de sa propre famille politique : « François, le temps des colonies c'est fini » (Sabrina Sebaihi), il « ne comprend pas le racisme systémique » (Danielle Simonnet), « Merci bwana Ruffin » (Nadège Abomangoli).",
+        "qualifie_par": "Élus de gauche de deux formations : Sabrina Sebaihi et Danielle Simonnet (groupe Écologiste et social, où il siège), Nadège Abomangoli (La France insoumise) ; accusation de « clichés racistes » rapportée par LCP",
+        "reponse": "Sur son blog le 19 mai 2026, il admet « des passages ratés », notamment une case, et écrit : « je comprends que cette image choque », en invoquant son antiracisme « marqué années 90 ». Sur franceinfo, il dit regretter « 1 case sur 545 ».",
+        "citation": "Accusé de reproduire des clichés racistes et de se représenter lui-même en \"sauveur blanc\", il réactive des critiques déjà anciennes à gauche.",
+        "source": {
+          "url": "https://lcp.fr/actualites/le-temps-des-colonies-c-est-fini-pourquoi-francois-ruffin-crispe-une-partie-de-la-gauche",
+          "titre": "\"Le temps des colonies c’est fini\": Pourquoi François Ruffin crispe une partie de la gauche",
+          "editeur": "lcp.fr",
+          "type": "presse",
+          "date": "2026-05-22"
+        },
+        "source_reponse": {
+          "url": "https://www.franceinfo.fr/economie/medias/quand-des-critiques-apparaissent-legitimes-il-faut-les-recevoir-dit-francois-ruffin-a-propos-de-sa-bd-polemique_8041004.html",
+          "citation": "François Ruffin reconnaît que des \"fautes\" peuvent être commises lorsqu'on s'expose en public \"quasiment tous les jours\", et dit regretter \"1 case sur 545\" dans la BD polémique \"Picardie Splendor\"."
+        }
+      }
+    ]
   }
 }

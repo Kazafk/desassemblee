@@ -202,6 +202,14 @@ class TestRegistre(unittest.TestCase):
                                    decision_candidat="L'a maintenu.")
         self.assertEqual(self._erreurs(complet), [])
 
+    def test_registre_racisme_valide_de_la_meme_facon(self):
+        c = copy.deepcopy(FICHE)
+        c["racisme"] = copy.deepcopy(REGISTRE)
+        self.assertEqual(bp.valider(c, "jeanne-test.json", self.DOMAINES), [])
+        c["racisme"]["entrees"][1].pop("definitif")
+        errs = bp.valider(c, "jeanne-test.json", self.DOMAINES)
+        self.assertTrue(errs and "racisme/" in errs[0])
+
     def test_bilan(self):
         b = bp.bilan_registre(REGISTRE)
         self.assertEqual((b["engagement"], b["condamnation"], b["procedure"]), (1, 1, 0))

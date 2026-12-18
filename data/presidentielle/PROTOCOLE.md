@@ -101,6 +101,9 @@ l'a jugé ou mis en cause, et ce que le candidat a répondu.
 4. **Présomption d'innocence.** Une plainte ou une enquête n'est pas une condamnation.
    L'état exact de la procédure est indiqué ; pour une condamnation, le champ
    `definitif` dit si elle l'est. On cherche l'issue la plus récente avant d'écrire.
+   Une plainte ou un signalement déposé par un tiers (adversaire, association) n'est
+   inscrit comme `procedure` qu'à partir du moment où une autorité judiciaire y donne
+   suite (enquête ouverte, mise en examen, renvoi devant un tribunal).
 5. **Source lue, sans exception.** Chaque entrée porte une `citation` exacte d'une page
    téléchargée. Pas de « vue en recherche » ici. Les médias à ligne engagée (principe 6)
    ne sont pas admis du tout, pas plus que les réseaux sociaux, blogs et sites militants.
@@ -145,6 +148,29 @@ l'antisémitisme), `condamnation`, `procedure` (plainte, enquête, procès non j
   }]
 }
 ```
+
+## Registre « racisme »
+
+Champ `racisme` de la fiche. Mêmes règles, même format et mêmes natures que le
+registre « antisémitisme » (points 1 à 7 ci-dessus), transposés :
+
+- **Périmètre.** Hostilité, injure, provocation à la haine ou à la discrimination
+  envers des personnes à raison de leur origine, de leur couleur de peau, de leur
+  appartenance réelle ou supposée à une ethnie, une nation, une prétendue race ou une
+  religion — y compris la haine visant les musulmans en tant que personnes.
+  L'antisémitisme n'y figure pas : il a son registre.
+- **Ce qui n'entre pas en tant que tel** (pendant du point 3) : une position politique
+  sur l'immigration, l'asile, la nationalité, la laïcité, le voile, l'islamisme ou la
+  critique d'une religion ; l'emploi de notions contestées (« grand remplacement »,
+  « racisme anti-blanc », « islamo-gauchisme », « racisme d'État »…). Ces éléments
+  n'entrent que si une juridiction les a jugés, ou si le propos précis a été
+  publiquement qualifié de raciste ou de xénophobe au sens du point 6.
+- **Qualification** (point 6) : « raciste », « xénophobe » ou haine visant un groupe —
+  pas seulement choquant ou polémique — par une institution, une enquête de presse ou
+  des responsables de plusieurs bords.
+- **Parcours judiciaire complet.** Beaucoup d'affaires ont connu plusieurs décisions
+  (relaxe puis condamnation, cassation, CEDH) : le résumé donne tout le parcours connu
+  et `definitif` l'état final.
 
 ## Calcul des scores
 

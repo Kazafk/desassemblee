@@ -528,8 +528,8 @@ function renderFiche() {
       </header>
       <div class="pr-scores">${scores}</div>
       ${parAxe || `<p class="pr-empty-text">Aucune mesure relevée.</p>`}
-      ${c.antisemitisme ? `<h4>Registre « antisémitisme » <span class="pr-muted">${c.antisemitisme.entrees.length ? esc(bilanTexte(c.antisemitisme_bilan)) + " · hors score" : "rien de sourçable trouvé au " + esc(fmtDate(c.antisemitisme.verifie_le))}</span></h4>
-        ${c.antisemitisme.entrees.length ? `<ul class="pr-mesures">${ordreEntrees(c.antisemitisme).map(htmlEntree).join("")}</ul>` : ""}` : ""}
+      ${Object.keys(REGISTRES).map((k) => !c[k] ? "" : `<h4>Registre « ${REGISTRES[k].nom} » <span class="pr-muted">${c[k].entrees.length ? esc(bilanTexte(c[k + "_bilan"])) + " · hors score" : "rien de sourçable trouvé au " + esc(fmtDate(c[k].verifie_le))}</span></h4>
+        ${c[k].entrees.length ? `<ul class="pr-mesures">${ordreEntrees(c[k]).map(htmlEntree).join("")}</ul>` : ""}`).join("")}
     </article>`;
 }
 
@@ -627,21 +627,28 @@ function ordreEntrees(reg) {
     rang.indexOf(a.nature) - rang.indexOf(b.nature) || String(b.date_fait || "").localeCompare(String(a.date_fait || "")));
 }
 
-function renderRegistre() {
+const REGISTRES = {
+  antisemitisme: { nom: "antisémitisme", liste: "registreList", vide: "registreVide" },
+  racisme:       { nom: "racisme",       liste: "racismeList",  vide: "racismeVide" },
+};
+
+function renderRegistre(k) {
+  const R = REGISTRES[k];
+  if (!$(R.liste)) return;
   const alpha = [...EN_COURSE].sort((a, b) => nomCourt(a).localeCompare(nomCourt(b), "fr"));
-  const avec = alpha.filter((c) => c.antisemitisme && c.antisemitisme.entrees.length);
-  const vides = alpha.filter((c) => c.antisemitisme && !c.antisemitisme.entrees.length);
-  const nonFaits = alpha.filter((c) => !c.antisemitisme);
-  $("registreList").innerHTML = avec.map((c) =>
+  const avec = alpha.filter((c) => c[k] && c[k].entrees.length);
+  const vides = alpha.filter((c) => c[k] && !c[k].entrees.length);
+  const nonFaits = alpha.filter((c) => !c[k]);
+  $(R.liste).innerHTML = avec.map((c) =>
     `<details class="pr-theme-bloc pr-registre-bloc" style="--c:${couleur(c)}">
        <summary><span class="pr-chip-dot ${estPlein(c) ? "" : "creux"}"></span>
          <span class="pr-theme-name">${esc(c.nom)}</span>
-         <span class="pr-theme-apercu">${esc(bilanTexte(c.antisemitisme_bilan))}</span>
+         <span class="pr-theme-apercu">${esc(bilanTexte(c[k + "_bilan"]))}</span>
        </summary>
-       <ul class="pr-mesures">${ordreEntrees(c.antisemitisme).map(htmlEntree).join("")}</ul>
+       <ul class="pr-mesures">${ordreEntrees(c[k]).map(htmlEntree).join("")}</ul>
      </details>`).join("") || `<p class="pr-empty-text">Aucune entrée pour l'instant.</p>`;
   const liste = (cs) => cs.map((c) => esc(c.nom)).join(", ");
-  $("registreVide").innerHTML =
+  $(R.vide).innerHTML =
     (avec.length ? "Les candidats sont rangés par ordre alphabétique : ce registre ne classe personne, et il est incomplet (voir la méthode). " : "") +
     (vides.length ? `Rien de sourçable trouvé à ce jour pour : ${liste(vides)}. ` : "") +
     (nonFaits.length ? `Recherche non encore faite pour : ${liste(nonFaits)}.` : "");
@@ -729,7 +736,7 @@ async function main() {
   renderScoreTable();
   renderFiche();
   renderThemes();
-  renderRegistre();
+  Object.keys(REGISTRES).forEach(renderRegistre);
   renderRetraits();
   applySelection();
 }

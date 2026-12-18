@@ -363,5 +363,26 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "gabriel-attal-ra-01",
+        "nature": "engagement",
+        "date_fait": "2026-10",
+        "resume": "Son programme présidentiel prévoit d'expérimenter un audit anti-discrimination des algorithmes de recrutement, de renforcer les sanctions pour les délits de discrimination et de mener des campagnes de testing dans les entreprises et pour l'accès au logement, avec publication des résultats ; la page cite le prénom, l'adresse et la couleur de peau parmi les motifs d'éviction visés.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Les sanctions pour les délits de discrimination seront renforcées. Des campagnes de testing seront menées dans les entreprises et pour l'accès au logement, avec publication des résultats.",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/audit-algorithmes-recrutement",
+          "titre": "Audit des algorithmes de recrutement | Gabriel Attal 2027",
+          "editeur": "attalpresident.fr",
+          "type": "programme",
+          "date": "2026-10-10"
+        }
+      }
+    ]
   }
 }
