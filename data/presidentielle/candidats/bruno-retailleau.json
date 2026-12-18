@@ -464,6 +464,22 @@
           "type": "presse",
           "date": "2025-06-12"
         }
+      },
+      {
+        "id": "bruno-retailleau-as-05",
+        "nature": "engagement",
+        "date_fait": "2021-10-05",
+        "resume": "Président du groupe Les Républicains du Sénat, il dépose le 17 juin 2021, avec Hervé Marseille et plusieurs de leurs collègues, une proposition de résolution « portant sur la lutte contre toutes les formes d'antisémitisme », qui invite à s'appuyer sur la définition de l'antisémitisme de l'Alliance internationale pour la mémoire de l'Holocauste (IHRA) ; le Sénat l'adopte le 5 octobre 2021. D'après Public Sénat, le texte précise que cette définition « ne remet pas en cause la liberté fondamentale de critiquer les politiques menées par l'État d'Israël » ; des sénateurs écologistes et communistes ont contesté le choix de cette définition.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Texte n° 701 (2020-2021) de MM. Bruno RETAILLEAU , Hervé MARSEILLE et plusieurs de leurs collègues, déposé au Sénat le 17 juin 2021",
+        "source": {
+          "url": "https://www.senat.fr/dossier-legislatif/ppr20-701.html",
+          "titre": "Lutte contre toutes les formes d'antisémitisme - Dossier législatif - Sénat",
+          "editeur": "senat.fr",
+          "type": "texte_officiel",
+          "date": null
+        }
       }
     ]
   }

@@ -292,33 +292,33 @@
       {
         "id": "fabien-roussel-as-01",
         "nature": "engagement",
-        "date_fait": "2021-12",
-        "resume": "Candidat à la présidentielle de 2022, il porte avec le groupe communiste une proposition de résolution, présentée à l'Assemblée nationale le 2 décembre 2021, demandant que les personnes condamnées pour incitation à la haine, antisémitisme ou discrimination religieuse soient déclarées inéligibles pour cinq ans. Une résolution exprime une position de principe et ne crée pas de règle nouvelle.",
+        "date_fait": "2021-12-02",
+        "resume": "Premier signataire de la proposition de résolution n° 4660 « visant à lutter contre la banalisation des discours de haine dans le débat public », déposée le 9 novembre 2021 avec des députés du groupe de la Gauche démocrate et républicaine, il la défend en séance le 2 décembre 2021. Le texte invite le garde des Sceaux à préciser aux juridictions les conditions d'application de la peine complémentaire d'inéligibilité pour les délits de provocation à la haine ou à la discrimination (article 24 de la loi de 1881) ; son exposé des motifs cite notamment les injures à caractère raciste ou antisémite et le négationnisme. L'Assemblée nationale l'a rejetée par 32 voix contre 22.",
         "qualifie_par": null,
         "reponse": null,
-        "citation": "c'est l'objet de la résolution que prépare Fabien Roussel, candidat du Parti communiste à la présidentielle 2022, qu'il souhaite voir adoptée par l'Assemblée nationale.",
+        "citation": "Proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public, rejetée par l'Assemblée nationale,, T.A. n° 724",
         "source": {
-          "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/presidentielle-2022-la-resolution-a-deux-coups-de-fabien-roussel-sur-l-antisemitisme_4832353.html",
-          "titre": "Présidentielle 2022 : la résolution à deux coups de Fabien Roussel sur l'antisémitisme – franceinfo",
-          "editeur": "franceinfo.fr",
-          "type": "presse",
-          "date": "2021-11-18"
+          "url": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2021-2022/deuxieme-seance-du-jeudi-02-decembre-2021",
+          "titre": "Compte rendu de la deuxième séance du jeudi 02 décembre 2021 - Assemblée nationale",
+          "editeur": "assemblee-nationale.fr",
+          "type": "texte_officiel",
+          "date": "2021-12-02"
         }
       },
       {
         "id": "fabien-roussel-as-02",
         "nature": "engagement",
         "date_fait": "2022-12-19",
-        "resume": "Il dépose de nouveau à l'Assemblée nationale, avec le groupe de la Gauche démocrate et républicaine, une proposition de résolution visant à renforcer l'application des peines complémentaires d'inéligibilité pour tout élu condamné notamment pour injures ou violences à caractère raciste ou antisémite, ou pour négationnisme.",
+        "resume": "Premier signataire, avec dix-sept députés du groupe de la Gauche démocrate et républicaine, de la proposition de résolution n° 665 « visant à lutter contre la banalisation des discours de haine dans le débat public », enregistrée à l'Assemblée nationale le 19 décembre 2022, qui reprend le texte rejeté en décembre 2021. Elle invite le garde des Sceaux à préciser au ministère public et aux juridictions les conditions d'application de la loi contre les responsables politiques coupables des délits de l'article 24 de la loi de 1881, et à faire requérir et retenir la peine complémentaire d'inéligibilité. Aucune trace d'un examen en séance n'a été trouvée.",
         "qualifie_par": null,
         "reponse": null,
-        "citation": "Cette annonce rejoint la proposition de résolution déposée par Fabien Roussel et le groupe de la Gauche démocrate et républicaine à l’Assemblée nationale le 19 décembre 2022",
+        "citation": "d’examiner la possibilité de requérir et de retenir la peine complémentaire d’inéligibilité prévue par ce même article si le délit s’avérait particulièrement odieux ou répété.",
         "source": {
-          "url": "https://www.pcf.fr/ineligibilite_pour_racisme",
-          "titre": "Inéligibilité pour racisme et antisémitisme : il est possible d'agir tout de suite ! — Site Internet du PCF",
-          "editeur": "pcf.fr",
-          "type": "programme",
-          "date": "2026-02-13"
+          "url": "https://www.assemblee-nationale.fr/dyn/opendata/PNREANR5L16B0665.html",
+          "titre": "Proposition de résolution n° 665 visant à lutter contre la banalisation des discours de haine dans le débat public (16e législature)",
+          "editeur": "assemblee-nationale.fr",
+          "type": "texte_officiel",
+          "date": "2022-12-19"
         }
       },
       {

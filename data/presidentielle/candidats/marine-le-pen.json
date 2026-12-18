@@ -399,6 +399,50 @@
           "type": "presse",
           "date": "2017-04-10"
         }
+      },
+      {
+        "id": "marine-le-pen-as-04",
+        "nature": "entourage",
+        "date_fait": "2026-11",
+        "resume": "Le site Les Jours révèle le 18 novembre 2026 que Laure Lavalette, qui présidait de 1996 à 1998 l'antenne bordelaise du Renouveau étudiant (syndicat alors affilié au Front national), a écrit le texte de présentation d'un livret de 1997 comportant une caricature de deux rats noirs malmenant un étudiant surnommé « le camarade Debilowicz ». L'intéressée a d'abord refusé de se « justifier de ce qu'il s'est passé il y a 30 ans dans un climat qui était tout à fait différent », disant n'avoir « aucune leçon à recevoir sur l'antisémitisme » ; selon franceinfo (15 décembre 2026), elle a ensuite admis « une erreur de jeunesse » et demandé pardon pour avoir « laissé passer un dessin dégueulasse » par « négligence ».",
+        "qualifie_par": "Les Jours (enquête du 18 novembre 2026), dont franceinfo rapporte qu'il a retrouvé « des articles et une caricature antisémites » ; critiques de la députée Prisca Thévenot (soutien de Gabriel Attal), de l'eurodéputée Malika Sorel (sans étiquette) et de députés LFI",
+        "reponse": "Sur France 2 : « Lorsqu'on est idiot, quand on est jeune, l'important, c'est de moins l'être quand on est grand » ; « Il y a trente ans, il y avait, autour des universités, une forme de radicalité » ; « Je suis heureuse que ces gens aient totalement rompu avec cette vision ».",
+        "citation": "Selon l'enquête des Jours publiée mercredi 18 novembre, la porte-parole de Marine Le Pen, qui présidait de 1996 à 1998 l'antenne bordelaise du Renouveau étudiant, syndicat affilié au Front national, a écrit le texte de présentation d'un livret de sept pages",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/on-vous-resume-la-polemique-autour-de-la-deputee-rn-laure-lavalette-accusee-d-avoir-cautionne-des-ecrits-antisemites_8297214.html",
+          "titre": "On vous résume la polémique autour de la députée RN Laure Lavalette, accusée d'avoir cautionné des écrits antisémites",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2026-11-24"
+        },
+        "personne": "Laure Lavalette, députée RN du Var, porte-parole de la campagne présidentielle de Marine Le Pen",
+        "decision_candidat": "Maintenue comme porte-parole de la campagne. Marine Le Pen l'a défendue le 22 novembre 2026 sur France 2 ; le lendemain, Jordan Bardella, président du RN, a refusé de l'écarter de l'équipe de campagne tout en parlant d'« une erreur ». Aucune sanction rapportée.",
+        "source_reponse": {
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/on-vous-resume-la-polemique-autour-de-la-deputee-rn-laure-lavalette-accusee-d-avoir-cautionne-des-ecrits-antisemites_8297214.html",
+          "citation": "\"Lorsqu'on est idiot, quand on est jeune, l'important, c'est de moins l'être quand on est grand\" , a estimé Marine Le Pen sur France 2 dimanche."
+        }
+      },
+      {
+        "id": "marine-le-pen-as-05",
+        "nature": "entourage",
+        "date_fait": "2025-06",
+        "resume": "Mediapart exhume le 16 juin 2025 d'anciens articles de Caroline Parmentier dans le quotidien d'extrême droite Présent, où elle a travaillé trente ans avant de rejoindre en 2018 l'équipe de Marine Le Pen ; elle y évoquait notamment l'existence d'un « lobby juif ». Une seconde enquête, le 18 juin, porte sur sa page Facebook de 2018, où elle affichait son respect pour le maréchal Pétain. L'intéressée dénonce « une cabale », des « propos sortis de leur contexte » et des « contresens », et réfute « fermement toute accusation de racisme, d'antisémitisme ou d'homophobie ».",
+        "qualifie_par": "Mediapart (enquêtes des 16 et 18 juin 2025), qui décrit ses articles comme relevant du « racisme », de l'« antisémitisme », de l'« homophobie » et de l'« intégrisme religieux »",
+        "reponse": null,
+        "citation": "D'anciens articles écrits par la députée du Pas-de-Calais, Caroline Parmentier, dans l'ex-quotidien d'extrême droite \"Présent\", ont été mis en lumière ce lundi 16 juin 2025 pour leur teneur antisémite, homophobe et raciste.",
+        "source": {
+          "url": "https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/bethune/propos-homophobes-antisemites-et-racistes-cette-deputee-rn-etait-journaliste-ses-anciens-articles-ont-ete-sortis-du-placard-par-mediapart-3172224.html",
+          "titre": "Propos homophobes, antisémites et racistes : cette députée RN était journaliste, ses anciens articles ont été sortis du placard par Mediapart",
+          "editeur": "france3-regions.franceinfo.fr",
+          "type": "presse",
+          "date": "2025-06-17"
+        },
+        "personne": "Caroline Parmentier, députée RN du Pas-de-Calais, ancienne conseillère en communication de Marine Le Pen (recrutée en 2018)",
+        "decision_candidat": "Pas de réaction publique de Marine Le Pen trouvée. Elle l'avait recrutée en 2018, à sa sortie de Présent, comme conseillère en communication ; aucune sanction rapportée, Caroline Parmentier étant toujours présentée comme députée RN en décembre 2026.",
+        "source_reponse": {
+          "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/une-deputee-rn-proche-de-marine-le-pen-mise-en-cause-pour-des-propos-racistes-et-petainistes-sur-facebook_7292937.html",
+          "citation": "Signe du malaise, aucun cadre du parti que nous avons sollicité n'a voulu commenter cette nouvelle affaire."
+        }
       }
     ]
   }

@@ -192,6 +192,16 @@ class TestRegistre(unittest.TestCase):
     def test_nature_inconnue(self):
         self.assertTrue(self._erreurs(lambda r: r["entrees"][0].update(nature="rumeur")))
 
+    def test_entourage_exige_personne_et_decision(self):
+        def modif(r):
+            r["entrees"][1].update(nature="entourage")
+        self.assertEqual(len(self._erreurs(modif)), 2)
+
+        def complet(r):
+            r["entrees"][1].update(nature="entourage", personne="X, porte-parole",
+                                   decision_candidat="L'a maintenu.")
+        self.assertEqual(self._erreurs(complet), [])
+
     def test_bilan(self):
         b = bp.bilan_registre(REGISTRE)
         self.assertEqual((b["engagement"], b["condamnation"], b["procedure"]), (1, 1, 0))

@@ -577,6 +577,7 @@ const NATURES = {
   decision_favorable:  { nom: "Décision favorable",  pluriel: "décisions favorables" },
   sanction:            { nom: "Sanction",            pluriel: "sanctions" },
   propos_mis_en_cause: { nom: "Propos mis en cause", pluriel: "propos mis en cause" },
+  entourage:           { nom: "Entourage proche",    pluriel: "faits concernant l'entourage" },
 };
 const TYPES_REGISTRE = { ...SOURCE_TYPES, texte_officiel: "Texte officiel" };
 
@@ -601,7 +602,9 @@ function htmlEntree(x) {
         ${x.date_fait ? `<span class="pr-muted">${esc(fmtDateFait(x.date_fait))}</span>` : ""}
       </div>
       <p class="pr-mesure-text">${esc(x.resume)}</p>
-      ${x.qualifie_par ? `<p class="pr-justif"><strong>${x.nature === "propos_mis_en_cause" ? "Mis en cause par" : "Décidé par"} :</strong> ${esc(x.qualifie_par)}</p>` : ""}
+      ${x.personne ? `<p class="pr-justif"><strong>Personne concernée :</strong> ${esc(x.personne)}</p>` : ""}
+      ${x.decision_candidat ? `<p class="pr-justif"><strong>Ce qu'a fait le candidat :</strong> ${esc(x.decision_candidat)}</p>` : ""}
+      ${x.qualifie_par ? `<p class="pr-justif"><strong>${x.nature === "propos_mis_en_cause" || x.nature === "entourage" ? "Mis en cause par" : "Décidé par"} :</strong> ${esc(x.qualifie_par)}</p>` : ""}
       ${x.nature !== "engagement" ? `<p class="pr-justif"><strong>Réponse du candidat :</strong> ${x.reponse ? esc(x.reponse) : "non trouvée dans les sources lues"}${r && r.url ? ` (<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">source</a>)` : ""}</p>` : ""}
       <blockquote class="pr-quote">${esc(x.citation)}</blockquote>
       <p class="pr-source">
@@ -615,7 +618,7 @@ function htmlEntree(x) {
 
 function bilanTexte(b) {
   return Object.keys(NATURES).filter((n) => b[n])
-    .map((n) => `${b[n]} ${b[n] > 1 ? NATURES[n].pluriel : NATURES[n].nom.toLowerCase()}`).join(" · ");
+    .map((n) => n === "entourage" ? `entourage : ${b[n]}` : `${b[n]} ${b[n] > 1 ? NATURES[n].pluriel : NATURES[n].nom.toLowerCase()}`).join(" · ");
 }
 
 function ordreEntrees(reg) {
