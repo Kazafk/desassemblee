@@ -1,0 +1,172 @@
+{
+  "slug": "jordan-bardella",
+  "nom": "Jordan Bardella",
+  "parti": "Rassemblement national",
+  "parti_court": "RN",
+  "groupe_an": "rn",
+  "statut": "pressenti",
+  "statut_date": "2026-12-17",
+  "statut_source": {
+    "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-marine-le-pen-sera-candidate-quoi-quil-arrive-assure-jordan",
+    "titre": "Présidentielle 2027 : «Marine Le Pen sera candidate, quoi qu'il arrive», assure Jordan Bardella",
+    "editeur": "CNews"
+  },
+  "statut_note": "N'est pas candidat : président du RN, il soutient la candidature de Marine Le Pen et a déclaré le 17 décembre 2026 qu'elle « sera candidate, quoi qu'il arrive ». Il avait dit en avril 2025 qu'il serait « son candidat » si elle était empêchée, puis en janvier 2026 n'être candidat qu'au poste de Premier ministre ; il reste cité comme recours si la Cour de cassation (audience le 4 mars 2027) rendait Marine Le Pen inéligible. Les mesures ci-dessous sont ses déclarations ou celles du parti qu'il préside, pas un programme présidentiel.",
+  "programme_officiel": null,
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "jordan-bardella-economie-01",
+      "axe": "economie",
+      "theme": "Finances publiques",
+      "resume": "Annonce que le premier budget d'un gouvernement RN réduirait de 66 milliards d'euros la « mauvaise dépense publique », dans une trajectoire sur cinq ans gagée par une règle d'or.",
+      "citation": "Le premier budget que nous ferons adopter dès l'année suivante est un budget qui réduira de 66 milliards d'euros la mauvaise dépense publique.",
+      "direction": 2,
+      "justification": "Réduction forte et rapide des dépenses publiques avec règle d'or : marqueur du pôle libéral.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html",
+        "titre": "Budget 2027 : \"Nous sommes conscients du risque que ferait courir la chute d'un gouvernement à quelques semaines du premier tour de l'élection présidentielle\", assure Jordan Bardella",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jordan-bardella-economie-02",
+      "axe": "economie",
+      "theme": "Retraites — trimestres",
+      "resume": "Propose de renforcer les conditions de validation d'un trimestre de retraite (travailler davantage pour valider un trimestre) plutôt que de relever l'âge légal.",
+      "citation": "renforcer les conditions de validation d'un trimestre",
+      "direction": 1,
+      "justification": "Durcissement des conditions d'acquisition des droits à retraite : inflexion vers le pôle libéral, +1.",
+      "source": {
+        "url": "https://www.europe1.fr/economie/retraites-jordan-bardella-veut-proposer-de-travailler-plus-pour-valider-un-trimestre-1207484",
+        "titre": "Retraites : Jordan Bardella veut proposer de travailler plus pour valider un trimestre",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jordan-bardella-economie-03",
+      "axe": "economie",
+      "theme": "Retraites — âge légal",
+      "resume": "Vise un retour de l'âge légal de départ à 62 ans, voire 60 ans, en conditionnant le calendrier à un audit des comptes publics.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Retour à un âge de départ plus précoce, mais conditionné et non daté : −1.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/economie/retraites-fiscalite-main-doeuvre-detrangere-cout-du-programme-jordan-bardella-face-aux-inquietudes-du-patronat",
+        "titre": "Retraites, fiscalité, main d'œuvre d'étrangère, coût du programme : Jordan Bardella face aux inquiétudes du patronat",
+        "editeur": "Public Sénat",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "jordan-bardella-economie-04",
+      "axe": "economie",
+      "theme": "Fiscalité des entreprises",
+      "resume": "Après son déjeuner avec le Medef, le RN (par son porte-parole Laurent Jacobelli) réaffirme l'engagement de baisser les impôts de production et de supprimer intégralement la CVAE.",
+      "citation": "Nous sommes pro-business, nous avons bien conscience que la France a besoin de ses entreprises",
+      "direction": 1,
+      "justification": "Baisse des impôts de production : va dans le sens du pôle libéral sans rupture, +1. Position du parti qu'il préside, exprimée par son porte-parole.",
+      "source": {
+        "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/l-invite-politique-du-lundi-20-avril-2026_7905749.html",
+        "titre": "Déjeuner de Jordan Bardella avec le Medef : \"Nous sommes pro-business, nous avons bien conscience que la France a besoin de ses entreprises\", assure Laurent Jacobelli, porte-parole du RN",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": "2026-04-20"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jordan-bardella-societe-01",
+      "axe": "societe",
+      "theme": "Immigration — accord avec Reform UK",
+      "resume": "Signe le 4 septembre 2026, au congrès de Reform UK, un protocole symbolique sur l'immigration avec Nigel Farage, qu'il présente comme prévoyant l'arrêt de l'immigration clandestine en France.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Affichage d'un objectif de restriction de l'immigration, par un texte sans portée juridique : +1.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/front-national/on-vous-resume-la-passe-d-armes-entre-jordan-bardella-et-ses-adversaires-apres-la-signature-d-un-accord-sur-l-immigration-avec-nigel-farage_8179508.html",
+        "titre": "On vous résume la passe d'armes entre Jordan Bardella et ses adversaires après la signature d'un accord sur l'immigration avec Nigel Farage",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jordan-bardella-societe-02",
+      "axe": "societe",
+      "theme": "Frontières",
+      "resume": "Défend une « double frontière » : refoulement systématique des bateaux de migrants arrivant dans l'espace européen et libre circulation dans Schengen réservée aux seuls ressortissants européens (programme du RN aux européennes de 2024, dont il était tête de liste).",
+      "citation": null,
+      "direction": 2,
+      "justification": "Refoulement systématique et restriction de la libre circulation : marqueur fort du pôle national.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/immigration-economie-institutions-que-propose-le-rassemblement-national-dans-son-programme-pour-les-elections-europeennes",
+        "titre": "Immigration, économie, institutions : que propose le Rassemblement national dans son programme pour les élections européennes ?",
+        "editeur": "Public Sénat",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jordan-bardella-europe-01",
+      "axe": "europe",
+      "theme": "Appartenance à l'UE",
+      "resume": "Déclare que le RN ne souhaite pas sortir de l'Union européenne s'il gagne les élections.",
+      "citation": "Si nous gagnons les élections, nous ne souhaitons pas sortir de l'Union européenne",
+      "direction": 0,
+      "justification": "Refus de la sortie de l'UE sans proposition d'intégration supplémentaire : position médiane, 0.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-09-04/presidentielle-2027-si-nous-gagnons-les-elections-nous-ne-souhaitons-pas-sortir",
+        "titre": "En direct - Présidentielle 2027 : «Si nous gagnons les élections, nous ne souhaitons pas sortir de l'Union européenne», affirme Jordan Bardella",
+        "editeur": "CNews",
+        "type": "declaration",
+        "date": "2026-09-04"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jordan-bardella-europe-02",
+      "axe": "europe",
+      "theme": "Pacte asile et migration",
+      "resume": "S'oppose au Pacte européen sur la migration et l'asile.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Opposition à une politique commune européenne : inflexion souverainiste, −1.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/immigration-economie-institutions-que-propose-le-rassemblement-national-dans-son-programme-pour-les-elections-europeennes",
+        "titre": "Immigration, économie, institutions : que propose le Rassemblement national dans son programme pour les élections européennes ?",
+        "editeur": "Public Sénat",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jordan-bardella-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Pacte vert",
+      "resume": "Pendant la campagne européenne de 2024, demande la fin du Pacte vert européen, dont il juge les ambitions irréalistes pour les agriculteurs.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Abandon du cadre européen des objectifs climatiques : −2.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/immigration-economie-institutions-que-propose-le-rassemblement-national-dans-son-programme-pour-les-elections-europeennes",
+        "titre": "Immigration, économie, institutions : que propose le Rassemblement national dans son programme pour les élections européennes ?",
+        "editeur": "Public Sénat",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    }
+  ]
+}

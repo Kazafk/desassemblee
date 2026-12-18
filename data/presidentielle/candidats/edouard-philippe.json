@@ -1,0 +1,363 @@
+{
+  "slug": "edouard-philippe",
+  "nom": "Édouard Philippe",
+  "parti": "Horizons",
+  "parti_court": "HOR",
+  "groupe_an": "horizons",
+  "statut": "declare",
+  "statut_date": null,
+  "statut_source": {
+    "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
+    "titre": "Présidentielle 2027 : qui sont les principaux candidats déjà déclarés ?",
+    "editeur": "Toute l'Europe"
+  },
+  "statut_note": "Candidature annoncée en septembre 2024 (jour non relevé dans les sources consultées, d'où statut_date nul). Programme « Croire en nous » (volume 1) présenté en novembre 2026 : les sources divergent sur le jour (12 ou 18 novembre) ; un volume 2 est annoncé pour début 2027. Gérald Darmanin s'est rallié à lui le 17 août 2026.",
+  "programme_officiel": {
+    "url": "https://www.edouardphilippe.fr/programme",
+    "titre": "Le programme — Avec Édouard 2027",
+    "date": null
+  },
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "edouard-philippe-economie-01",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Départ à la retraite à 65 ans avec 45 annuités de cotisation.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Recul de l'âge légal de départ : marqueur du pôle libéral selon le barème.",
+      "source": {
+        "url": "https://www.edouardphilippe.fr/programme",
+        "titre": "Le programme — Avec Édouard 2027",
+        "editeur": "edouardphilippe.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-economie-02",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Généraliser à tous les salariés une retraite par capitalisation collective, en complément de la répartition.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Introduction de la capitalisation, mais en ajout à la répartition et non en remplacement : inflexion.",
+      "source": {
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "titre": "Retraites — Le programme — Avec Édouard 2027",
+        "editeur": "edouardphilippe.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-economie-03",
+      "axe": "economie",
+      "theme": "Fiscalité des entreprises",
+      "resume": "Baisser de 50 milliards d'euros les impôts de production des entreprises.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Baisse d'impôts sur les entreprises ; d'autres sources indiquent un financement par suppression d'aides publiques, d'où +1.",
+      "source": {
+        "url": "https://www.edouardphilippe.fr/programme",
+        "titre": "Le programme — Avec Édouard 2027",
+        "editeur": "edouardphilippe.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-economie-04",
+      "axe": "economie",
+      "theme": "Fonction publique",
+      "resume": "Supprimer environ 250 000 postes de fonctionnaires en cinq ans par non-remplacement d'une partie des départs à la retraite.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Réduction marquée du nombre de fonctionnaires : marqueur du pôle libéral.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+        "titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles, fin des 35 heures, aides pour les familles : Edouard Philippe présente son projet « massif et sérieux »",
+        "editeur": "Public Sénat",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-economie-05",
+      "axe": "economie",
+      "theme": "Temps de travail",
+      "resume": "Laisser les entreprises fixer elles-mêmes le temps de travail et exonérer de cotisations et d'impôt les heures au-delà de 35 heures.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Fin de la durée légale uniforme : dérégulation du temps de travail.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-11-15/presidentielle-2027-que-contient-le-programme-dedouard-philippe-1954137",
+        "titre": "Présidentielle 2027 : que contient le programme d’Edouard Philippe ?",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-11-15"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-economie-06",
+      "axe": "economie",
+      "theme": "Finances publiques",
+      "resume": "Règle d'or budgétaire inscrite dans la Constitution par référendum, déficit ramené sous 2,5 % de la richesse nationale, aucun nouvel impôt pendant cinq ans.",
+      "citation": "Une règle d'or adoptée par référendum · Déficit ramené sous 2,5 % de la richesse nationale · Aucun nouvel impôt pendant cinq ans",
+      "direction": 1,
+      "justification": "Réduction du déficit par la dépense sans hausse d'impôt : va dans le sens du pôle libéral sans rupture.",
+      "source": {
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "titre": "Finances publiques — Le programme — Avec Édouard 2027",
+        "editeur": "edouardphilippe.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-societe-01",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Diviser par deux l'immigration légale et fixer des quotas pour l'immigration de travail.",
+      "citation": "Diviser l'immigration légale par deux, pour la ramener au niveau d'il y a 15 ans.",
+      "direction": 2,
+      "justification": "Restriction forte et chiffrée de l'immigration légale.",
+      "source": {
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "titre": "Immigration — Le programme — Avec Édouard 2027",
+        "editeur": "edouardphilippe.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-societe-02",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Suspendre pendant cinq ans le regroupement familial.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Suspension d'une voie d'immigration de droit : mesure de rupture du pôle restrictif.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/edouard-philippe/immigration-retraites-allocations-familiales-parcoursup-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-dans-l-emission-l-heure-de-verite_8228416.html",
+        "titre": "Immigration, allocations familiales, Parcoursup… Ce qu'il faut retenir de l'interview d'Edouard Philippe dans l'émission \"L'Heure de vérité\" sur France 2",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "edouard-philippe-societe-03",
+      "axe": "societe",
+      "theme": "Nationalité",
+      "resume": "Suspendre le droit du sol à Mayotte pendant plusieurs années et mettre fin à toute acquisition automatique de la nationalité française sur le reste du territoire.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Restriction de l'accès à la nationalité sans suppression générale du droit du sol.",
+      "source": {
+        "url": "https://la1ere.franceinfo.fr/mayotte/visite-d-edouard-philippe-a-mayotte-les-promesses-du-candidat-centriste-a-retenir-a-moins-d-un-an-de-l-election-presidentielle-1730110.html",
+        "titre": "Visite d'Edouard Philippe à Mayotte : les promesses du candidat centriste à retenir à moins d'un an de l'élection présidentielle",
+        "editeur": "Outre-mer La 1ère (franceinfo)",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "edouard-philippe-societe-04",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Expulsion immédiate des délinquants étrangers, recours aux centres de retour prévus par le règlement européen, liste de « pays sûrs » votée chaque année par le Parlement.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Durcissement de l'éloignement et de l'asile.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-09-11/immigration-quelles-sont-les-propositions-des-candidats-lelection-presidentielle",
+        "titre": "Immigration : quelles sont les propositions des candidats à l'élection présidentielle ?",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-09-11"
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "edouard-philippe-societe-05",
+      "axe": "societe",
+      "theme": "Justice pénale",
+      "resume": "Peines courtes dès le premier délit, peines planchers pour les violences les plus graves, suppression du juge de l'application des peines.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Durcissement pénal marqué.",
+      "source": {
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "titre": "Justice — Le programme — Avec Édouard 2027",
+        "editeur": "edouardphilippe.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-societe-06",
+      "axe": "societe",
+      "theme": "Prisons",
+      "resume": "Construire 30 000 places de prison destinées aux courtes peines.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Renforcement de la réponse carcérale.",
+      "source": {
+        "url": "https://www.edouardphilippe.fr/programme",
+        "titre": "Le programme — Avec Édouard 2027",
+        "editeur": "edouardphilippe.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-societe-07",
+      "axe": "societe",
+      "theme": "Magistrature",
+      "resume": "Interdire la syndicalisation des magistrats.",
+      "citation": "La possibilité de se syndiquer doit être interdite",
+      "direction": 1,
+      "justification": "Restriction d'un droit au nom de l'ordre et de l'autorité judiciaire : inflexion vers le pôle autoritaire.",
+      "source": {
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-possibilite-de-se-syndiquer-doit-etre-interdite-dans-la-magistrature-estime-edouard-philippe_8279816.html",
+        "titre": "Présidentielle 2027 : \"La possibilité de se syndiquer doit être interdite\" dans la magistrature, estime Édouard Philippe",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-europe-01",
+      "axe": "europe",
+      "theme": "Défense",
+      "resume": "Obtenir que les États membres consacrent au moins 1 % de leur PIB à des équipements militaires fabriqués en Europe, avec une préférence européenne dans les achats militaires.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Renforcement de la dimension européenne de la défense, sans intégration fédérale.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe combative d'Édouard Philippe",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-europe-02",
+      "axe": "europe",
+      "theme": "Marché unique",
+      "resume": "Achever le marché unique en supprimant les spécifications nationales, instaurer un prix du carbone aux frontières européennes et une préférence européenne dans l'industrie.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Approfondissement du marché intérieur et instruments communs.",
+      "source": {
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "titre": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+        "editeur": "edouardphilippe.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Nucléaire",
+      "resume": "Lancer 8 EPR supplémentaires en plus des 6 prévus, soit 14 nouveaux réacteurs.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Nucléaire : non codé sur l'axe selon le protocole.",
+      "source": {
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "titre": "Énergie — Le programme — Avec Édouard 2027",
+        "editeur": "edouardphilippe.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Énergie",
+      "resume": "Développer les énergies renouvelables et électrifier massivement les usages.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Va dans le sens de la sortie des fossiles, sans contrainte ni interdiction.",
+      "source": {
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "titre": "Énergie — Le programme — Avec Édouard 2027",
+        "editeur": "edouardphilippe.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-ecologie-03",
+      "axe": "ecologie",
+      "theme": "Adaptation",
+      "resume": "Doubler le Fonds vert en le recentrant sur l'adaptation au changement climatique et la climatisation des bâtiments publics.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Hausse de moyens pour l'adaptation, sans mesure contraignante.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-09-17/presidentielle-2027-edouard-philippe-devoile-son-programme-climatique-lors-dun",
+        "titre": "Présidentielle 2027 : Édouard Philippe dévoile son programme climatique lors d'un déplacement à Angers",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-09-17"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-institutions-01",
+      "axe": "institutions",
+      "theme": "Référendum",
+      "resume": "Créer un article 11 bis dans la Constitution permettant des « votations annuelles » sur des questions posées aux Français.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Élargissement de la démocratie directe sans changement de régime.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+        "titre": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "edouard-philippe-institutions-02",
+      "axe": "institutions",
+      "theme": "Justice",
+      "resume": "Permettre au garde des Sceaux d'adresser des instructions individuelles aux procureurs et renforcer la responsabilité des juges.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Renforcement du pouvoir de l'exécutif sur le parquet.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-11-15/presidentielle-2027-que-contient-le-programme-dedouard-philippe-1954137",
+        "titre": "Présidentielle 2027 : que contient le programme d’Edouard Philippe ?",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-11-15"
+      },
+      "verification": "extrait_recherche"
+    }
+  ]
+}

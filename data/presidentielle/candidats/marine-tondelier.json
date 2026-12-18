@@ -1,0 +1,18 @@
+{
+  "slug": "marine-tondelier",
+  "nom": "Marine Tondelier",
+  "parti": "Les Écologistes",
+  "parti_court": "LE",
+  "groupe_an": "eelv",
+  "statut": "retire",
+  "statut_date": "2026-12-13",
+  "statut_source": {
+    "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
+    "titre": "Présidentielle 2027 : les Écologistes actent leur ralliement à la candidature de Mélenchon",
+    "editeur": "France 24"
+  },
+  "statut_note": "Retrait après l'approbation par 67 % des adhérents des Écologistes (participation annoncée de 75 %, vote du 10 au 13 décembre 2026) de l'accord de coalition avec La France insoumise ; le parti soutient Jean-Luc Mélenchon.",
+  "programme_officiel": null,
+  "maj": "2026-12-18",
+  "mesures": []
+}

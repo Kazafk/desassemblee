@@ -1,0 +1,240 @@
+{
+  "slug": "xavier-bertrand",
+  "nom": "Xavier Bertrand",
+  "parti": "Nous France (mouvement de soutien ; adhérent des Républicains)",
+  "parti_court": "NF",
+  "groupe_an": "lr",
+  "statut": "pressenti",
+  "statut_date": "2026-08-27",
+  "statut_source": {
+    "url": "https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election",
+    "titre": "2027: figure de la droite, Xavier Bertrand confirme qu'il sera candidat à l'élection présidentielle",
+    "editeur": "LCP"
+  },
+  "statut_note": "Le 27 août 2026, il a dit qu'il serait candidat (« Je le serai ») en précisant que le moment de se déclarer n'était pas venu ; il annonce une candidature indépendante, refuse toute primaire, et aucune déclaration officielle n'a été trouvée au 18 décembre 2026. Certains titres de presse parlent d'une candidature annoncée, d'autres d'un candidat « pas encore officiellement » déclaré.",
+  "programme_officiel": null,
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "xavier-bertrand-economie-01",
+      "axe": "economie",
+      "theme": "Finances publiques",
+      "resume": "Réduire les dépenses publiques de 20 milliards d'euros par an pendant cinq ans et baisser le nombre de fonctionnaires.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Baisse des dépenses et des effectifs publics, d'ampleur graduelle.",
+      "source": {
+        "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+        "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne [L'Opinion]",
+        "editeur": "Nous France (reprise de L'Opinion)",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-economie-02",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Ajouter un étage de capitalisation obligatoire au régime de base, dont la gestion serait confiée aux partenaires sociaux.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Capitalisation (sens du pôle libéral) en complément d'un régime de base maintenu et géré paritairement.",
+      "source": {
+        "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+        "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne [L'Opinion]",
+        "editeur": "Nous France (reprise de L'Opinion)",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-economie-03",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Travailler plus longtemps si l'espérance de vie augmente, sans âge précisé, avec possibilité de départ anticipé assorti d'une décote.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Recul de l'âge de départ dans son principe, non chiffré.",
+      "source": {
+        "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+        "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne [L'Opinion]",
+        "editeur": "Nous France (reprise de L'Opinion)",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-economie-04",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Refus de la désindexation des pensions de retraite envisagée par le gouvernement dans le budget.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Maintien du niveau des pensions contre une mesure d'économie.",
+      "source": {
+        "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+        "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne [L'Opinion]",
+        "editeur": "Nous France (reprise de L'Opinion)",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "xavier-bertrand-economie-05",
+      "axe": "economie",
+      "theme": "Fiscalité",
+      "resume": "Baisse de l'impôt sur le revenu pour les premières tranches.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Baisse d'impôt ciblée sur les revenus modestes et moyens : inflexion.",
+      "source": {
+        "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
+        "titre": "Xavier Bertrand se présente comme le « candidat des classes moyennes », contre « les extrêmes » (AFP)",
+        "editeur": "Nous France (reprise de l'AFP)",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-economie-06",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "En 2025, il plaide pour une réforme des retraites fondée sur la durée de cotisation plutôt que sur l'âge de départ.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Changement de critère sans direction nette sur l'axe.",
+      "source": {
+        "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
+        "titre": "Xavier Bertrand se présente comme le « candidat des classes moyennes », contre « les extrêmes » (AFP)",
+        "editeur": "Nous France (reprise de l'AFP)",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-societe-01",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Instauration de quotas migratoires.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Restriction de l'immigration dans son principe ; pas de modalités dans la source de 2025.",
+      "source": {
+        "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
+        "titre": "Xavier Bertrand se présente comme le « candidat des classes moyennes », contre « les extrêmes » (AFP)",
+        "editeur": "Nous France (reprise de l'AFP)",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-societe-02",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Position de 2021 (campagne pour l'investiture LR) : quotas d'immigration votés chaque année par le Parlement après une révision constitutionnelle par référendum, réduction de l'immigration familiale et expulsion des étrangers condamnés à de la prison ferme à l'issue de leur peine.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Restriction forte de l'immigration ; position ancienne, non reconfirmée en 2026 dans les sources trouvées.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20211104-bertrand-veut-reprendre-le-contr%C3%B4le-de-l-immigration",
+        "titre": "Bertrand veut \"reprendre le contrôle\" de l'immigration",
+        "editeur": "France 24 (AFP)",
+        "type": "declaration",
+        "date": "2021-11-04"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-societe-03",
+      "axe": "societe",
+      "theme": "Justice pénale",
+      "resume": "Position de 2021 : abaissement de la majorité pénale à 15 ans, peines minimales automatiques et 20 000 places de prison supplémentaires.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Durcissement pénal ; position ancienne, non reconfirmée en 2026 dans les sources trouvées.",
+      "source": {
+        "url": "https://france3-regions.franceinfo.fr/hauts-de-france/aisne/xavier-bertrand-a-saint-quentin-dans-l-aisne-pour-presenter-ses-propositions-sur-le-theme-de-la-securite-2251381.html",
+        "titre": "Peine minimale, places de prison, majorité pénale : les propositions sécuritaires de Xavier Bertrand à Saint-Quentin",
+        "editeur": "France 3 Hauts-de-France",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Énergie",
+      "resume": "Opposition au développement de l'éolien terrestre (position exprimée comme président de région, antérieure à 2025).",
+      "citation": null,
+      "direction": -1,
+      "justification": "Refus d'une filière renouvelable ; position ancienne.",
+      "source": {
+        "url": "https://www.ouest-france.fr/hauts-de-france/hauts-de-france-xavier-bertrand-fermement-oppose-aux-eoliennes-il-se-declare-pro-nucleaire-7196209",
+        "titre": "Hauts-de-France. Xavier Bertrand fermement opposé aux éoliennes, il se déclare « pro-nucléaire »",
+        "editeur": "Ouest-France",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Énergie",
+      "resume": "Favorable au nucléaire et à de nouveaux réacteurs ; refus de ramener la part du nucléaire à 50 % (position antérieure à 2025).",
+      "citation": "Je ne descendrai pas la part du nucléaire à 50%",
+      "direction": 0,
+      "justification": "Nucléaire non codé sur l'axe, conformément au protocole.",
+      "source": {
+        "url": "https://www.franceinfo.fr/environnement/energie/video-energie-je-ne-descendrai-pas-la-part-du-nucleaire-a-50-assure-xavier-bertrand_4794405.html",
+        "titre": "VIDEO. Énergie : \"Je ne descendrai pas la part du nucléaire à 50%\", assure Xavier Bertrand",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-institutions-01",
+      "axe": "institutions",
+      "theme": "Mandat présidentiel",
+      "resume": "Septennat unique non renouvelable, soumis aux Français par référendum ; il dit vouloir mettre fin à l'« hyperprésidence ».",
+      "citation": null,
+      "direction": 1,
+      "justification": "Limitation du pouvoir présidentiel (mandat unique) sans changement de régime.",
+      "source": {
+        "url": "https://www.nousfrance.fr/2026/08/je-nai-pas-le-profil-dune-prise-de-guerre-je-trace-ma-route-le-pari-de-xavier-bertrand-pour-simposer-comme-candidat-de-la-droite-et-du-centre-le-figaro/",
+        "titre": "« Je n’ai pas le profil d’une prise de guerre, je trace ma route » : le pari de Xavier Bertrand pour s’imposer comme candidat de la droite et du centre (Le Figaro)",
+        "editeur": "Nous France (reprise du Figaro)",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "xavier-bertrand-institutions-02",
+      "axe": "institutions",
+      "theme": "Corse",
+      "resume": "Souhaite un référendum sur l'autonomie de la Corse.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Consultation annoncée sans position de fond connue dans l'extrait.",
+      "source": {
+        "url": "https://www.nousfrance.fr/2026/04/xavier-bertrand-souhaite-un-referendum-sur-lautonomie-de-la-corse/",
+        "titre": "Xavier Bertrand souhaite un référendum sur l'autonomie de la Corse",
+        "editeur": "Nous France",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    }
+  ]
+}

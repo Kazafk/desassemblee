@@ -38,10 +38,13 @@ jobs:
       - name: Construire scores.json
         run: python scripts/build_data.py
 
+      - name: Reconstruire les données présidentielle (validation des fiches + scores de votes à jour)
+        run: python scripts/build_presidentielle.py
+
       - name: Commit automatique si scores.json modifié
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "data: mise à jour scores politiques [${{ github.event.schedule || 'manuel' }}]"
-          file_pattern: docs/data/scores.json data/processed/scores_computed.json
+          file_pattern: docs/data/scores.json data/processed/scores_computed.json docs/presidentielle/data/candidats.json
           commit_user_name: "github-actions[bot]"
           commit_user_email: "github-actions[bot]@users.noreply.github.com"

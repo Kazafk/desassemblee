@@ -1,0 +1,228 @@
+{
+  "slug": "nicolas-dupont-aignan",
+  "nom": "Nicolas Dupont-Aignan",
+  "parti": "Debout la France",
+  "parti_court": "DLF",
+  "groupe_an": null,
+  "statut": "declare",
+  "statut_date": "2026-09-19",
+  "statut_source": {
+    "url": "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/",
+    "titre": "Nicolas Dupont-Aignan (DLF) - Candidat à l'élection présidentielle 2027",
+    "editeur": "franceinfo"
+  },
+  "statut_note": "Quatrième candidature (après 2012, 2017, 2022), officialisée le 19 septembre 2026 à Yerres selon franceinfo ; l'intention avait été annoncée dès le 8 mars 2025 (CNews). Les 500 parrainages ne sont pas acquis à ce stade.",
+  "programme_officiel": {
+    "url": "https://www.dupontaignan.fr/",
+    "titre": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! (« Priorités France ! »)",
+    "date": null
+  },
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "nicolas-dupont-aignan-economie-01",
+      "axe": "economie",
+      "theme": "Salaires",
+      "resume": "Son programme économique prévoit de porter le SMIC à 1 600 euros nets et vise la relocalisation d'un million d'emplois.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Hausse du salaire minimum : va dans le sens du pôle interventionniste sans rupture, −1.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-11-12/presidentielle-2027-baisse-des-prix-de-lenergie-entreprises-patriotes-nicolas",
+        "titre": "Présidentielle 2027 : baisse des prix de l'énergie, «entreprises patriotes»… Nicolas Dupont-Aignan dévoile son programme économique ce jeudi",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-11-12"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "nicolas-dupont-aignan-economie-02",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Ne souhaite pas modifier l'âge de départ et propose un fonds public doté de 10 000 euros par enfant à la naissance ; un autre compte rendu lui attribue un départ à 62 ans et neuf mois avec un complément par capitalisation.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Dotation publique (pôle −) placée en capitalisation (pôle +), âge inchangé : position ambivalente, 0.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-10-03/retraites-voici-les-propositions-des-differents-candidats-lelection",
+        "titre": "Retraites : voici les propositions des différents candidats à l'élection présidentielle 2027",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-10-03"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "nicolas-dupont-aignan-economie-03",
+      "axe": "economie",
+      "theme": "Autoroutes",
+      "resume": "Souhaite supprimer les péages à l'échéance des concessions autoroutières et instaurer une taxe sur les camions étrangers.",
+      "citation": "une taxe sur les camions étrangers",
+      "direction": -1,
+      "justification": "Reprise en gestion publique d'une infrastructure concédée et nouvelle taxe : inflexion interventionniste, −1.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-souhaite-supprimer-les-peages-et-mettre-une-taxe-sur-les-camions-etrangers-1258793",
+        "titre": "En direct - « Objectif Élysée 2027 » : Nicolas Dupont-Aignan souhaite supprimer les péages et mettre «une taxe sur les camions étrangers»",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "nicolas-dupont-aignan-economie-04",
+      "axe": "economie",
+      "theme": "Logement",
+      "resume": "Son livret « 30 mesures pour une France de propriétaires » prévoit la vente du parc HLM à ses occupants.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Cession de patrimoine public au profit de la propriété privée : inflexion libérale, +1.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-12-13"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "nicolas-dupont-aignan-societe-01",
+      "axe": "societe",
+      "theme": "Immigration et sécurité",
+      "resume": "Annonce cinq référendums durant le quinquennat, dont un sur le contrôle migratoire et un sur la sécurité et le code pénal.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Affichage d'un durcissement migratoire et pénal par référendum, contenu non détaillé dans l'extrait : +1.",
+      "source": {
+        "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/",
+        "titre": "Libérons la France ! · Discours de rentrée de Nicolas Dupont-Aignan",
+        "editeur": "dupontaignan.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "nicolas-dupont-aignan-societe-02",
+      "axe": "societe",
+      "theme": "Justice",
+      "resume": "Propose l'interdiction des syndicats de magistrats qu'il qualifie de politisés.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Restriction d'une liberté syndicale au nom de l'ordre : va dans le sens du pôle autoritaire, +1.",
+      "source": {
+        "url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+        "titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France !",
+        "editeur": "Debout la France",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "nicolas-dupont-aignan-europe-01",
+      "axe": "europe",
+      "theme": "Sortie de l'UE",
+      "resume": "Propose la sortie de la France de l'Union européenne et se présente comme le seul candidat à la défendre.",
+      "citation": "Je serai le seul candidat qui propose de sortir de l'Union européenne",
+      "direction": -2,
+      "justification": "Sortie de l'UE : marqueur fort du pôle souverainiste.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/je-serai-le-seul-candidat-qui-propose-de-sortir-de-l-union-europeenne-dit-nicolas-dupont-aignan-qui-se-lance-dans-sa-quatrieme-campagne-presidentielle_8201024.html",
+        "titre": "\"Je serai le seul candidat qui propose de sortir de l'Union européenne\", dit Nicolas Dupont-Aignan, qui se lance dans sa quatrième campagne présidentielle",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "nicolas-dupont-aignan-europe-02",
+      "axe": "europe",
+      "theme": "Financements et droits de douane",
+      "resume": "Veut couper les financements versés à l'Union européenne et rétablir des droits de douane nationaux.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Fin de la contribution et de la politique commerciale commune : rupture souverainiste, −2.",
+      "source": {
+        "url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+        "titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France !",
+        "editeur": "Debout la France",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "nicolas-dupont-aignan-europe-03",
+      "axe": "europe",
+      "theme": "Marché de l'électricité",
+      "resume": "Promet une baisse de 30 % du prix de l'électricité en sortant du marché européen de l'électricité.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Retour d'une compétence au niveau national : −1.",
+      "source": {
+        "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/l-invite-politique-du-mardi-02-juin-2026_8001014.html",
+        "titre": "Nicolas Dupont-Aignan candidat en 2027 : \"Je dis à Éric Zemmour, Bruno Retailleau, 'vous ne pourrez pas faire ce que vous promettez si vous ne sortez pas de l'UE'\"",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": "2026-06-02"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "nicolas-dupont-aignan-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Artificialisation des sols",
+      "resume": "Son livret logement prévoit la fin de l'objectif de zéro artificialisation nette (ZAN).",
+      "citation": null,
+      "direction": -2,
+      "justification": "Suppression d'une restriction environnementale citée par le barème (ZAN) : −2.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-12-13"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "nicolas-dupont-aignan-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Véhicules, ZFE et éolien",
+      "resume": "Veut supprimer l'interdiction de vente des moteurs thermiques en 2035, les ZFE et les DPE, et réduire le financement public des éoliennes.",
+      "citation": null,
+      "direction": -2,
+      "justification": "Recul sur plusieurs normes et restrictions environnementales : −2.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/en-direct-objectif-elysee-2027-retraites-union-europeenne-ce-quil-faut-retenir-de-linterview-de-nicolas-dupont-aignan-1258793",
+        "titre": "En direct - « Objectif Élysée 2027 » : Retraites, Union européenne... Ce qu'il faut retenir de l'interview de Nicolas Dupont-Aignan",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "nicolas-dupont-aignan-institutions-01",
+      "axe": "institutions",
+      "theme": "Référendums et RIC",
+      "resume": "Veut convoquer cinq référendums durant le quinquennat et instaurer un référendum d'initiative citoyenne constituant.",
+      "citation": null,
+      "direction": 2,
+      "justification": "RIC constituant : marqueur de transformation démocratique du barème.",
+      "source": {
+        "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/",
+        "titre": "Libérons la France ! · Discours de rentrée de Nicolas Dupont-Aignan",
+        "editeur": "dupontaignan.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    }
+  ],
+  "famille": "divers"
+}

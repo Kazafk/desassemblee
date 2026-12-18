@@ -1,0 +1,342 @@
+{
+  "slug": "raphael-glucksmann",
+  "nom": "Raphaël Glucksmann",
+  "parti": "Place publique (candidat désigné par la primaire PS – Place publique – GRS)",
+  "parti_court": "PP-PS",
+  "groupe_an": "ps",
+  "statut": "investi",
+  "statut_date": "2026-10-11",
+  "statut_source": {
+    "url": "https://lcp.fr/actualites/raphael-glucksmann-candidat-en-2027-une-premiere-historique-pour-le-parti-socialiste",
+    "titre": "Raphaël Glucksmann candidat en 2027: une première historique pour le Parti socialiste depuis 1969",
+    "editeur": "LCP"
+  },
+  "statut_note": "Désigné dès le premier tour de la primaire organisée par le PS, Place publique et la GRS (environ 66 % des voix, devant Olivier Faure à 14,46 %) ; les sources donnent le dimanche 11 ou le « 12 » octobre 2026 pour le résultat, le 11 étant le dimanche. Programme complet annoncé pour janvier 2027.",
+  "programme_officiel": null,
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "raphael-glucksmann-economie-01",
+      "axe": "economie",
+      "theme": "Salaires et successions",
+      "resume": "Baisse de la CSG sur les salaires inférieurs à 4 000 euros nets (gain annoncé de 80 à 150 euros par mois), financée par une taxation des successions supérieures à environ 2 millions d'euros, pour un rendement annoncé de 15 milliards d'euros.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Hausse de la fiscalité sur les gros héritages au profit des salaires : redistribution par l'impôt sur le capital, sans rupture (compensée par une baisse de prélèvement sur le travail).",
+      "source": {
+        "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/augmenter-les-salaires-en-taxant-les-plus-gros-heritages-la-proposition-de-raphael-glucksmann-est-elle-realiste_8076284.html",
+        "titre": "Augmenter les salaires en taxant les plus gros héritages, la proposition de Raphaël Glucksmann est-elle réaliste ?",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-economie-02",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Abrogation de la réforme des retraites de 2023 et nouvelle réforme fondée sur la pénibilité, sans âge légal de départ chiffré à ce stade ; il s'oppose au retour à la retraite à 60 ans.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Abrogation du recul de l'âge légal (sens du pôle interventionniste) mais refus de la retraite à 60 ans et annonce d'une autre réforme : inflexion, pas rupture.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
+        "titre": "Présidentielle: que proposent les candidats à l'Élysée sur les retraites?",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "raphael-glucksmann-economie-03",
+      "axe": "economie",
+      "theme": "Finances publiques",
+      "resume": "Engagement à financer les hausses de salaires sans réduction du modèle social et sans aggravation de la dette.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Double engagement (maintien des dépenses sociales, pas d'endettement supplémentaire) : position médiane sur l'axe.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670",
+        "titre": "Présidentielle 2027: ce qu'il faut retenir du débat entre les candidats devant le Medef",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "raphael-glucksmann-economie-04",
+      "axe": "economie",
+      "theme": "Logement",
+      "resume": "Politique du « logement d'abord » inspirée du modèle finlandais pour les sans-abri, relogement sous trois semaines des enfants à la rue ; opposition à la préférence nationale dans le logement social et à l'abrogation de la loi SRU.",
+      "citation": null,
+      "direction": -1,
+      "justification": "Dépense sociale nouvelle et maintien des obligations de logement social : intervention publique sans rupture.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20261117-a-villeurbanne-glucksmann-d%C3%A9fend-la-solidarit%C3%A9-et-%C3%A9trille-le-pen-et-la-x%C3%A9nophobie-ambiante",
+        "titre": "A Villeurbanne, Glucksmann défend la \"solidarité\" et étrille Le Pen et la \"xénophobie ambiante\"",
+        "editeur": "France 24 (AFP)",
+        "type": "declaration",
+        "date": "2026-11-17"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-societe-01",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Convention citoyenne sur l'immigration, composée de citoyens tirés au sort, dont les propositions seraient soumises au vote du Parlement.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Mesure de méthode qui ne fixe pas d'orientation de fond sur l'immigration : position médiane.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20260524-glucksmann-veut-une-convention-citoyenne-sur-l-immigration",
+        "titre": "Glucksmann veut une convention citoyenne sur l'immigration",
+        "editeur": "France 24 (AFP)",
+        "type": "declaration",
+        "date": "2026-05-24"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-societe-02",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Régularisation de 250 000 à 300 000 travailleurs sans papiers, reprise de la proposition de loi du groupe socialiste (activité professionnelle d'au moins six mois sur les vingt-quatre derniers).",
+      "citation": null,
+      "direction": -1,
+      "justification": "Régularisation de grande ampleur mais limitée aux personnes justifiant d'un travail : sens du pôle ouvert, sans régularisation générale.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20261119-r%C3%A9gularisation-de-travailleurs-sans-papiers-le-ps-et-glucksmann-mettent-un-coup-de-barre-%C3%A0-gauche",
+        "titre": "Régularisation de travailleurs sans papiers : le PS et Glucksmann mettent un coup de barre à gauche (titre déduit de l'URL ; le moteur affiche un autre titre pour cette page)",
+        "editeur": "France 24 (AFP)",
+        "type": "declaration",
+        "date": "2026-11-19"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-societe-03",
+      "axe": "societe",
+      "theme": "Jeunesse",
+      "resume": "Service civique obligatoire de dix mois pour les jeunes.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Obligation nouvelle à visée de cohésion civique : inflexion vers le pôle de l'ordre, sans motif identitaire ni pénal.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+        "titre": "Présidentielle: Raphaël Glucksmann dévoile les premières lignes de son possible programme",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": "2026-05-26"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-societe-04",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Refus de l'objectif d'« immigration zéro », jugé ni souhaitable ni possible (livre « Nous avons encore envie »).",
+      "citation": null,
+      "direction": -1,
+      "justification": "Rejet explicite d'une politique de fermeture, sans annonce de droits nouveaux : inflexion vers le pôle ouvert.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+        "titre": "Présidentielle: Raphaël Glucksmann dévoile les premières lignes de son possible programme",
+        "editeur": "LCP",
+        "type": "presse",
+        "date": "2026-05-26"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-societe-05",
+      "axe": "societe",
+      "theme": "Sécurité",
+      "resume": "Appel à une réponse « extrêmement ferme » des autorités face aux violences et à une présence policière accrue sur le terrain.",
+      "citation": "extrêmement ferme",
+      "direction": 1,
+      "justification": "Demande de fermeté et de présence policière : sens du pôle de l'ordre, sans mesure pénale de rupture.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20261019-violences-glucksmann-appelle-%C3%A0-une-r%C3%A9ponse-extr%C3%AAmement-ferme-sinon-le-pen-b%C3%A9n%C3%A9ficiera-du-chaos",
+        "titre": "Violences: Glucksmann appelle à une réponse \"extrêmement ferme\" sinon \"Le Pen bénéficiera du chaos\"",
+        "editeur": "France 24 (AFP)",
+        "type": "declaration",
+        "date": "2026-10-19"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-europe-01",
+      "axe": "europe",
+      "theme": "Défense européenne",
+      "resume": "Grand emprunt commun européen pour financer la défense ; le montant de 500 milliards d'euros avancé en 2025 n'est pas confirmé pour le programme 2027.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Endettement commun et défense financée à l'échelle de l'UE : marqueur fort du pôle intégration.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-europe-02",
+      "axe": "europe",
+      "theme": "Institutions européennes",
+      "resume": "Fin du droit de veto au Conseil de l'UE, notamment en matière de défense et de fiscalité, dans la perspective d'une Europe fédérale.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Abandon de l'unanimité et fédéralisme revendiqué : marqueur fort du pôle intégration.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-europe-03",
+      "axe": "europe",
+      "theme": "Budget européen",
+      "resume": "« Saut fédéral » : hausse des ressources propres de l'Union européenne et des investissements communs.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Nouvelles ressources propres de l'UE : marqueur du pôle intégration selon le barème.",
+      "source": {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
+        "editeur": "Toute l'Europe",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-europe-04",
+      "axe": "europe",
+      "theme": "Ukraine",
+      "resume": "Saisie des avoirs russes gelés au profit de l'Ukraine, en complément d'un prêt commun européen pour les industries de défense.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Action commune européenne renforcée en politique étrangère : sens du pôle intégration, sans transfert de compétence.",
+      "source": {
+        "url": "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle",
+        "titre": "Aide à l'Ukraine : que proposent les candidats à la présidentielle ?",
+        "editeur": "Public Sénat",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Climat",
+      "resume": "Engagement des « 100 jours de la révolution écologique » dès l'élection, avec l'objectif de sortir de la dépendance au gaz et au pétrole.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Priorité donnée à la sortie des fossiles, sans calendrier d'interdiction ni contrainte annoncée : sens du pôle écologique sans rupture.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20260825-pr%C3%A9sidentielle-glucksmann-promet-la-r%C3%A9volution-%C3%A9cologique-d%C3%A8s-sa-victoire",
+        "titre": "Présidentielle: Glucksmann promet \"la révolution écologique\" dès sa victoire",
+        "editeur": "France 24 (AFP)",
+        "type": "declaration",
+        "date": "2026-08-25"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Investissement",
+      "resume": "Plan de 200 milliards d'euros d'investissements publics sur le quinquennat avec l'objectif de « sortie des énergies fossiles », dont la rénovation thermique des bâtiments.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Programmation d'investissements publics orientée vers la sortie des fossiles, sans interdiction ni sobriété contraignante.",
+      "source": {
+        "url": "https://www.linfodurable.fr/presidentielle-glucksmann-prevoit-200-milliards-dinvestissements-pour-sa-revolution-ecologique",
+        "titre": "Présidentielle : Glucksmann prévoit 200 milliards d'investissements pour sa \"révolution écologique\"",
+        "editeur": "L'Info durable",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-ecologie-03",
+      "axe": "ecologie",
+      "theme": "Énergies renouvelables",
+      "resume": "Plus que doubler la production d'énergies renouvelables d'ici 2035.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Accélération des renouvelables : ajustement dans le sens du pôle écologique.",
+      "source": {
+        "url": "https://www.linfodurable.fr/presidentielle-glucksmann-prevoit-200-milliards-dinvestissements-pour-sa-revolution-ecologique",
+        "titre": "Présidentielle : Glucksmann prévoit 200 milliards d'investissements pour sa \"révolution écologique\"",
+        "editeur": "L'Info durable",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-ecologie-04",
+      "axe": "ecologie",
+      "theme": "Nucléaire",
+      "resume": "Prolongation du parc nucléaire existant et développement de nouveaux réacteurs EPR ; désaccord sur ce point avec Yannick Jadot, associé au volet écologique de la campagne.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Le nucléaire n'est pas codé sur l'axe écologie (protocole) : direction 0.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20260825-pr%C3%A9sidentielle-glucksmann-promet-la-r%C3%A9volution-%C3%A9cologique-d%C3%A8s-sa-victoire",
+        "titre": "Présidentielle: Glucksmann promet \"la révolution écologique\" dès sa victoire",
+        "editeur": "France 24 (AFP)",
+        "type": "declaration",
+        "date": "2026-08-25"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-institutions-01",
+      "axe": "institutions",
+      "theme": "Mode de scrutin",
+      "resume": "Adoption de la proportionnelle aux élections législatives dès le début du mandat, avant toute dissolution de l'Assemblée nationale ; modalités (intégrale ou partielle) non précisées.",
+      "citation": null,
+      "direction": 1,
+      "justification": "Changement de mode de scrutin allant vers la transformation démocratique, sans proportionnelle intégrale annoncée ni changement de République.",
+      "source": {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+        "titre": "Présidentielle 2027: Raphaël Glucksmann promet la proportionnelle avant de dissoudre l'Assemblée",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "raphael-glucksmann-institutions-02",
+      "axe": "institutions",
+      "theme": "Parlement et partis",
+      "resume": "Investiture du Premier ministre par un vote de confiance de l'Assemblée nationale et financement des partis par un fléchage de fonds publics choisi par les citoyens lors de leur déclaration d'impôt (propositions de juin 2025).",
+      "citation": null,
+      "direction": 1,
+      "justification": "Renforcement du Parlement face à l'exécutif : sens du pôle de transformation, sans rupture institutionnelle.",
+      "source": {
+        "url": "https://www.france24.com/fr/info-en-continu/20250623-a-deux-ans-de-la-pr%C3%A9sidentielle-rapha%C3%ABl-glucksmann-pr%C3%A9sente-sa-vision-pour-la-france",
+        "titre": "A deux ans de la présidentielle, Raphaël Glucksmann présente sa \"vision pour la France\"",
+        "editeur": "France 24 (AFP)",
+        "type": "declaration",
+        "date": "2025-06-23"
+      },
+      "verification": "extrait_recherche"
+    }
+  ]
+}

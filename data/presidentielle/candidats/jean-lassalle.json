@@ -1,0 +1,71 @@
+{
+  "slug": "jean-lassalle",
+  "nom": "Jean Lassalle",
+  "parti": "Résistons !",
+  "parti_court": "RES",
+  "groupe_an": null,
+  "statut": "pressenti",
+  "statut_date": null,
+  "statut_source": {
+    "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-jean-lassalle-lance-une-cagnotte-pour-pouvoir-etre-de-nouveau-candidat-a-l-election_8102522.html",
+    "titre": "Présidentielle 2027 : Jean Lassalle lance une cagnotte pour pouvoir être de nouveau candidat à l'élection",
+    "editeur": "franceinfo"
+  },
+  "statut_note": "Sources en désaccord : la page que franceinfo lui consacre le présente comme candidat, mais il a conditionné sa candidature au succès d'une cagnotte lancée en juillet 2026 (100 000 euros jugés nécessaires) et à l'obtention des 500 parrainages (il en revendique environ 250) ; Toute l'Europe écrit qu'il « pourrait également être candidat ». Statut retenu : pressenti, faute d'annonce formelle confirmée. Candidat en 2017 et 2022.",
+  "programme_officiel": null,
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "jean-lassalle-institutions-01",
+      "axe": "institutions",
+      "theme": "RIC",
+      "resume": "Défend l'instauration du référendum d'initiative citoyenne.",
+      "citation": "il défend l'instauration du référendum d'initiative citoyenne (RIC) et la reconnaissance du vote blanc",
+      "direction": 2,
+      "justification": "RIC : marqueur de transformation démocratique du barème.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/jean-lassalle/",
+        "titre": "Jean Lassalle - Candidat à l'élection présidentielle 2027",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-lassalle-institutions-02",
+      "axe": "institutions",
+      "theme": "Vote blanc",
+      "resume": "Défend la reconnaissance du vote blanc.",
+      "citation": "il défend l'instauration du référendum d'initiative citoyenne (RIC) et la reconnaissance du vote blanc",
+      "direction": 1,
+      "justification": "Réforme du mode de décompte des suffrages, sans changement de régime : +1.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/jean-lassalle/",
+        "titre": "Jean Lassalle - Candidat à l'élection présidentielle 2027",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "jean-lassalle-economie-01",
+      "axe": "economie",
+      "theme": "Services publics et territoires",
+      "resume": "Ses propositions portent sur le maintien des services publics de proximité, la lutte contre les déserts médicaux, la défense des agriculteurs et la réindustrialisation des territoires.",
+      "citation": "Ses propositions s'articulent autour de la défense des agriculteurs, du maintien des services publics de proximité, de la réindustrialisation des territoires et de la lutte contre les déserts médicaux.",
+      "direction": -1,
+      "justification": "Maintien et extension de la présence publique sur le territoire : va dans le sens du pôle interventionniste sans mesure chiffrée, −1.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/jean-lassalle/",
+        "titre": "Jean Lassalle - Candidat à l'élection présidentielle 2027",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    }
+  ],
+  "famille": "divers"
+}

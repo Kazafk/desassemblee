@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Présidentielle 2027 — les programmes sur la carte · La Désassemblée</title>
+  <meta name="description" content="Les positions des candidats à la présidentielle 2027, mesure par mesure, sourcées et placées sur des axes politiques." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="presidentielle.css" />
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <header class="masthead">
+      <div class="masthead-rule top"></div>
+      <div class="masthead-inner">
+        <p class="section-label"><a href="../">La Désassemblée</a> · Présidentielle · 18 avril et 2 mai 2027</p>
+        <h1>Les programmes sur la carte</h1>
+        <p class="subtitle">Ce que proposent les candidats, mesure par mesure et source à l'appui,<br>
+          puis où cela les place — et ce que leur parti a réellement voté</p>
+      </div>
+      <div class="masthead-rule bottom"></div>
+    </header>
+
+    <main>
+
+      <section class="pr-summary" id="summary" aria-live="polite"></section>
+
+      <!-- ── Carte ─────────────────────────────────────────── -->
+      <section class="pr-section" id="carte">
+        <h2>La carte</h2>
+        <p class="pr-lede">Chaque point est un candidat, placé d'après les mesures relevées dans son programme et ses prises de position. Un point plein est un candidat déclaré, un point creux une personnalité pressentie.</p>
+        <div class="chart-controls">
+          <label class="pr-select">Horizontal
+            <select id="axisX"></select>
+          </label>
+          <label class="pr-select">Vertical
+            <select id="axisY"></select>
+          </label>
+          <div class="mode-selector" id="repereSelector" role="group" aria-label="Repère du parti">
+            <button class="mode-btn active" data-repere="aucun" aria-pressed="true">Programme seul</button>
+            <button class="mode-btn" data-repere="votes" aria-pressed="false">+ Votes du parti</button>
+            <button class="mode-btn" data-repere="experts" aria-pressed="false">+ Experts</button>
+          </div>
+          <div class="family-filter" id="statutFilter" aria-label="Filtrer par statut">
+            <button class="family-btn active" data-statut="declare" aria-pressed="true">Déclarés</button>
+            <button class="family-btn active" data-statut="pressenti" aria-pressed="true">Pressentis</button>
+          </div>
+        </div>
+        <p class="mode-description" id="carteNote"></p>
+        <div class="pr-map-wrap">
+          <div class="chart-container pr-map" id="map"></div>
+        </div>
+        <div class="chart-legend pr-legend" id="mapLegend"></div>
+        <p class="pr-unplaced" id="unplaced"></p>
+      </section>
+
+      <!-- ── Axe par axe ───────────────────────────────────── -->
+      <section class="pr-section" id="axes">
+        <h2>Axe par axe</h2>
+        <p class="pr-lede">Le rond situe le programme ; le losange situe les votes du groupe du candidat à l'Assemblée nationale, tels que les mesure la Désassemblée. Les deux mesures ne sont pas construites de la même façon : l'écart est une indication, pas une différence exacte.</p>
+        <div class="chart-controls">
+          <div class="mode-selector" id="rankAxisSelector" role="group" aria-label="Axe affiché"></div>
+        </div>
+        <p class="mode-description" id="rankNote"></p>
+        <div class="chart-container" id="rank"></div>
+        <details class="pr-table-details">
+          <summary>Voir les scores en tableau</summary>
+          <div class="pr-table-scroll" id="scoreTable"></div>
+        </details>
+      </section>
+
+      <!-- ── Fiche ─────────────────────────────────────────── -->
+      <section class="pr-section" id="fiches">
+        <h2>Les fiches</h2>
+        <p class="pr-lede">Toutes les mesures retenues pour un candidat, avec leur source, leur date et ce qui a été vérifié.</p>
+        <div class="pr-chips" id="candidateChips"></div>
+        <div id="fiche"></div>
+      </section>
+
+      <!-- ── Par thème ─────────────────────────────────────── -->
+      <section class="pr-section" id="themes">
+        <h2>Qui propose quoi</h2>
+        <p class="pr-lede">Les mesures de tous les candidats sur un même sujet, rangées du pôle gauche de l'axe au pôle droit.</p>
+        <div class="chart-controls">
+          <div class="mode-selector" id="themeAxisSelector" role="group" aria-label="Sujet"></div>
+        </div>
+        <div id="themeList"></div>
+      </section>
+
+      <!-- ── Retraits ──────────────────────────────────────── -->
+      <section class="pr-section" id="retraits" hidden>
+        <h2>Hors course</h2>
+        <div id="retraitsList"></div>
+      </section>
+
+      <!-- ── Méthode ───────────────────────────────────────── -->
+      <section class="pr-section pr-method" id="methode">
+        <h2>Méthode et limites</h2>
+        <div class="pr-method-body">
+          <p><strong>Ce qui est relevé.</strong> Pour chaque candidat, des mesures précises tirées, par ordre de préférence, de son programme officiel, de textes parlementaires, de ses déclarations publiques, à défaut d'articles de presse. Chaque mesure renvoie à sa source et porte sa date. Les sites comparateurs, Wikipédia et les contenus militants adverses ne sont pas admis comme source d'une position. Aucune position n'est déduite de l'étiquette d'un parti.</p>
+          <p><strong>Comment un point est placé.</strong> Chaque mesure est rattachée à un axe et codée de −2 à +2 selon un barème public. Le score d'un candidat sur un axe est la moyenne de ses mesures, ramenée sur l'échelle −10 à +10 de la Désassemblée ; il n'est affiché qu'à partir de trois mesures. La barre qui l'accompagne est un intervalle à 95 % obtenu en rééchantillonnant ces mesures : peu de mesures, barre large. L'axe général est la moyenne de l'économie et de la société.</p>
+          <p><strong>Ce que ce score n'est pas.</strong> Le codage est un travail éditorial, réalisé avec l'aide d'une IA à partir de recherches web. Il est reproductible et contestable mesure par mesure, mais il n'a pas la solidité statistique des scores de votes. Il dépend des mesures trouvées : un candidat qui parle beaucoup d'immigration et peu d'économie sera mieux situé sur le premier axe que sur le second. Et comme les mesures les plus visibles d'un programme sont souvent ses marqueurs les plus tranchés, les scores montent vite vers les extrémités de l'échelle : l'ordre des candidats sur un axe est plus fiable que la distance qui les sépare.</p>
+          <p><strong>Niveaux de vérification.</strong> À ce stade, aucune page source n'a pu être ouverte par l'outil de collecte : tout reste à relire à la source, et chaque lien est là pour ça. <span class="pr-verif v-source_lue">source lue</span> la page source a été ouverte et le contenu y figure. <span class="pr-verif v-extrait_recherche">vue en recherche</span> la page n'a pas été ouverte ; la position figure dans la synthèse du moteur de recherche, qui désigne cette page ou dont le titre correspond. Le rattachement à la page reste à confirmer. <span class="pr-verif v-non_verifiee">non vérifiée</span> la position ressort des recherches, mais la page citée est seulement la plus plausible. Une citation entre guillemets n'est donnée que si le texte exact a été vu.</p>
+          <p><strong>Votes et experts.</strong> Les losanges reprennent les scores de la <a href="../">Désassemblée</a> : votes du groupe parlementaire à l'Assemblée nationale (analyse en composantes principales calibrée) et notes du Chapel Hill Expert Survey. Ils décrivent un parti, pas une personne, et reposent sur une autre méthode que le codage des programmes : un écart entre le rond et le losange signale une piste à examiner dans les mesures, pas un reniement chiffré. Ils n'existent que pour les partis qui ont un groupe à l'Assemblée et pour les axes général, économie et société.</p>
+          <p><strong>Mise à jour.</strong> Les fiches sont des fichiers versionnés : l'historique du dépôt garde la trace de chaque ajout et de chaque correction. Le <a href="https://github.com/Kazafk/desassemblee/blob/main/data/presidentielle/PROTOCOLE.md">protocole complet</a> et les <a href="https://github.com/Kazafk/desassemblee/tree/main/data/presidentielle/candidats">données</a> sont publics. Une erreur, une mesure manquante : <a href="https://github.com/Kazafk/desassemblee/issues">signalez-la</a>.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="footer-rule"></div>
+      <p class="footer-text">
+        <span id="updateDate"></span>
+        &ensp;·&ensp;
+        <a href="../">La Désassemblée</a>
+        &ensp;·&ensp;
+        Code et données : <a href="https://github.com/Kazafk/desassemblee" target="_blank" rel="noopener">github.com/Kazafk/desassemblee</a>
+      </p>
+    </footer>
+
+  </div>
+
+  <div id="tooltip" class="tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <script src="presidentielle.js"></script>
+</body>
+</html>

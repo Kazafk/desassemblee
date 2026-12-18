@@ -1,0 +1,207 @@
+{
+  "slug": "eric-zemmour",
+  "nom": "Éric Zemmour",
+  "parti": "Reconquête",
+  "parti_court": "REC",
+  "groupe_an": null,
+  "statut": "declare",
+  "statut_date": "2026-11-10",
+  "statut_source": {
+    "url": "https://www.france24.com/fr/france/20261110-%C3%A9ric-zemmour-confirme-candidature-pr%C3%A9sidentielle-enrayer-d%C3%A9clin",
+    "titre": "Éric Zemmour confirme sa candidature à la présidentielle pour \"enrayer le déclin\"",
+    "editeur": "France 24"
+  },
+  "statut_note": "Candidature officialisée le 10 novembre 2026 au 20 heures de TF1 ; il avait dit dès le 17 septembre 2026 sur BFMTV qu'il serait candidat, date que certaines sources retiennent comme celle de l'annonce. Sarah Knafo, un temps pressentie, dirige sa campagne et n'est pas candidate. Il dit disposer de 300 à 350 promesses de parrainage et annonce que c'est sa dernière campagne.",
+  "programme_officiel": null,
+  "maj": "2026-12-18",
+  "mesures": [
+    {
+      "id": "eric-zemmour-economie-01",
+      "axe": "economie",
+      "theme": "Fiscalité du travail",
+      "resume": "Propose de supprimer la CSG sur les revenus d'activité, ce qui augmenterait selon lui les revenus des actifs d'environ 10 %, pour un coût qu'il chiffre à 90 milliards d'euros financé par la baisse des dépenses publiques.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Baisse d'impôt massive financée par la réduction des dépenses : marqueur du pôle libéral.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
+        "titre": "Objectif Élysée 2027 : suppression de la CSG, hausse de 10 % des revenus… les annonces fiscales d'Éric Zemmour",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "eric-zemmour-economie-02",
+      "axe": "economie",
+      "theme": "Fonction publique",
+      "resume": "Souhaite supprimer 800 000 postes dans la fonction publique par non-renouvellement.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Réduction forte du nombre de fonctionnaires : marqueur du pôle libéral.",
+      "source": {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+        "titre": "Présidentielle 2027 : Eric Zemmour souhaite supprimer 800 000 postes dans la fonction publique",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "eric-zemmour-economie-03",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Veut mettre fin progressivement à la retraite par répartition au profit de la capitalisation, avec une transition étalée sur 20 à 30 ans selon l'année de naissance.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Passage à la capitalisation : marqueur du pôle libéral.",
+      "source": {
+        "url": "https://www.europe1.fr/economie/objectif-elysee-2027-eric-zemmour-veut-mettre-fin-a-la-retraite-par-repartition-au-profit-de-la-capitalisation-1245697",
+        "titre": "Objectif Élysée 2027 : Éric Zemmour veut mettre fin à la retraite par répartition au profit de la capitalisation",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "eric-zemmour-economie-04",
+      "axe": "economie",
+      "theme": "Finances publiques",
+      "resume": "Annonce un programme comportant 140 milliards d'euros d'économies, dont une réforme de l'assurance chômage.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Baisse d'ampleur des dépenses publiques et sociales : +2.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+        "titre": "En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission «Objectif Élysée 2027» avec Éric Zemmour",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "eric-zemmour-economie-05",
+      "axe": "economie",
+      "theme": "Fiscalité du patrimoine et de la production",
+      "resume": "Propose de supprimer les droits de succession en ligne directe, l'impôt sur la fortune immobilière et plusieurs impôts de production, et de réduire d'un tiers l'accise sur les carburants.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Suppression d'impôts sur le capital et la production : marqueur du pôle libéral.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
+        "titre": "Objectif Élysée 2027 : suppression de la CSG, hausse de 10 % des revenus… les annonces fiscales d'Éric Zemmour",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "eric-zemmour-societe-01",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "Défend la « remigration » et une « immigration négative », un référendum sur l'immigration, la fin du droit du sol et du regroupement familial et la suppression des aides sociales non contributives pour les étrangers extra-européens.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Restriction maximale de l'immigration et de l'accès à la nationalité : marqueur fort du pôle national.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/presidentielle-2027-eric-zemmour-confirme-quil-sera-candidat-et-durcit-son-discours-sur-limmigration-1085687",
+        "titre": "Présidentielle 2027 : Eric Zemmour confirme qu'il sera candidat et durcit son discours sur l'immigration",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "eric-zemmour-societe-02",
+      "axe": "societe",
+      "theme": "Éloignement",
+      "resume": "Veut expulser les étrangers délinquants et les étrangers au chômage de longue durée (seuil de six mois ou d'un an selon les comptes rendus).",
+      "citation": null,
+      "direction": 2,
+      "justification": "Expulsions élargies à des étrangers en situation régulière : +2.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/presidentielle-2027-eric-zemmour-confirme-quil-sera-candidat-et-durcit-son-discours-sur-limmigration-1085687",
+        "titre": "Présidentielle 2027 : Eric Zemmour confirme qu'il sera candidat et durcit son discours sur l'immigration",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "non_verifiee"
+    },
+    {
+      "id": "eric-zemmour-societe-03",
+      "axe": "societe",
+      "theme": "Logement social",
+      "resume": "Veut réserver l'accès au logement social aux Français et abroger la loi SRU.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Préférence nationale dans l'accès au logement : marqueur fort du pôle national.",
+      "source": {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "editeur": "CNews",
+        "type": "presse",
+        "date": "2026-12-13"
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "eric-zemmour-societe-04",
+      "axe": "societe",
+      "theme": "Justice et prisons",
+      "resume": "Propose le recrutement de 40 000 surveillants pénitentiaires, le retour des peines planchers et la suppression des aménagements de peine.",
+      "citation": null,
+      "direction": 2,
+      "justification": "Durcissement pénal marqué : +2.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+        "titre": "En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission «Objectif Élysée 2027» avec Éric Zemmour",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "eric-zemmour-societe-05",
+      "axe": "societe",
+      "theme": "Liberté d'expression et audiovisuel",
+      "resume": "Propose de supprimer l'Arcom et d'abroger la loi Pleven.",
+      "citation": "je supprime l'Arcom",
+      "direction": -1,
+      "justification": "Codée telle que formulée : suppression d'un régulateur et dépénalisation de délits d'expression, ce qui relève du pôle des dépénalisations ; −1.",
+      "source": {
+        "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+        "titre": "En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission «Objectif Élysée 2027» avec Éric Zemmour",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    },
+    {
+      "id": "eric-zemmour-ecologie-01",
+      "axe": "ecologie",
+      "theme": "Nucléaire",
+      "resume": "Prévoit la construction de six EPR d'ici à 2035 et de quatorze d'ici à 2045.",
+      "citation": null,
+      "direction": 0,
+      "justification": "Nucléaire : non codé sur l'axe écologie selon le protocole (direction 0).",
+      "source": {
+        "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+        "titre": "En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission «Objectif Élysée 2027» avec Éric Zemmour",
+        "editeur": "Europe 1",
+        "type": "declaration",
+        "date": null
+      },
+      "verification": "extrait_recherche"
+    }
+  ],
+  "famille": "droite_radicale"
+}
