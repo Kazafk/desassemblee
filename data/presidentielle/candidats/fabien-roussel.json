@@ -24,7 +24,7 @@
       "axe": "economie",
       "theme": "Salaires",
       "resume": "Porter le SMIC à 2 200 euros brut par mois.",
-      "citation": null,
+      "citation": "SMIC à 2 200 € brut par mois",
       "direction": -2,
       "justification": "Hausse forte des minima salariaux.",
       "source": {
@@ -34,14 +34,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Page de propositions sans date."
     },
     {
       "id": "fabien-roussel-economie-02",
       "axe": "economie",
       "theme": "Retraites",
       "resume": "Abroger la réforme de 2023 et rétablir la retraite à taux plein à 60 ans.",
-      "citation": null,
+      "citation": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein.",
       "direction": -2,
       "justification": "Retraite plus tôt : marqueur fort du pôle redistributif.",
       "source": {
@@ -51,14 +52,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Page de propositions sans date."
     },
     {
       "id": "fabien-roussel-economie-03",
       "axe": "economie",
       "theme": "Salaires",
       "resume": "Indexer les salaires et les pensions sur l'inflation (échelle mobile).",
-      "citation": null,
+      "citation": "Fabien Roussel propose de rétablir l'échelle mobile des salaires, abandonnée au début des années 1980 : les salaires augmenteraient automatiquement au rythme de la hausse des prix.",
       "direction": -2,
       "justification": "Indexation générale imposée par la loi : interventionnisme fort.",
       "source": {
@@ -68,14 +70,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Pour les pensions, la page dit qu'il « refuse tout gel des pensions et demande qu'elles augmentent au même rythme que les prix ». Page sans date."
     },
     {
       "id": "fabien-roussel-economie-04",
       "axe": "economie",
       "theme": "Nationalisations",
       "resume": "Nationaliser TotalEnergies.",
-      "citation": null,
+      "citation": "Il a proposé de porter le SMIC à 2 200 euros brut, d'indexer les salaires et les retraites sur l'inflation, de faire rembourser tous les soins à 100% par la Sécurité sociale et de nationaliser TotalEnergies.",
       "direction": -2,
       "justification": "Nationalisation, citée au pôle −2 du barème.",
       "source": {
@@ -83,16 +86,17 @@
         "titre": "À Avion, Fabien Roussel a réuni plus de 3 000 personnes pour son premier meeting national",
         "editeur": "fabienroussel2027.fr",
         "type": "declaration",
-        "date": null
+        "date": "2026-12-07"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Le texte rend compte du meeting du dimanche 6 décembre (2026) ; la date 2026-12-07 vient de la détection automatique, elle ne figure pas dans le texte."
     },
     {
       "id": "fabien-roussel-economie-05",
       "axe": "economie",
       "theme": "Santé",
       "resume": "Faire rembourser intégralement les soins par la Sécurité sociale.",
-      "citation": null,
+      "citation": "Il a proposé de porter le SMIC à 2 200 euros brut, d'indexer les salaires et les retraites sur l'inflation, de faire rembourser tous les soins à 100% par la Sécurité sociale et de nationaliser TotalEnergies.",
       "direction": -2,
       "justification": "Extension de la dépense socialisée : hausse des dépenses publiques.",
       "source": {
@@ -100,16 +104,17 @@
         "titre": "À Avion, Fabien Roussel a réuni plus de 3 000 personnes pour son premier meeting national",
         "editeur": "fabienroussel2027.fr",
         "type": "declaration",
-        "date": null
+        "date": "2026-12-07"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Le texte rend compte du meeting du dimanche 6 décembre (2026) ; la date 2026-12-07 vient de la détection automatique, elle ne figure pas dans le texte."
     },
     {
       "id": "fabien-roussel-economie-06",
       "axe": "economie",
       "theme": "Énergie",
       "resume": "Baisser de 30 % les prix du gaz et de l'électricité.",
-      "citation": "Diminution de 30 % des prix du gaz et de l'électricité",
+      "citation": "Pour baisser les prix de 30%, il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production, et de baisser la TVA sur l'énergie.",
       "direction": -1,
       "justification": "Baisse administrée des prix ; mécanisme non précisé dans l'extrait, d'où −1 plutôt que −2.",
       "source": {
@@ -119,14 +124,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La citation actuelle reprend le titre de la mesure, qui s'écrit sur la page avec une apostrophe typographique (« de l’électricité »). Page sans date."
     },
     {
       "id": "fabien-roussel-societe-01",
       "axe": "societe",
       "theme": "Sécurité",
       "resume": "Créer 60 000 postes de policiers, gendarmes et douaniers de proximité, notamment contre le narcotrafic, dans un plan sécurité chiffré à un milliard d'euros.",
-      "citation": "60 000 postes de \"policiers, gendarmes et douaniers\" de proximité, pour lutter notamment contre le narcotrafic",
+      "citation": "Le candidat du Parti communiste français à l'élection présidentielle, Fabien Roussel, propose de créer, s'il est élu, 60 000 postes de \"policiers, gendarmes et douaniers\" de proximité, pour lutter notamment contre le narcotrafic.",
       "direction": 1,
       "justification": "Renforcement des effectifs de sécurité, orienté vers la proximité : inflexion vers le pôle ordre, sans durcissement pénal.",
       "source": {
@@ -134,16 +140,16 @@
         "titre": "Présidentielle 2027 : Fabien Roussel propose la mise en place de 60 000 \"policiers, gendarmes et douaniers\" de proximité",
         "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-11-12"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "fabien-roussel-societe-02",
       "axe": "societe",
       "theme": "Immigration",
       "resume": "Régulariser tous les sans-papiers qui travaillent.",
-      "citation": "tous les sans-papiers qui travaillent",
+      "citation": "Fort de ces témoignages, le candidat communiste à l’élection présidentielle propose de régulariser « tous les sans-papiers qui travaillent ».",
       "direction": -1,
       "justification": "Régularisation, limitée aux travailleurs : va vers le pôle ouvert sans régularisation générale. Déclaration antérieure à la campagne 2027 (date non établie).",
       "source": {
@@ -151,16 +157,17 @@
         "titre": "Immigration : Fabien Roussel propose la régularisation de tous les travailleurs sans papiers",
         "editeur": "Public Sénat",
         "type": "declaration",
-        "date": null
+        "date": "2022-02-02"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page date de la campagne présidentielle de 2022 (publiée le 02/02/2022), pas de celle de 2027."
     },
     {
       "id": "fabien-roussel-societe-03",
       "axe": "societe",
       "theme": "Immigration",
       "resume": "Abroger la circulaire Retailleau sur l'admission au séjour et ouvrir un débat au Parlement (position du PCF, janvier 2025).",
-      "citation": null,
+      "citation": "Pour toutes ces raisons, cette nouvelle circulaire doit être abrogée et un débat doit s’ouvrir au Parlement rapidement.",
       "direction": -1,
       "justification": "Opposition à un texte restrictif : inflexion vers le pôle ouvert. Position du parti qu'il dirige.",
       "source": {
@@ -168,9 +175,10 @@
         "titre": "Circulaire Retailleau : le PCF demande l’abrogation et l’ouverture d’un débat au parlement !",
         "editeur": "Site du PCF",
         "type": "declaration",
-        "date": null
+        "date": "2025-01-24"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Communiqué du PCF signé « Fabien Roussel, secrétaire national du PCF »."
     },
     {
       "id": "fabien-roussel-europe-01",
@@ -194,7 +202,7 @@
       "axe": "europe",
       "theme": "Défense",
       "resume": "Sortir la France de l'OTAN, geler les budgets militaires et défendre une sécurité européenne indépendante fondée sur la coopération.",
-      "citation": "Fabien Roussel propose de geler les budgets militaires. Il propose donc que la France sorte de l'OTAN",
+      "citation": "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009.",
       "direction": -1,
       "justification": "Sortie d'une alliance intégrée et refus d'une défense intégrée ; ne porte pas directement sur les traités de l'UE.",
       "source": {
@@ -204,14 +212,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La citation actuelle n'est pas un passage exact : la page porte séparément « Fabien Roussel propose de geler les budgets militaires. » et « Il propose donc que la France sorte de l'OTAN ». Page sans date."
     },
     {
       "id": "fabien-roussel-ecologie-01",
       "axe": "ecologie",
       "theme": "Climat",
-      "resume": "Appliquer un plan climat fixant une trajectoire jusqu'en 2050 : sortie des énergies fossiles, neutralité carbone, doublement de la production d'électricité décarbonée.",
-      "citation": null,
+      "resume": "Défend un plan climat fixant une trajectoire jusqu'en 2050 : sortie des énergies fossiles, doublement de la production d'électricité décarbonée et réindustrialisation.",
+      "citation": "Nous serons la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050 qui nous permet de sortir des énergies fossiles, doubler la production d'électricité décarbonée et réindustrialiser la France, ce que ne font pas les autres.",
       "direction": 1,
       "justification": "Planification climatique avec sortie des fossiles à l'horizon 2050, sans accélération par rapport aux objectifs existants.",
       "source": {
@@ -219,16 +228,17 @@
         "titre": "Fabien Roussel affirme que le PCF est \"la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050\"",
         "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-12-03"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La « neutralité carbone » n'est pas mentionnée sur la page ; la réindustrialisation l'est."
     },
     {
       "id": "fabien-roussel-ecologie-02",
       "axe": "ecologie",
       "theme": "Nucléaire",
       "resume": "Relancer le nucléaire en complément des renouvelables : construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
-      "citation": null,
+      "citation": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
       "direction": 0,
       "justification": "Le nucléaire n'est pas codé sur l'axe (protocole) : direction 0.",
       "source": {
@@ -238,7 +248,8 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Page de propositions sans date."
     },
     {
       "id": "fabien-roussel-ecologie-03",

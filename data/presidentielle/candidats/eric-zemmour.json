@@ -37,7 +37,7 @@
       "axe": "economie",
       "theme": "Fonction publique",
       "resume": "Souhaite supprimer 800 000 postes dans la fonction publique par non-renouvellement.",
-      "citation": null,
+      "citation": "Pour les 800 000 autres emplois qui disparaitront, \"il n'y a pas de feuille de licenciement, ce sont des emplois que nous ne renouvelons pas\", dit Eric Zemmour.",
       "direction": 2,
       "justification": "Réduction forte du nombre de fonctionnaires : marqueur du pôle libéral.",
       "source": {
@@ -45,9 +45,10 @@
         "titre": "Présidentielle 2027 : Eric Zemmour souhaite supprimer 800 000 postes dans la fonction publique",
         "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-11-12"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page précise : « Un tiers des départs à la retraite ne sont pas remplacés » et 2,2 millions d'emplois sanctuarisés."
     },
     {
       "id": "eric-zemmour-economie-03",
@@ -139,7 +140,7 @@
       "axe": "societe",
       "theme": "Logement social",
       "resume": "Veut réserver l'accès au logement social aux Français et abroger la loi SRU.",
-      "citation": null,
+      "citation": "Ainsi, il souhaite réserver l’accès au logement social aux Français, une mesure qui s’inscrit dans sa volonté de priorité nationale dans de nombreux domaines. Par ailleurs, il souhaite abroger la loi Solidarité et Renouvellement Urbain (SRU)",
       "direction": 2,
       "justification": "Préférence nationale dans l'accès au logement : marqueur fort du pôle national.",
       "source": {
@@ -149,7 +150,7 @@
         "type": "presse",
         "date": "2026-12-13"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "eric-zemmour-societe-04",

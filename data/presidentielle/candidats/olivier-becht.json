@@ -16,28 +16,11 @@
   "maj": "2026-12-18",
   "mesures": [
     {
-      "id": "olivier-becht-economie-01",
-      "axe": "economie",
-      "theme": "Protection sociale",
-      "resume": "« Nouveau contrat social » universel financé par l'impôt plutôt que par les cotisations.",
-      "citation": null,
-      "direction": 0,
-      "justification": "Changement de mode de financement sans orientation nette vers plus ou moins de redistribution.",
-      "source": {
-        "url": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/je-suis-lucide-je-ne-suis-pas-le-favori-olivier-becht-depute-du-haut-rhin-declare-sa-candidature-a-l-election-presidentielle-3422486.html",
-        "titre": "\"Je suis lucide, je ne suis pas le favori\", Olivier Becht, député du Haut-Rhin, déclare sa candidature à l'élection présidentielle",
-        "editeur": "France 3 Grand Est (franceinfo)",
-        "type": "declaration",
-        "date": null
-      },
-      "verification": "non_verifiee"
-    },
-    {
       "id": "olivier-becht-societe-01",
       "axe": "societe",
       "theme": "Justice pénale",
       "resume": "Créer des « centres de redressement et de réparation » encadrés par d'anciens militaires, en alternative à la prison classique.",
-      "citation": null,
+      "citation": "le candidat propose de placer, par exemple, «les casseurs, les pilleurs et les délinquants» dans des «centres de redressement et de réparation encadrés par des anciens militaires»",
       "direction": 1,
       "justification": "Réponse d'ordre à la délinquance, sans durcissement des peines.",
       "source": {
@@ -47,14 +30,14 @@
         "type": "presse",
         "date": "2026-11-12"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue"
     },
     {
       "id": "olivier-becht-institutions-01",
       "axe": "institutions",
       "theme": "Organisation territoriale",
       "resume": "Instaurer un « fédéralisme à la française ».",
-      "citation": null,
+      "citation": "Et même le modèle institutionnel avec ce qu'il qualifie de \" fédéralisme à la française\"",
       "direction": 1,
       "justification": "Transfert de pouvoirs vers les territoires : transformation institutionnelle sans changement de régime.",
       "source": {
@@ -62,16 +45,17 @@
         "titre": "\"Je suis lucide, je ne suis pas le favori\", Olivier Becht, député du Haut-Rhin, déclare sa candidature à l'élection présidentielle",
         "editeur": "France 3 Grand Est (franceinfo)",
         "type": "declaration",
-        "date": null
+        "date": "2026-09-24"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La page ne donne aucun détail sur le contenu de ce « fédéralisme à la française »."
     },
     {
       "id": "olivier-becht-ecologie-01",
       "axe": "ecologie",
       "theme": "Énergie",
       "resume": "Baisser le prix de l'électricité et produire en France des carburants de synthèse décarbonés.",
-      "citation": null,
+      "citation": "À moyen terme, il va proposer d'engager un programme \"pour produire nous-mêmes nos carburants de synthèse et 100% décarbonés\"",
       "direction": 0,
       "justification": "Mesure tournée à la fois vers le pouvoir d'achat et la décarbonation : médiane.",
       "source": {
@@ -79,9 +63,10 @@
         "titre": "Hausse des prix des carburants : le député Olivier Becht propose d'agir sur le prix de l'électricité",
         "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-09-21"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Page antérieure à sa déclaration de candidature (24/09/2026) ; la baisse du prix de l'électricité est présentée comme une mesure de court terme face à la hausse des carburants."
     }
   ],
   "famille": "centre"

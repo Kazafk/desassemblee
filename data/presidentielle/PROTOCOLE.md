@@ -29,6 +29,22 @@ Il s'applique à toute mise à jour, qu'elle soit faite à la main ou par un age
    Les positions d'un candidat non déclaré sont les siennes (ou celles du parti qu'il
    dirige), jamais un programme présidentiel supposé.
 
+   Quand la page est lue et **ne porte pas** la mesure, on cherche une autre source ; à
+   défaut, la mesure est retirée de la fiche et consignée dans `ecartees.json` (avec le
+   motif), d'où elle pourra revenir si une source valable est trouvée. Une remarque née
+   de la lecture (source ancienne, précision) va dans le champ `note_verification`.
+6. **Médias à ligne engagée.** Certains médias ont une ligne éditoriale ouvertement
+   partisane ; leur liste est dans `medias_prudence.json` (liste éditoriale, révisable).
+   Ils ne sont pas interdits, mais :
+   - on n'y prend que les **propos du candidat lui-même** (interview, discours diffusé),
+     jamais le compte rendu ou le commentaire qu'en fait le média, ni ce qu'il rapporte
+     des positions d'un adversaire ;
+   - on leur préfère toujours la source primaire ou un média de référence : dès qu'une
+     autre source porte la même position, elle remplace celle-ci ;
+   - la mesure est signalée sur le site, et elle **n'entre dans le score** que s'il s'agit
+     d'une `declaration` dont la page a été lue (`source_lue`). Un article (`presse`) de
+     ces médias est affiché mais n'est jamais compté.
+
 ## Statuts de candidature
 
 `declare` (a annoncé sa candidature) · `investi` (désigné par son parti ou une primaire) ·

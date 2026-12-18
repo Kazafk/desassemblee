@@ -205,6 +205,10 @@ button:focus-visible, select:focus-visible, a:focus-visible, summary:focus-visib
 .v-non_verifiee { border-style: dashed; color: var(--ink-light); }
 .v-non_verifiee::before { content: "?"; }
 
+.v-prudence { border-color: var(--accent); color: var(--accent); }
+.v-prudence::before { content: "!"; font-weight: 500; }
+.v-noncomptee { border-style: dotted; color: var(--ink-light); }
+
 .pr-empty-text { font-style: italic; color: var(--ink-light); padding: 1rem 0; }
 
 /* ── Par thème ─────────────────────────────────────── */

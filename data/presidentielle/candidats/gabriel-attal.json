@@ -23,8 +23,8 @@
       "id": "gabriel-attal-economie-01",
       "axe": "economie",
       "theme": "Retraites",
-      "resume": "Supprimer l'âge légal de départ au profit de la seule durée de cotisation, avec décote et surcote, et ajouter un pilier de capitalisation.",
-      "citation": null,
+      "resume": "Supprimer l'âge légal de départ au profit de la seule durée de cotisation, dans un système universel avec décote et surcote, géré par les partenaires sociaux avec obligation d'équilibre.",
+      "citation": "Gabriel Attal propose de supprimer l'âge légal de départ et de ne conserver que la durée de cotisation.",
       "direction": 1,
       "justification": "Mesure ambivalente sur l'âge (ni recul ni avancée fixés) mais introduction d'une part de capitalisation : inflexion libérale.",
       "source": {
@@ -34,14 +34,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La capitalisation n'est pas décrite sur cette page : elle n'y figure que comme titre d'une autre mesure (« Retraite : une part de capitalisation fléchée vers l'innovation »). Page sans date de publication, « Mis à jour le 12 décembre 2026 » ; la date détectée (2026-08-27) est celle d'une actualité liée."
     },
     {
       "id": "gabriel-attal-economie-02",
       "axe": "economie",
       "theme": "Finances publiques",
       "resume": "Réaliser 150 milliards d'euros d'économies sur le quinquennat.",
-      "citation": null,
+      "citation": "Le candidat fixe un objectif de 150 milliards d’euros d’économies sur le quinquennat.",
       "direction": 2,
       "justification": "Baisse massive de la dépense publique.",
       "source": {
@@ -49,33 +50,34 @@
         "titre": "Gabriel Attal promet 150 milliards d’euros d’économies sur cinq ans",
         "editeur": "France Mag",
         "type": "presse",
-        "date": null
+        "date": "2026-12-04"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "gabriel-attal-economie-03",
       "axe": "economie",
       "theme": "Pouvoir d'achat",
-      "resume": "« Droit au brut » : supprimer la CSG sur les revenus du travail, financée par des économies de dépenses (CNews rapporte une version limitée aux salaires inférieurs à 3 000 euros).",
-      "citation": null,
+      "resume": "Supprimer la CSG sur les revenus d'activité, sur les 3 000 premiers euros bruts de chaque salaire, soit jusqu'à 270 euros nets de plus par mois.",
+      "citation": "Supprimer la CSG sur les revenus d'activité, sur les 3 000 premiers euros bruts de chaque salaire : jusqu'à 270 euros nets de plus par mois dès l'été 2027.",
       "direction": 1,
       "justification": "Baisse de prélèvements sur le travail compensée par des économies.",
       "source": {
-        "url": "https://attalpresident.fr/programme",
-        "titre": "Mon programme pour la présidentielle",
+        "url": "https://attalpresident.fr/programme/travail-salaires",
+        "titre": "Augmenter les salaires | Gabriel Attal 2027",
         "editeur": "attalpresident.fr (site de campagne)",
         "type": "programme",
         "date": null
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Source remplacée après lecture : la page citée à l'origine ne portait pas la mesure."
     },
     {
       "id": "gabriel-attal-economie-04",
       "axe": "economie",
       "theme": "Fonction publique",
-      "resume": "Réduire de 100 000 le nombre d'agents de l'État, sans licenciement.",
-      "citation": null,
+      "resume": "Supprimer 100 000 postes dans l'État et les collectivités, sans licenciement.",
+      "citation": "les fonctionnaires Un État qui compte cent mille agents de moins, sans licenciement, et des outils qui changent le métier.",
       "direction": 1,
       "justification": "Réduction du nombre de fonctionnaires, d'ampleur limitée et par départs non remplacés.",
       "source": {
@@ -85,14 +87,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Le titre de la mesure sur la page est « Cent mille postes en moins dans l'État et les collectivités » : la réduction ne vise pas le seul État. Page sans date."
     },
     {
       "id": "gabriel-attal-economie-05",
       "axe": "economie",
       "theme": "Droit du travail",
-      "resume": "Remplacer le Code du travail par une « Constitution du travail » courte rédigée par les partenaires sociaux et supprimer le plafond légal d'heures supplémentaires.",
-      "citation": null,
+      "resume": "Supprimer le plafond légal d'heures supplémentaires fixé par le Code du travail.",
+      "citation": "Supprimer le plafond d'heures supplémentaires fixé par le Code du travail, pour que chacun puisse travailler davantage s'il le souhaite.",
       "direction": 2,
       "justification": "Dérégulation du droit du travail.",
       "source": {
@@ -102,14 +105,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La « Constitution du travail » est absente de cette page (elle n'apparaît que comme titre, sans détail ni mention des partenaires sociaux, sur https://attalpresident.fr/programme). Page « Mis à jour le 18 décembre 2026 », sans date de publication."
     },
     {
       "id": "gabriel-attal-societe-01",
       "axe": "societe",
       "theme": "Immigration",
       "resume": "Fixer des quotas migratoires limitatifs, révisés tous les deux ans et votés par le Parlement.",
-      "citation": null,
+      "citation": "Le Parlement votera ensuite des quotas limitatifs, fixés par métier, par origine géographique et par nationalité.",
       "direction": 1,
       "justification": "Encadrement quantitatif de l'immigration, sans objectif de réduction chiffré.",
       "source": {
@@ -119,31 +123,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
-    },
-    {
-      "id": "gabriel-attal-societe-02",
-      "axe": "societe",
-      "theme": "Immigration",
-      "resume": "Système à points inspiré du Canada et « préférence travail » inscrite dans la Constitution, avec réduction de l'immigration familiale et étudiante.",
-      "citation": null,
-      "direction": 1,
-      "justification": "Restriction sélective de l'immigration.",
-      "source": {
-        "url": "https://www.franceinfo.fr/elections/presidentielle/quotas-limitatifs-pour-l-immigration-presence-dans-les-medias-de-la-sphere-bollore-gabriel-attal-profite-t-il-de-l-ete-pour-ancrer-sa-campagne-presidentielle-a-droite_8137157.html",
-        "titre": "\"Quotas limitatifs\" pour l'immigration, présence dans les médias de la sphère Bolloré… Gabriel Attal profite-t-il de l'été pour ancrer sa campagne présidentielle à droite ?",
-        "editeur": "franceinfo",
-        "type": "presse",
-        "date": null
-      },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La page précise que les quotas portent sur l'immigration de travail, définis par les partenaires sociaux puis votés tous les deux ans. « Mis à jour le 12 décembre 2026 » ; la date détectée (2026-09-06) est celle d'une actualité liée."
     },
     {
       "id": "gabriel-attal-societe-03",
       "axe": "societe",
       "theme": "Immigration",
       "resume": "Empêcher qu'un État de l'espace Schengen décide seul de régularisations massives.",
-      "citation": null,
+      "citation": "Gabriel Attal veut renforcer la coordination au sein de l'espace Schengen, pour qu'aucun État membre ne puisse plus décider seul de régularisations massives.",
       "direction": 1,
       "justification": "Limitation des régularisations.",
       "source": {
@@ -153,14 +141,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "« Mis à jour le 27 novembre 2026 » ; la date détectée (2026-08-25) est celle d'une actualité liée."
     },
     {
       "id": "gabriel-attal-societe-04",
       "axe": "societe",
       "theme": "Laïcité",
       "resume": "Contrôler les financements étrangers des lieux de culte dès 1 000 euros et dissoudre plus rapidement les associations qui refusent les lois de la République.",
-      "citation": null,
+      "citation": "Contrôler les financements étrangers des lieux de culte dès 1 000 euros",
       "direction": 1,
       "justification": "Renforcement du contrôle au nom de la laïcité et de l'ordre public.",
       "source": {
@@ -170,14 +159,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Les deux mesures figurent comme titres dans la liste du programme (second titre : « Dissoudre plus vite les associations qui refusent les lois de la République »), sans développement. Page sans date."
     },
     {
       "id": "gabriel-attal-societe-05",
       "axe": "societe",
       "theme": "Justice",
       "resume": "Recruter 3 000 magistrats et greffiers et construire prisons et centres de rétention par une loi d'urgence.",
-      "citation": null,
+      "citation": "Recruter 3 000 magistrats et greffiers pour raccourcir les délais de jugement",
       "direction": 1,
       "justification": "Renforcement de la chaîne pénale et de la rétention.",
       "source": {
@@ -187,14 +177,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Les deux mesures figurent comme titres dans la liste du programme (second titre : « Construire prisons et centres de rétention par une loi d'urgence »), sans développement. Page sans date."
     },
     {
       "id": "gabriel-attal-societe-06",
       "axe": "societe",
       "theme": "Justice pénale",
       "resume": "Supprimer le juge de l'application des peines et réécrire le Code de procédure pénale.",
-      "citation": null,
+      "citation": "Il propose des mesures choc pour rétablir l'ordre républicain, passant par la suppression du juge de l'application des peines et la fin des remises automatiques de peine.",
       "direction": 1,
       "justification": "Durcissement de l'exécution des peines.",
       "source": {
@@ -202,16 +193,17 @@
         "titre": "Gabriel Attal propose une grande réforme institutionnelle",
         "editeur": "attalpresident.fr (site de campagne)",
         "type": "declaration",
-        "date": null
+        "date": "2026-08-02"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La phrase suivante de la page porte la « réécriture complète du Code de procédure pénale »."
     },
     {
       "id": "gabriel-attal-europe-01",
       "axe": "europe",
       "theme": "Fédéralisme",
-      "resume": "« États-Unis d'Europe » : saut fédéral économique, technologique et écologique porté par un noyau de pays volontaires, avec un président élu au suffrage universel à l'échelle du continent.",
-      "citation": null,
+      "resume": "« États-Unis d'Europe » : une « économie unique » (convergence des impôts, droit du travail commun, budget commun et Trésor européen) engagée avec un noyau de pays volontaires, avec un président élu au suffrage universel lors d'un scrutin paneuropéen ; les compétences régaliennes restent aux États.",
+      "citation": "Ils mettront fin à « l'Europe des sommets » : un Parlement formé des députés européens des pays participants, sans institution supplémentaire et un président élu au suffrage universel lors d'un véritable scrutin pan-européen.",
       "direction": 2,
       "justification": "Fédéralisme assumé : marqueur fort du pôle intégration.",
       "source": {
@@ -221,14 +213,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne parle pas de « saut fédéral » (elle évoque une « intégration économique, technologique et écologique renforcée ») et précise qu'« il ne s'agit pas de créer un nouveau pays ». « Mis à jour le 12 décembre 2026 » ; la date détectée (2026-09-17) est celle du discours de Reims cité en actualité."
     },
     {
       "id": "gabriel-attal-europe-02",
       "axe": "europe",
       "theme": "Défense",
       "resume": "Instaurer une préférence européenne dans la commande publique de défense.",
-      "citation": null,
+      "citation": "Gabriel Attal veut augmenter la part européenne des achats de défense français dès le premier budget, puis défendre la même règle au Conseil européen comme condition des financements communs.",
       "direction": 1,
       "justification": "Intégration industrielle de défense.",
       "source": {
@@ -238,14 +231,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "« Mis à jour le 23 novembre 2026 » ; pas de date de publication sur la page."
     },
     {
       "id": "gabriel-attal-europe-03",
       "axe": "europe",
       "theme": "Défense",
       "resume": "Créer un « dôme de fer » européen contre les missiles et les drones avec une coalition de pays volontaires.",
-      "citation": null,
+      "citation": "Il veut avancer en constituant une coalition de pays volontaires, avec l'Italie, l'Espagne, la Pologne ou le Royaume-Uni, sans attendre que les vingt-sept avancent à la même vitesse.",
       "direction": 1,
       "justification": "Capacité de défense commune, hors cadre à vingt-sept.",
       "source": {
@@ -255,14 +249,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "« Mis à jour le 23 novembre 2026 » ; la date détectée (2026-06-16) est celle d'une actualité liée."
     },
     {
       "id": "gabriel-attal-europe-04",
       "axe": "europe",
       "theme": "Défense",
       "resume": "Créer une agence européenne pour les projets de recherche avancée de défense.",
-      "citation": null,
+      "citation": "Gabriel Attal veut créer une véritable DARPA (Defense Advanced Research Projects Agency) européenne, agence d'innovation militaire à l'échelle du continent.",
       "direction": 1,
       "justification": "Nouvelle structure européenne commune.",
       "source": {
@@ -272,14 +267,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "« Mis à jour le 12 décembre 2026 » ; la date détectée (2026-06-16) est celle d'une actualité liée."
     },
     {
       "id": "gabriel-attal-europe-05",
       "axe": "europe",
       "theme": "Budget européen",
-      "resume": "Dette commune européenne pour financer l'adaptation climatique et planification écologique à l'échelle européenne.",
-      "citation": null,
+      "resume": "Recourir à un endettement commun européen pour financer l'adaptation au changement climatique, et développer les interconnexions énergétiques, le stockage et l'économie circulaire.",
+      "citation": "Sur le plan environnemental, le candidat souhaite développer les interconnexions énergétiques et les capacités de stockage, favoriser l'économie circulaire et recourir à un endettement commun pour financer l'adaptation au changement climatique.",
       "direction": 2,
       "justification": "Nouvelles ressources et compétences communes de l'UE.",
       "source": {
@@ -287,16 +283,17 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal",
         "editeur": "Toute l'Europe",
         "type": "presse",
-        "date": null
+        "date": "2026-12-16"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La « planification écologique à l'échelle européenne » ne figure pas sur la page."
     },
     {
       "id": "gabriel-attal-ecologie-01",
       "axe": "ecologie",
       "theme": "Climat",
       "resume": "Réduire de moitié les émissions de gaz à effet de serre en dix ans, par le nucléaire et les énergies renouvelables.",
-      "citation": null,
+      "citation": "Le cap est chiffré et s’inscrit dans un calendrier : réduire de moitié les émissions de gaz à effet de serre en dix ans. Le moyen est clair : un investissement simultané dans le nucléaire et les énergies renouvelables.",
       "direction": 1,
       "justification": "Objectif climatique ambitieux, sans interdiction ni sobriété contraignante.",
       "source": {
@@ -306,48 +303,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
-    },
-    {
-      "id": "gabriel-attal-ecologie-02",
-      "axe": "ecologie",
-      "theme": "Énergies fossiles",
-      "resume": "Ramener la part des énergies fossiles dans la consommation de 60 % à 30 % en 2035, puis à zéro en 2050.",
-      "citation": null,
-      "direction": 1,
-      "justification": "Trajectoire de sortie des fossiles à l'horizon 2050, sans accélération de rupture.",
-      "source": {
-        "url": "https://attalpresident.fr/programme",
-        "titre": "Mon programme pour la présidentielle",
-        "editeur": "attalpresident.fr (site de campagne)",
-        "type": "programme",
-        "date": null
-      },
-      "verification": "non_verifiee"
-    },
-    {
-      "id": "gabriel-attal-ecologie-03",
-      "axe": "ecologie",
-      "theme": "Nucléaire",
-      "resume": "Mettre en chantier 14 nouveaux réacteurs nucléaires.",
-      "citation": null,
-      "direction": 0,
-      "justification": "Nucléaire : non codé sur l'axe selon le protocole.",
-      "source": {
-        "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
-        "titre": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
-        "editeur": "franceinfo",
-        "type": "presse",
-        "date": null
-      },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "« Mis à jour le 27 novembre 2026 » ; la date détectée (2026-05-30) est celle du meeting cité en actualité."
     },
     {
       "id": "gabriel-attal-institutions-01",
       "axe": "institutions",
       "theme": "Référendum",
       "resume": "Instaurer une journée référendaire annuelle sur les grands choix du pays et faciliter les référendums locaux.",
-      "citation": null,
+      "citation": "Gabriel Attal propose d'instaurer chaque année, à date fixe, une journée référendaire sur les grands choix du pays.",
       "direction": 1,
       "justification": "Élargissement de la démocratie directe sans changement de régime.",
       "source": {
@@ -357,14 +321,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ajoute : « Il veut aussi faciliter le recours aux référendums locaux ». « Mis à jour le 12 décembre 2026 » ; la date détectée (2026-08-02) est celle de l'entretien au JDD cité en actualité."
     },
     {
       "id": "gabriel-attal-institutions-02",
       "axe": "institutions",
       "theme": "Parlement",
-      "resume": "Réduire le nombre de parlementaires à 350 députés et 200 sénateurs, dans une réforme institutionnelle soumise au vote des Français.",
-      "citation": null,
+      "resume": "Réduire le nombre de parlementaires de 577 à 350 députés et de 348 à 200 sénateurs, dans le cadre d'une réforme institutionnelle annoncée comme « la plus grande depuis 1958 ».",
+      "citation": "Il promet une baisse du nombre de parlementaires de «577 députés à 350 et de 348 sénateurs à 200», pour plus «d'efficacité» et économiser «plusieurs centaines de millions d'euros» par an.",
       "direction": 0,
       "justification": "Réforme d'ampleur mais sans effet univoque sur l'équilibre exécutif/Parlement : codée médiane.",
       "source": {
@@ -374,7 +339,8 @@
         "type": "presse",
         "date": "2026-08-02"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "L'article de CNews ne dit pas que cette réforme serait soumise au vote des Français (il mentionne seulement un référendum annuel)."
     }
   ]
 }

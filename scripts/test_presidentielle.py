@@ -117,5 +117,37 @@ class TestCouchesParti(unittest.TestCase):
         self.assertEqual(data["candidats"][0]["verification_bilan"]["non_verifiee"], 4)
 
 
+class TestPrudence(unittest.TestCase):
+    DOM = {"exemple-tv.fr": "Exemple TV"}
+
+    def _m(self, url, type_, verif):
+        return {"axe": "economie", "direction": 2, "verification": verif,
+                "source": {"url": url, "type": type_}}
+
+    def test_sous_domaine_reconnu(self):
+        self.assertEqual(bp.media_prudence("https://www.exemple-tv.fr/a", self.DOM), "Exemple TV")
+        self.assertIsNone(bp.media_prudence("https://pasexemple-tv.fr/a", self.DOM))
+
+    def test_presse_engagee_non_comptee(self):
+        m = bp.annoter_prudence(self._m("https://www.exemple-tv.fr/a", "presse", "source_lue"), self.DOM)
+        self.assertFalse(m["comptee"])
+
+    def test_declaration_comptee_seulement_si_lue(self):
+        u = "https://www.exemple-tv.fr/a"
+        self.assertTrue(bp.annoter_prudence(self._m(u, "declaration", "source_lue"), self.DOM)["comptee"])
+        self.assertFalse(bp.annoter_prudence(self._m(u, "declaration", "extrait_recherche"), self.DOM)["comptee"])
+
+    def test_autre_media_compte(self):
+        m = bp.annoter_prudence(self._m("https://autre.fr/a", "presse", "non_verifiee"), self.DOM)
+        self.assertTrue(m["comptee"])
+        self.assertIsNone(m["prudence"])
+
+    def test_score_ignore_les_non_comptees(self):
+        ms = [dict(self._m("https://autre.fr/a", "presse", "source_lue"), direction=-2) for _ in range(3)]
+        ms += [bp.annoter_prudence(self._m("https://www.exemple-tv.fr/a", "presse", "source_lue"), self.DOM)]
+        self.assertEqual(bp.scores_candidat(ms, "x")["economie"]["score"], -10)
+        self.assertEqual(bp.scores_candidat(ms, "x")["economie"]["n"], 3)
+
+
 if __name__ == "__main__":
     unittest.main()

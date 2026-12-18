@@ -71,7 +71,7 @@
       "axe": "economie",
       "theme": "Retraites",
       "resume": "Le programme retraites de l'UPR prévoit le maintien du système par répartition, à inscrire dans la Constitution, le refus de la capitalisation et le gel de la durée de cotisation et de l'âge légal.",
-      "citation": null,
+      "citation": "d’inscrire dans la Constitution le principe de la retraite par répartition , qui est sous la menace constante des fonds de pension",
       "direction": -1,
       "justification": "Défense de la répartition et refus de tout recul de l'âge : va dans le sens du pôle interventionniste sans mesure nouvelle de rupture, −1. Texte antérieur à la campagne 2027.",
       "source": {
@@ -79,16 +79,17 @@
         "titre": "UPR - Le programme de François Asselineau pour les Retraites",
         "editeur": "UPR",
         "type": "programme",
-        "date": null
+        "date": "2021-06-09"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Communiqué du 9 juin 2021, pour la présidentielle de 2022 ; il prévoit d'arrêter l'augmentation du nombre d'annuités (plafonné à 41) et tout report de l'âge légal."
     },
     {
       "id": "francois-asselineau-societe-01",
       "axe": "societe",
       "theme": "Nationalité",
       "resume": "Lors d'une réunion publique consacrée à l'immigration, propose de réformer le droit du sol pour réserver la nationalité française à ceux qui la détiennent déjà et à leurs descendants.",
-      "citation": null,
+      "citation": "L’UPR VEUT réformer le droit du sol pour réserver la nationalité française aux 67 millions de Français qui d’ores et déjà la détiennent, et à leurs descendants.",
       "direction": 1,
       "justification": "Restriction de l'accès à la nationalité : va dans le sens du pôle national ; +1 faute de précision sur le dispositif. Texte non daté dans les résultats.",
       "source": {
@@ -96,16 +97,17 @@
         "titre": "Réunion publique de François Asselineau à Toulouse : « Que faire face au défi migratoire ? »",
         "editeur": "UPR",
         "type": "declaration",
-        "date": null
+        "date": "2023-10-31"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Page datée du 31 octobre 2023."
     },
     {
       "id": "francois-asselineau-institutions-01",
       "axe": "institutions",
       "theme": "RIC et révision constitutionnelle",
       "resume": "Le programme 2022 de l'UPR prévoit la création du référendum d'initiative citoyenne et l'obligation d'un référendum pour toute révision de la Constitution.",
-      "citation": null,
+      "citation": "Nous proposerons ainsi aux Français de modifier la constitution pour : • Créer le Référendum d’initiative citoyenne (RIC) ;",
       "direction": 2,
       "justification": "RIC et référendum constitutionnel obligatoire : marqueurs de transformation démocratique. Programme de 2022, le programme 2027 n'étant pas publié.",
       "source": {
@@ -115,7 +117,8 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La même liste comprend : « Imposer le recours au référendum pour toute future révision de la Constitution »."
     },
     {
       "id": "francois-asselineau-institutions-02",

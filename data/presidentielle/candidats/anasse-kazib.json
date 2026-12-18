@@ -20,7 +20,7 @@
       "axe": "economie",
       "theme": "Temps de travail",
       "resume": "Passer à la semaine de 28 heures sans baisse de salaire.",
-      "citation": null,
+      "citation": "propose comme première mesure le passage à la semaine de 28 heures sans baisse des salaires.",
       "direction": -2,
       "justification": "Réduction légale forte du temps de travail à salaire constant : rupture interventionniste.",
       "source": {
@@ -28,16 +28,17 @@
         "titre": "Anasse 2027 : 28 heures sans baisse de salaire, travailler moins et travailler tous",
         "editeur": "Révolution Permanente",
         "type": "programme",
-        "date": null
+        "date": "2026-11-19"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La date ne comporte pas d'année dans le texte (« 19 novembre ») ; année issue de la détection automatique."
     },
     {
       "id": "anasse-kazib-economie-02",
       "axe": "economie",
       "theme": "Salaires",
-      "resume": "Porter le SMIC à 2 000 euros et indexer tous les salaires sur l'inflation.",
-      "citation": null,
+      "resume": "Porter le SMIC à 2 000 euros.",
+      "citation": "En 2027, elle veut porter des revendications urgentes comme l’augmentation du SMIC à 2000€, la retraite à 60 ans, mais surtout s’attaquer au pouvoir des patrons sur nos vies, à l’impérialisme français et remettre à l’ordre du jour la perspective communiste.",
       "direction": -2,
       "justification": "Hausse des minima et indexation générale. Source non confrontée : la position figure dans les publications de campagne de Révolution Permanente, sans que l'article exact ait pu être établi.",
       "source": {
@@ -45,16 +46,17 @@
         "titre": "Anasse Kazib 2027 : découvre la campagne et rejoins les assemblées ouvertes partout en France !",
         "editeur": "Révolution Permanente",
         "type": "programme",
-        "date": null
+        "date": "2026-09-11"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "L'indexation des salaires sur l'inflation ne figure pas sur cette page. Elle apparaît (« SMIC à 2 000 euros et indexation des salaires ») dans l'article du 14 octobre sur l'assemblée de Saint-Denis (page source de societe-01), sans la précision « sur l'inflation ». Date sans année dans le texte."
     },
     {
       "id": "anasse-kazib-economie-03",
       "axe": "economie",
       "theme": "Retraites",
-      "resume": "Retraite à 60 ans, et à 55 ans pour les métiers pénibles, sans condition d'annuités.",
-      "citation": null,
+      "resume": "Retraite à 60 ans.",
+      "citation": "En 2027, elle veut porter des revendications urgentes comme l’augmentation du SMIC à 2000€, la retraite à 60 ans, mais surtout s’attaquer au pouvoir des patrons sur nos vies, à l’impérialisme français et remettre à l’ordre du jour la perspective communiste.",
       "direction": -2,
       "justification": "Retraite plus tôt : marqueur du pôle −2. Source non confrontée : la position figure dans les publications de campagne de Révolution Permanente, sans que l'article exact ait pu être établi.",
       "source": {
@@ -62,33 +64,17 @@
         "titre": "Anasse Kazib 2027 : découvre la campagne et rejoins les assemblées ouvertes partout en France !",
         "editeur": "Révolution Permanente",
         "type": "programme",
-        "date": null
+        "date": "2026-09-11"
       },
-      "verification": "non_verifiee"
-    },
-    {
-      "id": "anasse-kazib-economie-04",
-      "axe": "economie",
-      "theme": "Propriété",
-      "resume": "Exproprier sans indemnité ni rachat TotalEnergies et les entreprises aéronautiques liées à l'armement, et accorder une augmentation générale des salaires de 500 euros.",
-      "citation": null,
-      "direction": -2,
-      "justification": "Expropriation sans indemnité : au-delà de la nationalisation citée au pôle −2. Source non confrontée : la position figure dans les publications de campagne de Révolution Permanente, sans que l'article exact ait pu être établi.",
-      "source": {
-        "url": "https://www.revolutionpermanente.fr/S-affronter-au-patronat-radicalise-a-Toulouse-Revolution-Permanente-lance-la-campagne-d-Anasse",
-        "titre": "« S'affronter au patronat radicalisé » : à Toulouse, Révolution Permanente lance la campagne d'Anasse Kazib",
-        "editeur": "Révolution Permanente",
-        "type": "declaration",
-        "date": null
-      },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La page ne mentionne ni le départ à 55 ans pour les métiers pénibles ni l'absence de condition d'annuités. Date sans année dans le texte."
     },
     {
       "id": "anasse-kazib-societe-01",
       "axe": "societe",
       "theme": "Immigration",
-      "resume": "Régulariser tous les sans-papiers et instaurer la liberté de circulation et d'installation.",
-      "citation": null,
+      "resume": "Régulariser tous les sans-papiers.",
+      "citation": "SMIC à 2 000 euros et indexation des salaires, semaine de 28 heures, 15 élèves par classe, fin de Parcoursup, régularisation de tous les sans-papiers, expropriation des grands groupes.",
       "direction": -2,
       "justification": "Régularisation générale et liberté d'installation : marqueurs forts du pôle ouvert.",
       "source": {
@@ -96,84 +82,17 @@
         "titre": "Anasse Kazib 2027 : à Saint-Denis, un lancement de campagne sous le signe de la révolte lycéenne",
         "editeur": "Révolution Permanente",
         "type": "declaration",
-        "date": null
+        "date": "2026-10-14"
       },
-      "verification": "extrait_recherche"
-    },
-    {
-      "id": "anasse-kazib-societe-02",
-      "axe": "societe",
-      "theme": "Rétention",
-      "resume": "Ouvrir les frontières et fermer les centres de rétention.",
-      "citation": null,
-      "direction": -2,
-      "justification": "Suppression de la rétention administrative : pôle ouvert. Source non confrontée : la position figure dans les publications de campagne de Révolution Permanente, sans que l'article exact ait pu être établi.",
-      "source": {
-        "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France",
-        "titre": "Anasse Kazib 2027 : découvre la campagne et rejoins les assemblées ouvertes partout en France !",
-        "editeur": "Révolution Permanente",
-        "type": "programme",
-        "date": null
-      },
-      "verification": "non_verifiee"
-    },
-    {
-      "id": "anasse-kazib-societe-03",
-      "axe": "societe",
-      "theme": "Libertés publiques",
-      "resume": "Abroger l'ensemble des lois qualifiées d'autoritaires et racistes, « de la loi de 2004 à la loi séparatisme ».",
-      "citation": null,
-      "direction": -2,
-      "justification": "Abrogation d'interdictions à motif religieux et de lois sécuritaires : pôle libertaire. Source non confrontée : la position figure dans les publications de campagne de Révolution Permanente, sans que l'article exact ait pu être établi.",
-      "source": {
-        "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France",
-        "titre": "Anasse Kazib 2027 : découvre la campagne et rejoins les assemblées ouvertes partout en France !",
-        "editeur": "Révolution Permanente",
-        "type": "programme",
-        "date": null
-      },
-      "verification": "non_verifiee"
-    },
-    {
-      "id": "anasse-kazib-societe-04",
-      "axe": "societe",
-      "theme": "Police",
-      "resume": "Dissoudre immédiatement les corps spéciaux de police (BAC, BRAV, CRS…) et interdire les armes dites non létales.",
-      "citation": null,
-      "direction": -2,
-      "justification": "Limitation forte des pouvoirs de police. Source non confrontée : la position figure dans les publications de campagne de Révolution Permanente, sans que l'article exact ait pu être établi.",
-      "source": {
-        "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France",
-        "titre": "Anasse Kazib 2027 : découvre la campagne et rejoins les assemblées ouvertes partout en France !",
-        "editeur": "Révolution Permanente",
-        "type": "programme",
-        "date": null
-      },
-      "verification": "non_verifiee"
-    },
-    {
-      "id": "anasse-kazib-europe-01",
-      "axe": "europe",
-      "theme": "Union européenne",
-      "resume": "Rejette l'Union européenne, qualifiée d'« Europe du patronat » fondée sur le réarmement, et lui oppose une Europe des travailleurs et des peuples.",
-      "citation": null,
-      "direction": 0,
-      "justification": "Rejet de l'UE actuelle sans repli national revendiqué (perspective internationaliste) : position non alignée sur l'axe, codée 0. Source non confrontée : la position figure dans les publications de campagne de Révolution Permanente, sans que l'article exact ait pu être établi.",
-      "source": {
-        "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France",
-        "titre": "Anasse Kazib 2027 : découvre la campagne et rejoins les assemblées ouvertes partout en France !",
-        "editeur": "Révolution Permanente",
-        "type": "programme",
-        "date": null
-      },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "La liberté de circulation et d'installation ne figure pas sur la page. Date sans année dans le texte."
     },
     {
       "id": "anasse-kazib-ecologie-01",
       "axe": "ecologie",
       "theme": "Planification",
       "resume": "Exproprier les secteurs stratégiques sous contrôle des travailleurs pour mettre en place une planification écologique.",
-      "citation": null,
+      "citation": "C’est pour ça qu’on défend l’expropriation des secteurs stratégiques sous contrôle des travailleurs, pour mettre en place une véritable planification écologique",
       "direction": 1,
       "justification": "Planification écologique revendiquée, sans objectif ni interdiction sectorielle trouvés : +1.",
       "source": {
@@ -181,16 +100,17 @@
         "titre": "Anasse Kazib dans Reporterre : grève générale et écologie révolutionnaire dans la campagne de 2027",
         "editeur": "Révolution Permanente",
         "type": "declaration",
-        "date": null
+        "date": "2026-11-05"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Date sans année dans le texte (« 5 novembre »)."
     },
     {
       "id": "anasse-kazib-institutions-01",
       "axe": "institutions",
       "theme": "Régime politique",
-      "resume": "Supprimer la présidence de la République, le Sénat et le Conseil constitutionnel au profit d'une assemblée unique cumulant pouvoirs législatif et exécutif, composée d'élus pour deux ans, révocables et payés au salaire médian.",
-      "citation": null,
+      "resume": "Abolir la présidence de la République et le Sénat au profit d'une assemblée unique réunissant pouvoirs législatif et exécutif, dont les membres seraient révocables et payés au salaire médian.",
+      "citation": "C’est pourquoi Anasse Kazib défend l’abolition de la présidence de la République et du Sénat, et leur remplacement par une Assemblée unique, qui réunisse les pouvoirs législatif et exécutif, dont les membres doivent être révocables et payés au salaire médian",
       "direction": 2,
       "justification": "Suppression de la fonction présidentielle et révocabilité des élus : transformation démocratique de rupture (le candidat se dit par ailleurs opposé à une VIe République).",
       "source": {
@@ -198,9 +118,10 @@
         "titre": "Anasse 2027 : en finir avec les politiciens professionnels, des élus révocables payés comme des infirmières !",
         "editeur": "Révolution Permanente",
         "type": "programme",
-        "date": null
+        "date": "2026-11-20"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page ne mentionne ni la suppression du Conseil constitutionnel ni un mandat de deux ans. Date sans année dans le texte."
     }
   ],
   "famille": "gauche_radicale"

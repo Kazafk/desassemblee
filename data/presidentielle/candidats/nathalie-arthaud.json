@@ -20,7 +20,7 @@
       "axe": "economie",
       "theme": "Salaires",
       "resume": "Augmenter les salaires, retraites et pensions, porter le SMIC à 2 200 euros et les indexer sur l'inflation.",
-      "citation": "Exigeons L'AUGMENTATION des salaires, des retraites et des pensions, le SMIC à 2 200 € et leur INDEXATION sur l'inflation.",
+      "citation": "pensions, le SMIC à 2 200 € et leur INDEXATION sur l’inflation.",
       "direction": -2,
       "justification": "Hausse des minima et indexation générale : pôle interventionniste. Des présentations de presse citent encore un minimum de 2 000 euros net.",
       "source": {
@@ -28,60 +28,10 @@
         "titre": "Dépliant de campagne de Nathalie Arthaud",
         "editeur": "nathalie-arthaud.info (Lutte ouvrière)",
         "type": "programme",
-        "date": null
+        "date": "2026-11-03"
       },
-      "verification": "extrait_recherche"
-    },
-    {
-      "id": "nathalie-arthaud-economie-02",
-      "axe": "economie",
-      "theme": "Emploi",
-      "resume": "Interdire les licenciements.",
-      "citation": null,
-      "direction": -2,
-      "justification": "Interdiction légale des licenciements : rupture interventionniste.",
-      "source": {
-        "url": "https://www.lutte-ouvriere.org/portail/revue-de-presse/nathalie-arthaud-candidature-revolutionnaire-2027-face-recomposition-gauche-194900.html",
-        "titre": "Nathalie Arthaud : une candidature « révolutionnaire » pour 2027 face à la recomposition de la gauche",
-        "editeur": "Lutte ouvrière (revue de presse)",
-        "type": "presse",
-        "date": null
-      },
-      "verification": "extrait_recherche"
-    },
-    {
-      "id": "nathalie-arthaud-economie-03",
-      "axe": "economie",
-      "theme": "Retraites",
-      "resume": "Revenir à la retraite à 60 ans.",
-      "citation": null,
-      "direction": -2,
-      "justification": "Retraite plus tôt : marqueur du pôle −2.",
-      "source": {
-        "url": "https://www.lutte-ouvriere.org/portail/revue-de-presse/nathalie-arthaud-candidature-revolutionnaire-2027-face-recomposition-gauche-194900.html",
-        "titre": "Nathalie Arthaud : une candidature « révolutionnaire » pour 2027 face à la recomposition de la gauche",
-        "editeur": "Lutte ouvrière (revue de presse)",
-        "type": "presse",
-        "date": null
-      },
-      "verification": "extrait_recherche"
-    },
-    {
-      "id": "nathalie-arthaud-economie-04",
-      "axe": "economie",
-      "theme": "Propriété",
-      "resume": "Exproprier les grands groupes et abolir le secret des affaires.",
-      "citation": null,
-      "direction": -2,
-      "justification": "Expropriation : au-delà de la nationalisation citée au pôle −2.",
-      "source": {
-        "url": "https://www.lutte-ouvriere.org/portail/revue-de-presse/nathalie-arthaud-candidature-revolutionnaire-2027-face-recomposition-gauche-194900.html",
-        "titre": "Nathalie Arthaud : une candidature « révolutionnaire » pour 2027 face à la recomposition de la gauche",
-        "editeur": "Lutte ouvrière (revue de presse)",
-        "type": "presse",
-        "date": null
-      },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Dépliant en colonnes : la phrase complète (« Exigeons L’AUGMENTATION des salaires, des retraites et des pensions, le SMIC à 2 200 € et leur INDEXATION sur l’inflation. ») s'étend sur deux lignes ; texte signé « Le 3 novembre 2026 »."
     },
     {
       "id": "nathalie-arthaud-economie-05",
@@ -96,16 +46,17 @@
         "titre": "Dépliant de campagne de Nathalie Arthaud",
         "editeur": "nathalie-arthaud.info (Lutte ouvrière)",
         "type": "programme",
-        "date": null
+        "date": "2026-11-03"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Texte du dépliant, réparti sur plusieurs lignes d'une colonne (aucun passage continu citable) : « Les travailleurs doivent CONTRÔLER L’ÉCONOMIE en rendant publiques les comptabilités des entreprises et des fortunes privées. »"
     },
     {
       "id": "nathalie-arthaud-societe-01",
       "axe": "societe",
       "theme": "Immigration",
       "resume": "Régulariser tous les sans-papiers et mettre fin aux expulsions.",
-      "citation": null,
+      "citation": "c’est pour dire une chose et une seule : à bas les barbelés, les traques, les expulsions ! A bas l’Europe-forteresse ! Aujourd'hui comme hier, régularisation de tous les sans-papiers",
       "direction": -2,
       "justification": "Régularisation générale : marqueur fort du pôle ouvert. Source non confrontée (le discours exact n'a pas pu être identifié avec certitude).",
       "source": {
@@ -113,16 +64,17 @@
         "titre": "Fête de Lutte ouvrière 2026 : discours de Nathalie Arthaud (dimanche)",
         "editeur": "Lutte ouvrière",
         "type": "declaration",
-        "date": null
+        "date": "2026-05-28"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Discours du 24 mai 2026, publié le 28 mai 2026."
     },
     {
       "id": "nathalie-arthaud-societe-02",
       "axe": "societe",
       "theme": "Frontières",
       "resume": "Instaurer la liberté de circulation et d'installation pour tous.",
-      "citation": null,
+      "citation": "Aujourd'hui comme hier, régularisation de tous les sans-papiers, liberté de circulation et d’installation pour chaque être humain de cette planète !",
       "direction": -2,
       "justification": "Liberté d'installation : marqueur fort du pôle ouvert. Source non confrontée (le discours exact n'a pas pu être identifié avec certitude).",
       "source": {
@@ -130,16 +82,17 @@
         "titre": "Fête de Lutte ouvrière 2026 : discours de Nathalie Arthaud (dimanche)",
         "editeur": "Lutte ouvrière",
         "type": "declaration",
-        "date": null
+        "date": "2026-05-28"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Discours du 24 mai 2026, publié le 28 mai 2026."
     },
     {
       "id": "nathalie-arthaud-europe-01",
       "axe": "europe",
       "theme": "Union européenne",
       "resume": "Rejette à la fois le projet d'armée européenne et de « sursaut européen » et le souverainisme, le protectionnisme et le patriotisme économique, au nom de l'internationalisme des travailleurs.",
-      "citation": null,
+      "citation": "Ils défendent tous le drapeau bleu blanc rouge et tous n’ont que le souverainisme et le patriotisme économique à la bouche.",
       "direction": 0,
       "justification": "Refus simultané des deux pôles de l'axe (intégration de défense et souverainisme) : position ambivalente, codée 0.",
       "source": {
@@ -147,16 +100,17 @@
         "titre": "Meeting du 14 février 2026 : discours de Nathalie Arthaud",
         "editeur": "Lutte ouvrière",
         "type": "declaration",
-        "date": "2026-02-14"
+        "date": "2026-02-16"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Discours du 14 février 2026 ; la page oppose aussi « au nationalisme (…) l’internationalisme des travailleurs » et critique les appels à une armée européenne et au « sursaut européen »."
     },
     {
       "id": "nathalie-arthaud-ecologie-01",
       "axe": "ecologie",
       "theme": "Planification",
-      "resume": "Retirer aux groupes privés la direction de l'industrie et des transports au profit d'une économie planifiée à l'échelle mondiale ; pas de mesures sectorielles détaillées (campagne 2022).",
-      "citation": "économie rationnelle, concertée et planifiée, à l'échelle de la planète",
+      "resume": "Passer d'une économie libérale à une économie étatique pour la gestion de l'industrie et des transports, avec une planification nationale et internationale des questions écologiques ; pas de mesures sectorielles détaillées (campagne 2022, analyse des Shifters rapportée par franceinfo).",
+      "citation": "\"l'organisation sociale des entreprises, la critique du marché CO2 et le fait de passer d'une économie libérale à une économie étatique pour la gestion de l'industrie et des transports\"",
       "direction": 1,
       "justification": "Planification revendiquée, mais sans objectif ni interdiction sectorielle : +1. Position relevée lors de la campagne 2022, faute de source plus récente.",
       "source": {
@@ -164,16 +118,17 @@
         "titre": "Présidentielle : le programme de Nathalie Arthaud est-il dans les clous des objectifs climatiques de la France ?",
         "editeur": "franceinfo",
         "type": "presse",
-        "date": null
+        "date": "2022-03-29"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page date de la campagne 2022 ; la citation actuelle (« économie rationnelle, concertée et planifiée, à l'échelle de la planète ») n'y figure pas."
     },
     {
       "id": "nathalie-arthaud-ecologie-02",
       "axe": "ecologie",
       "theme": "Nucléaire",
       "resume": "Ne se dit pas opposée au nucléaire en tant que tel, mais à sa mise en œuvre dans un système capitaliste (campagne 2022).",
-      "citation": null,
+      "citation": "\"Elle déclare néanmoins ne pas être opposée au nucléaire en tant que tel, mais à sa mise en œuvre dans un système capitaliste\"",
       "direction": 0,
       "justification": "Le nucléaire n'est pas codé sur l'axe (protocole) : direction 0. Position relevée lors de la campagne 2022.",
       "source": {
@@ -181,9 +136,10 @@
         "titre": "Présidentielle : le programme de Nathalie Arthaud est-il dans les clous des objectifs climatiques de la France ?",
         "editeur": "franceinfo",
         "type": "presse",
-        "date": null
+        "date": "2022-03-29"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "La page date de la campagne 2022 ; la phrase est une analyse des Shifters rapportée par franceinfo."
     }
   ],
   "famille": "gauche_radicale"

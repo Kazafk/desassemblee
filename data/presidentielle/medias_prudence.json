@@ -1,0 +1,8 @@
+{
+  "_note": "Médias à ligne éditoriale ouvertement engagée, à manier avec précaution (protocole, principe 6). Liste éditoriale, non exhaustive et révisable : ajouter un domaine ici suffit pour que la règle s'applique.",
+  "domaines": {
+    "cnews.fr": "CNews",
+    "europe1.fr": "Europe 1",
+    "bfmtv.com": "BFMTV"
+  }
+}

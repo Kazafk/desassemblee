@@ -24,7 +24,7 @@
       "axe": "europe",
       "theme": "Sortie de l'UE",
       "resume": "Le projet des Patriotes fait de la sortie de la France de l'Union européenne (Frexit) sa mesure centrale.",
-      "citation": "Le Frexit est ainsi la clé de voûte du projet des Patriotes",
+      "citation": "Le Frexit est ainsi la clé de voûte du",
       "direction": -2,
       "justification": "Sortie de l'UE : marqueur fort du pôle souverainiste.",
       "source": {
@@ -34,14 +34,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Citation coupée par la mise en page en colonnes du PDF (suite : « projet des Patriotes »). Livret « édition 2026-2027 », sans date précise."
     },
     {
       "id": "florian-philippot-europe-02",
       "axe": "europe",
       "theme": "Sortie de l'euro",
       "resume": "Le projet prévoit la sortie de l'euro par une loi instaurant un nouveau franc, avec conversion automatique des comptes et des contrats.",
-      "citation": null,
+      "citation": "monétaire nationale, instituant le nouveau franc.",
       "direction": -2,
       "justification": "Abandon de la monnaie unique : rupture souverainiste, −2.",
       "source": {
@@ -51,14 +52,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Le texte prévoit aussi « la conversion automatique des comptes, salaires, contrats et dettes relevant du droit français »."
     },
     {
       "id": "florian-philippot-europe-03",
       "axe": "europe",
       "theme": "Schengen et CEDH",
       "resume": "La profession de foi des Patriotes aux européennes de 2024 prévoit de sortir de l'espace Schengen et de la Convention européenne des droits de l'homme.",
-      "citation": "Sortir de l'espace Schengen et de la CEDH",
+      "citation": "Sortir de l’espace Schengen et de la CEDH",
       "direction": -2,
       "justification": "Sortie de dispositifs européens communs : rupture souverainiste, −2.",
       "source": {
@@ -68,14 +70,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Profession de foi des élections européennes du 9 juin 2024 (liste menée par Florian Philippot) ; pas de date de publication."
     },
     {
       "id": "florian-philippot-societe-01",
       "axe": "societe",
       "theme": "Immigration",
       "resume": "Le projet vise un retour à des flux d'immigration extrêmement limités, la reconduite à la frontière des personnes sans titre de séjour et une exigence d'assimilation pour les étrangers.",
-      "citation": null,
+      "citation": "flux extrêmement limités et en reconduisant aux frontières ceux qui n’ont rien à faire en",
       "direction": 2,
       "justification": "Quasi-arrêt de l'immigration et assimilation exigée : marqueur fort du pôle national.",
       "source": {
@@ -85,14 +88,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Le texte vise « ceux qui n’ont rien à faire en France » et, plus loin, « renvoyer les clandestins chez eux » ; les étrangers devront « choisir une parfaite assimilation à notre pays ou partir »."
     },
     {
       "id": "florian-philippot-economie-01",
       "axe": "economie",
       "theme": "Retraites",
-      "resume": "Le projet propose de baisser l'âge de départ à la retraite ; la charte du parti prévoit de pérenniser la retraite par répartition.",
-      "citation": null,
+      "resume": "Le projet propose de baisser l'âge de départ à la retraite, « si les Français le désirent », une fois la France sortie de l'UE.",
+      "citation": "Baisser l’âge de départ à la retraite.",
       "direction": -1,
       "justification": "Départ plus précoce, sans âge précisé dans l'extrait : va dans le sens du pôle interventionniste, −1.",
       "source": {
@@ -102,14 +106,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Le document ne mentionne ni la charte du parti ni la retraite par répartition ; la baisse de l'âge y est conditionnée (« si les Français le désirent »)."
     },
     {
       "id": "florian-philippot-economie-02",
       "axe": "economie",
       "theme": "Services publics",
       "resume": "La profession de foi de 2024 entend défendre le service public et refuser la privatisation de la santé, des retraites et de l'hôpital.",
-      "citation": null,
+      "citation": "Défendre le service public et refuser la privatisation de la",
       "direction": -1,
       "justification": "Refus des privatisations et défense des services publics : −1.",
       "source": {
@@ -119,14 +124,15 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Citation coupée par la mise en page en colonnes (suite : « santé, des retraites, de l’hôpital. ») ; profession de foi des européennes du 9 juin 2024."
     },
     {
       "id": "florian-philippot-economie-03",
       "axe": "economie",
       "theme": "Protectionnisme",
       "resume": "Défend un protectionnisme économique favorisant les entreprises nationales.",
-      "citation": null,
+      "citation": "ainsi qu'un protectionnisme économique marqué favorisant les entreprises nationales.",
       "direction": -1,
       "justification": "Intervention de l'État sur les échanges : inflexion interventionniste, −1.",
       "source": {
@@ -136,14 +142,15 @@
         "type": "presse",
         "date": null
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue",
+      "note_verification": "Page de présentation du candidat par franceinfo (description rédactionnelle, non datée), pas une déclaration citée."
     },
     {
       "id": "florian-philippot-institutions-01",
       "axe": "institutions",
       "theme": "RIC",
       "resume": "Le projet veut créer le référendum d'initiative citoyenne sur tout sujet et l'inscrire dans la Constitution.",
-      "citation": null,
+      "citation": "Créer le référendum d’initiative citoyenne",
       "direction": 2,
       "justification": "RIC en toutes matières : marqueur de transformation démocratique du barème.",
       "source": {
@@ -153,7 +160,8 @@
         "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Citation coupée par la mise en page en colonnes (suite : « (RIC) sur tout sujet et l’inscrire dans la Constitution »)."
     },
     {
       "id": "florian-philippot-institutions-02",
