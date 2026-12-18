@@ -416,6 +416,25 @@
   },
   "racisme": {
     "verifie_le": "2026-12-18",
-    "entrees": []
+    "entrees": [
+      {
+        "id": "david-lisnard-ra-01",
+        "nature": "entourage",
+        "date_fait": "2021",
+        "resume": "Dans le même entretien au Journal du dimanche de 2021 que celui où il s'interrogeait sur l'armistice (voir le registre antisémitisme), Étienne Blanc, alors sénateur LR, reprend la notion de « grand remplacement » : « Il y a des quartiers où l'on ne veut pas de la République et où l'on tire à balles réelles sur des policiers. Appelez-le comme vous voulez, communautarisme, grand remplacement… Quand vous allez là-bas, vous vous apercevez que ça y est ». Aucune procédure judiciaire n'est mentionnée ; la défense d'Étienne Blanc sur ce point précis n'a pas été trouvée.",
+        "qualifie_par": "franceinfo, dans sa rubrique de vérification (16 décembre 2026), qui écrit qu'il a défendu « la théorie raciste et complotiste du \"grand remplacement\" » ; c'est la théorie que franceinfo qualifie ainsi. Aucune décision de justice.",
+        "reponse": "Pas de réponse de David Lisnard trouvée sur ce point précis. Sur RTL, le 15 décembre 2026, à propos de la polémique sur Vichy, il décrit son porte-parole comme un homme « extrêmement rigoureux et très respectable ».",
+        "citation": "L'ancien sénateur avait en outre défendu, au sein de l'article polémique du JDD, la théorie raciste et complotiste du \"grand remplacement\" , chère à Eric Zemmour .",
+        "source": {
+          "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-sur-le-regime-de-vichy-comme-l-en-accuse-le-parti-renaissance_8331594.html",
+          "titre": "VRAI OU FAUX. Le porte-parole de David Lisnard a-t-il tenu des \"propos révisionnistes\" sur le régime de Vichy, comme l'en accuse le parti Renaissance ?",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2026-12-16"
+        },
+        "personne": "Étienne Blanc, ancien sénateur Les Républicains du Rhône, porte-parole et trésorier de la campagne présidentielle de David Lisnard",
+        "decision_candidat": "A nommé Étienne Blanc porte-parole et trésorier de sa campagne et l'a maintenu : le 15 décembre 2026, sur RTL, il lui réaffirme son soutien, en réponse à la polémique sur ses propos concernant Vichy."
+      }
+    ]
   }
 }

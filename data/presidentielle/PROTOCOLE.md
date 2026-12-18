@@ -165,6 +165,9 @@ registre « antisémitisme » (points 1 à 7 ci-dessus), transposés :
   « racisme anti-blanc », « islamo-gauchisme », « racisme d'État »…). Ces éléments
   n'entrent que si une juridiction les a jugés, ou si le propos précis a été
   publiquement qualifié de raciste ou de xénophobe au sens du point 6.
+  L'emploi d'une de ces notions entre aussi lorsque la source lue — enquête ou
+  vérification de presse — la qualifie elle-même de raciste ; l'entrée précise alors
+  que c'est la notion, et non la personne, que la source qualifie ainsi.
 - **Qualification** (point 6) : « raciste », « xénophobe » ou haine visant un groupe —
   pas seulement choquant ou polémique — par une institution, une enquête de presse ou
   des responsables de plusieurs bords.

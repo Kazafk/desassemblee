@@ -34,7 +34,7 @@
   ],
   "n_registre": {
    "antisemitisme": 41,
-   "racisme": 29
+   "racisme": 34
   }
  },
  "candidats": [
@@ -2200,7 +2200,26 @@
    },
    "racisme": {
     "verifie_le": "2026-12-18",
-    "entrees": []
+    "entrees": [
+     {
+      "id": "david-lisnard-ra-01",
+      "nature": "entourage",
+      "date_fait": "2021",
+      "resume": "Dans le même entretien au Journal du dimanche de 2021 que celui où il s'interrogeait sur l'armistice (voir le registre antisémitisme), Étienne Blanc, alors sénateur LR, reprend la notion de « grand remplacement » : « Il y a des quartiers où l'on ne veut pas de la République et où l'on tire à balles réelles sur des policiers. Appelez-le comme vous voulez, communautarisme, grand remplacement… Quand vous allez là-bas, vous vous apercevez que ça y est ». Aucune procédure judiciaire n'est mentionnée ; la défense d'Étienne Blanc sur ce point précis n'a pas été trouvée.",
+      "qualifie_par": "franceinfo, dans sa rubrique de vérification (16 décembre 2026), qui écrit qu'il a défendu « la théorie raciste et complotiste du \"grand remplacement\" » ; c'est la théorie que franceinfo qualifie ainsi. Aucune décision de justice.",
+      "reponse": "Pas de réponse de David Lisnard trouvée sur ce point précis. Sur RTL, le 15 décembre 2026, à propos de la polémique sur Vichy, il décrit son porte-parole comme un homme « extrêmement rigoureux et très respectable ».",
+      "citation": "L'ancien sénateur avait en outre défendu, au sein de l'article polémique du JDD, la théorie raciste et complotiste du \"grand remplacement\" , chère à Eric Zemmour .",
+      "source": {
+       "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-sur-le-regime-de-vichy-comme-l-en-accuse-le-parti-renaissance_8331594.html",
+       "titre": "VRAI OU FAUX. Le porte-parole de David Lisnard a-t-il tenu des \"propos révisionnistes\" sur le régime de Vichy, comme l'en accuse le parti Renaissance ?",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2026-12-16"
+      },
+      "personne": "Étienne Blanc, ancien sénateur Les Républicains du Rhône, porte-parole et trésorier de la campagne présidentielle de David Lisnard",
+      "decision_candidat": "A nommé Étienne Blanc porte-parole et trésorier de sa campagne et l'a maintenu : le 15 décembre 2026, sur RTL, il lui réaffirme son soutien, en réponse à la polémique sur ses propos concernant Vichy."
+     }
+    ]
    },
    "scores": {
     "economie": {
@@ -2267,7 +2286,7 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 1
    }
   },
   {
@@ -3411,6 +3430,78 @@
        "date": "2015-12-15"
       },
       "definitif": null
+     },
+     {
+      "id": "marine-le-pen-ra-02",
+      "nature": "entourage",
+      "date_fait": "2011-10",
+      "resume": "En octobre 2011, alors candidat FN aux législatives à Nîmes, Julien Sanchez laisse visibles sur le mur public de sa page Facebook des commentaires de tiers visant les musulmans. Le tribunal correctionnel de Nîmes le déclare coupable en 2013 ; la cour d'appel de Nîmes confirme sa culpabilité en ramenant l'amende à 3 000 euros, et son pourvoi en cassation est rejeté en 2015. La Cour européenne des droits de l'homme le déboute en septembre 2021 puis, en Grande Chambre, le 15 mai 2023, jugeant que les commentaires « relevaient assurément d'un discours de haine et étaient donc illicites ». Julien Sanchez, qui n'est pas l'auteur des commentaires, dénonce une décision qui impose au titulaire d'un mur Facebook une « censure » permanente « pour éviter une condamnation pénale à raison des propos d'autrui ».",
+      "qualifie_par": "Tribunal correctionnel de Nîmes (2013), cour d'appel de Nîmes puis Cour de cassation (pourvoi rejeté en 2015) : provocation à la haine ou à la violence à l'égard d'un groupe de personnes à raison de leur religion, en qualité de titulaire de la page ; Cour européenne des droits de l'homme (arrêt de chambre de septembre 2021, arrêt de Grande Chambre du 15 mai 2023, non-violation de l'article 10)",
+      "reponse": null,
+      "citation": "Le maire de Beaucaire contestait ce jugement devant la Cour européenne, concernant des commentaires d'internautes sur sa page Facebook appelant à la haine contre les musulmans, propos qu'il n'avait pas supprimés assez vite.",
+      "source": {
+       "url": "https://france3-regions.franceinfo.fr/occitanie/gard/beaucaire/propos-racistes-sur-facebook-le-maire-de-beaucaire-julien-sanchez-a-nouveau-deboute-par-la-cour-europeenne-des-droits-de-l-homme-2773654.html",
+       "titre": "Propos racistes sur Facebook : le maire de Beaucaire Julien Sanchez à nouveau débouté par la Cour européenne des droits de l'Homme",
+       "editeur": "france3-regions.franceinfo.fr",
+       "type": "presse",
+       "date": "2023-05-15"
+      },
+      "personne": "Julien Sanchez, député européen et vice-président du RN, directeur de la campagne présidentielle de Marine Le Pen",
+      "decision_candidat": "Nommé directeur de campagne le 27 mai 2026 par Marine Le Pen et Jordan Bardella, alors que sa condamnation était définitive depuis 2015 et avait été validée par la Grande Chambre de la CEDH en mai 2023 ; aucune réaction de Marine Le Pen à ce sujet n'a été trouvée."
+     },
+     {
+      "id": "marine-le-pen-ra-03",
+      "nature": "entourage",
+      "date_fait": "2015",
+      "resume": "Maire FN de Beaucaire, Julien Sanchez prend à l'été 2015 un arrêté obligeant des commerces, « notamment musulmans », à fermer plus tôt, mesure dénoncée par les commerçants concernés comme une discrimination en plein ramadan. Poursuivi au pénal pour discrimination par six commerçants, il est relaxé par le tribunal correctionnel de Nîmes « en décembre », selon un article d'avril 2017 qui ne précise pas l'année. Le tribunal administratif de Nîmes annule l'arrêté le 21 avril 2017, jugeant que le maire « n'établit pas la réalité » des troubles à l'ordre public allégués, et condamne la commune à verser 1 200 euros aux plaignants. La mairie soutenait que les clients de ces commerces nuisaient à « la tranquillité publique ».",
+      "qualifie_par": "Tribunal correctionnel de Nîmes (relaxe du chef de discrimination, « en décembre » selon un article d'avril 2017) ; tribunal administratif de Nîmes (annulation de l'arrêté, 21 avril 2017, sans retenir de discrimination)",
+      "reponse": null,
+      "citation": "Poursuivi également au pénal pour discrimination par les six mêmes commerçants, Julien Sanchez avait été relaxé en décembre par le tribunal correctionnel de Nîmes.",
+      "source": {
+       "url": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/gard-justice-retoque-arrete-maire-fn-contre-commercants-musulmans-1242737.html",
+       "titre": "Gard : la justice retoque un arrêté d'un maire FN contre des commerçants musulmans",
+       "editeur": "france3-regions.franceinfo.fr",
+       "type": "presse",
+       "date": "2017-04-27"
+      },
+      "personne": "Julien Sanchez, député européen et vice-président du RN, directeur de la campagne présidentielle de Marine Le Pen",
+      "decision_candidat": "Nommé directeur de campagne le 27 mai 2026 par Marine Le Pen et Jordan Bardella, après ces décisions ; aucune réaction de Marine Le Pen à ce sujet n'a été trouvée."
+     },
+     {
+      "id": "marine-le-pen-ra-04",
+      "nature": "entourage",
+      "date_fait": "2023-10-13",
+      "resume": "Le 13 octobre 2023 à Hayange (Moselle), Laurent Jacobelli traite le député de la majorité Belkhir Belhaddad de « racaille » et lui demande : « Il va bien le Hamas ? ». Jugé pour outrage, injure non publique à raison de l'origine, de l'ethnie, de la prétendue race ou de la religion et diffamation non publique (SOS Racisme partie civile), il est condamné le 2 septembre 2025 par le tribunal de Thionville à 300 euros d'amende avec sursis pour outrage et diffamation non publique, et relaxé du chef d'injure raciste. L'avocat de Belkhir Belhaddad a annoncé faire appel ; l'issue n'a pas été trouvée. Laurent Jacobelli s'est félicité que les juges aient écarté une accusation « aussi grave qu'infondée ».",
+      "qualifie_par": "Tribunal correctionnel de Thionville, 2 septembre 2025 : condamnation pour outrage et diffamation non publique, relaxe du chef d'injure à caractère raciste",
+      "reponse": null,
+      "citation": "La justice a en revanche relaxé le député RN pour l'accusation d'injure raciste à l'encontre de Belkhir Belhaddad.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/front-national/le-porte-parole-du-rassemblement-national-laurent-jacobelli-condamne-a-300-euros-d-amende-avec-sursis-pour-outrage-et-diffamation_7468933.html",
+       "titre": "Le porte-parole du Rassemblement national Laurent Jacobelli condamné à 300 euros d'amende avec sursis pour outrage et diffamation",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2025-09-02"
+      },
+      "personne": "Laurent Jacobelli, député RN de la Moselle, porte-parole de la campagne présidentielle de Marine Le Pen",
+      "decision_candidat": "Porte-parole de la campagne (présenté comme tel par franceinfo le 18 novembre 2026), donc en fonction après le jugement du 2 septembre 2025 ; date de nomination et réaction de Marine Le Pen non trouvées."
+     },
+     {
+      "id": "marine-le-pen-ra-05",
+      "nature": "entourage",
+      "date_fait": "2018",
+      "resume": "Mediapart révèle le 18 juin 2025 le contenu d'une page Facebook que Caroline Parmentier alimentait en 2018, lorsqu'elle était rédactrice en chef du quotidien d'extrême droite Présent : selon franceinfo, elle y partage « des dessins islamophobes », fait « plusieurs fois le lien entre délinquance et couleur de peau » et affiche son respect pour le maréchal Pétain. La députée dénonce « une cabale » et des « propos sortis de leur contexte », et dit avoir répondu à ses lecteurs en tant que journaliste. Deux jours plus tôt, Mediapart avait exhumé ses anciens articles dans Présent (voir le registre antisémitisme).",
+      "qualifie_par": "Enquête de Mediapart (18 juin 2025), reprise par franceinfo qui parle de « propos racistes et pétainistes »",
+      "reponse": null,
+      "citation": "Caroline Parmentier s'affiche fièrement aux côtés de Jean-Marie Le Pen, partage des photos, des dessins islamophobes, fait plusieurs fois le lien entre délinquance et couleur de peau",
+      "source": {
+       "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/une-deputee-rn-proche-de-marine-le-pen-mise-en-cause-pour-des-propos-racistes-et-petainistes-sur-facebook_7292937.html",
+       "titre": "Une députée RN proche de Marine Le Pen mise en cause pour des propos racistes et pétainistes sur Facebook",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2025-06-19"
+      },
+      "personne": "Caroline Parmentier, députée RN du Pas-de-Calais, ancienne conseillère en communication de Marine Le Pen",
+      "decision_candidat": "A longtemps été la conseillère en communication de Marine Le Pen avant son élection comme députée en 2022 ; après les révélations de juin 2025, aucune réaction de Marine Le Pen n'a été trouvée et aucun cadre du parti sollicité par franceinfo n'a voulu commenter. Rôle dans la campagne 2027 non établi."
      }
     ]
    },
@@ -3528,7 +3619,7 @@
     "decision_favorable": 1,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 4
    }
   },
   {
