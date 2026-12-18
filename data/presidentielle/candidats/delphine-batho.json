@@ -234,5 +234,9 @@
       "note_verification": "Le référendum d'initiative citoyenne n'apparaît nulle part sur la page ; seul le renforcement du pouvoir local et des élus locaux y figure."
     }
   ],
-  "famille": "gauche"
+  "famille": "gauche",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+  }
 }

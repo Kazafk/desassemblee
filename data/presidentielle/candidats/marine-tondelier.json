@@ -14,5 +14,26 @@
   "statut_note": "Retrait après l'approbation par 67 % des adhérents des Écologistes (participation annoncée de 75 %, vote du 10 au 13 décembre 2026) de l'accord de coalition avec La France insoumise ; le parti soutient Jean-Luc Mélenchon.",
   "programme_officiel": null,
   "maj": "2026-12-18",
-  "mesures": []
+  "mesures": [],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "marine-tondelier-as-01",
+        "nature": "propos_mis_en_cause",
+        "date_fait": "2023-08",
+        "resume": "Secrétaire nationale d'EELV, elle maintient l'invitation du rappeur Médine aux Journées d'été du parti au Havre, où elle doit débattre avec lui, malgré un tweet du rappeur sur l'essayiste Rachel Khan dénoncé comme antisémite. Plusieurs responsables politiques lui demandent d'annuler cette participation ; la décision est aussi contestée au sein de son parti.",
+        "qualifie_par": "Clément Beaune, ministre des Transports (jeu de mots « abject », appel à déprogrammer) ; des députés Renaissance (« attaque antisémite indéniable et intolérable ») ; Éric Ciotti, président des Républicains (« Maintenir Médine après ce jeu de mots antisémite sur Rachel Khan serait cautionner cette ignominie »). La mise en cause porte sur le maintien de l'invitation, non sur des propos de Marine Tondelier.",
+        "reponse": "Elle juge la référence du rappeur « extrêmement choquante », l'explique par un « antisémitisme insidieux, qui se colporte par mimétisme, ignorance ou maladresse » et estime qu'il peut avoir « une immense responsabilité » dans la lutte contre l'antisémitisme auprès de publics que les campagnes traditionnelles ne touchent pas.",
+        "citation": "Malgré ces critiques, Marine Tondelier n'annule pas la participation de Médine aux universités d'été, expliquant, dans Le Parisien , les propos du rappeur par un \"antisémitisme insidieux, qui se colporte par mimétisme, ignorance ou maladresse\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/eelv/du-tweet-antisemite-du-rappeur-medine-a-la-reconnaissance-de-son-erreur-on-vous-resume-la-polemique-qui-divise-la-classe-politique_6020915.html",
+          "titre": "Du tweet antisémite du rappeur Médine à la reconnaissance de son \"erreur\", on vous résume la polémique qui divise la classe politique – franceinfo",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2023-08-23"
+        }
+      }
+    ]
+  }
 }

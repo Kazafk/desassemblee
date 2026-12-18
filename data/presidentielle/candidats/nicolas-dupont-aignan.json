@@ -214,5 +214,26 @@
       "note_verification": "Les cinq référendums ne figurent pas dans ce discours ; ils figurent sur la page debout-la-france.fr du 25 septembre 2025."
     }
   ],
-  "famille": "divers"
+  "famille": "divers",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "nicolas-dupont-aignan-as-01",
+        "nature": "engagement",
+        "date_fait": "2019-02-20",
+        "resume": "Debout la France, qu'il préside, renonce en février 2019 à investir Emmanuelle Gave aux élections européennes après la révélation de messages jugés racistes ; l'un de ses tweets effacés demandait si la liberté d'expression devait « pouvoir s'étendre à la réfutation de la Shoah ». Il déclare : « je suis intransigeant ». Il avait dit quelques jours plus tôt qu'elle avait « de fortes chances » de figurer sur sa liste.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "\"Il y a eu un certain nombre de propos écrits, de tweets qui ne correspondent pas à la philosophie de Debout la France , a réagi Nicolas Dupont-Aignan sur France Bleu Paris . C'est dommage parce que c'est une femme compétente, mais je suis intransigeant.\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/debout-la-france/le-parti-de-nicolas-dupont-aignan-ecarte-une-candidate-potentielle-aux-europeennes-apres-la-decouverte-de-tweets-polemiques_3200557.html",
+          "titre": "Le parti de Nicolas Dupont-Aignan écarte une candidate potentielle aux européennes après la découverte de tweets polémiques",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2019-02-21"
+        }
+      }
+    ]
+  }
 }

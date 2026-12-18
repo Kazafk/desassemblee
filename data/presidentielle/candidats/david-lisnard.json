@@ -374,5 +374,26 @@
       "note_verification": "La page LCP ne mentionne pas de référendum permettant de passer outre des décisions du Conseil constitutionnel ; cette idée figure sur la page Nouvelle Énergie consacrée aux ZFE (meeting de Saint-Raphaël, 3 juillet 2026)."
     }
   ],
-  "famille": "droite"
+  "famille": "droite",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "david-lisnard-as-01",
+        "nature": "engagement",
+        "date_fait": "2023-11-12",
+        "resume": "Président de l'Association des maires de France, qui avait appelé le 9 novembre 2023 à des rassemblements contre l'antisémitisme devant toutes les préfectures, il participe à celui de Nice et y déclare : « Comme on disait pendant les attentats de 2015, je suis Charlie. Aujourd'hui je dis, je suis Juif. »",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "David Lisnard, président de l'Association des maires de France, à l'appel de ce rassemblement a rappelé son soutien auprès de la communauté juive. \"Comme on disait pendant les attentats de 2015, je suis Charlie. Aujourd'hui je dis, je suis Juif.\"",
+        "source": {
+          "url": "https://www.ici.fr/infos/societe/plus-de-4000-personnes-rassembles-contre-l-antisemitisme-a-nice-8552035",
+          "titre": "Plus de 5.000 personnes rassemblées contre l'antisémitisme à Nice - ICI",
+          "editeur": "ici.fr",
+          "type": "presse",
+          "date": "2023-11-12"
+        }
+      }
+    ]
+  }
 }

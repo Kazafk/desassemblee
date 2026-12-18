@@ -70,5 +70,9 @@
       "note_verification": "Page de présentation du candidat (rubrique franceinfo), sans date de publication."
     }
   ],
-  "famille": "divers"
+  "famille": "divers",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+  }
 }

@@ -149,5 +149,54 @@ class TestPrudence(unittest.TestCase):
         self.assertEqual(bp.scores_candidat(ms, "x")["economie"]["n"], 3)
 
 
+REGISTRE = {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+        {"id": "jeanne-test-as-01", "nature": "engagement", "date_fait": "2026-03",
+         "resume": "Propose un plan.", "citation": "un plan contre l'antisémitisme",
+         "qualifie_par": None,
+         "source": {"url": "https://exemple.fr/plan", "type": "programme", "date": None}},
+        {"id": "jeanne-test-as-02", "nature": "condamnation", "date_fait": "2025",
+         "resume": "Condamnée en appel.", "citation": "a été condamnée",
+         "qualifie_par": "Cour d'appel de Paris", "definitif": False,
+         "source": {"url": "https://exemple.fr/arret", "type": "presse", "date": "2025-04-02"}},
+    ],
+}
+
+
+class TestRegistre(unittest.TestCase):
+    DOMAINES = {"cnews.fr": "CNews"}
+
+    def _erreurs(self, modif):
+        c = copy.deepcopy(FICHE)
+        c["antisemitisme"] = copy.deepcopy(REGISTRE)
+        modif(c["antisemitisme"])
+        return bp.valider(c, "jeanne-test.json", self.DOMAINES)
+
+    def test_registre_conforme(self):
+        self.assertEqual(self._erreurs(lambda r: None), [])
+
+    def test_citation_obligatoire(self):
+        self.assertTrue(self._erreurs(lambda r: r["entrees"][0].update(citation=None)))
+
+    def test_qualifie_par_obligatoire_hors_engagement(self):
+        self.assertTrue(self._erreurs(lambda r: r["entrees"][1].update(qualifie_par=None)))
+
+    def test_definitif_obligatoire_pour_condamnation(self):
+        self.assertTrue(self._erreurs(lambda r: r["entrees"][1].pop("definitif")))
+
+    def test_media_engage_refuse(self):
+        self.assertTrue(self._erreurs(
+            lambda r: r["entrees"][0]["source"].update(url="https://www.cnews.fr/x")))
+
+    def test_nature_inconnue(self):
+        self.assertTrue(self._erreurs(lambda r: r["entrees"][0].update(nature="rumeur")))
+
+    def test_bilan(self):
+        b = bp.bilan_registre(REGISTRE)
+        self.assertEqual((b["engagement"], b["condamnation"], b["procedure"]), (1, 1, 0))
+        self.assertIsNone(bp.bilan_registre(None))
+
+
 if __name__ == "__main__":
     unittest.main()

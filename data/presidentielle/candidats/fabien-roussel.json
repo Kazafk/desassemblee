@@ -285,5 +285,74 @@
       },
       "verification": "non_verifiee"
     }
-  ]
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "fabien-roussel-as-01",
+        "nature": "engagement",
+        "date_fait": "2021-12",
+        "resume": "Candidat à la présidentielle de 2022, il porte avec le groupe communiste une proposition de résolution, présentée à l'Assemblée nationale le 2 décembre 2021, demandant que les personnes condamnées pour incitation à la haine, antisémitisme ou discrimination religieuse soient déclarées inéligibles pour cinq ans. Une résolution exprime une position de principe et ne crée pas de règle nouvelle.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "c'est l'objet de la résolution que prépare Fabien Roussel, candidat du Parti communiste à la présidentielle 2022, qu'il souhaite voir adoptée par l'Assemblée nationale.",
+        "source": {
+          "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/presidentielle-2022-la-resolution-a-deux-coups-de-fabien-roussel-sur-l-antisemitisme_4832353.html",
+          "titre": "Présidentielle 2022 : la résolution à deux coups de Fabien Roussel sur l'antisémitisme – franceinfo",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2021-11-18"
+        }
+      },
+      {
+        "id": "fabien-roussel-as-02",
+        "nature": "engagement",
+        "date_fait": "2022-12-19",
+        "resume": "Il dépose de nouveau à l'Assemblée nationale, avec le groupe de la Gauche démocrate et républicaine, une proposition de résolution visant à renforcer l'application des peines complémentaires d'inéligibilité pour tout élu condamné notamment pour injures ou violences à caractère raciste ou antisémite, ou pour négationnisme.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Cette annonce rejoint la proposition de résolution déposée par Fabien Roussel et le groupe de la Gauche démocrate et républicaine à l’Assemblée nationale le 19 décembre 2022",
+        "source": {
+          "url": "https://www.pcf.fr/ineligibilite_pour_racisme",
+          "titre": "Inéligibilité pour racisme et antisémitisme : il est possible d'agir tout de suite ! — Site Internet du PCF",
+          "editeur": "pcf.fr",
+          "type": "programme",
+          "date": "2026-02-13"
+        }
+      },
+      {
+        "id": "fabien-roussel-as-03",
+        "nature": "engagement",
+        "date_fait": "2026-10-01",
+        "resume": "Dans une déclaration intitulée « Antisémitisme : tolérance zéro ! », publiée après la révélation d'écrits attribués à Jordan Bardella, il demande au garde des Sceaux de faire respecter la loi et s'engage à durcir la loi Gayssot, avec des peines pouvant aller jusqu'à la prison ou l'inéligibilité pour les élus.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Pour notre part, nous la durcirons pour que les peines soient plus sévères, allant jusqu’à la prison ou l’inéligibilité pour les élus, en fonction de la gravité des faits.",
+        "source": {
+          "url": "https://www.pcf.fr/fabien_roussel_antisemitisme_tolerance_zero",
+          "titre": "Antisémitisme : tolérance zéro ! — Site Internet du PCF",
+          "editeur": "pcf.fr",
+          "type": "programme",
+          "date": "2026-10-01"
+        }
+      },
+      {
+        "id": "fabien-roussel-as-04",
+        "nature": "engagement",
+        "date_fait": "2026-11-12",
+        "resume": "Sur franceinfo, il propose d'inscrire dans la loi un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, les responsables politiques devant être rendus inéligibles lorsqu'ils ont tenu de tels propos.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Le communiste propose d'inscrire dans la loi \"un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, et notamment de la part des responsables politiques, qui doivent être rendus inéligibles quand ils ont prononcé de tels propos\".",
+        "source": {
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-raciste-de-trappes-l-extreme-droite-tue-la-democratie-et-l-extreme-droite-tue-meme-celles-et-ceux-qui-l-exercent-denonce-fabien-roussel_8279168.html",
+          "titre": "Attentat raciste de Trappes : \"L'extrême droite tue la démocratie et l'extrême droite tue même celles et ceux qui l'exercent\", dénonce Fabien Roussel – franceinfo",
+          "editeur": "franceinfo.fr",
+          "type": "declaration",
+          "date": "2026-11-12"
+        }
+      }
+    ]
+  }
 }

@@ -15,5 +15,26 @@
   "programme_officiel": null,
   "maj": "2026-12-18",
   "mesures": [],
-  "famille": "gauche"
+  "famille": "gauche",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "clementine-autain-as-01",
+        "nature": "engagement",
+        "date_fait": "2023-11-12",
+        "resume": "Alors députée LFI, elle participe à la marche contre l'antisémitisme organisée à Strasbourg à l'appel de la Licra, tandis que la direction de La France insoumise avait refusé de participer à la marche parisienne du même jour.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "les députés LFI Alexis Corbière, Raquel Garrido, François Ruffin et Clémentine Autain notamment, venus comme annoncés dans la capitale européenne plutôt qu'à Paris.",
+        "source": {
+          "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/citoyens-et-personnalites-politiques-defilent-contre-l-antisemitisme-a-strasbourg-2871596.html",
+          "titre": "Près de 7 000 citoyens et personnalités politiques, y compris du RN et de LFI, défilent contre l'antisémitisme en Alsace",
+          "editeur": "france3-regions.franceinfo.fr",
+          "type": "presse",
+          "date": "2023-11-12"
+        }
+      }
+    ]
+  }
 }

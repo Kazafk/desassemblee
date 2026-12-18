@@ -528,6 +528,8 @@ function renderFiche() {
       </header>
       <div class="pr-scores">${scores}</div>
       ${parAxe || `<p class="pr-empty-text">Aucune mesure relevée.</p>`}
+      ${c.antisemitisme ? `<h4>Registre « antisémitisme » <span class="pr-muted">${c.antisemitisme.entrees.length ? esc(bilanTexte(c.antisemitisme_bilan)) + " · hors score" : "rien de sourçable trouvé au " + esc(fmtDate(c.antisemitisme.verifie_le))}</span></h4>
+        ${c.antisemitisme.entrees.length ? `<ul class="pr-mesures">${ordreEntrees(c.antisemitisme).map(htmlEntree).join("")}</ul>` : ""}` : ""}
     </article>`;
 }
 
@@ -564,6 +566,82 @@ function renderThemes() {
         <ul class="pr-mesures">${ms.map((m) => htmlMesure(m, false)).join("")}</ul>
       </details>`;
     }).join("") || `<p class="pr-empty-text">Aucune mesure relevée sur ce sujet.</p>`;
+}
+
+/* ── Registre antisémitisme ──────────────────────────── */
+
+const NATURES = {
+  engagement:          { nom: "Engagement",          pluriel: "engagements" },
+  condamnation:        { nom: "Condamnation",        pluriel: "condamnations" },
+  procedure:           { nom: "Procédure en cours",  pluriel: "procédures en cours" },
+  decision_favorable:  { nom: "Décision favorable",  pluriel: "décisions favorables" },
+  sanction:            { nom: "Sanction",            pluriel: "sanctions" },
+  propos_mis_en_cause: { nom: "Propos mis en cause", pluriel: "propos mis en cause" },
+};
+const TYPES_REGISTRE = { ...SOURCE_TYPES, texte_officiel: "Texte officiel" };
+
+function fmtDateFait(d) {
+  if (!d) return "";
+  if (/^\d{4}$/.test(d)) return d;
+  if (/^\d{4}-\d{2}$/.test(d)) {
+    const x = new Date(d + "-01T00:00:00");
+    return isNaN(x) ? d : x.toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
+  }
+  return fmtDate(d);
+}
+
+function htmlEntree(x) {
+  const s = x.source || {}, r = x.source_reponse;
+  const nat = NATURES[x.nature] || { nom: x.nature };
+  const etat = x.nature === "condamnation" || x.nature === "decision_favorable"
+    ? (x.definitif === true ? " · définitive" : x.definitif === false ? " · non définitive" : "") : "";
+  return `<li class="pr-mesure">
+      <div class="pr-mesure-head">
+        <span class="pr-theme pr-nature n-${esc(x.nature)}">${esc(nat.nom)}${etat}</span>
+        ${x.date_fait ? `<span class="pr-muted">${esc(fmtDateFait(x.date_fait))}</span>` : ""}
+      </div>
+      <p class="pr-mesure-text">${esc(x.resume)}</p>
+      ${x.qualifie_par ? `<p class="pr-justif"><strong>${x.nature === "propos_mis_en_cause" ? "Mis en cause par" : "Décidé par"} :</strong> ${esc(x.qualifie_par)}</p>` : ""}
+      ${x.nature !== "engagement" ? `<p class="pr-justif"><strong>Réponse du candidat :</strong> ${x.reponse ? esc(x.reponse) : "non trouvée dans les sources lues"}${r && r.url ? ` (<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">source</a>)` : ""}</p>` : ""}
+      <blockquote class="pr-quote">${esc(x.citation)}</blockquote>
+      <p class="pr-source">
+        <span class="pr-verif v-source_lue">source lue</span>
+        ${esc(TYPES_REGISTRE[s.type] || "Source")} ·
+        <a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.titre || s.url)}</a>${s.editeur ? " — " + esc(s.editeur) : ""} ·
+        ${esc(fmtDate(s.date))}
+      </p>
+    </li>`;
+}
+
+function bilanTexte(b) {
+  return Object.keys(NATURES).filter((n) => b[n])
+    .map((n) => `${b[n]} ${b[n] > 1 ? NATURES[n].pluriel : NATURES[n].nom.toLowerCase()}`).join(" · ");
+}
+
+function ordreEntrees(reg) {
+  const rang = Object.keys(NATURES);
+  return [...reg.entrees].sort((a, b) =>
+    rang.indexOf(a.nature) - rang.indexOf(b.nature) || String(b.date_fait || "").localeCompare(String(a.date_fait || "")));
+}
+
+function renderRegistre() {
+  const alpha = [...EN_COURSE].sort((a, b) => nomCourt(a).localeCompare(nomCourt(b), "fr"));
+  const avec = alpha.filter((c) => c.antisemitisme && c.antisemitisme.entrees.length);
+  const vides = alpha.filter((c) => c.antisemitisme && !c.antisemitisme.entrees.length);
+  const nonFaits = alpha.filter((c) => !c.antisemitisme);
+  $("registreList").innerHTML = avec.map((c) =>
+    `<details class="pr-theme-bloc pr-registre-bloc" style="--c:${couleur(c)}">
+       <summary><span class="pr-chip-dot ${estPlein(c) ? "" : "creux"}"></span>
+         <span class="pr-theme-name">${esc(c.nom)}</span>
+         <span class="pr-theme-apercu">${esc(bilanTexte(c.antisemitisme_bilan))}</span>
+       </summary>
+       <ul class="pr-mesures">${ordreEntrees(c.antisemitisme).map(htmlEntree).join("")}</ul>
+     </details>`).join("") || `<p class="pr-empty-text">Aucune entrée pour l'instant.</p>`;
+  const liste = (cs) => cs.map((c) => esc(c.nom)).join(", ");
+  $("registreVide").innerHTML =
+    (avec.length ? "Les candidats sont rangés par ordre alphabétique : ce registre ne classe personne, et il est incomplet (voir la méthode). " : "") +
+    (vides.length ? `Rien de sourçable trouvé à ce jour pour : ${liste(vides)}. ` : "") +
+    (nonFaits.length ? `Recherche non encore faite pour : ${liste(nonFaits)}.` : "");
 }
 
 /* ── Hors course ─────────────────────────────────────── */
@@ -648,6 +726,7 @@ async function main() {
   renderScoreTable();
   renderFiche();
   renderThemes();
+  renderRegistre();
   renderRetraits();
   applySelection();
 }

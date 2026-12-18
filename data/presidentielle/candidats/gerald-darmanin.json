@@ -15,5 +15,74 @@
   "programme_officiel": null,
   "maj": "2026-12-18",
   "mesures": [],
-  "famille": "centre"
+  "famille": "centre",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "gerald-darmanin-as-01",
+        "nature": "engagement",
+        "date_fait": "2021-08-10",
+        "resume": "Ministre de l'Intérieur, Gérald Darmanin signale au procureur un site internet listant des personnalités selon leur appartenance réelle ou supposée à la communauté juive, pour que des poursuites soient engagées et que le site soit fermé.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Je signale ces faits, susceptibles de recevoir une qualification pénale, au procureur pour que des poursuites soient engagées contre ses auteurs et le faire fermer au plus vite\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/gerald-darmanin/gerald-darmanin-condamne-la-mise-en-ligne-d-un-site-antisemite-qui-liste-des-personnalites-en-raison-de-leur-supposee-appartenance-a-la-communaute-juive_4733477.html",
+          "titre": "Gérald Darmanin condamne la mise en ligne d'un \"site antisémite\" qui liste des personnalités selon leur supposée appartenance à la communauté juive",
+          "editeur": "franceinfo.fr",
+          "type": "declaration",
+          "date": "2021-08-10"
+        }
+      },
+      {
+        "id": "gerald-darmanin-as-02",
+        "nature": "engagement",
+        "date_fait": "2023-11-08",
+        "resume": "Ministre de l'Intérieur, Gérald Darmanin annonce au Sénat, après la hausse des actes antisémites consécutive au 7 octobre 2023, le retrait « systématique » du titre de séjour des étrangers auteurs de tels actes et l'ouverture d'une procédure judiciaire pour chaque acte antisémite.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Gérald Darmanin a fait savoir que ce type d’acte entraînerait le retrait « systématique » du titre de séjour pour les étrangers.",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/societe/1159-actes-antisemites-recenses-en-france-en-un-mois-annonce-gerald-darmanin",
+          "titre": "1159 actes antisémites recensés en France en un mois, annonce Gérald Darmanin",
+          "editeur": "publicsenat.fr",
+          "type": "presse",
+          "date": "2023-11-08"
+        }
+      },
+      {
+        "id": "gerald-darmanin-as-03",
+        "nature": "engagement",
+        "date_fait": "2024-02-27",
+        "resume": "Auditionné au Sénat, Gérald Darmanin, ministre de l'Intérieur, indique que 4 500 sites rattachés à la confession juive ont été placés sous surveillance permanente après le 7 octobre 2023 et que 47 décrets de dissolution ont été pris ces dernières années sur le fondement de l'antisémitisme, pour moitié contre des structures d'ultradroite et pour moitié contre des structures islamistes.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "en précisant que 4 500 sites rattachés à la confession juive ont été placés sous surveillance 24 heures sur 24 l’an dernier, après les attaques du 7 octobre",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/montee-de-lantisemitisme-au-senat-gerald-darmanin-pointe-la-responsabilite-des-reseaux-sociaux-et-lingerence-etrangere",
+          "titre": "Montée de l’antisémitisme : au Sénat, Gérald Darmanin pointe la responsabilité des réseaux sociaux et l’ingérence étrangère",
+          "editeur": "publicsenat.fr",
+          "type": "presse",
+          "date": "2024-02-27"
+        }
+      },
+      {
+        "id": "gerald-darmanin-as-04",
+        "nature": "engagement",
+        "date_fait": "2025-09-19",
+        "resume": "Garde des Sceaux, Gérald Darmanin demande aux procureurs, par circulaire, une « réponse pénale très ferme » face aux actes et discours antisémites, de retenir la circonstance aggravante générale chaque fois que possible et d'ouvrir des enquêtes systématiques sur signalement d'un élu ou d'un fonctionnaire.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Il demande aux procureurs une \"réponse pénale très ferme\" face aux actes et discours antisémites. Le ministre de la Justice démissionnaire, Gérald Darmanin, l'écrit dans une circulaire dont l'AFP a eu connaissance vendredi 19 septembre.",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/gerald-darmanin-demande-aux-parquets-d-agir-tres-fermement-contre-les-actes-antisemites_7501606.html",
+          "titre": "Gérald Darmanin demande aux parquets d'agir \"très fermement\" contre les actes antisémites",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2025-09-19"
+        }
+      }
+    ]
+  }
 }

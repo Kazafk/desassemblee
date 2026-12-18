@@ -245,3 +245,12 @@ button:focus-visible, select:focus-visible, a:focus-visible, summary:focus-visib
   .pr-theme-apercu { display: none; }
   .subtitle br { display: none; }
 }
+
+/* ── Registre antisémitisme ── */
+.pr-registre-bloc summary { grid-template-columns: auto minmax(9rem, 14rem) 1fr; }
+.pr-nature { border: 1px solid var(--rule-light); border-radius: 2px; padding: 0 0.4rem; color: var(--ink); }
+.pr-justif strong { font-weight: 600; color: var(--ink); }
+@media (max-width: 640px) {
+  .pr-registre-bloc summary { grid-template-columns: auto 1fr; }
+  .pr-registre-bloc .pr-theme-apercu { display: block; grid-column: 2; white-space: normal; }
+}

@@ -604,5 +604,9 @@
       "verification": "source_lue"
     }
   ],
-  "famille": "divers"
+  "famille": "divers",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+  }
 }

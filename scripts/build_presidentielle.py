@@ -45,6 +45,12 @@ DOMAINES_INTERDITS = [
     "electionpresidentielle2027.com",
 ]
 
+# Registre « antisémitisme » (protocole, section dédiée) : des faits, pas un score
+NATURES_REGISTRE = ["engagement", "condamnation", "procedure", "decision_favorable",
+                    "sanction", "propos_mis_en_cause"]
+TYPES_REGISTRE = ["texte_officiel", "programme", "declaration", "presse"]
+DATE_FAIT = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
+
 MIN_MESURES = 3        # en dessous, pas de score affiché sur l'axe
 N_BOOTSTRAP = 1000
 ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -69,7 +75,52 @@ def _date_ok(value) -> bool:
     return True
 
 
-def valider(c: dict, fichier: str) -> list[str]:
+def valider_registre(reg, e, domaines: dict) -> None:
+    """Contrôle le registre « antisémitisme » d'une fiche (e : fonction d'erreur)."""
+    if not isinstance(reg, dict) or not isinstance(reg.get("entrees"), list):
+        e("antisemitisme doit être un objet avec une liste « entrees »")
+        return
+    if not (isinstance(reg.get("verifie_le"), str) and _date_ok(reg["verifie_le"])):
+        e("antisemitisme.verifie_le doit être une date ISO")
+    ids = set()
+    for i, x in enumerate(reg["entrees"]):
+        ref = f"antisemitisme/{x.get('id') or i + 1}"
+        if not x.get("id") or x["id"] in ids:
+            e(f"{ref}: id manquant ou en double")
+        ids.add(x.get("id"))
+        nature = x.get("nature")
+        if nature not in NATURES_REGISTRE:
+            e(f"{ref}: nature inconnue « {nature} »")
+        if not (isinstance(x.get("resume"), str) and x["resume"].strip()):
+            e(f"{ref}: résumé vide")
+        if not (isinstance(x.get("citation"), str) and x["citation"].strip()):
+            e(f"{ref}: citation exacte obligatoire (la source doit avoir été lue)")
+        if nature != "engagement" and not (isinstance(x.get("qualifie_par"), str)
+                                           and x["qualifie_par"].strip()):
+            e(f"{ref}: « qualifie_par » obligatoire (qui juge ou met en cause)")
+        if nature == "condamnation" and not isinstance(x.get("definitif"), bool):
+            e(f"{ref}: « definitif » (true/false) obligatoire pour une condamnation")
+        df = x.get("date_fait")
+        if df is not None and not (isinstance(df, str) and DATE_FAIT.match(df)):
+            e(f"{ref}: date_fait doit être AAAA, AAAA-MM ou AAAA-MM-JJ")
+        s = x.get("source")
+        if not isinstance(s, dict) or not _url_ok(s.get("url")):
+            e(f"{ref}: source.url manquante ou invalide")
+            continue
+        if any(dom in s["url"] for dom in DOMAINES_INTERDITS):
+            e(f"{ref}: source refusée par le protocole ({s['url']})")
+        if media_prudence(s["url"], domaines):
+            e(f"{ref}: un média à ligne engagée n'est pas admis dans ce registre")
+        if s.get("type") not in TYPES_REGISTRE:
+            e(f"{ref}: source.type inconnu « {s.get('type')} »")
+        if not _date_ok(s.get("date")):
+            e(f"{ref}: source.date n'est pas une date ISO")
+        r = x.get("source_reponse")
+        if r is not None and not (isinstance(r, dict) and _url_ok(r.get("url"))):
+            e(f"{ref}: source_reponse doit porter une url")
+
+
+def valider(c: dict, fichier: str, domaines: dict | None = None) -> list[str]:
     """Retourne la liste des erreurs de la fiche (vide si conforme)."""
     err = []
 
@@ -128,6 +179,8 @@ def valider(c: dict, fichier: str) -> list[str]:
             e(f"{ref}: source.type inconnu « {s.get('type')} »")
         if not _date_ok(s.get("date")):
             e(f"{ref}: source.date n'est pas une date ISO")
+    if c.get("antisemitisme") is not None:
+        valider_registre(c["antisemitisme"], e, domaines or {})
     return err
 
 
@@ -217,15 +270,26 @@ def couches_parti(scores_json: dict) -> dict:
     return partis
 
 
+def bilan_registre(reg: dict | None) -> dict | None:
+    """Nombre d'entrées par nature ; None si le registre n'a pas été instruit."""
+    if reg is None:
+        return None
+    bilan = {n: 0 for n in NATURES_REGISTRE}
+    for x in reg["entrees"]:
+        bilan[x["nature"]] += 1
+    return bilan
+
+
 def charger_fiches() -> tuple[list[dict], list[str]]:
     fiches, erreurs = [], []
+    domaines = charger_prudence()
     for path in sorted(SRC_DIR.glob("*.json")):
         try:
             c = json.loads(path.read_text(encoding="utf-8"))
         except json.JSONDecodeError as exc:
             erreurs.append(f"{path.name}: JSON invalide ({exc})")
             continue
-        errs = valider(c, path.name)
+        errs = valider(c, path.name, domaines)
         erreurs.extend(errs)
         if not errs:
             fiches.append(c)
@@ -252,6 +316,7 @@ def construire(fiches: list[dict], scores_json: dict, domaines: dict | None = No
             "scores": scores_candidat(mesures, c["slug"]),
             "parti_couches": couches,
             "verification_bilan": verif,
+            "antisemitisme_bilan": bilan_registre(c.get("antisemitisme")),
         })
     ordre = {s: i for i, s in enumerate(STATUTS)}
     candidats.sort(key=lambda c: (ordre[c["statut"]], c["nom"].split()[-1]))
@@ -266,6 +331,9 @@ def construire(fiches: list[dict], scores_json: dict, domaines: dict | None = No
             "n_mesures": sum(len(c["mesures"]) for c in candidats),
             "n_non_comptees": sum(1 for c in candidats for m in c["mesures"] if not m["comptee"]),
             "medias_prudence": sorted(set(domaines.values())),
+            "natures_registre": NATURES_REGISTRE,
+            "n_registre": sum(len((c.get("antisemitisme") or {}).get("entrees", []))
+                              for c in candidats),
         },
         "candidats": candidats,
     }
