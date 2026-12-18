@@ -12,8 +12,8 @@
   ],
   "min_mesures": 3,
   "n_candidats": 26,
-  "n_mesures": 265,
-  "n_non_comptees": 30,
+  "n_mesures": 303,
+  "n_non_comptees": 22,
   "medias_prudence": [
    "BFMTV",
    "CNews",
@@ -1270,6 +1270,63 @@
      "comptee": true
     },
     {
+     "id": "anasse-kazib-economie-04",
+     "axe": "economie",
+     "theme": "Expropriations et salaires",
+     "resume": "Parmi les revendications de la campagne discutées à la réunion publique de Toulouse : hausse générale des salaires de 500 euros, SMIC à 2 000 euros, et expropriation sans indemnité ni rachat de groupes comme TotalEnergies et des entreprises aéronautiques et aérospatiales liées à l'armement, placées sous contrôle des travailleurs.",
+     "citation": "l’augmentation générale des salaires de 500 euros et le passage du SMIC à 2 000 euros, le partage et la baisse du temps de travail à commencer une semaine de 28h, mais aussi l’expropriation sans indemnités ni rachat de groupes comme TotalEnergies",
+     "direction": -2,
+     "justification": "Expropriation sans indemnité de grands groupes et hausse générale des salaires : marqueurs forts du pôle interventionniste (nationalisations, hausse des revenus).",
+     "source": {
+      "url": "https://www.revolutionpermanente.fr/Plus-de-400-personnes-a-Toulouse-pour-lancer-la-candidature-d-Anasse-Kazib-en-2027",
+      "titre": "« On veut défendre une autre stratégie » : 400 personnes à Toulouse pour discuter de la campagne d'Anasse Kazib",
+      "editeur": "Révolution permanente (organisation du candidat)",
+      "type": "programme",
+      "date": "2026-12-02"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "anasse-kazib-economie-05",
+     "axe": "economie",
+     "theme": "Banques",
+     "resume": "Exproprier les grandes banques et assurances pour créer un monopole public du crédit sous contrôle des travailleurs.",
+     "citation": "Il faut exproprier les grandes banques et assurances, pour créer un monopole public du crédit, sous contrôle des travailleuses et travailleurs.",
+     "direction": -2,
+     "justification": "Expropriation du secteur bancaire et monopole public : marqueur fort du pôle interventionniste (nationalisations).",
+     "source": {
+      "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+      "titre": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP",
+      "editeur": "Révolution permanente (organisation du candidat)",
+      "type": "declaration",
+      "date": "2026-11-24"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "anasse-kazib-economie-06",
+     "axe": "economie",
+     "theme": "Logement",
+     "resume": "Récupérer les 4 millions de logements vides et les bureaux inutilisés pour loger la population.",
+     "citation": "Il faut récupérer les 4 millions de logements vides, les kilomètres carrés de bureau inutilisés, pour permettre à toutes et tous de se loger dignement et arrêter d’en faire un luxe.",
+     "direction": -1,
+     "justification": "Intervention publique sur la propriété immobilière vacante ; modalités (réquisition, expropriation) non précisées, d'où -1.",
+     "source": {
+      "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+      "titre": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP",
+      "editeur": "Révolution permanente (organisation du candidat)",
+      "type": "declaration",
+      "date": "2026-11-24"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "anasse-kazib-societe-01",
      "axe": "societe",
      "theme": "Immigration",
@@ -1286,6 +1343,82 @@
      },
      "verification": "source_lue",
      "note_verification": "La liberté de circulation et d'installation ne figure pas sur la page. Date sans année dans le texte.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "anasse-kazib-societe-02",
+     "axe": "societe",
+     "theme": "Immigration",
+     "resume": "La candidature dit lutter pour l'ouverture des frontières et la régularisation de tous les sans-papiers. La page ne mentionne pas la fermeture des centres de rétention.",
+     "citation": "en s’opposant à la hausse des crédits militaires et en luttant pour l’ouverture des frontières et la régularisation de tous les sans-papiers",
+     "direction": -2,
+     "justification": "Ouverture des frontières : mesure de rupture du pôle ouvert (accueil, régularisations).",
+     "source": {
+      "url": "https://www.revolutionpermanente.fr/Ce-samedi-rendez-vous-au-meeting-d-Anasse-Kazib-4-raisons-d-y-participer",
+      "titre": "Ce samedi, rendez-vous au meeting d'Anasse Kazib : 4 raisons d'y participer !",
+      "editeur": "Révolution permanente (organisation du candidat)",
+      "type": "programme",
+      "date": "2026-11-20"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "anasse-kazib-societe-03",
+     "axe": "societe",
+     "theme": "Libertés publiques",
+     "resume": "Le programme de la campagne revendique l'abrogation de toutes les lois qualifiées de sécuritaires et racistes. La page ne nomme pas les lois visées.",
+     "citation": "revendique notamment l’ouverture des frontières, le retrait des troupes françaises à l’étranger et l’abrogation de toutes les lois sécuritaires et racistes",
+     "direction": -2,
+     "justification": "Abrogation en bloc des lois sécuritaires : rupture dans le sens du pôle libertaire (dépénalisations, limitation des pouvoirs de police).",
+     "source": {
+      "url": "https://www.revolutionpermanente.fr/Vitry-sur-Seine-un-premier-comite-pour-la-campagne-revolutionnaire-d-Anasse-Kazib-ce-lundi-dans-le",
+      "titre": "Vitry-sur-Seine : un premier comité pour la campagne révolutionnaire d'Anasse Kazib ce lundi dans le 94 !",
+      "editeur": "Révolution permanente (organisation du candidat)",
+      "type": "programme",
+      "date": "2026-12-05"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "anasse-kazib-societe-04",
+     "axe": "societe",
+     "theme": "Police",
+     "resume": "Le désarmement de la police et la dissolution de ses corps spéciaux figurent parmi les points du programme discutés à la réunion publique de Toulouse. La page ne nomme pas les unités visées et ne parle pas des armes dites non létales.",
+     "citation": "La discussion a également porté sur le désarmement de la police et la dissolution de ses corps spéciaux",
+     "direction": -2,
+     "justification": "Désarmement de la police et dissolution d'unités : limitation forte des pouvoirs de police, marqueur du pôle libertaire.",
+     "source": {
+      "url": "https://www.revolutionpermanente.fr/Plus-de-400-personnes-a-Toulouse-pour-lancer-la-candidature-d-Anasse-Kazib-en-2027",
+      "titre": "« On veut défendre une autre stratégie » : 400 personnes à Toulouse pour discuter de la campagne d'Anasse Kazib",
+      "editeur": "Révolution permanente (organisation du candidat)",
+      "type": "programme",
+      "date": "2026-12-02"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "anasse-kazib-europe-01",
+     "axe": "europe",
+     "theme": "Union européenne",
+     "resume": "Dans son discours de lancement, il rejette « l'Union européenne des patrons, au service du réarmement » et lui oppose une « Europe des travailleurs », union des travailleurs et des peuples ; il renvoie dos à dos partisans de l'UE et souverainistes.",
+     "citation": "Pas l’Union européenne des patrons, au service du réarmement et du démantèlement de nos droits. L’Europe des travailleurs, ce que certains appelaient à une époque les États-Unis socialistes d’Europe",
+     "direction": 0,
+     "justification": "Rejet de l'UE actuelle, mais sans sortie ni retour de compétences nationales, et au profit d'une union continentale d'une autre nature ; il récuse explicitement le souverainisme. Position ambivalente sur l'axe : 0.",
+     "source": {
+      "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+      "titre": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP",
+      "editeur": "Révolution permanente (organisation du candidat)",
+      "type": "declaration",
+      "date": "2026-11-24"
+     },
+     "verification": "source_lue",
      "prudence": null,
      "comptee": true
     },
@@ -1333,22 +1466,36 @@
    "famille": "gauche_radicale",
    "scores": {
     "economie": {
+     "score": -9.17,
+     "ci": [
+      -10.0,
+      -7.5
+     ],
+     "n": 6
+    },
+    "societe": {
      "score": -10.0,
      "ci": [
       -10.0,
       -10.0
      ],
-     "n": 3
+     "n": 4
     },
-    "societe": null,
     "europe": null,
     "ecologie": null,
     "institutions": null,
-    "general": null
+    "general": {
+     "score": -9.59,
+     "ci": [
+      -10.0,
+      -8.75
+     ],
+     "n": 10
+    }
    },
    "parti_couches": null,
    "verification_bilan": {
-    "source_lue": 6,
+    "source_lue": 13,
     "extrait_recherche": 0,
     "non_verifiee": 0
    }
@@ -3647,16 +3794,16 @@
      "id": "dominique-de-villepin-economie-03",
      "axe": "economie",
      "theme": "Finances publiques",
-     "resume": "Ramener le déficit public sous 3 % du PIB d'ici 2031.",
-     "citation": "fixer par une loi organique une trajectoire pluriannuelle de réduction des déficits, pour les cinq ans à venir, qui permettrait de passer sous la barre des 3% en 2031.",
+     "resume": "Suivre une trajectoire ramenant le déficit public sous 3 % du PIB en 2031 (2,9 %), niveau présenté comme stabilisant le ratio de dette.",
+     "citation": "En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 (à 2,9 %) car c’est le niveau auquel nous stabiliserons le ratio de dettes par rapport à la richesse nationale.",
      "direction": 1,
-     "justification": "Objectif de réduction du déficit, sans rupture.",
+     "justification": "Objectif de réduction du déficit sans rupture (horizon 2031, mêlant baisses de dépenses et hausses de recettes) : inflexion vers la rigueur budgétaire, +1.",
      "source": {
-      "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
-      "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
-      "editeur": "LCP",
-      "type": "presse",
-      "date": "2026-11-20"
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "titre": "Et si on se disait tout ? — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
      "prudence": null,
@@ -3666,19 +3813,18 @@
      "id": "dominique-de-villepin-economie-04",
      "axe": "economie",
      "theme": "Retraites",
-     "resume": "Pas d'âge de départ proposé : commission d'experts et de citoyens, conférence sociale tripartite et convention citoyenne, puis débat parlementaire et référendum en avril 2028.",
-     "citation": "Cela passera par une commission d'experts et de citoyens, une conférence sociale tripartite et une convention citoyenne \"chargée de proposer des éléments de législation complémentaires\".",
+     "resume": "Pas d'âge de départ fixé d'avance : une méthode de consensus sur un an (commission d'experts et de citoyens, conférence sociale tripartite, convention citoyenne tirée au sort, débat parlementaire) s'achevant par un référendum en avril 2028.",
+     "citation": "convention citoyenne tirée au sort chargée de proposer des éléments de législation complémentaires ; débat parlementaire jusqu’en avril 2028, moment d’organisation d’un référendum.",
      "direction": 0,
-     "justification": "Aucune orientation de fond arrêtée : position médiane.",
+     "justification": "Mesure de méthode qui ne fixe ni âge ni niveau de pension : position médiane sur l'axe, 0.",
      "source": {
-      "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
-      "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
-      "editeur": "LCP",
-      "type": "presse",
-      "date": "2026-11-20"
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "titre": "La démocratie du travail — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
-     "note_verification": "La page ajoute : « débat parlementaire jusqu'en avril 2028, moment d'organisation d'un référendum » ; aucun âge de départ n'y est avancé.",
      "prudence": null,
      "comptee": true
     },
@@ -3703,19 +3849,76 @@
      "comptee": true
     },
     {
+     "id": "dominique-de-villepin-economie-06",
+     "axe": "economie",
+     "theme": "Retraites",
+     "resume": "Proposer un système de retraite à trois étages : minimum garanti par l'État, régime par points en répartition géré par les partenaires sociaux (âge de départ libre, pension calculée selon les points et l'espérance de vie), et capitalisation publique via le Fonds France (15 milliards par an).",
+     "citation": "Chacun part à l’âge qu’il souhaite en fonction d’une formule de calcul universelle intégrant le nombre de points acquis, la valeur du point au moment du départ et l’espérance de vie à l’âge donné en fonction du métier exercé.",
+     "direction": 1,
+     "justification": "Régime par points à âge libre indexé sur l'espérance de vie et pilier de capitalisation, mais publique et minoritaire, la répartition restant majoritaire : inflexion libérale sans rupture, +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "titre": "La démocratie du travail — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-economie-07",
+     "axe": "economie",
+     "theme": "Autoroutes",
+     "resume": "Reprendre les autoroutes en régie directe à la fin des concessions, entre 2031 et 2036, et reverser les dividendes sur les livrets personnels du Fonds France.",
+     "citation": "Nationaliser les autoroutes . Reprendre en régie directe les autoroutes à la fin des concessions entre 2031 et 2036",
+     "direction": -1,
+     "justification": "Retour en gestion publique, mais à l'échéance des concessions et sans rachat anticipé : interventionnisme sans rupture, −1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+      "titre": "Rouvrons les sources de l’abondance — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "dominique-de-villepin-societe-01",
      "axe": "societe",
      "theme": "Immigration",
-     "resume": "Élaborer un « livre blanc de l'immigration » (conférence d'experts, conférence sociale, convention citoyenne, débat parlementaire) débouchant sur une loi de programmation pluriannuelle.",
-     "citation": "issue d'un \"livre blanc de l'immigration\", conçu après la tenue d' une \"conférence d'experts, une conférence sociale des partenaires sociaux, une convention citoyenne et un débat parlementaire\".",
+     "resume": "Élaborer un Livre blanc de l'immigration à l'issue d'une conférence d'un an (experts, partenaires sociaux, convention citoyenne, débat parlementaire), débouchant sur une loi de programmation pluriannuelle avec des objectifs annuels glissants par catégorie (travail, regroupement familial, étudiants).",
+     "citation": "Décider d’une politique migratoire informée et durable grâce à un Livre Blanc de l’immigration résultat d’une conférence de consentement d’un an",
      "direction": 0,
-     "justification": "Mesure de méthode, sans orientation restrictive ou ouverte.",
+     "justification": "Mesure de méthode et de programmation, qui ne fixe ni restriction ni ouverture des flux : 0.",
      "source": {
-      "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
-      "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
-      "editeur": "LCP",
-      "type": "presse",
-      "date": "2026-11-20"
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "titre": "La République courageuse — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-societe-02",
+     "axe": "societe",
+     "theme": "Immigration",
+     "resume": "Créer un statut d'enregistrement biométrique obligatoire des étrangers présents sur le territoire sans titre de séjour, afin de les connaître et de les accompagner.",
+     "citation": "Créer un statut d’enregistrement biométrique obligatoire pour connaître et accompagner les étrangers présents sur le territoire sans titre de séjour",
+     "direction": 1,
+     "justification": "Obligation nouvelle de contrôle et d'identification des étrangers en situation irrégulière, sans mesure d'éloignement ni de régularisation : inflexion vers le pôle de contrôle, +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "titre": "La République courageuse — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
      "prudence": null,
@@ -3738,6 +3941,120 @@
      },
      "verification": "source_lue",
      "note_verification": "Ligne suivante de la page : « Défense d’une laïcité ouverte. »",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-societe-04",
+     "axe": "societe",
+     "theme": "Sécurité",
+     "resume": "Créer une agence de renseignement contre le narcotrafic sur le modèle de la DEA américaine, réunissant enquête, renseignement financier et coopération internationale pour démanteler les têtes de réseau et saisir les avoirs.",
+     "citation": "Créer une agence de renseignement contre le narcotrafic, sur le modèle de la DEA . En allant plus loin que les résultats de l’OFAST, une structure dédiée et étoffée réunira enquête, renseignement financier et coopération internationale pour démanteler les têtes de réseau et saisir les avoirs",
+     "direction": 1,
+     "justification": "Renforcement de l'appareil répressif contre le crime organisé, sans durcissement pénal de rupture : +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html",
+      "titre": "Mettre en sécurité et exercer l’autorité de… — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-societe-05",
+     "axe": "societe",
+     "theme": "Immigration",
+     "resume": "Augmenter fortement les réadmissions de personnes sous OQTF par des traités bilatéraux liant visas et laissez-passer consulaires, en priorisant l'expulsion des personnes représentant un trouble à l'ordre public et en finançant le retour volontaire.",
+     "citation": "Conduire une diplomatie migratoire ambitieuse visant à augmenter fortement la réadmission de personnes sous OQTF par les pays d’origine à travers la conclusion de traités bilatéraux d’équilibre, articulant la délivrance réciproque de visas et de laissez-passer consulaires",
+     "direction": 1,
+     "justification": "Hausse des éloignements et conditionnalité des visas, par la voie négociée et avec un volet de retour volontaire : restriction sans rupture, +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "titre": "La République courageuse — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-societe-06",
+     "axe": "societe",
+     "theme": "Immigration",
+     "resume": "Spécialiser la moitié des centres de rétention administrative dans l'accueil des personnes sous OQTF considérées comme un trouble à l'ordre public, avec sécurité renforcée et suivi psychologique.",
+     "citation": "Spécialiser la moitié des Centres de Rétention Administrative dans l’accueil de personnes sous OQTF considérés Trouble à l’Ordre Public, avec sécurité renforcée",
+     "direction": 1,
+     "justification": "Durcissement ciblé de la rétention administrative : +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "titre": "La République courageuse — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-societe-07",
+     "axe": "societe",
+     "theme": "Justice",
+     "resume": "Garantir l'exécution de toutes les peines prononcées en systématisant les incarcérations courtes (centres à sécurité réduite), en ouvrant des places de semi-liberté et en développant le bracelet électronique.",
+     "citation": "Assurer qu’il n’y ait plus de peine sans exécution , par une mise en œuvre effective des peines prononcées, en systématisant les incarcérations courtes, dans le cadre de centres d’accueil pénitentiaires sous condition de sécurité réduite",
+     "direction": 1,
+     "justification": "Systématisation des courtes peines d'incarcération, tempérée par la semi-liberté et le bracelet : durcissement pénal sans rupture, +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "titre": "Allons à l’essentiel ! — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-societe-08",
+     "axe": "societe",
+     "theme": "Sécurité",
+     "resume": "Renforcer les polices municipales par des contrats locaux pluriannuels avec l'État et de nouvelles compétences, notamment de police judiciaire, lorsque les maires le demandent.",
+     "citation": "de nouvelles compétences pour les polices municipales, notamment en matière de police judiciaire, lorsque les maires en expriment le besoin.",
+     "direction": 1,
+     "justification": "Extension des moyens et des pouvoirs de police : inflexion vers le pôle de l'ordre, +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "titre": "Allons à l’essentiel ! — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-societe-09",
+     "axe": "societe",
+     "theme": "Discriminations",
+     "resume": "Donner au Défenseur des droits un pouvoir de sanction financière contre les auteurs de discriminations à l'emploi, au logement, aux services ou aux soins.",
+     "citation": "Donner au Défenseur des droits un pouvoir de sanction financière contre les auteurs de discriminations à l’emploi , à l’accès au logement, à l’accès aux services ou aux soins",
+     "direction": -1,
+     "justification": "Renforcement des droits et de la protection des minorités contre les discriminations, sans rupture : −1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "titre": "Allons à l’essentiel ! — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
      "prudence": null,
      "comptee": true
     },
@@ -3781,6 +4098,63 @@
      "comptee": true
     },
     {
+     "id": "dominique-de-villepin-europe-03",
+     "axe": "europe",
+     "theme": "Défense",
+     "resume": "Réformer l'OTAN pour y inscrire un pilier de défense européen, doté d'un état-major européen et d'une interopérabilité de maîtrise strictement européenne pour les missions sur le sol européen.",
+     "citation": "Réformer l’Organisation du Traité de l’Atlantique Nord pour y inscrire un pilier de défense européen, membre immédiat de l’Alliance, au sein duquel les États membres assureraient leur coordination, dans le cadre d’un état-major européen",
+     "direction": 1,
+     "justification": "Défense européenne plus intégrée (état-major commun), mais dans le cadre de l'OTAN et par coordination entre États : +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+      "titre": "Retrouvons notre levier d’Archimède européen ! — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-europe-04",
+     "axe": "europe",
+     "theme": "Défense et innovation",
+     "resume": "Créer une « DARPA européenne », agence d'innovation duale (IA, drones, quantique, spatial, biotech) à pilotage pluriannuel autonome.",
+     "citation": "Déployer une DARPA européenne avec un pilotage pluriannuel autonome à partir des dispositifs limités existants pour faire de l’Europe un territoire d’innovation duale",
+     "direction": 1,
+     "justification": "Nouvel instrument commun européen en matière de défense et d'innovation, sans transfert de souveraineté majeur : +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+      "titre": "Retrouvons notre levier d’Archimède européen ! — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-europe-05",
+     "axe": "europe",
+     "theme": "Commande publique",
+     "resume": "Défendre un « Buy European Act » permettant d'orienter la commande publique selon des critères de souveraineté et de durabilité.",
+     "citation": "Défendre un « Buy European Act » pour permettre l’orientation de la commande publique en fonction de critères de souveraineté et de durabilité",
+     "direction": 1,
+     "justification": "Préférence européenne organisée à l'échelle de l'Union : renforcement d'une politique commune, sans rupture fédérale, +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+      "titre": "Retrouvons notre levier d’Archimède européen ! — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "dominique-de-villepin-ecologie-01",
      "axe": "ecologie",
      "theme": "Climat",
@@ -3801,22 +4175,135 @@
      "comptee": true
     },
     {
+     "id": "dominique-de-villepin-ecologie-02",
+     "axe": "ecologie",
+     "theme": "Pesticides",
+     "resume": "Réduire de moitié l'usage des produits phytosanitaires d'ici 2030 et restaurer haies, bandes enherbées et mares.",
+     "citation": "Réduire de moitié l’usage des phytosanitaires d’ici 2030 et restaurer haies, bandes enherbées et mares ; principe d’un « excédent naturel »",
+     "direction": 1,
+     "justification": "Objectif chiffré de réduction des pesticides, sans interdiction : +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+      "titre": "Et si on redescendait sur Terre ? — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-ecologie-03",
+     "axe": "ecologie",
+     "theme": "Biodiversité",
+     "resume": "Porter à 15 % du territoire les espaces sous protection forte (contre 5,9 %) et à 50 % ceux sous protection limitée (contre 33 %) à l'issue de la décennie.",
+     "citation": "Déployer des espaces sanctuaires de la biodiversité , soumis à un régime de protection forte, à hauteur à l’issue de la décennie de 15 % (contre 5,9 % aujourd’hui) du territoire et 50 % du territoire sous protection limitée (contre 33 % aujourd’hui)",
+     "direction": 1,
+     "justification": "Extension chiffrée des aires protégées : renforcement des restrictions environnementales sans rupture, +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+      "titre": "Et si on redescendait sur Terre ? — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-ecologie-04",
+     "axe": "ecologie",
+     "theme": "Artificialisation des sols",
+     "resume": "Maintenir et rendre effectif l'objectif « zéro artificialisation nette », avec un marché intercommunal des droits à artificialiser (transfert contre renaturation dans une autre commune).",
+     "citation": "Assurer la mise en œuvre effective et solidaire de l’objectif « zéro artificialisation nette » en créant un marché intercommunal des droits à artificialiser",
+     "direction": 1,
+     "justification": "Maintien du ZAN assorti d'un mécanisme de souplesse entre communes : +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+      "titre": "Et si on redescendait sur Terre ? — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-ecologie-05",
+     "axe": "ecologie",
+     "theme": "Agriculture",
+     "resume": "Créer un fonds national de transition agricole pour financer la conversion au bio, avec l'objectif de 20 % des exploitations en agriculture biologique à la fin du quinquennat.",
+     "citation": "Créer un fonds national de transition agricole , alimenté notamment par le Fonds France, visant à financer la conversion à l’agriculture biologique pour atteindre 20 % des exploitations agricoles en bio d’ici la fin du quinquennat",
+     "direction": 1,
+     "justification": "Soutien financier à la transition agricole avec objectif chiffré, par incitation : +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+      "titre": "Et si on redescendait sur Terre ? — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-ecologie-06",
+     "axe": "ecologie",
+     "theme": "Agriculture",
+     "resume": "Créer un statut d'exploitation commerciale à vocation exportatrice autorisant de plus grandes exploitations et des obligations et contrôles phytosanitaires différenciés.",
+     "citation": "Créer un statut d’exploitation commerciale à vocation exportatrice permettant des dimensions plus grandes des exploitations , l’insertion dans des filières d’exports et la différenciation des obligations et des contrôles en matière phytosanitaire.",
+     "direction": -1,
+     "justification": "Différenciation des obligations phytosanitaires au bénéfice de la production exportatrice : assouplissement ciblé de normes, −1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+      "titre": "Et si on redescendait sur Terre ? — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-ecologie-07",
+     "axe": "ecologie",
+     "theme": "Énergie et nucléaire",
+     "resume": "Miser à la fois sur le nucléaire et les renouvelables contre les énergies fossiles : poursuite du programme des six EPR2, les tranches suivantes étant décidées après examen de l'ensemble des coûts et options.",
+     "citation": "Ce n’est pas nucléaire ou renouvelable. C’est nucléaire et renouvelable contre les énergies fossiles. Il faudra poursuivre le programme des six EPR2 mais prendre en compte l’ensemble des coûts et options avant de lancer les tranches suivantes.",
+     "direction": 0,
+     "justification": "Le nucléaire n'est pas codé sur l'axe écologie (protocole) : direction 0.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "titre": "Et si on se disait tout ? — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "dominique-de-villepin-institutions-01",
      "axe": "institutions",
      "theme": "Référendum",
-     "resume": "Organiser des référendums réguliers, précédés d'une année de débat (conférence d'experts, convention citoyenne, conférence sociale, débat parlementaire), et instaurer un dispositif de référendum citoyen.",
-     "citation": "Il défend aussi l'organisation de référendums \"réguliers\" visant à \"renouer le lien avec la nation\".",
+     "resume": "Organiser des référendums réguliers, chacun précédé d'une année de débat (conférence d'experts, convention citoyenne, conférence sociale, débat parlementaire).",
+     "citation": "Organiser des référendums réguliers pour renouer le lien entre la nation et ses institutions représentatives qui s’est défait depuis l’échec du référendum de 2005",
      "direction": 1,
-     "justification": "Élargissement de la démocratie directe, avec un seuil élevé.",
+     "justification": "Recours accru à la démocratie directe dans le cadre de la Ve République, sans changement de régime : +1.",
      "source": {
-      "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
-      "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
-      "editeur": "LCP",
-      "type": "presse",
-      "date": "2026-11-20"
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+      "titre": "Un peu de sérieux ! — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
-     "note_verification": "Le seuil de 5 millions de signatures ne figure pas dans l'article LCP ; il figure sur la page lafrancehumaniste.fr/programme/institutions.html (proposition 4).",
      "prudence": null,
      "comptee": true
     },
@@ -3824,16 +4311,92 @@
      "id": "dominique-de-villepin-institutions-02",
      "axe": "institutions",
      "theme": "Droit de vote",
-     "resume": "Abaisser le droit de vote à 16 ans.",
-     "citation": "Dominique de Villepin veut notamment abaisser le droit de vote à 16 ans",
+     "resume": "Abaisser le droit de vote à 16 ans, avec des modules de formation civique ; les 16-18 ans voteraient dans leur établissement scolaire.",
+     "citation": "Abaisser le droit de vote à 16 ans pour créer un temps d’apprentissage civique , dans le cadre de l’éducation nationale et des maisons du lien locales pour offrir des modules de débat électoral et de formation aux enjeux civiques dans le cadre de l’éducation civique.",
      "direction": 1,
-     "justification": "Extension du corps électoral.",
+     "justification": "Élargissement du corps électoral : transformation démocratique sans rupture institutionnelle, +1.",
      "source": {
-      "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
-      "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
-      "editeur": "LCP",
-      "type": "presse",
-      "date": "2026-11-20"
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+      "titre": "La démocratie de consentement — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-institutions-03",
+     "axe": "institutions",
+     "theme": "Référendum citoyen",
+     "resume": "Créer un référendum citoyen : sur pétition d'une proportion significative d'électeurs, validée par le Conseil constitutionnel, tenue d'un référendum dans le champ de l'article 11, hors révision de la Constitution, après un processus de débat d'au moins un an.",
+     "citation": "Créer le dispositif du référendum citoyen en permettant sur pétition d’une proportion significative d’électeurs validés par le Conseil Constitutionnel la tenue d’un référendum sur le périmètre de l’article 11 de la Constitution, hors révision de la Constitution.",
+     "direction": 1,
+     "justification": "Référendum d'initiative citoyenne, mais limité au champ de l'article 11, sans révision constitutionnelle et après un an de procédure : entre +1 et +2, codé +1 (valeur la plus proche de 0).",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+      "titre": "La démocratie de consentement — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-institutions-04",
+     "axe": "institutions",
+     "theme": "Vote",
+     "resume": "Poser le principe du vote obligatoire, sans sanction, et reconnaître le vote blanc, qui imposerait une nouvelle élection s'il atteint 50 %.",
+     "citation": "Formuler le principe de l’obligation de vote , sans sanctions, assorti d’une reconnaissance et d’une comptabilisation du vote blanc qui à hauteur de 50 % oblige à organiser une nouvelle élection.",
+     "direction": 1,
+     "justification": "Reconnaissance du vote blanc avec effet sur l'élection : transformation démocratique sans changement de régime, +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+      "titre": "La démocratie de consentement — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-institutions-05",
+     "axe": "institutions",
+     "theme": "Justice",
+     "resume": "Faire élire au suffrage universel indirect, pour six ans, un Procureur général de la Nation indépendant de l'exécutif et chargé de la politique pénale ; aligner la nomination des procureurs sur celle des juges.",
+     "citation": "élection d’un Procureur Général de la Nation au suffrage universel indirect pour un mandat de 6 ans, indépendant de l’exécutif et en charge de la conduite de la politique pénale, en alignant le mode de nomination des procureurs sur celui des juges.",
+     "direction": 1,
+     "justification": "Retrait de la politique pénale à l'exécutif : limitation de ses pouvoirs, sans changement de régime, +1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "titre": "Allons à l’essentiel ! — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "dominique-de-villepin-institutions-06",
+     "axe": "institutions",
+     "theme": "Présidence",
+     "resume": "Étendre le domaine réservé du président de la République à l'Outre-mer, à la culture et à l'intelligence artificielle.",
+     "citation": "Étendre le domaine réservé du Président de la République aux enjeux de l’Outre-mer , de la culture, ainsi que de l’Intelligence Artificielle",
+     "direction": -1,
+     "justification": "Élargissement du champ d'action propre du Président : renforcement de l'exécutif, sans rupture, −1.",
+     "source": {
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+      "titre": "Un peu de sérieux ! — Projet France 2027",
+      "editeur": "La France humaniste (site du candidat)",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
      "prudence": null,
@@ -3843,22 +4406,57 @@
    "famille": "divers",
    "scores": {
     "economie": {
-     "score": -3.0,
+     "score": -2.14,
      "ci": [
-      -7.0,
-      2.0
+      -5.71,
+      2.14
+     ],
+     "n": 7
+    },
+    "societe": {
+     "score": 2.22,
+     "ci": [
+      -0.56,
+      5.0
+     ],
+     "n": 9
+    },
+    "europe": {
+     "score": 5.0,
+     "ci": [
+      5.0,
+      5.0
      ],
      "n": 5
     },
-    "societe": null,
-    "europe": null,
-    "ecologie": null,
-    "institutions": null,
-    "general": null
+    "ecologie": {
+     "score": 2.86,
+     "ci": [
+      0.0,
+      5.0
+     ],
+     "n": 7
+    },
+    "institutions": {
+     "score": 3.33,
+     "ci": [
+      0.0,
+      5.0
+     ],
+     "n": 6
+    },
+    "general": {
+     "score": 0.04,
+     "ci": [
+      -3.13,
+      3.57
+     ],
+     "n": 16
+    }
    },
    "parti_couches": null,
    "verification_bilan": {
-    "source_lue": 12,
+    "source_lue": 34,
     "extrait_recherche": 0,
     "non_verifiee": 0
    }
@@ -3884,20 +4482,20 @@
      "id": "eric-zemmour-economie-01",
      "axe": "economie",
      "theme": "Fiscalité du travail",
-     "resume": "Propose de supprimer la CSG sur les revenus d'activité, ce qui augmenterait selon lui les revenus des actifs d'environ 10 %, pour un coût qu'il chiffre à 90 milliards d'euros financé par la baisse des dépenses publiques.",
-     "citation": null,
+     "resume": "Propose de supprimer la CSG, ce qui représenterait selon son site une hausse de revenus de 10 % pour tous les actifs.",
+     "citation": "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG , 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune.",
      "direction": 2,
-     "justification": "Baisse d'impôt massive financée par la réduction des dépenses : marqueur du pôle libéral.",
+     "justification": "Suppression d'un prélèvement majeur dans une priorité intitulée « Dépenser moins pour taxer moins » : baisse massive d'impôt, marqueur fort du pôle libéral.",
      "source": {
-      "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
-      "titre": "Objectif Élysée 2027 : suppression de la CSG, hausse de 10 % des revenus… les annonces fiscales d'Éric Zemmour",
-      "editeur": "Europe 1",
-      "type": "declaration",
+      "url": "https://www.ericzemmour.fr/priorites",
+      "titre": "Nos priorités pour les Français · Éric Zemmour",
+      "editeur": "ericzemmour.fr (site de campagne)",
+      "type": "programme",
       "date": null
      },
-     "verification": "extrait_recherche",
-     "prudence": "Europe 1",
-     "comptee": false
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
     },
     {
      "id": "eric-zemmour-economie-02",
@@ -3923,20 +4521,20 @@
      "id": "eric-zemmour-economie-03",
      "axe": "economie",
      "theme": "Retraites",
-     "resume": "Veut mettre fin progressivement à la retraite par répartition au profit de la capitalisation, avec une transition étalée sur 20 à 30 ans selon l'année de naissance.",
-     "citation": null,
+     "resume": "Juge le système par répartition « mort et condamné » et veut introduire progressivement la capitalisation pour sortir progressivement de la répartition, en reconnaissant que cela prendra très longtemps.",
+     "citation": "On va progressivement mettre de la capitalisation et on va progressivement sortir de la répartition mais je reconnais que ça va prendre très longtemps",
      "direction": 2,
-     "justification": "Passage à la capitalisation : marqueur du pôle libéral.",
+     "justification": "Sortie progressive de la répartition au profit de la capitalisation : marqueur fort du pôle libéral selon le barème.",
      "source": {
-      "url": "https://www.europe1.fr/economie/objectif-elysee-2027-eric-zemmour-veut-mettre-fin-a-la-retraite-par-repartition-au-profit-de-la-capitalisation-1245697",
-      "titre": "Objectif Élysée 2027 : Éric Zemmour veut mettre fin à la retraite par répartition au profit de la capitalisation",
-      "editeur": "Europe 1",
+      "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
+      "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ? – franceinfo",
+      "editeur": "franceinfo",
       "type": "declaration",
-      "date": null
+      "date": "2026-09-30"
      },
-     "verification": "extrait_recherche",
-     "prudence": "Europe 1",
-     "comptee": false
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
     },
     {
      "id": "eric-zemmour-economie-04",
@@ -3960,116 +4558,268 @@
     {
      "id": "eric-zemmour-economie-05",
      "axe": "economie",
-     "theme": "Fiscalité du patrimoine et de la production",
-     "resume": "Propose de supprimer les droits de succession en ligne directe, l'impôt sur la fortune immobilière et plusieurs impôts de production, et de réduire d'un tiers l'accise sur les carburants.",
-     "citation": null,
+     "theme": "Fiscalité du patrimoine",
+     "resume": "Propose la fin des droits de succession et de l'impôt sur la fortune.",
+     "citation": "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG , 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune.",
      "direction": 2,
-     "justification": "Suppression d'impôts sur le capital et la production : marqueur du pôle libéral.",
+     "justification": "Suppression de deux impôts sur le patrimoine : baisse d'impôts de rupture, pôle libéral.",
      "source": {
-      "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
-      "titre": "Objectif Élysée 2027 : suppression de la CSG, hausse de 10 % des revenus… les annonces fiscales d'Éric Zemmour",
-      "editeur": "Europe 1",
-      "type": "declaration",
+      "url": "https://www.ericzemmour.fr/priorites",
+      "titre": "Nos priorités pour les Français · Éric Zemmour",
+      "editeur": "ericzemmour.fr (site de campagne)",
+      "type": "programme",
       "date": null
      },
-     "verification": "non_verifiee",
-     "prudence": "Europe 1",
-     "comptee": false
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "eric-zemmour-economie-06",
+     "axe": "economie",
+     "theme": "Âge de la retraite",
+     "resume": "Se dit favorable à un allongement de la durée du travail et propose de repousser l'âge légal de départ à la retraite à « 64 voire 65 ans ».",
+     "citation": "Eric Zemmour est en faveur d'un allongement de la durée du travail et propose de repousser l'âge légal de départ à la retraite à \"64 voire 65 ans\"",
+     "direction": 1,
+     "justification": "Recul de l'âge légal, sens du pôle libéral ; ampleur limitée et cible non tranchée (64 ou 65 ans), d'où +1.",
+     "source": {
+      "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
+      "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ? – franceinfo",
+      "editeur": "franceinfo",
+      "type": "declaration",
+      "date": "2026-09-30"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
     },
     {
      "id": "eric-zemmour-societe-01",
      "axe": "societe",
      "theme": "Immigration",
-     "resume": "Défend la « remigration » et une « immigration négative », un référendum sur l'immigration, la fin du droit du sol et du regroupement familial et la suppression des aides sociales non contributives pour les étrangers extra-européens.",
-     "citation": null,
+     "resume": "Veut une « immigration négative » : arrêter l'immigration légale et illégale et « remigrer » les étrangers en situation irrégulière, délinquants et chômeurs de longue durée.",
+     "citation": "Arrêter l’immigration légale et illégale en reprenant le contrôle de nos frontières . Remigrer les étrangers en situation irrégulière, délinquants et chômeurs de longue durée.",
      "direction": 2,
-     "justification": "Restriction maximale de l'immigration et de l'accès à la nationalité : marqueur fort du pôle national.",
+     "justification": "Arrêt de toute immigration et renvoi d'étrangers déjà présents : restriction de l'immigration de rupture, pôle autoritaire/national.",
      "source": {
-      "url": "https://www.europe1.fr/politique/presidentielle-2027-eric-zemmour-confirme-quil-sera-candidat-et-durcit-son-discours-sur-limmigration-1085687",
-      "titre": "Présidentielle 2027 : Eric Zemmour confirme qu'il sera candidat et durcit son discours sur l'immigration",
-      "editeur": "Europe 1",
-      "type": "declaration",
+      "url": "https://www.ericzemmour.fr/priorites",
+      "titre": "Nos priorités pour les Français · Éric Zemmour",
+      "editeur": "ericzemmour.fr (site de campagne)",
+      "type": "programme",
       "date": null
      },
-     "verification": "non_verifiee",
-     "prudence": "Europe 1",
-     "comptee": false
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
     },
     {
      "id": "eric-zemmour-societe-02",
      "axe": "societe",
      "theme": "Éloignement",
-     "resume": "Veut expulser les étrangers délinquants et les étrangers au chômage de longue durée (seuil de six mois ou d'un an selon les comptes rendus).",
-     "citation": null,
+     "resume": "Veut expulser les étrangers détenus, les délinquants étrangers, les clandestins, ainsi que les étrangers au chômage de longue durée (seuil fixé à un an) et ceux qui vivent uniquement des aides sociales, y compris en situation régulière.",
+     "citation": "Il faut également renvoyer, c'est une évidence, les clandestins. Il faut également renvoyer les chômeurs de longue durée, et tous ceux qui vivent uniquement des aides sociales",
      "direction": 2,
-     "justification": "Expulsions élargies à des étrangers en situation régulière : +2.",
+     "justification": "Expulsion d'étrangers en situation régulière au motif du chômage : restriction de l'immigration de rupture.",
      "source": {
-      "url": "https://www.europe1.fr/politique/presidentielle-2027-eric-zemmour-confirme-quil-sera-candidat-et-durcit-son-discours-sur-limmigration-1085687",
-      "titre": "Présidentielle 2027 : Eric Zemmour confirme qu'il sera candidat et durcit son discours sur l'immigration",
-      "editeur": "Europe 1",
+      "url": "https://www.ici.fr/infos/politique/election-presidentielle-eric-zemmour-confirme-qu-il-sera-candidat-6722190",
+      "titre": "Élection présidentielle : Éric Zemmour, président du parti d'extrême droite Reconquête, confirme qu'il sera candidat  - ICI",
+      "editeur": "ICI",
       "type": "declaration",
-      "date": null
+      "date": "2026-09-18"
      },
-     "verification": "non_verifiee",
-     "prudence": "Europe 1",
-     "comptee": false
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
     },
     {
      "id": "eric-zemmour-societe-03",
      "axe": "societe",
-     "theme": "Logement social",
-     "resume": "Veut réserver l'accès au logement social aux Français et abroger la loi SRU.",
-     "citation": "Ainsi, il souhaite réserver l’accès au logement social aux Français, une mesure qui s’inscrit dans sa volonté de priorité nationale dans de nombreux domaines. Par ailleurs, il souhaite abroger la loi Solidarité et Renouvellement Urbain (SRU)",
+     "theme": "Préférence nationale",
+     "resume": "Veut réserver aux Français le logement social, les aides sociales non contributives et les allocations familiales.",
+     "citation": "Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français.",
      "direction": 2,
-     "justification": "Préférence nationale dans l'accès au logement : marqueur fort du pôle national.",
+     "justification": "Préférence nationale explicite pour le logement social et les prestations : marqueur fort du pôle national.",
      "source": {
-      "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
-      "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
-      "editeur": "CNews",
-      "type": "presse",
-      "date": "2026-12-13"
+      "url": "https://www.ericzemmour.fr/priorites",
+      "titre": "Nos priorités pour les Français · Éric Zemmour",
+      "editeur": "ericzemmour.fr (site de campagne)",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
-     "prudence": "CNews",
-     "comptee": false
+     "prudence": null,
+     "comptee": true
     },
     {
      "id": "eric-zemmour-societe-04",
      "axe": "societe",
      "theme": "Justice et prisons",
-     "resume": "Propose le recrutement de 40 000 surveillants pénitentiaires, le retour des peines planchers et la suppression des aménagements de peine.",
-     "citation": null,
+     "resume": "Veut recruter 40 000 gardiens de prison, construire rapidement 100 000 places de prison en préfabriqué, instaurer des peines planchers et supprimer les aménagements de peine du juge d'application des peines.",
+     "citation": "\"Je vais recruter 40 000 gardiens de prison parce que je veux construire très rapidement 100 000 places de prison en préfabriqué\", indique Eric Zemmour. Sur les peines, \"moi ce que je propose ce sont des peines planchers pour imposer un minimum de peine à un délinquant\".",
      "direction": 2,
-     "justification": "Durcissement pénal marqué : +2.",
+     "justification": "Peines planchers, fin des aménagements de peine et extension massive du parc carcéral : durcissement pénal de rupture.",
      "source": {
-      "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
-      "titre": "En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission «Objectif Élysée 2027» avec Éric Zemmour",
-      "editeur": "Europe 1",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+      "titre": "Présidentielle 2027 : Eric Zemmour souhaite supprimer 800 000 postes dans la fonction publique – franceinfo",
+      "editeur": "franceinfo",
       "type": "declaration",
-      "date": null
+      "date": "2026-11-12"
      },
-     "verification": "extrait_recherche",
-     "prudence": "Europe 1",
-     "comptee": false
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
     },
     {
      "id": "eric-zemmour-societe-05",
      "axe": "societe",
      "theme": "Liberté d'expression et audiovisuel",
-     "resume": "Propose de supprimer l'Arcom et d'abroger la loi Pleven.",
-     "citation": "je supprime l'Arcom",
+     "resume": "Promet de supprimer l'Arcom, le régulateur de l'audiovisuel, qu'il accuse d'empêcher la liberté d'expression.",
+     "citation": "il a notamment promis, en cas d'élection en mai, de supprimer l'Arcom, le régulateur de l'audiovisuel. Créé \"pour faire respecter la liberté d'expression\" , l'organisme \"tend, de plus en plus, à l'empêcher\", a-t-il estimé.",
      "direction": -1,
-     "justification": "Codée telle que formulée : suppression d'un régulateur et dépénalisation de délits d'expression, ce qui relève du pôle des dépénalisations ; −1.",
+     "justification": "Suppression d'un organe de régulation des contenus au nom de la liberté d'expression : levée d'un contrôle, sens du pôle libertaire sans rupture d'ensemble (direction actuelle conservée).",
      "source": {
-      "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
-      "titre": "En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission «Objectif Élysée 2027» avec Éric Zemmour",
-      "editeur": "Europe 1",
+      "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+      "titre": "\"Je serai le candidat de la liberté de penser, de dire ce que vous voyez\", clame Eric Zemmour lors de son premier meeting de campagne présidentielle – franceinfo",
+      "editeur": "franceinfo",
+      "type": "presse",
+      "date": "2026-11-21"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "eric-zemmour-societe-06",
+     "axe": "societe",
+     "theme": "Référendum sur l'immigration",
+     "resume": "Promet un référendum sur l'ensemble de la politique migratoire et vise « deux millions d'immigrés en moins à la fin du quinquennat ».",
+     "citation": "Éric Zemmour a promis un référendum sur \"la politique migratoire globalement\" , car \"ce n'est pas à un juge\" constitutionnel de \"gouverner à la place du peuple\"",
+     "direction": 2,
+     "justification": "Objectif chiffré de réduction de la population immigrée, adossé à un référendum pour passer outre le juge constitutionnel : restriction de l'immigration de rupture.",
+     "source": {
+      "url": "https://www.ici.fr/infos/politique/presidentielle-2027-eric-zemmour-officialise-sa-candidature-pour-conserver-une-france-francaise-2617133",
+      "titre": "Présidentielle 2027 : Éric Zemmour, président du parti Reconquête, officialise sa candidature - ICI",
+      "editeur": "ICI",
       "type": "declaration",
+      "date": "2026-11-10"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "eric-zemmour-societe-07",
+     "axe": "societe",
+     "theme": "Nationalité et séjour",
+     "resume": "Milite pour la suppression du droit du sol et du regroupement familial et pour la fin des aides sociales non contributives pour les étrangers extra-européens.",
+     "citation": "Il milite pour la suppression du droit du sol et du regroupement familial, la fin des aides sociales non contributives pour les étrangers extra-européens, ainsi que l'expulsion des délinquants et des chômeurs étrangers de longue durée.",
+     "direction": 2,
+     "justification": "Suppression du droit du sol et du regroupement familial : restrictions de rupture, pôle national.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/",
+      "titre": "Eric Zemmour - Candidat à l'élection présidentielle 2027 – franceinfo",
+      "editeur": "franceinfo",
+      "type": "presse",
       "date": null
      },
-     "verification": "extrait_recherche",
-     "prudence": "Europe 1",
-     "comptee": false
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "eric-zemmour-societe-08",
+     "axe": "societe",
+     "theme": "Aide médicale d'État",
+     "resume": "Veut supprimer l'aide médicale d'État (AME).",
+     "citation": "Supprimer l’AME qui soigne les clandestins avec votre argent.",
+     "direction": 2,
+     "justification": "Suppression (et non réforme) d'un dispositif destiné aux étrangers en situation irrégulière : marqueur fort du pôle national.",
+     "source": {
+      "url": "https://www.ericzemmour.fr/priorites",
+      "titre": "Nos priorités pour les Français · Éric Zemmour",
+      "editeur": "ericzemmour.fr (site de campagne)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "eric-zemmour-societe-09",
+     "axe": "societe",
+     "theme": "Politique pénale",
+     "resume": "Propose une loi anti-casseurs, la fin de l'excuse de minorité, le prélèvement des amendes sur les salaires et les aides sociales et la construction de 100 000 places de prison en 24 mois.",
+     "citation": "Peines plancher et loi anti-casseurs . Fin des aménagements de peine et de l’excuse de minorité . Prélèvements des amendes sur les salaires et les aides sociales, construction de 100 000 places de prison en 24 mois.",
+     "direction": 2,
+     "justification": "Fin de l'excuse de minorité et ensemble de mesures répressives : durcissement pénal de rupture.",
+     "source": {
+      "url": "https://www.ericzemmour.fr/priorites",
+      "titre": "Nos priorités pour les Français · Éric Zemmour",
+      "editeur": "ericzemmour.fr (site de campagne)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "eric-zemmour-societe-10",
+     "axe": "societe",
+     "theme": "Magistrature et peines",
+     "resume": "Propose le cumul des peines sur le modèle américain, à la place de la confusion des peines, et veut que les magistrats soient « responsables de leurs actes ».",
+     "citation": "Le candidat Reconquête propose par ailleurs une \"accumulation des peines\" , comme aux Etats-Unis, et non une confusion des peines comme c'est le cas actuellement. Il veut enfin que les magistrats soient \"responsables de leurs actes\".",
+     "direction": 1,
+     "justification": "Durcissement pénal par cumul des peines ; mesure d'ajustement, modalités non précisées, d'où +1.",
+     "source": {
+      "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+      "titre": "Présidentielle 2027 : Eric Zemmour souhaite supprimer 800 000 postes dans la fonction publique – franceinfo",
+      "editeur": "franceinfo",
+      "type": "presse",
+      "date": "2026-11-12"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "eric-zemmour-societe-11",
+     "axe": "societe",
+     "theme": "Délits d'opinion",
+     "resume": "Dit vouloir abolir la loi, qu'il qualifie de « liberticide », sur la base de laquelle il a été condamné (notamment pour provocation à la haine raciale).",
+     "citation": "Il a aussi dit vouloir \"abolir\" la \"loi liberticide\" sur la base de laquelle il a été condamné.",
+     "direction": -1,
+     "justification": "Abrogation d'une incrimination pénale : dépénalisation, sens du pôle libertaire tel que formulé ; portée limitée à un texte, d'où −1.",
+     "source": {
+      "url": "https://www.ici.fr/infos/politique/presidentielle-2027-eric-zemmour-officialise-sa-candidature-pour-conserver-une-france-francaise-2617133",
+      "titre": "Présidentielle 2027 : Éric Zemmour, président du parti Reconquête, officialise sa candidature - ICI",
+      "editeur": "ICI",
+      "type": "declaration",
+      "date": "2026-11-10"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "eric-zemmour-societe-12",
+     "axe": "societe",
+     "theme": "Libertés numériques",
+     "resume": "Entend préserver l'anonymat sur internet, qu'il compare au secret de l'isoloir.",
+     "citation": "\"L'anonymat sur internet, c'est le secret de l'isoloir. (...) Nous défendrons la liberté numérique contre tous ceux, associations, juges, politiques ou modérateurs, qui veulent vous faire taire\"",
+     "direction": -1,
+     "justification": "Refus d'un contrôle de l'identité en ligne : limitation de la surveillance, sens du pôle libertaire sans rupture.",
+     "source": {
+      "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+      "titre": "\"Je serai le candidat de la liberté de penser, de dire ce que vous voyez\", clame Eric Zemmour lors de son premier meeting de campagne présidentielle – franceinfo",
+      "editeur": "franceinfo",
+      "type": "declaration",
+      "date": "2026-11-21"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
     },
     {
      "id": "eric-zemmour-ecologie-01",
@@ -4089,22 +4839,62 @@
      "verification": "extrait_recherche",
      "prudence": "Europe 1",
      "comptee": false
+    },
+    {
+     "id": "eric-zemmour-ecologie-02",
+     "axe": "ecologie",
+     "theme": "Fiscalité de l'énergie",
+     "resume": "Promet une baisse des taxes sur le carburant et sur l'électricité, présentée comme un gain de pouvoir d'achat.",
+     "citation": "La CSG qui disparaît de votre fiche de paye, la baisse des taxes sur le carburant et la baisse des taxes sur l’électricité.",
+     "direction": -1,
+     "justification": "Baisse de la fiscalité sur les carburants au nom du pouvoir d'achat (40 centimes selon la page « priorités ») : priorité au pouvoir d'achat sans remise en cause d'ensemble des objectifs, d'où −1.",
+     "source": {
+      "url": "https://www.ericzemmour.fr/simulateur",
+      "titre": "Simulateur de pouvoir d’achat | Éric Zemmour",
+      "editeur": "ericzemmour.fr (site de campagne)",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
     }
    ],
    "famille": "droite_radicale",
    "scores": {
-    "economie": null,
-    "societe": null,
+    "economie": {
+     "score": 9.0,
+     "ci": [
+      7.0,
+      10.0
+     ],
+     "n": 5
+    },
+    "societe": {
+     "score": 5.83,
+     "ci": [
+      2.08,
+      8.75
+     ],
+     "n": 12
+    },
     "europe": null,
     "ecologie": null,
     "institutions": null,
-    "general": null
+    "general": {
+     "score": 7.42,
+     "ci": [
+      4.54,
+      9.38
+     ],
+     "n": 17
+    }
    },
    "parti_couches": null,
    "verification_bilan": {
-    "source_lue": 2,
-    "extrait_recherche": 6,
-    "non_verifiee": 3
+    "source_lue": 18,
+    "extrait_recherche": 2,
+    "non_verifiee": 0
    }
   },
   {

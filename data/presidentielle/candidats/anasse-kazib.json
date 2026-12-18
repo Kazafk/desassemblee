@@ -70,6 +70,57 @@
       "note_verification": "La page ne mentionne ni le départ à 55 ans pour les métiers pénibles ni l'absence de condition d'annuités. Date sans année dans le texte."
     },
     {
+      "id": "anasse-kazib-economie-04",
+      "axe": "economie",
+      "theme": "Expropriations et salaires",
+      "resume": "Parmi les revendications de la campagne discutées à la réunion publique de Toulouse : hausse générale des salaires de 500 euros, SMIC à 2 000 euros, et expropriation sans indemnité ni rachat de groupes comme TotalEnergies et des entreprises aéronautiques et aérospatiales liées à l'armement, placées sous contrôle des travailleurs.",
+      "citation": "l’augmentation générale des salaires de 500 euros et le passage du SMIC à 2 000 euros, le partage et la baisse du temps de travail à commencer une semaine de 28h, mais aussi l’expropriation sans indemnités ni rachat de groupes comme TotalEnergies",
+      "direction": -2,
+      "justification": "Expropriation sans indemnité de grands groupes et hausse générale des salaires : marqueurs forts du pôle interventionniste (nationalisations, hausse des revenus).",
+      "source": {
+        "url": "https://www.revolutionpermanente.fr/Plus-de-400-personnes-a-Toulouse-pour-lancer-la-candidature-d-Anasse-Kazib-en-2027",
+        "titre": "« On veut défendre une autre stratégie » : 400 personnes à Toulouse pour discuter de la campagne d'Anasse Kazib",
+        "editeur": "Révolution permanente (organisation du candidat)",
+        "type": "programme",
+        "date": "2026-12-02"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "anasse-kazib-economie-05",
+      "axe": "economie",
+      "theme": "Banques",
+      "resume": "Exproprier les grandes banques et assurances pour créer un monopole public du crédit sous contrôle des travailleurs.",
+      "citation": "Il faut exproprier les grandes banques et assurances, pour créer un monopole public du crédit, sous contrôle des travailleuses et travailleurs.",
+      "direction": -2,
+      "justification": "Expropriation du secteur bancaire et monopole public : marqueur fort du pôle interventionniste (nationalisations).",
+      "source": {
+        "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+        "titre": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP",
+        "editeur": "Révolution permanente (organisation du candidat)",
+        "type": "declaration",
+        "date": "2026-11-24"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "anasse-kazib-economie-06",
+      "axe": "economie",
+      "theme": "Logement",
+      "resume": "Récupérer les 4 millions de logements vides et les bureaux inutilisés pour loger la population.",
+      "citation": "Il faut récupérer les 4 millions de logements vides, les kilomètres carrés de bureau inutilisés, pour permettre à toutes et tous de se loger dignement et arrêter d’en faire un luxe.",
+      "direction": -1,
+      "justification": "Intervention publique sur la propriété immobilière vacante ; modalités (réquisition, expropriation) non précisées, d'où -1.",
+      "source": {
+        "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+        "titre": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP",
+        "editeur": "Révolution permanente (organisation du candidat)",
+        "type": "declaration",
+        "date": "2026-11-24"
+      },
+      "verification": "source_lue"
+    },
+    {
       "id": "anasse-kazib-societe-01",
       "axe": "societe",
       "theme": "Immigration",
@@ -86,6 +137,74 @@
       },
       "verification": "source_lue",
       "note_verification": "La liberté de circulation et d'installation ne figure pas sur la page. Date sans année dans le texte."
+    },
+    {
+      "id": "anasse-kazib-societe-02",
+      "axe": "societe",
+      "theme": "Immigration",
+      "resume": "La candidature dit lutter pour l'ouverture des frontières et la régularisation de tous les sans-papiers. La page ne mentionne pas la fermeture des centres de rétention.",
+      "citation": "en s’opposant à la hausse des crédits militaires et en luttant pour l’ouverture des frontières et la régularisation de tous les sans-papiers",
+      "direction": -2,
+      "justification": "Ouverture des frontières : mesure de rupture du pôle ouvert (accueil, régularisations).",
+      "source": {
+        "url": "https://www.revolutionpermanente.fr/Ce-samedi-rendez-vous-au-meeting-d-Anasse-Kazib-4-raisons-d-y-participer",
+        "titre": "Ce samedi, rendez-vous au meeting d'Anasse Kazib : 4 raisons d'y participer !",
+        "editeur": "Révolution permanente (organisation du candidat)",
+        "type": "programme",
+        "date": "2026-11-20"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "anasse-kazib-societe-03",
+      "axe": "societe",
+      "theme": "Libertés publiques",
+      "resume": "Le programme de la campagne revendique l'abrogation de toutes les lois qualifiées de sécuritaires et racistes. La page ne nomme pas les lois visées.",
+      "citation": "revendique notamment l’ouverture des frontières, le retrait des troupes françaises à l’étranger et l’abrogation de toutes les lois sécuritaires et racistes",
+      "direction": -2,
+      "justification": "Abrogation en bloc des lois sécuritaires : rupture dans le sens du pôle libertaire (dépénalisations, limitation des pouvoirs de police).",
+      "source": {
+        "url": "https://www.revolutionpermanente.fr/Vitry-sur-Seine-un-premier-comite-pour-la-campagne-revolutionnaire-d-Anasse-Kazib-ce-lundi-dans-le",
+        "titre": "Vitry-sur-Seine : un premier comité pour la campagne révolutionnaire d'Anasse Kazib ce lundi dans le 94 !",
+        "editeur": "Révolution permanente (organisation du candidat)",
+        "type": "programme",
+        "date": "2026-12-05"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "anasse-kazib-societe-04",
+      "axe": "societe",
+      "theme": "Police",
+      "resume": "Le désarmement de la police et la dissolution de ses corps spéciaux figurent parmi les points du programme discutés à la réunion publique de Toulouse. La page ne nomme pas les unités visées et ne parle pas des armes dites non létales.",
+      "citation": "La discussion a également porté sur le désarmement de la police et la dissolution de ses corps spéciaux",
+      "direction": -2,
+      "justification": "Désarmement de la police et dissolution d'unités : limitation forte des pouvoirs de police, marqueur du pôle libertaire.",
+      "source": {
+        "url": "https://www.revolutionpermanente.fr/Plus-de-400-personnes-a-Toulouse-pour-lancer-la-candidature-d-Anasse-Kazib-en-2027",
+        "titre": "« On veut défendre une autre stratégie » : 400 personnes à Toulouse pour discuter de la campagne d'Anasse Kazib",
+        "editeur": "Révolution permanente (organisation du candidat)",
+        "type": "programme",
+        "date": "2026-12-02"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "anasse-kazib-europe-01",
+      "axe": "europe",
+      "theme": "Union européenne",
+      "resume": "Dans son discours de lancement, il rejette « l'Union européenne des patrons, au service du réarmement » et lui oppose une « Europe des travailleurs », union des travailleurs et des peuples ; il renvoie dos à dos partisans de l'UE et souverainistes.",
+      "citation": "Pas l’Union européenne des patrons, au service du réarmement et du démantèlement de nos droits. L’Europe des travailleurs, ce que certains appelaient à une époque les États-Unis socialistes d’Europe",
+      "direction": 0,
+      "justification": "Rejet de l'UE actuelle, mais sans sortie ni retour de compétences nationales, et au profit d'une union continentale d'une autre nature ; il récuse explicitement le souverainisme. Position ambivalente sur l'axe : 0.",
+      "source": {
+        "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+        "titre": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP",
+        "editeur": "Révolution permanente (organisation du candidat)",
+        "type": "declaration",
+        "date": "2026-11-24"
+      },
+      "verification": "source_lue"
     },
     {
       "id": "anasse-kazib-ecologie-01",

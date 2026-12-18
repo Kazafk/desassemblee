@@ -19,18 +19,18 @@
       "id": "eric-zemmour-economie-01",
       "axe": "economie",
       "theme": "Fiscalité du travail",
-      "resume": "Propose de supprimer la CSG sur les revenus d'activité, ce qui augmenterait selon lui les revenus des actifs d'environ 10 %, pour un coût qu'il chiffre à 90 milliards d'euros financé par la baisse des dépenses publiques.",
-      "citation": null,
+      "resume": "Propose de supprimer la CSG, ce qui représenterait selon son site une hausse de revenus de 10 % pour tous les actifs.",
+      "citation": "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG , 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune.",
       "direction": 2,
-      "justification": "Baisse d'impôt massive financée par la réduction des dépenses : marqueur du pôle libéral.",
+      "justification": "Suppression d'un prélèvement majeur dans une priorité intitulée « Dépenser moins pour taxer moins » : baisse massive d'impôt, marqueur fort du pôle libéral.",
       "source": {
-        "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
-        "titre": "Objectif Élysée 2027 : suppression de la CSG, hausse de 10 % des revenus… les annonces fiscales d'Éric Zemmour",
-        "editeur": "Europe 1",
-        "type": "declaration",
+        "url": "https://www.ericzemmour.fr/priorites",
+        "titre": "Nos priorités pour les Français · Éric Zemmour",
+        "editeur": "ericzemmour.fr (site de campagne)",
+        "type": "programme",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "eric-zemmour-economie-02",
@@ -54,18 +54,18 @@
       "id": "eric-zemmour-economie-03",
       "axe": "economie",
       "theme": "Retraites",
-      "resume": "Veut mettre fin progressivement à la retraite par répartition au profit de la capitalisation, avec une transition étalée sur 20 à 30 ans selon l'année de naissance.",
-      "citation": null,
+      "resume": "Juge le système par répartition « mort et condamné » et veut introduire progressivement la capitalisation pour sortir progressivement de la répartition, en reconnaissant que cela prendra très longtemps.",
+      "citation": "On va progressivement mettre de la capitalisation et on va progressivement sortir de la répartition mais je reconnais que ça va prendre très longtemps",
       "direction": 2,
-      "justification": "Passage à la capitalisation : marqueur du pôle libéral.",
+      "justification": "Sortie progressive de la répartition au profit de la capitalisation : marqueur fort du pôle libéral selon le barème.",
       "source": {
-        "url": "https://www.europe1.fr/economie/objectif-elysee-2027-eric-zemmour-veut-mettre-fin-a-la-retraite-par-repartition-au-profit-de-la-capitalisation-1245697",
-        "titre": "Objectif Élysée 2027 : Éric Zemmour veut mettre fin à la retraite par répartition au profit de la capitalisation",
-        "editeur": "Europe 1",
+        "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
+        "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ? – franceinfo",
+        "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-09-30"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "eric-zemmour-economie-04",
@@ -87,68 +87,85 @@
     {
       "id": "eric-zemmour-economie-05",
       "axe": "economie",
-      "theme": "Fiscalité du patrimoine et de la production",
-      "resume": "Propose de supprimer les droits de succession en ligne directe, l'impôt sur la fortune immobilière et plusieurs impôts de production, et de réduire d'un tiers l'accise sur les carburants.",
-      "citation": null,
+      "theme": "Fiscalité du patrimoine",
+      "resume": "Propose la fin des droits de succession et de l'impôt sur la fortune.",
+      "citation": "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG , 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune.",
       "direction": 2,
-      "justification": "Suppression d'impôts sur le capital et la production : marqueur du pôle libéral.",
+      "justification": "Suppression de deux impôts sur le patrimoine : baisse d'impôts de rupture, pôle libéral.",
       "source": {
-        "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
-        "titre": "Objectif Élysée 2027 : suppression de la CSG, hausse de 10 % des revenus… les annonces fiscales d'Éric Zemmour",
-        "editeur": "Europe 1",
-        "type": "declaration",
+        "url": "https://www.ericzemmour.fr/priorites",
+        "titre": "Nos priorités pour les Français · Éric Zemmour",
+        "editeur": "ericzemmour.fr (site de campagne)",
+        "type": "programme",
         "date": null
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue"
+    },
+    {
+      "id": "eric-zemmour-economie-06",
+      "axe": "economie",
+      "theme": "Âge de la retraite",
+      "resume": "Se dit favorable à un allongement de la durée du travail et propose de repousser l'âge légal de départ à la retraite à « 64 voire 65 ans ».",
+      "citation": "Eric Zemmour est en faveur d'un allongement de la durée du travail et propose de repousser l'âge légal de départ à la retraite à \"64 voire 65 ans\"",
+      "direction": 1,
+      "justification": "Recul de l'âge légal, sens du pôle libéral ; ampleur limitée et cible non tranchée (64 ou 65 ans), d'où +1.",
+      "source": {
+        "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
+        "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ? – franceinfo",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": "2026-09-30"
+      },
+      "verification": "source_lue"
     },
     {
       "id": "eric-zemmour-societe-01",
       "axe": "societe",
       "theme": "Immigration",
-      "resume": "Défend la « remigration » et une « immigration négative », un référendum sur l'immigration, la fin du droit du sol et du regroupement familial et la suppression des aides sociales non contributives pour les étrangers extra-européens.",
-      "citation": null,
+      "resume": "Veut une « immigration négative » : arrêter l'immigration légale et illégale et « remigrer » les étrangers en situation irrégulière, délinquants et chômeurs de longue durée.",
+      "citation": "Arrêter l’immigration légale et illégale en reprenant le contrôle de nos frontières . Remigrer les étrangers en situation irrégulière, délinquants et chômeurs de longue durée.",
       "direction": 2,
-      "justification": "Restriction maximale de l'immigration et de l'accès à la nationalité : marqueur fort du pôle national.",
+      "justification": "Arrêt de toute immigration et renvoi d'étrangers déjà présents : restriction de l'immigration de rupture, pôle autoritaire/national.",
       "source": {
-        "url": "https://www.europe1.fr/politique/presidentielle-2027-eric-zemmour-confirme-quil-sera-candidat-et-durcit-son-discours-sur-limmigration-1085687",
-        "titre": "Présidentielle 2027 : Eric Zemmour confirme qu'il sera candidat et durcit son discours sur l'immigration",
-        "editeur": "Europe 1",
-        "type": "declaration",
+        "url": "https://www.ericzemmour.fr/priorites",
+        "titre": "Nos priorités pour les Français · Éric Zemmour",
+        "editeur": "ericzemmour.fr (site de campagne)",
+        "type": "programme",
         "date": null
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue"
     },
     {
       "id": "eric-zemmour-societe-02",
       "axe": "societe",
       "theme": "Éloignement",
-      "resume": "Veut expulser les étrangers délinquants et les étrangers au chômage de longue durée (seuil de six mois ou d'un an selon les comptes rendus).",
-      "citation": null,
+      "resume": "Veut expulser les étrangers détenus, les délinquants étrangers, les clandestins, ainsi que les étrangers au chômage de longue durée (seuil fixé à un an) et ceux qui vivent uniquement des aides sociales, y compris en situation régulière.",
+      "citation": "Il faut également renvoyer, c'est une évidence, les clandestins. Il faut également renvoyer les chômeurs de longue durée, et tous ceux qui vivent uniquement des aides sociales",
       "direction": 2,
-      "justification": "Expulsions élargies à des étrangers en situation régulière : +2.",
+      "justification": "Expulsion d'étrangers en situation régulière au motif du chômage : restriction de l'immigration de rupture.",
       "source": {
-        "url": "https://www.europe1.fr/politique/presidentielle-2027-eric-zemmour-confirme-quil-sera-candidat-et-durcit-son-discours-sur-limmigration-1085687",
-        "titre": "Présidentielle 2027 : Eric Zemmour confirme qu'il sera candidat et durcit son discours sur l'immigration",
-        "editeur": "Europe 1",
+        "url": "https://www.ici.fr/infos/politique/election-presidentielle-eric-zemmour-confirme-qu-il-sera-candidat-6722190",
+        "titre": "Élection présidentielle : Éric Zemmour, président du parti d'extrême droite Reconquête, confirme qu'il sera candidat  - ICI",
+        "editeur": "ICI",
         "type": "declaration",
-        "date": null
+        "date": "2026-09-18"
       },
-      "verification": "non_verifiee"
+      "verification": "source_lue"
     },
     {
       "id": "eric-zemmour-societe-03",
       "axe": "societe",
-      "theme": "Logement social",
-      "resume": "Veut réserver l'accès au logement social aux Français et abroger la loi SRU.",
-      "citation": "Ainsi, il souhaite réserver l’accès au logement social aux Français, une mesure qui s’inscrit dans sa volonté de priorité nationale dans de nombreux domaines. Par ailleurs, il souhaite abroger la loi Solidarité et Renouvellement Urbain (SRU)",
+      "theme": "Préférence nationale",
+      "resume": "Veut réserver aux Français le logement social, les aides sociales non contributives et les allocations familiales.",
+      "citation": "Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français.",
       "direction": 2,
-      "justification": "Préférence nationale dans l'accès au logement : marqueur fort du pôle national.",
+      "justification": "Préférence nationale explicite pour le logement social et les prestations : marqueur fort du pôle national.",
       "source": {
-        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
-        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
-        "editeur": "CNews",
-        "type": "presse",
-        "date": "2026-12-13"
+        "url": "https://www.ericzemmour.fr/priorites",
+        "titre": "Nos priorités pour les Français · Éric Zemmour",
+        "editeur": "ericzemmour.fr (site de campagne)",
+        "type": "programme",
+        "date": null
       },
       "verification": "source_lue"
     },
@@ -156,35 +173,154 @@
       "id": "eric-zemmour-societe-04",
       "axe": "societe",
       "theme": "Justice et prisons",
-      "resume": "Propose le recrutement de 40 000 surveillants pénitentiaires, le retour des peines planchers et la suppression des aménagements de peine.",
-      "citation": null,
+      "resume": "Veut recruter 40 000 gardiens de prison, construire rapidement 100 000 places de prison en préfabriqué, instaurer des peines planchers et supprimer les aménagements de peine du juge d'application des peines.",
+      "citation": "\"Je vais recruter 40 000 gardiens de prison parce que je veux construire très rapidement 100 000 places de prison en préfabriqué\", indique Eric Zemmour. Sur les peines, \"moi ce que je propose ce sont des peines planchers pour imposer un minimum de peine à un délinquant\".",
       "direction": 2,
-      "justification": "Durcissement pénal marqué : +2.",
+      "justification": "Peines planchers, fin des aménagements de peine et extension massive du parc carcéral : durcissement pénal de rupture.",
       "source": {
-        "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
-        "titre": "En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission «Objectif Élysée 2027» avec Éric Zemmour",
-        "editeur": "Europe 1",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+        "titre": "Présidentielle 2027 : Eric Zemmour souhaite supprimer 800 000 postes dans la fonction publique – franceinfo",
+        "editeur": "franceinfo",
         "type": "declaration",
-        "date": null
+        "date": "2026-11-12"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
     },
     {
       "id": "eric-zemmour-societe-05",
       "axe": "societe",
       "theme": "Liberté d'expression et audiovisuel",
-      "resume": "Propose de supprimer l'Arcom et d'abroger la loi Pleven.",
-      "citation": "je supprime l'Arcom",
+      "resume": "Promet de supprimer l'Arcom, le régulateur de l'audiovisuel, qu'il accuse d'empêcher la liberté d'expression.",
+      "citation": "il a notamment promis, en cas d'élection en mai, de supprimer l'Arcom, le régulateur de l'audiovisuel. Créé \"pour faire respecter la liberté d'expression\" , l'organisme \"tend, de plus en plus, à l'empêcher\", a-t-il estimé.",
       "direction": -1,
-      "justification": "Codée telle que formulée : suppression d'un régulateur et dépénalisation de délits d'expression, ce qui relève du pôle des dépénalisations ; −1.",
+      "justification": "Suppression d'un organe de régulation des contenus au nom de la liberté d'expression : levée d'un contrôle, sens du pôle libertaire sans rupture d'ensemble (direction actuelle conservée).",
       "source": {
-        "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
-        "titre": "En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission «Objectif Élysée 2027» avec Éric Zemmour",
-        "editeur": "Europe 1",
+        "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+        "titre": "\"Je serai le candidat de la liberté de penser, de dire ce que vous voyez\", clame Eric Zemmour lors de son premier meeting de campagne présidentielle – franceinfo",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": "2026-11-21"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "eric-zemmour-societe-06",
+      "axe": "societe",
+      "theme": "Référendum sur l'immigration",
+      "resume": "Promet un référendum sur l'ensemble de la politique migratoire et vise « deux millions d'immigrés en moins à la fin du quinquennat ».",
+      "citation": "Éric Zemmour a promis un référendum sur \"la politique migratoire globalement\" , car \"ce n'est pas à un juge\" constitutionnel de \"gouverner à la place du peuple\"",
+      "direction": 2,
+      "justification": "Objectif chiffré de réduction de la population immigrée, adossé à un référendum pour passer outre le juge constitutionnel : restriction de l'immigration de rupture.",
+      "source": {
+        "url": "https://www.ici.fr/infos/politique/presidentielle-2027-eric-zemmour-officialise-sa-candidature-pour-conserver-une-france-francaise-2617133",
+        "titre": "Présidentielle 2027 : Éric Zemmour, président du parti Reconquête, officialise sa candidature - ICI",
+        "editeur": "ICI",
         "type": "declaration",
+        "date": "2026-11-10"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "eric-zemmour-societe-07",
+      "axe": "societe",
+      "theme": "Nationalité et séjour",
+      "resume": "Milite pour la suppression du droit du sol et du regroupement familial et pour la fin des aides sociales non contributives pour les étrangers extra-européens.",
+      "citation": "Il milite pour la suppression du droit du sol et du regroupement familial, la fin des aides sociales non contributives pour les étrangers extra-européens, ainsi que l'expulsion des délinquants et des chômeurs étrangers de longue durée.",
+      "direction": 2,
+      "justification": "Suppression du droit du sol et du regroupement familial : restrictions de rupture, pôle national.",
+      "source": {
+        "url": "https://www.franceinfo.fr/politique/eric-zemmour/",
+        "titre": "Eric Zemmour - Candidat à l'élection présidentielle 2027 – franceinfo",
+        "editeur": "franceinfo",
+        "type": "presse",
         "date": null
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue"
+    },
+    {
+      "id": "eric-zemmour-societe-08",
+      "axe": "societe",
+      "theme": "Aide médicale d'État",
+      "resume": "Veut supprimer l'aide médicale d'État (AME).",
+      "citation": "Supprimer l’AME qui soigne les clandestins avec votre argent.",
+      "direction": 2,
+      "justification": "Suppression (et non réforme) d'un dispositif destiné aux étrangers en situation irrégulière : marqueur fort du pôle national.",
+      "source": {
+        "url": "https://www.ericzemmour.fr/priorites",
+        "titre": "Nos priorités pour les Français · Éric Zemmour",
+        "editeur": "ericzemmour.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "eric-zemmour-societe-09",
+      "axe": "societe",
+      "theme": "Politique pénale",
+      "resume": "Propose une loi anti-casseurs, la fin de l'excuse de minorité, le prélèvement des amendes sur les salaires et les aides sociales et la construction de 100 000 places de prison en 24 mois.",
+      "citation": "Peines plancher et loi anti-casseurs . Fin des aménagements de peine et de l’excuse de minorité . Prélèvements des amendes sur les salaires et les aides sociales, construction de 100 000 places de prison en 24 mois.",
+      "direction": 2,
+      "justification": "Fin de l'excuse de minorité et ensemble de mesures répressives : durcissement pénal de rupture.",
+      "source": {
+        "url": "https://www.ericzemmour.fr/priorites",
+        "titre": "Nos priorités pour les Français · Éric Zemmour",
+        "editeur": "ericzemmour.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "eric-zemmour-societe-10",
+      "axe": "societe",
+      "theme": "Magistrature et peines",
+      "resume": "Propose le cumul des peines sur le modèle américain, à la place de la confusion des peines, et veut que les magistrats soient « responsables de leurs actes ».",
+      "citation": "Le candidat Reconquête propose par ailleurs une \"accumulation des peines\" , comme aux Etats-Unis, et non une confusion des peines comme c'est le cas actuellement. Il veut enfin que les magistrats soient \"responsables de leurs actes\".",
+      "direction": 1,
+      "justification": "Durcissement pénal par cumul des peines ; mesure d'ajustement, modalités non précisées, d'où +1.",
+      "source": {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+        "titre": "Présidentielle 2027 : Eric Zemmour souhaite supprimer 800 000 postes dans la fonction publique – franceinfo",
+        "editeur": "franceinfo",
+        "type": "presse",
+        "date": "2026-11-12"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "eric-zemmour-societe-11",
+      "axe": "societe",
+      "theme": "Délits d'opinion",
+      "resume": "Dit vouloir abolir la loi, qu'il qualifie de « liberticide », sur la base de laquelle il a été condamné (notamment pour provocation à la haine raciale).",
+      "citation": "Il a aussi dit vouloir \"abolir\" la \"loi liberticide\" sur la base de laquelle il a été condamné.",
+      "direction": -1,
+      "justification": "Abrogation d'une incrimination pénale : dépénalisation, sens du pôle libertaire tel que formulé ; portée limitée à un texte, d'où −1.",
+      "source": {
+        "url": "https://www.ici.fr/infos/politique/presidentielle-2027-eric-zemmour-officialise-sa-candidature-pour-conserver-une-france-francaise-2617133",
+        "titre": "Présidentielle 2027 : Éric Zemmour, président du parti Reconquête, officialise sa candidature - ICI",
+        "editeur": "ICI",
+        "type": "declaration",
+        "date": "2026-11-10"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "eric-zemmour-societe-12",
+      "axe": "societe",
+      "theme": "Libertés numériques",
+      "resume": "Entend préserver l'anonymat sur internet, qu'il compare au secret de l'isoloir.",
+      "citation": "\"L'anonymat sur internet, c'est le secret de l'isoloir. (...) Nous défendrons la liberté numérique contre tous ceux, associations, juges, politiques ou modérateurs, qui veulent vous faire taire\"",
+      "direction": -1,
+      "justification": "Refus d'un contrôle de l'identité en ligne : limitation de la surveillance, sens du pôle libertaire sans rupture.",
+      "source": {
+        "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+        "titre": "\"Je serai le candidat de la liberté de penser, de dire ce que vous voyez\", clame Eric Zemmour lors de son premier meeting de campagne présidentielle – franceinfo",
+        "editeur": "franceinfo",
+        "type": "declaration",
+        "date": "2026-11-21"
+      },
+      "verification": "source_lue"
     },
     {
       "id": "eric-zemmour-ecologie-01",
@@ -202,6 +338,23 @@
         "date": null
       },
       "verification": "extrait_recherche"
+    },
+    {
+      "id": "eric-zemmour-ecologie-02",
+      "axe": "ecologie",
+      "theme": "Fiscalité de l'énergie",
+      "resume": "Promet une baisse des taxes sur le carburant et sur l'électricité, présentée comme un gain de pouvoir d'achat.",
+      "citation": "La CSG qui disparaît de votre fiche de paye, la baisse des taxes sur le carburant et la baisse des taxes sur l’électricité.",
+      "direction": -1,
+      "justification": "Baisse de la fiscalité sur les carburants au nom du pouvoir d'achat (40 centimes selon la page « priorités ») : priorité au pouvoir d'achat sans remise en cause d'ensemble des objectifs, d'où −1.",
+      "source": {
+        "url": "https://www.ericzemmour.fr/simulateur",
+        "titre": "Simulateur de pouvoir d’achat | Éric Zemmour",
+        "editeur": "ericzemmour.fr (site de campagne)",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "source_lue"
     }
   ],
   "famille": "droite_radicale"
