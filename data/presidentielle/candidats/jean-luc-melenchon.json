@@ -389,5 +389,62 @@
       },
       "verification": "source_lue"
     }
-  ]
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "jean-luc-melenchon-as-01",
+        "nature": "engagement",
+        "date_fait": "2026-11",
+        "resume": "Son programme présidentiel « L'Avenir en commun » (édition 2027) prévoit un plan d'action contre l'islamophobie, l'antisémitisme et toutes les formes de racisme, doté d'un milliard d'euros, ainsi qu'un organisme indépendant, placé sous l'égide de l'Arcom, consacré à la lutte contre les complotismes et les haines antisémites et islamophobes en ligne.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Mettre en œuvre un plan d’action pour analyser, prévenir et lutter contre l’islamophobie, l’antisémitisme et toutes les formes de racisme et y allouer le milliard de budget nécessaire",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l_humanite/chapitre4/",
+          "titre": "Chapitre 4 : Faire triompher l’égalité contre le racisme et les discriminations - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+          "editeur": "melenchon2027.fr",
+          "type": "programme",
+          "date": null
+        }
+      },
+      {
+        "id": "jean-luc-melenchon-as-02",
+        "nature": "propos_mis_en_cause",
+        "date_fait": "2026-02-26",
+        "resume": "En meeting à Lyon, il ironise sur la prononciation du nom de Jeffrey Epstein : « L'affaire Epstein... Ah, je voulais dire 'Epstine', pardon ! Ça fait plus russe, 'Epstine' », puis « vous direz 'Epstine' au lieu d''Epstein', 'Frankenstine' au lieu de 'Frankenstein' ». Ces propos lui valent des accusations d'antisémitisme venues de la droite, du gouvernement et de la gauche.",
+        "qualifie_par": "Yonathan Arfi, président du Crif (« délire complotiste aux vrais relents antisémites ») ; Laurence Rossignol, ancienne ministre PS ; Éric Lombard, ancien ministre de l'Économie (« les codes de l'antisémitisme ») ; Jordan Bardella (« relents ouvertement antisémites ») ; Aurore Bergé, ministre chargée de la Lutte contre les discriminations",
+        "reponse": "Sur X, il dit avoir ironisé sur la volonté de « russifier » le problème et juge « consternante » la « réaction de ceux qui y voient de l'antisémitisme » ; pour lui, « l'antisémitisme est du côté de ceux qui veulent tout ramener à ce sujet ». Le 1er mars 2026 à Perpignan, il déclare : « Je ne suis pas antisémite ».",
+        "citation": "\"Voir dans cette prononciation une manipulation est un délire complotiste aux vrais relents antisémites\", a dénoncé vendredi matin sur X le président du Crif, Yonathan Arfi.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/melenchon/accuse-d-antisemitisme-apres-ses-propos-sur-la-prononciation-du-nom-de-jeffrey-epstein-jean-luc-melenchon-denonce-une-polemique-consternante_7833296.html",
+          "titre": "\"Vous direz 'Epstine' au lieu d''Epstein'\" : Jean-Luc Mélenchon, accusé de toutes parts d'antisémitisme, dénonce une polémique \"consternante\" – franceinfo",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2026-02-27"
+        },
+        "source_reponse": {
+          "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-se-defend-d-etre-antisemite-apres-la-polemique-sur-sa-prononciation-du-nom-epstein-et-affirme-que-cet-homme-la-n-avait-aucune-religion_7839044.html",
+          "citation": "\"Je ne suis pas antisémite\" , a réaffirmé Jean-Luc Mélenchon, avant d'accuser ses détracteurs de s'être \"tiré une balle dans le pied\" en l'accusant d'antisémitisme"
+        }
+      },
+      {
+        "id": "jean-luc-melenchon-as-03",
+        "nature": "propos_mis_en_cause",
+        "date_fait": "2026",
+        "resume": "Selon une enquête de Mediapart publiée le 9 décembre 2026, au moins six messages à caractère antisémite ou complotiste, écrits par des tiers, ont été relayés entre juin et septembre 2026 sur ses comptes Facebook officiel et personnel ; la plupart ont été supprimés. L'un d'eux, en légende d'une citation du pape, qualifiait les juifs de « banquiers » qui « pensent détenir le monde ». Il n'est pas accusé d'avoir rédigé ces messages.",
+        "qualifie_par": "Mediapart (enquête du 9 décembre 2026) ; Yannick Jadot (« l'antisémitisme d'extrême droite relayé par Mélenchon ») ; Boris Vallaud, président des députés PS (« antisémitisme 'accidentel' ») ; Léa Balage El Mariky, porte-parole des députés écologistes, qui demande « une clarification »",
+        "reponse": "Son équipe plaide des « erreurs de partage » de modérateurs chargés du suivi des réseaux d'extrême droite, qui auraient copié des liens « sans volonté de [les] partager », et assure qu'« aucune de ces erreurs n'était malveillante ». Lui-même écrit sur X : « Triste de voir Mediapart relayer la campagne d'accusation d'antisémitisme contre moi ».",
+        "citation": "Selon Mediapart, au moins six messages problématiques ont été publiés sur les comptes Facebook officiel et personnel de Jean-Luc Mélenchon en juin, juillet, août et septembre.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html",
+          "titre": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon – franceinfo",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2026-12-10"
+        }
+      }
+    ]
+  }
 }

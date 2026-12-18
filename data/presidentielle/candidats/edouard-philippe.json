@@ -375,5 +375,42 @@
       "verification": "source_lue",
       "note_verification": "Cette page ne précise pas le destinataire des instructions ; la précision « aux procureurs » figure sur la page programme/justice du candidat (source de edouard-philippe-societe-05)."
     }
-  ]
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "edouard-philippe-as-01",
+        "nature": "engagement",
+        "date_fait": "2017-10-02",
+        "resume": "Premier ministre, Édouard Philippe annonce à la synagogue de la rue Buffault à Paris un nouveau plan pluriannuel de lutte contre l'antisémitisme pour 2018-2020, avec pour objectif notamment de combattre l'antisémitisme sur internet.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Le Premier ministre Edouard Philippe a annoncé lundi soir que l'Etat mettrait en oeuvre à partir de 2018 un nouveau plan pluriannuel de lutte contre l'antisémitisme, \"cette bête immonde\"",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/edouard-philippe-annonce-un-nouveau-plan-contre-l-antisemitisme-bete-immonde-78145",
+          "titre": "Edouard Philippe annonce un nouveau plan contre l'antisémitisme, \"bête immonde\"",
+          "editeur": "publicsenat.fr",
+          "type": "presse",
+          "date": "2017-10-02"
+        }
+      },
+      {
+        "id": "edouard-philippe-as-02",
+        "nature": "engagement",
+        "date_fait": "2018-03-19",
+        "resume": "Premier ministre, Édouard Philippe présente le plan national contre le racisme et l'antisémitisme : projet de contraindre les réseaux sociaux à retirer les contenus haineux, enquêtes sous pseudonyme en ligne, pré-plainte en ligne, équipe nationale de réaction dans l'éducation et création d'un prix national Ilan Halimi.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "« On ne me fera jamais croire que les réseaux sociaux sont des espaces hors-sol » a insisté Édouard Philippe lors de la présentation du plan national contre le racisme et l’antisémitisme.",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/lutte-contre-le-racisme-et-l-antisemitisme-que-contient-le-plan-du-gouvernement",
+          "titre": "Lutte contre le racisme et l’antisémitisme : que contient le plan du gouvernement ?",
+          "editeur": "publicsenat.fr",
+          "type": "presse",
+          "date": "2018-03-19"
+        }
+      }
+    ]
+  }
 }

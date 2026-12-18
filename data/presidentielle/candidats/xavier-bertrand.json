@@ -242,5 +242,26 @@
       },
       "verification": "extrait_recherche"
     }
-  ]
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "xavier-bertrand-as-01",
+        "nature": "engagement",
+        "date_fait": "2023-11-05",
+        "resume": "Président de la région Hauts-de-France, il propose que les jeunes auteurs d'actes antisémites soient sortis de l'école et accueillis dans des structures comme les Epide, avec un encadrement militaire, et que soit recherchée la responsabilité de leurs parents.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Il propose donc de les sortir des écoles : \"On parle de 1 000 jeunes radicalisés\" qui doivent donc être accueillis dans d'autres structures, comme les \"Epide [Établissement pour l'insertion dans l'emploi], ce sont des centres d'insertion et qui pourraient les accueillir",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/antisemitisme-il-faut-aller-debusquer-ceux-qui-mettent-ces-idees-dans-la-tete-des-jeunes-aller-chercher-la-responsabilite-parentale-insiste-xavier-bertrand_6165303.html",
+          "titre": "Antisémitisme : \"Il faut aller débusquer ceux qui mettent ces idées dans la tête des jeunes, aller chercher la responsabilité parentale\", insiste Xavier Bertrand – franceinfo",
+          "editeur": "franceinfo.fr",
+          "type": "declaration",
+          "date": "2023-11-05"
+        }
+      }
+    ]
+  }
 }

@@ -69,5 +69,9 @@
       "note_verification": "Page antérieure à sa déclaration de candidature (24/09/2026) ; la baisse du prix de l'électricité est présentée comme une mesure de court terme face à la hausse des carburants."
     }
   ],
-  "famille": "centre"
+  "famille": "centre",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+  }
 }

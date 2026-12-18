@@ -348,5 +348,58 @@
       },
       "verification": "extrait_recherche"
     }
-  ]
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "marine-le-pen-as-01",
+        "nature": "engagement",
+        "date_fait": "2015-08",
+        "resume": "Présidente du Front national, elle annonce en avril 2015 s'opposer à la candidature de son père aux régionales après qu'il a réitéré ses propos sur les chambres à gaz, « détail » de l'histoire ; le bureau exécutif du parti le suspend en mai puis l'exclut en août 2015. La justice a validé cette exclusion en novembre 2016, tout en maintenant son titre de président d'honneur.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Jean-Marie Le Pen avait été suspendu du FN en mai 2015, puis exclu en août de la même année par le bureau exécutif, après une série de provocations à propos de la Shoah et du maréchal Pétain.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/front-national/derapage-de-jean-marie-le-pen/front-national-la-justice-valide-l-exclusion-de-jean-marie-le-pen-qui-reste-neanmoins-president-d-honneur_1925305.html",
+          "titre": "Front national : la justice valide l'exclusion de Jean-Marie Le Pen, qui reste néanmoins président d'honneur",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2016-11-17"
+        }
+      },
+      {
+        "id": "marine-le-pen-as-02",
+        "nature": "engagement",
+        "date_fait": "2023-11-12",
+        "resume": "Elle participe à la marche contre l'antisémitisme du 12 novembre 2023 à Paris. Sa présence est contestée par la gauche et la majorité en raison du passé de son parti, et des militants du collectif juif de gauche Golem tentent brièvement de s'y opposer ; elle répond : « Nous sommes exactement là où nous devons être ».",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Un groupe de militants d'une organisation juive de gauche, Golem, a brièvement essayé de s'opposer à la participation de Marine Le Pen à la marche contre l'antisémitisme, dimanche 12 novembre, avant d'être contenu par la police.",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/marche-contre-l-antisemitisme-marine-le-pen-bousculee-par-des-membres-de-golem-un-collectif-de-jeunes-juifs-de-gauche-dans-le-cortege-parisien_6179616.html",
+          "titre": "Marche contre l'antisémitisme : Marine Le Pen ciblée par des membres de Golem, un collectif de jeunes juifs de gauche, dans le cortège parisien",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2023-11-12"
+        }
+      },
+      {
+        "id": "marine-le-pen-as-03",
+        "nature": "propos_mis_en_cause",
+        "date_fait": "2017-04-09",
+        "resume": "Candidate à la présidentielle, elle déclare le 9 avril 2017 au « Grand Jury » RTL-LCI-Le Figaro : « Je pense que la France n'est pas responsable du Vel d'Hiv », la responsabilité revenant selon elle à « ceux qui étaient au pouvoir à l'époque ». Ces propos sont condamnés par des adversaires politiques, des représentants de la communauté juive et Israël.",
+        "qualifie_par": "Crif (propos qualifiés de « révisionnistes ») ; Haïm Korsia, grand rabbin de France ; Israël ; adversaires politiques, certains l'accusant selon Public Sénat de « négationnisme », de « révisionnisme » ou d'« antisémitisme »",
+        "reponse": "Elle dénonce une « opération d'instrumentalisation politique », juge « complètement fou de dire une chose pareille » et déclare : « Je condamne évidemment absolument sans réserve le régime collaborationniste de Vichy et les atrocités qu'il a commises ou laissé commettre, ma position vise à ne lui donner aucune légitimité ».",
+        "citation": "Alors que ses propos ont été condamnés par plusieurs adversaires politiques, par des représentants de la communauté juive ou par Israël, certains l'accusant de \"négationnisme\", de \"révisionnisme\" ou d'\"antisémitisme\", la présidente du FN a jugé \"complètement fou de dire une chose pareille\".",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/non-classe/vel-d-hiv-marine-le-pen-se-dit-l-objet-d-une-instrumentalisation-politique-58538",
+          "titre": "Vel d'Hiv: Marine Le Pen se dit l'objet d'une \"instrumentalisation politique\"",
+          "editeur": "publicsenat.fr",
+          "type": "presse",
+          "date": "2017-04-10"
+        }
+      }
+    ]
+  }
 }

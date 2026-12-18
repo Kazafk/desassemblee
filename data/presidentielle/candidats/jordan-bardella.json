@@ -175,5 +175,46 @@
       "verification": "source_lue",
       "note_verification": "La page ne parle ni de « fin » du Pacte vert ni d'ambitions jugées irréalistes pour les agriculteurs ; la position est attribuée au parti et à sa liste."
     }
-  ]
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "jordan-bardella-as-01",
+        "nature": "propos_mis_en_cause",
+        "date_fait": "2013",
+        "resume": "Mediapart publie le 28 septembre 2026 des messages privés de 2013 qu'il attribue à Jordan Bardella, alors âgé de 17-18 ans, dont : « Le juif doit dominé les autres peuples, les écraser et les voler ». Le 26 novembre 2026, Mediapart et Le Monde publient de nouveaux éléments à l'appui de cette attribution. L'intéressé conteste en être l'auteur ; aucune juridiction ne s'est prononcée sur l'authenticité des messages.",
+        "qualifie_par": "Mediapart (enquête du 28 septembre 2026), puis Le Monde (26 novembre 2026) ; Yonathan Arfi, président du Crif, se dit « stupéfait par la virulence des propos » tout en précisant ne pas avoir d'éléments sur leur authenticité",
+        "reponse": "Il conteste « formellement » avoir « tenu, en public, comme en privé, par oral ou par écrit, des propos racistes ou antisémites de ce type » et dénonce des « faux grossiers ». Il a déposé une plainte en diffamation contre Mediapart et une plainte contre X ; le parquet de Paris a indiqué le 2 décembre 2026 avoir ouvert, sur cette plainte, une enquête pour faux et usage de faux. Aucune décision n'a été rendue.",
+        "citation": "Mediapart accuse Jordan Bardella , lorsqu'il était jeune militant du Front national, l'ancien nom du Rassemblement national, d'avoir tenu en 2013 des propos antisémites dans des conversations écrites, dans une longue enquête publiée lundi 28 septembre.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/mediapart-rapporte-des-ecrits-antisemites-de-jordan-bardella-datant-de-2013-le-president-du-rn-dement-aupres-du-media_8213504.html",
+          "titre": "Mediapart attribue à Jordan Bardella des écrits antisémites datant de 2013, le président du RN dénonce des \"faux grossiers\" et annonce des poursuites contre le média",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2026-09-28"
+        },
+        "source_reponse": {
+          "url": "https://www.ici.fr/ile-de-france/paris-75/paris/ecrits-antisemites-une-enquete-ouverte-pour-faux-et-usage-de-faux-apres-une-plainte-de-jordan-bardella-5943363",
+          "citation": "Sa plainte contre X a été reçue par le parquet le 10 novembre qui, après analyse, a ouvert une enquête pour faux et usage de faux."
+        }
+      },
+      {
+        "id": "jordan-bardella-as-02",
+        "nature": "engagement",
+        "date_fait": "2023-11-12",
+        "resume": "Il participe, aux côtés de Marine Le Pen, à la marche contre l'antisémitisme du 12 novembre 2023 à Paris.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Marine Le Pen et Jordan Bardella lors d'une marche contre l'antisémitisme, le 12 novembre 2023 à Paris, après les attaques du 7-Octobre menées par le Hamas en Israël.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/front-national/quatre-questions-sur-la-participation-de-jordan-bardella-et-marion-marechal-a-une-conference-sur-l-antisemitisme-a-jerusalem_7149174.html",
+          "titre": "Quatre questions sur la participation de Jordan Bardella et Marion Maréchal à une conférence sur l'antisémitisme à Jérusalem",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2025-03-26"
+        }
+      }
+    ]
+  }
 }

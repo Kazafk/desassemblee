@@ -348,5 +348,42 @@
       },
       "verification": "extrait_recherche"
     }
-  ]
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "raphael-glucksmann-as-01",
+        "nature": "engagement",
+        "date_fait": "2024-06",
+        "resume": "Pendant la campagne des législatives de 2024, Raphaël Glucksmann et Place publique publient une « charte d'engagement républicain » sur l'antisémitisme, qui prévoit notamment de sanctionner immédiatement tout candidat ou élu tenant des propos antisémites, de former les futurs élus et de lancer une commission d'enquête parlementaire. Le texte est signé par le PS, le PCF et les Écologistes, pas par LFI.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Le texte propose de \"sanctionner immédiatement tout candidat ou élu proférant des propos antisémites ou relativisant l'antisémitisme\" , de \"former les futurs élus à la lutte contre l'antisémitisme et toute forme de racisme\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/antisemitisme-le-nouveau-front-populaire-denonce-une-campagne-de-diffamation-raphael-glucksmann-prefere-lancer-une-charte_6621801.html",
+          "titre": "Antisémitisme : le Nouveau Front populaire dénonce \"une campagne de diffamation\", Raphaël Glucksmann se tourne plutôt vers une \"charte\"",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2024-06-23"
+        }
+      },
+      {
+        "id": "raphael-glucksmann-as-02",
+        "nature": "engagement",
+        "date_fait": "2026",
+        "resume": "Candidat à la présidentielle, Raphaël Glucksmann défend, selon franceinfo (citant 20 Minutes), une peine d'inéligibilité pour les élus condamnés pour une infraction antisémite ou raciste.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "L'idée est aussi portée dans la campagne présidentielle par le candidat de la gauche sociale-démocrate, Raphaël Glucksmann, rappelle 20 Minutes",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/parlement-francais/senat/ineligibilite-circonstances-aggravantes-que-contient-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-etudie-au-senat-a-partir-de-mardi_8327724.html",
+          "titre": "Inéligibilité, circonstances aggravantes… Que contient le projet de loi contre le racisme et l'antisémitisme, étudié au Sénat à partir de mardi ?",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2026-12-15"
+        }
+      }
+    ]
+  }
 }

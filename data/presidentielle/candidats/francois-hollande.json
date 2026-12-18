@@ -154,5 +154,58 @@
       "verification": "source_lue",
       "note_verification": "La page ne dit pas qu'il a changé d'avis sur ce mode de scrutin."
     }
-  ]
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "francois-hollande-as-01",
+        "nature": "engagement",
+        "date_fait": "2014-12-31",
+        "resume": "Dans ses vœux pour 2015, le président François Hollande fait de la lutte contre le racisme et l'antisémitisme une « grande cause nationale ».",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "François Hollande a aussi fait de la lutte contre le racisme et l'antisémitisme une grande cause nationale",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/francois-hollande/les-voeux-de-hollande/voeux-pour-2015-francois-hollande-fait-de-la-lutte-contre-le-racisme-et-l-antisemitisme-une-grande-cause-nationale_785631.html",
+          "titre": "Ce qu'il faut retenir des vœux de François Hollande pour 2015",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2014-12-31"
+        }
+      },
+      {
+        "id": "francois-hollande-as-02",
+        "nature": "engagement",
+        "date_fait": "2015-01-27",
+        "resume": "Au Mémorial de la Shoah, François Hollande annonce un « plan global de lutte contre le racisme et l'antisémitisme » et dit vouloir généraliser la circonstance aggravante raciste et antisémite et faire passer la répression de la parole raciste et antisémite du droit de la presse au droit pénal général.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "ce qui supposera de généraliser la caractérisation raciste et antisémite comme circonstance aggravante d'un délit, et sortir la répression de la parole raciste et antisémite du droit de la presse pour l'intégrer au droit pénal général\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/faits-divers/video-hollande-annonce-un-plan-global-de-lutte-contre-le-racisme-et-l-antisemitisme_808121.html",
+          "titre": "VIDEO. Hollande annonce \"un plan global de lutte contre le racisme et l'antisémitisme\"",
+          "editeur": "franceinfo.fr",
+          "type": "declaration",
+          "date": "2015-01-27"
+        }
+      },
+      {
+        "id": "francois-hollande-as-03",
+        "nature": "engagement",
+        "date_fait": "2015-10-08",
+        "resume": "Au Camp des Milles, François Hollande annonce avoir demandé à la garde des Sceaux un texte réformant le code pénal pour faire de toute inspiration raciste ou antisémite une circonstance aggravante de toute infraction.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "\"J'ai demandé à la garde des Sceaux de préparer d'ici la fin de l'année un texte réformant le code pénal pour faire de toute inspiration raciste ou antisémite une circonstance aggravante pour une infraction, quelle qu'elle soit, quel qu'en soit l'auteur\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/justice/hollande-racisme-et-antisemitisme-seront-plus-durement-punis-par-la-loi_1711347.html",
+          "titre": "Hollande : racisme et antisémitisme seront plus durement punis par la loi",
+          "editeur": "franceinfo.fr",
+          "type": "declaration",
+          "date": "2015-10-08"
+        }
+      }
+    ]
+  }
 }

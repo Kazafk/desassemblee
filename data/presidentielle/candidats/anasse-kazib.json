@@ -243,5 +243,9 @@
       "note_verification": "La page ne mentionne ni la suppression du Conseil constitutionnel ni un mandat de deux ans. Date sans année dans le texte."
     }
   ],
-  "famille": "gauche_radicale"
+  "famille": "gauche_radicale",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+  }
 }

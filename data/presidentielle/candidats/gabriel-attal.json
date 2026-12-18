@@ -342,5 +342,26 @@
       "verification": "source_lue",
       "note_verification": "L'article de CNews ne dit pas que cette réforme serait soumise au vote des Français (il mentionne seulement un référendum annuel)."
     }
-  ]
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "gabriel-attal-as-01",
+        "nature": "engagement",
+        "date_fait": "2024-05-06",
+        "resume": "Premier ministre, Gabriel Attal consacre son discours au dîner annuel du Crif à l'antisémitisme : il annonce 366 faits antisémites recensés au premier trimestre 2024 (+300 % en un an) et dénonce une « déferlante antisémite », le jour où le gouvernement lance des « assises de lutte contre l'antisémitisme ».",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Le chef du gouvernement a dénoncé une \"déferlante antisémite\" , lundi 6 mai, lors du 38e dîner annuel du Conseil représentatif des institutions juives de France (Crif).",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/le-premier-ministre-gabriel-attal-annonce-que-366-faits-antisemites-ont-ete-enregistres-au-premier-trimestre-soit-une-hausse-de-300-en-un-an_6529118.html",
+          "titre": "Le Premier ministre Gabriel Attal annonce que \"366 faits antisémites\" ont été enregistrés au premier trimestre, soit une hausse de 300% en un an",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2024-05-06"
+        }
+      }
+    ]
+  }
 }

@@ -142,5 +142,9 @@
       "note_verification": "La page date de la campagne 2022 ; la phrase est une analyse des Shifters rapportée par franceinfo."
     }
   ],
-  "famille": "gauche_radicale"
+  "famille": "gauche_radicale",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+  }
 }

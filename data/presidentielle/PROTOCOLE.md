@@ -71,6 +71,67 @@ pas l'intention prêtée.
 Le nucléaire n'est pas codé sur `ecologie` (clivage non aligné sur l'axe) : il est
 enregistré avec `direction: 0` et décrit dans le résumé.
 
+## Registre « antisémitisme »
+
+Ce registre n'est **pas un axe noté**. Il ne place personne sur une échelle et n'entre
+dans aucun score : il consigne des faits sourcés, dans le champ `antisemitisme` de la
+fiche. Le site ne qualifie jamais lui-même un propos d'antisémite ; il rapporte qui
+l'a jugé ou mis en cause, et ce que le candidat a répondu.
+
+1. **Deux volets, cherchés pour chaque candidat avec les mêmes critères** : ce qu'il
+   propose ou a fait contre l'antisémitisme ; ses propres propos ou actes qui ont été
+   jugés, sanctionnés ou publiquement mis en cause comme antisémites. Les décisions
+   qui lui sont favorables (relaxe, classement, diffamation reconnue) y figurent au
+   même titre.
+2. **Personnel.** Uniquement les propos et actes du candidat lui-même. Rien sur son
+   parti, ses proches ou ses soutiens, sauf sa propre décision à leur égard.
+3. **L'antisionisme n'est pas l'antisémitisme.** Une position sur Israël, Gaza, le
+   sionisme ou la reconnaissance de la Palestine n'entre pas dans le registre en tant
+   que telle. Elle n'y entre que si une juridiction l'a jugée, ou si le propos précis
+   a été publiquement mis en cause comme antisémite par des personnes ou institutions
+   identifiées — on rapporte alors la mise en cause, nommément attribuée.
+4. **Présomption d'innocence.** Une plainte ou une enquête n'est pas une condamnation.
+   L'état exact de la procédure est indiqué ; pour une condamnation, le champ
+   `definitif` dit si elle l'est. On cherche l'issue la plus récente avant d'écrire.
+5. **Source lue, sans exception.** Chaque entrée porte une `citation` exacte d'une page
+   téléchargée. Pas de « vue en recherche » ici. Les médias à ligne engagée (principe 6)
+   ne sont pas admis du tout, pas plus que les réseaux sociaux, blogs et sites militants.
+6. **Pas d'anecdote, pas de procès d'adversaire.** Un « propos mis en cause » n'est
+   retenu que si la source lue rapporte que le propos (ou l'acte) est qualifié
+   d'antisémite, de négationniste ou de révisionniste — et pas seulement de choquant ou
+   de maladroit — par une institution, une enquête de presse, ou des responsables
+   de plusieurs bords politiques. La mise en cause par un seul camp adverse ne suffit
+   pas. La réponse du candidat est recherchée et rapportée. Un « engagement » est une
+   mesure, un texte, une décision ou un acte, pas une simple déclaration de principe.
+7. **Absence d'entrée ≠ blanc-seing.** Un registre vide signifie que rien de sourçable
+   n'a été trouvé à la date `verifie_le`, pas qu'il n'existe rien. Le registre dépend
+   des sites qui ont pu être lus ; la première instruction (décembre 2026) n'a eu accès
+   ni aux décisions de justice elles-mêmes ni aux sites parlementaires.
+
+Natures (`nature`) : `engagement` (mesure, texte, vote ou acte concret contre
+l'antisémitisme), `condamnation`, `procedure` (plainte, enquête, procès non jugé),
+`decision_favorable`, `sanction` (institution, régulateur, parti),
+`propos_mis_en_cause`.
+
+```json
+"antisemitisme": {
+  "verifie_le": "2026-12-18",
+  "entrees": [{
+    "id": "prenom-nom-as-01",
+    "nature": "condamnation",
+    "date_fait": "2025-04",
+    "resume": "Faits, mots exacts entre guillemets, contexte.",
+    "qualifie_par": "Juridiction et infraction retenue, ou auteurs de la mise en cause",
+    "definitif": false,
+    "reponse": "Défense ou réponse du candidat, ou null",
+    "citation": "Passage exact de la page source.",
+    "source": {"url": "https://…", "titre": "…", "editeur": "…",
+               "type": "texte_officiel | programme | declaration | presse", "date": "2025-04-02"},
+    "source_reponse": null
+  }]
+}
+```
+
 ## Calcul des scores
 
 Pour un candidat et un axe : `score = moyenne(directions) × 5`, soit une échelle

@@ -14,5 +14,26 @@
   "statut_note": "Le 12 mai 2026, il reconnaît Bruno Retailleau comme candidat légitime de LR et dit laisser de côté toute candidature ; il réclame depuis un candidat unique de la droite, désigné « avant Noël ».",
   "programme_officiel": null,
   "maj": "2026-12-18",
-  "mesures": []
+  "mesures": [],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "laurent-wauquiez-as-01",
+        "nature": "engagement",
+        "date_fait": "2019-02-18",
+        "resume": "Alors président des Républicains, il propose de dissoudre les « groupes constitués » qui « prêchent l'antisémitisme » et réclame « un plan spécifique contre l'antisémitisme », distinct de la lutte générale contre le racisme.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "a dénoncé lundi le président des Républicains (LR) Laurent Wauquiez qui prône la dissolution des \"groupes constitués\" proférant l'antisémitisme et un \"plan spécifique\" de lutte.",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/wauquiez-lr-l-antisemitisme-ordinaire-n-a-plus-de-sanction-138080",
+          "titre": "Wauquiez (LR): \"l'antisémitisme ordinaire n'a plus de sanction\"",
+          "editeur": "publicsenat.fr",
+          "type": "declaration",
+          "date": "2019-02-18"
+        }
+      }
+    ]
+  }
 }

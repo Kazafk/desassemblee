@@ -15,5 +15,26 @@
   "programme_officiel": null,
   "maj": "2026-12-18",
   "mesures": [],
-  "famille": "gauche"
+  "famille": "gauche",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "francois-ruffin-as-01",
+        "nature": "engagement",
+        "date_fait": "2023-11-12",
+        "resume": "Alors député LFI, il participe à la marche contre l'antisémitisme organisée à Strasbourg à l'appel de la Licra, tandis que la direction de La France insoumise avait refusé de participer à la marche parisienne du même jour.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "\"A Strasbourg, le message lancé par la présidente de la Licra était clair, estime François Ruffin. Elle a dit que les forces d'extrême-droite n'étaient pas les bienvenues dans ce rassemblement contre l'antisémitisme, donc ça nous a paru être le meilleur endroit pour manifester.",
+        "source": {
+          "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/citoyens-et-personnalites-politiques-defilent-contre-l-antisemitisme-a-strasbourg-2871596.html",
+          "titre": "Près de 7 000 citoyens et personnalités politiques, y compris du RN et de LFI, défilent contre l'antisémitisme en Alsace",
+          "editeur": "france3-regions.franceinfo.fr",
+          "type": "presse",
+          "date": "2023-11-12"
+        }
+      }
+    ]
+  }
 }

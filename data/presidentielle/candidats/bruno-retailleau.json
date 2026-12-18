@@ -397,5 +397,74 @@
       },
       "verification": "source_lue"
     }
-  ]
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "bruno-retailleau-as-01",
+        "nature": "engagement",
+        "date_fait": "2024-10-01",
+        "resume": "Ministre de l'Intérieur, il adresse aux préfets un télégramme demandant de renforcer la sécurité des offices et sites de la communauté juive pendant les fêtes du mois de Tichri et autour de la commémoration du 7 octobre 2023, avec une présence visible des forces de l'ordre aux entrées et sorties des offices.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Le ministre de l'Intérieur \"demande de veiller à renforcer encore la sécurité des offices et sites d'intérêt de la communauté durant ce mois de Tichri [nouvel an juif]",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/conflit-au-proche-orient-le-ministre-de-l-interieur-demande-aux-prefets-une-vigilance-renforcee-immediate-en-france_6816188.html",
+          "titre": "Conflit au Proche-Orient : le ministre de l'Intérieur demande aux préfets une vigilance renforcée \"immédiate\" en France – franceinfo",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2024-10-03"
+        }
+      },
+      {
+        "id": "bruno-retailleau-as-02",
+        "nature": "engagement",
+        "date_fait": "2025-03-19",
+        "resume": "Ministre de l'Intérieur, il annonce au Sénat avoir signalé à l'autorité judiciaire l'affiche publiée par La France insoumise représentant l'animateur Cyril Hanouna, dont il dénonce « les relents clairement antisémites ». L'affiche avait été retirée ; le député LFI Paul Vannier a reconnu « une erreur ».",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Le ministre de l’Intérieur, Bruno Retailleau, a annoncé ce mercredi 19 mars avoir signalé à la justice l’affiche publiée par La France insoumise sur les réseaux sociaux",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/affiche-de-lfi-sur-cyril-hanouna-bruno-retailleau-annonce-avoir-saisi-la-justice",
+          "titre": "Affiche de LFI sur Cyril Hanouna : Bruno Retailleau annonce l'avoir « signalée à l'autorité judiciaire »",
+          "editeur": "publicsenat.fr",
+          "type": "presse",
+          "date": "2025-03-19"
+        }
+      },
+      {
+        "id": "bruno-retailleau-as-03",
+        "nature": "engagement",
+        "date_fait": "2025-03-25",
+        "resume": "Quatre jours après l'agression du rabbin d'Orléans, il annonce à l'Assemblée nationale l'envoi d'un télégramme à tous les préfets pour qu'ils prennent contact avec les communautés juives et sécurisent les lieux de culte.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Aujourd'hui, dès ce soir, partira un télégramme à tous les préfets de France pour qu'ils puissent prendre l'attache de ces communautés\" afin de \"prendre les mesures nécessaires pour sécuriser les lieux de culte et autres \", a affirmé le ministre",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/agression-du-rabbin-d-orleans-le-ministre-de-l-interieur-bruno-retailleau-va-demander-aux-prefets-de-securiser-les-lieux-de-culte-juifs_7151049.html",
+          "titre": "Agression du rabbin d'Orléans : le ministre de l'Intérieur Bruno Retailleau va demander aux préfets de sécuriser les lieux de culte juifs – franceinfo",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2025-03-25"
+        }
+      },
+      {
+        "id": "bruno-retailleau-as-04",
+        "nature": "engagement",
+        "date_fait": "2025-06-12",
+        "resume": "Après avoir engagé le 29 avril 2025 des procédures de dissolution, il annonce la dissolution en Conseil des ministres du groupe d'ultradroite Lyon populaire, auquel il reproche notamment « de faire l'apologie de la collaboration avec le nazisme ». Il avait engagé en même temps la dissolution d'Urgence Palestine, qu'il accusait entre autres « de provoquer à la haine, à la violence ou la discrimination contre les juifs » ; ce décret n'a pas été présenté au Conseil des ministres du 12 juin 2025.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "S'agissant de Lyon Populaire, il l'accuse \"de faire l'apologie de la collaboration avec le nazisme et de provoquer à la haine, à la violence et à la discrimination envers les étrangers\"",
+        "source": {
+          "url": "https://www.ici.fr/infos/societe/le-gouvernement-acte-la-dissolution-de-la-jeune-garde-mouvement-antifasciste-et-du-groupe-d-ultradroite-lyon-populaire-9894009",
+          "titre": "Le gouvernement acte la dissolution de la Jeune Garde, mouvement antifasciste, et du groupe d'ultradroite Lyon populaire - ICI",
+          "editeur": "ici.fr",
+          "type": "presse",
+          "date": "2025-06-12"
+        }
+      }
+    ]
+  }
 }

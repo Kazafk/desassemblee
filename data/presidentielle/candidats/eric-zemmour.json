@@ -357,5 +357,31 @@
       "verification": "source_lue"
     }
   ],
-  "famille": "droite_radicale"
+  "famille": "droite_radicale",
+  "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "eric-zemmour-as-01",
+        "nature": "condamnation",
+        "date_fait": "2026-11-24",
+        "resume": "La Cour de cassation rejette le 24 novembre 2026 le pourvoi d'Éric Zemmour : sa condamnation pour contestation de crime contre l'humanité devient définitive. Elle porte sur des propos du 21 octobre 2019 sur CNews, où il soutenait que le maréchal Pétain avait « sauvé les juifs français ». Il avait été relaxé en 2021 puis en appel en 2022, relaxe annulée par la Cour de cassation, avant d'être condamné à 10 000 euros d'amende par la cour d'appel de Paris en avril 2025.",
+        "qualifie_par": "Cour d'appel de Paris (2 avril 2025), condamnation pour contestation de crime contre l'humanité ; pourvoi rejeté par la Cour de cassation (24 novembre 2026)",
+        "reponse": "Après l'arrêt d'appel d'avril 2025, il a affirmé n'avoir « à aucun moment souhaité \"défendre Pétain\" » ni « minimiser l'ampleur du massacre des Juifs pendant la Seconde Guerre mondiale », et dénoncé un procès fait « pour des raisons politiques ».",
+        "citation": "La Cour de cassation a rejeté , mardi 24 novembre, le pourvoi d'Eric Zemmour, qui est donc définitivement condamné pour \"contestation de crime contre l'humanité\", après avoir déclaré que le maréchal Pétain \"avait sauvé les juifs français\" durant la Seconde Guerre mondiale.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-contestation-de-l-existence-de-crime-contre-l-humanite-apres-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_8297988.html",
+          "titre": "Eric Zemmour définitivement condamné pour \"contestation de l'existence de crime contre l'humanité\" après avoir affirmé que le maréchal Pétain \"avait sauvé les juifs français\"",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2026-11-24"
+        },
+        "definitif": true,
+        "source_reponse": {
+          "url": "https://www.ici.fr/infos/faits-divers-justice/petain-sauveur-de-juifs-francais-eric-zemmour-condamne-a-10-000-euros-d-amende-7733430",
+          "citation": "Eric Zemmour a affirmé qu'il n'a \" à aucun moment souhaité 'défendre Pétain' \" ni \" minimiser l'ampleur du massacre des Juifs pendant la Seconde Guerre mondiale \" et annoncé un pourvoi en cassation"
+        }
+      }
+    ]
+  }
 }

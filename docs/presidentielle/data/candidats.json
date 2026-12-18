@@ -18,7 +18,16 @@
    "BFMTV",
    "CNews",
    "Europe 1"
-  ]
+  ],
+  "natures_registre": [
+   "engagement",
+   "condamnation",
+   "procedure",
+   "decision_favorable",
+   "sanction",
+   "propos_mis_en_cause"
+  ],
+  "n_registre": 36
  },
  "candidats": [
   {
@@ -180,6 +189,10 @@
     }
    ],
    "famille": "gauche_radicale",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -193,6 +206,14 @@
     "source_lue": 7,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -350,6 +371,10 @@
     }
    ],
    "famille": "divers",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -363,6 +388,14 @@
     "source_lue": 3,
     "extrait_recherche": 0,
     "non_verifiee": 4
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -746,6 +779,27 @@
      "comptee": false
     }
    ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "gabriel-attal-as-01",
+      "nature": "engagement",
+      "date_fait": "2024-05-06",
+      "resume": "Premier ministre, Gabriel Attal consacre son discours au dîner annuel du Crif à l'antisémitisme : il annonce 366 faits antisémites recensés au premier trimestre 2024 (+300 % en un an) et dénonce une « déferlante antisémite », le jour où le gouvernement lance des « assises de lutte contre l'antisémitisme ».",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Le chef du gouvernement a dénoncé une \"déferlante antisémite\" , lundi 6 mai, lors du 38e dîner annuel du Conseil représentatif des institutions juives de France (Crif).",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/antisemitisme/le-premier-ministre-gabriel-attal-annonce-que-366-faits-antisemites-ont-ete-enregistres-au-premier-trimestre-soit-une-hausse-de-300-en-un-an_6529118.html",
+       "titre": "Le Premier ministre Gabriel Attal annonce que \"366 faits antisémites\" ont été enregistrés au premier trimestre, soit une hausse de 300% en un an",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2024-05-06"
+      }
+     }
+    ]
+   },
    "famille": "centre",
    "scores": {
     "economie": {
@@ -836,6 +890,14 @@
     "source_lue": 18,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -916,6 +978,10 @@
     }
    ],
    "famille": "centre",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -929,6 +995,14 @@
     "source_lue": 3,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -1170,6 +1244,27 @@
     }
    ],
    "famille": "divers",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "nicolas-dupont-aignan-as-01",
+      "nature": "engagement",
+      "date_fait": "2019-02-20",
+      "resume": "Debout la France, qu'il préside, renonce en février 2019 à investir Emmanuelle Gave aux élections européennes après la révélation de messages jugés racistes ; l'un de ses tweets effacés demandait si la liberté d'expression devait « pouvoir s'étendre à la réfutation de la Shoah ». Il déclare : « je suis intransigeant ». Il avait dit quelques jours plus tôt qu'elle avait « de fortes chances » de figurer sur sa liste.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "\"Il y a eu un certain nombre de propos écrits, de tweets qui ne correspondent pas à la philosophie de Debout la France , a réagi Nicolas Dupont-Aignan sur France Bleu Paris . C'est dommage parce que c'est une femme compétente, mais je suis intransigeant.\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/debout-la-france/le-parti-de-nicolas-dupont-aignan-ecarte-une-candidate-potentielle-aux-europeennes-apres-la-decouverte-de-tweets-polemiques_3200557.html",
+       "titre": "Le parti de Nicolas Dupont-Aignan écarte une candidate potentielle aux européennes après la découverte de tweets polémiques",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2019-02-21"
+      }
+     }
+    ]
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -1190,6 +1285,14 @@
     "source_lue": 9,
     "extrait_recherche": 1,
     "non_verifiee": 1
+   },
+   "antisemitisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -1464,6 +1567,10 @@
     }
    ],
    "famille": "gauche_radicale",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": {
      "score": -9.17,
@@ -1498,6 +1605,14 @@
     "source_lue": 13,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -1917,6 +2032,27 @@
     }
    ],
    "famille": "droite",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "david-lisnard-as-01",
+      "nature": "engagement",
+      "date_fait": "2023-11-12",
+      "resume": "Président de l'Association des maires de France, qui avait appelé le 9 novembre 2023 à des rassemblements contre l'antisémitisme devant toutes les préfectures, il participe à celui de Nice et y déclare : « Comme on disait pendant les attentats de 2015, je suis Charlie. Aujourd'hui je dis, je suis Juif. »",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "David Lisnard, président de l'Association des maires de France, à l'appel de ce rassemblement a rappelé son soutien auprès de la communauté juive. \"Comme on disait pendant les attentats de 2015, je suis Charlie. Aujourd'hui je dis, je suis Juif.\"",
+      "source": {
+       "url": "https://www.ici.fr/infos/societe/plus-de-4000-personnes-rassembles-contre-l-antisemitisme-a-nice-8552035",
+       "titre": "Plus de 5.000 personnes rassemblées contre l'antisémitisme à Nice - ICI",
+       "editeur": "ici.fr",
+       "type": "presse",
+       "date": "2023-11-12"
+      }
+     }
+    ]
+   },
    "scores": {
     "economie": {
      "score": 10.0,
@@ -1965,6 +2101,14 @@
     "source_lue": 19,
     "extrait_recherche": 1,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -2401,6 +2545,63 @@
      "comptee": true
     }
    ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "jean-luc-melenchon-as-01",
+      "nature": "engagement",
+      "date_fait": "2026-11",
+      "resume": "Son programme présidentiel « L'Avenir en commun » (édition 2027) prévoit un plan d'action contre l'islamophobie, l'antisémitisme et toutes les formes de racisme, doté d'un milliard d'euros, ainsi qu'un organisme indépendant, placé sous l'égide de l'Arcom, consacré à la lutte contre les complotismes et les haines antisémites et islamophobes en ligne.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Mettre en œuvre un plan d’action pour analyser, prévenir et lutter contre l’islamophobie, l’antisémitisme et toutes les formes de racisme et y allouer le milliard de budget nécessaire",
+      "source": {
+       "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l_humanite/chapitre4/",
+       "titre": "Chapitre 4 : Faire triompher l’égalité contre le racisme et les discriminations - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+       "editeur": "melenchon2027.fr",
+       "type": "programme",
+       "date": null
+      }
+     },
+     {
+      "id": "jean-luc-melenchon-as-02",
+      "nature": "propos_mis_en_cause",
+      "date_fait": "2026-02-26",
+      "resume": "En meeting à Lyon, il ironise sur la prononciation du nom de Jeffrey Epstein : « L'affaire Epstein... Ah, je voulais dire 'Epstine', pardon ! Ça fait plus russe, 'Epstine' », puis « vous direz 'Epstine' au lieu d''Epstein', 'Frankenstine' au lieu de 'Frankenstein' ». Ces propos lui valent des accusations d'antisémitisme venues de la droite, du gouvernement et de la gauche.",
+      "qualifie_par": "Yonathan Arfi, président du Crif (« délire complotiste aux vrais relents antisémites ») ; Laurence Rossignol, ancienne ministre PS ; Éric Lombard, ancien ministre de l'Économie (« les codes de l'antisémitisme ») ; Jordan Bardella (« relents ouvertement antisémites ») ; Aurore Bergé, ministre chargée de la Lutte contre les discriminations",
+      "reponse": "Sur X, il dit avoir ironisé sur la volonté de « russifier » le problème et juge « consternante » la « réaction de ceux qui y voient de l'antisémitisme » ; pour lui, « l'antisémitisme est du côté de ceux qui veulent tout ramener à ce sujet ». Le 1er mars 2026 à Perpignan, il déclare : « Je ne suis pas antisémite ».",
+      "citation": "\"Voir dans cette prononciation une manipulation est un délire complotiste aux vrais relents antisémites\", a dénoncé vendredi matin sur X le président du Crif, Yonathan Arfi.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/melenchon/accuse-d-antisemitisme-apres-ses-propos-sur-la-prononciation-du-nom-de-jeffrey-epstein-jean-luc-melenchon-denonce-une-polemique-consternante_7833296.html",
+       "titre": "\"Vous direz 'Epstine' au lieu d''Epstein'\" : Jean-Luc Mélenchon, accusé de toutes parts d'antisémitisme, dénonce une polémique \"consternante\" – franceinfo",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2026-02-27"
+      },
+      "source_reponse": {
+       "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-se-defend-d-etre-antisemite-apres-la-polemique-sur-sa-prononciation-du-nom-epstein-et-affirme-que-cet-homme-la-n-avait-aucune-religion_7839044.html",
+       "citation": "\"Je ne suis pas antisémite\" , a réaffirmé Jean-Luc Mélenchon, avant d'accuser ses détracteurs de s'être \"tiré une balle dans le pied\" en l'accusant d'antisémitisme"
+      }
+     },
+     {
+      "id": "jean-luc-melenchon-as-03",
+      "nature": "propos_mis_en_cause",
+      "date_fait": "2026",
+      "resume": "Selon une enquête de Mediapart publiée le 9 décembre 2026, au moins six messages à caractère antisémite ou complotiste, écrits par des tiers, ont été relayés entre juin et septembre 2026 sur ses comptes Facebook officiel et personnel ; la plupart ont été supprimés. L'un d'eux, en légende d'une citation du pape, qualifiait les juifs de « banquiers » qui « pensent détenir le monde ». Il n'est pas accusé d'avoir rédigé ces messages.",
+      "qualifie_par": "Mediapart (enquête du 9 décembre 2026) ; Yannick Jadot (« l'antisémitisme d'extrême droite relayé par Mélenchon ») ; Boris Vallaud, président des députés PS (« antisémitisme 'accidentel' ») ; Léa Balage El Mariky, porte-parole des députés écologistes, qui demande « une clarification »",
+      "reponse": "Son équipe plaide des « erreurs de partage » de modérateurs chargés du suivi des réseaux d'extrême droite, qui auraient copié des liens « sans volonté de [les] partager », et assure qu'« aucune de ces erreurs n'était malveillante ». Lui-même écrit sur X : « Triste de voir Mediapart relayer la campagne d'accusation d'antisémitisme contre moi ».",
+      "citation": "Selon Mediapart, au moins six messages problématiques ont été publiés sur les comptes Facebook officiel et personnel de Jean-Luc Mélenchon en juin, juillet, août et septembre.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html",
+       "titre": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon – franceinfo",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2026-12-10"
+      }
+     }
+    ]
+   },
    "famille": "gauche_radicale",
    "scores": {
     "economie": {
@@ -2505,6 +2706,14 @@
     "source_lue": 19,
     "extrait_recherche": 2,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 2
    }
   },
   {
@@ -2896,6 +3105,59 @@
      "comptee": true
     }
    ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "marine-le-pen-as-01",
+      "nature": "engagement",
+      "date_fait": "2015-08",
+      "resume": "Présidente du Front national, elle annonce en avril 2015 s'opposer à la candidature de son père aux régionales après qu'il a réitéré ses propos sur les chambres à gaz, « détail » de l'histoire ; le bureau exécutif du parti le suspend en mai puis l'exclut en août 2015. La justice a validé cette exclusion en novembre 2016, tout en maintenant son titre de président d'honneur.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Jean-Marie Le Pen avait été suspendu du FN en mai 2015, puis exclu en août de la même année par le bureau exécutif, après une série de provocations à propos de la Shoah et du maréchal Pétain.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/front-national/derapage-de-jean-marie-le-pen/front-national-la-justice-valide-l-exclusion-de-jean-marie-le-pen-qui-reste-neanmoins-president-d-honneur_1925305.html",
+       "titre": "Front national : la justice valide l'exclusion de Jean-Marie Le Pen, qui reste néanmoins président d'honneur",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2016-11-17"
+      }
+     },
+     {
+      "id": "marine-le-pen-as-02",
+      "nature": "engagement",
+      "date_fait": "2023-11-12",
+      "resume": "Elle participe à la marche contre l'antisémitisme du 12 novembre 2023 à Paris. Sa présence est contestée par la gauche et la majorité en raison du passé de son parti, et des militants du collectif juif de gauche Golem tentent brièvement de s'y opposer ; elle répond : « Nous sommes exactement là où nous devons être ».",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Un groupe de militants d'une organisation juive de gauche, Golem, a brièvement essayé de s'opposer à la participation de Marine Le Pen à la marche contre l'antisémitisme, dimanche 12 novembre, avant d'être contenu par la police.",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/antisemitisme/marche-contre-l-antisemitisme-marine-le-pen-bousculee-par-des-membres-de-golem-un-collectif-de-jeunes-juifs-de-gauche-dans-le-cortege-parisien_6179616.html",
+       "titre": "Marche contre l'antisémitisme : Marine Le Pen ciblée par des membres de Golem, un collectif de jeunes juifs de gauche, dans le cortège parisien",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2023-11-12"
+      }
+     },
+     {
+      "id": "marine-le-pen-as-03",
+      "nature": "propos_mis_en_cause",
+      "date_fait": "2017-04-09",
+      "resume": "Candidate à la présidentielle, elle déclare le 9 avril 2017 au « Grand Jury » RTL-LCI-Le Figaro : « Je pense que la France n'est pas responsable du Vel d'Hiv », la responsabilité revenant selon elle à « ceux qui étaient au pouvoir à l'époque ». Ces propos sont condamnés par des adversaires politiques, des représentants de la communauté juive et Israël.",
+      "qualifie_par": "Crif (propos qualifiés de « révisionnistes ») ; Haïm Korsia, grand rabbin de France ; Israël ; adversaires politiques, certains l'accusant selon Public Sénat de « négationnisme », de « révisionnisme » ou d'« antisémitisme »",
+      "reponse": "Elle dénonce une « opération d'instrumentalisation politique », juge « complètement fou de dire une chose pareille » et déclare : « Je condamne évidemment absolument sans réserve le régime collaborationniste de Vichy et les atrocités qu'il a commises ou laissé commettre, ma position vise à ne lui donner aucune légitimité ».",
+      "citation": "Alors que ses propos ont été condamnés par plusieurs adversaires politiques, par des représentants de la communauté juive ou par Israël, certains l'accusant de \"négationnisme\", de \"révisionnisme\" ou d'\"antisémitisme\", la présidente du FN a jugé \"complètement fou de dire une chose pareille\".",
+      "source": {
+       "url": "https://www.publicsenat.fr/actualites/non-classe/vel-d-hiv-marine-le-pen-se-dit-l-objet-d-une-instrumentalisation-politique-58538",
+       "titre": "Vel d'Hiv: Marine Le Pen se dit l'objet d'une \"instrumentalisation politique\"",
+       "editeur": "publicsenat.fr",
+       "type": "presse",
+       "date": "2017-04-10"
+      }
+     }
+    ]
+   },
    "famille": "droite_radicale",
    "scores": {
     "economie": {
@@ -2993,6 +3255,14 @@
     "source_lue": 12,
     "extrait_recherche": 6,
     "non_verifiee": 1
+   },
+   "antisemitisme_bilan": {
+    "engagement": 2,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 1
    }
   },
   {
@@ -3413,6 +3683,43 @@
      "comptee": false
     }
    ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "edouard-philippe-as-01",
+      "nature": "engagement",
+      "date_fait": "2017-10-02",
+      "resume": "Premier ministre, Édouard Philippe annonce à la synagogue de la rue Buffault à Paris un nouveau plan pluriannuel de lutte contre l'antisémitisme pour 2018-2020, avec pour objectif notamment de combattre l'antisémitisme sur internet.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Le Premier ministre Edouard Philippe a annoncé lundi soir que l'Etat mettrait en oeuvre à partir de 2018 un nouveau plan pluriannuel de lutte contre l'antisémitisme, \"cette bête immonde\"",
+      "source": {
+       "url": "https://www.publicsenat.fr/actualites/politique/edouard-philippe-annonce-un-nouveau-plan-contre-l-antisemitisme-bete-immonde-78145",
+       "titre": "Edouard Philippe annonce un nouveau plan contre l'antisémitisme, \"bête immonde\"",
+       "editeur": "publicsenat.fr",
+       "type": "presse",
+       "date": "2017-10-02"
+      }
+     },
+     {
+      "id": "edouard-philippe-as-02",
+      "nature": "engagement",
+      "date_fait": "2018-03-19",
+      "resume": "Premier ministre, Édouard Philippe présente le plan national contre le racisme et l'antisémitisme : projet de contraindre les réseaux sociaux à retirer les contenus haineux, enquêtes sous pseudonyme en ligne, pré-plainte en ligne, équipe nationale de réaction dans l'éducation et création d'un prix national Ilan Halimi.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "« On ne me fera jamais croire que les réseaux sociaux sont des espaces hors-sol » a insisté Édouard Philippe lors de la présentation du plan national contre le racisme et l’antisémitisme.",
+      "source": {
+       "url": "https://www.publicsenat.fr/actualites/politique/lutte-contre-le-racisme-et-l-antisemitisme-que-contient-le-plan-du-gouvernement",
+       "titre": "Lutte contre le racisme et l’antisémitisme : que contient le plan du gouvernement ?",
+       "editeur": "publicsenat.fr",
+       "type": "presse",
+       "date": "2018-03-19"
+      }
+     }
+    ]
+   },
    "famille": "centre",
    "scores": {
     "economie": {
@@ -3496,6 +3803,14 @@
     "source_lue": 20,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 2,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -3700,6 +4015,10 @@
     }
    ],
    "famille": "divers",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": {
      "score": -5.0,
@@ -3727,6 +4046,14 @@
     "source_lue": 8,
     "extrait_recherche": 1,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -4404,6 +4731,10 @@
     }
    ],
    "famille": "divers",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": {
      "score": -2.14,
@@ -4459,6 +4790,14 @@
     "source_lue": 34,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -4861,6 +5200,32 @@
     }
    ],
    "famille": "droite_radicale",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "eric-zemmour-as-01",
+      "nature": "condamnation",
+      "date_fait": "2026-11-24",
+      "resume": "La Cour de cassation rejette le 24 novembre 2026 le pourvoi d'Éric Zemmour : sa condamnation pour contestation de crime contre l'humanité devient définitive. Elle porte sur des propos du 21 octobre 2019 sur CNews, où il soutenait que le maréchal Pétain avait « sauvé les juifs français ». Il avait été relaxé en 2021 puis en appel en 2022, relaxe annulée par la Cour de cassation, avant d'être condamné à 10 000 euros d'amende par la cour d'appel de Paris en avril 2025.",
+      "qualifie_par": "Cour d'appel de Paris (2 avril 2025), condamnation pour contestation de crime contre l'humanité ; pourvoi rejeté par la Cour de cassation (24 novembre 2026)",
+      "reponse": "Après l'arrêt d'appel d'avril 2025, il a affirmé n'avoir « à aucun moment souhaité \"défendre Pétain\" » ni « minimiser l'ampleur du massacre des Juifs pendant la Seconde Guerre mondiale », et dénoncé un procès fait « pour des raisons politiques ».",
+      "citation": "La Cour de cassation a rejeté , mardi 24 novembre, le pourvoi d'Eric Zemmour, qui est donc définitivement condamné pour \"contestation de crime contre l'humanité\", après avoir déclaré que le maréchal Pétain \"avait sauvé les juifs français\" durant la Seconde Guerre mondiale.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-contestation-de-l-existence-de-crime-contre-l-humanite-apres-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_8297988.html",
+       "titre": "Eric Zemmour définitivement condamné pour \"contestation de l'existence de crime contre l'humanité\" après avoir affirmé que le maréchal Pétain \"avait sauvé les juifs français\"",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2026-11-24"
+      },
+      "definitif": true,
+      "source_reponse": {
+       "url": "https://www.ici.fr/infos/faits-divers-justice/petain-sauveur-de-juifs-francais-eric-zemmour-condamne-a-10-000-euros-d-amende-7733430",
+       "citation": "Eric Zemmour a affirmé qu'il n'a \" à aucun moment souhaité 'défendre Pétain' \" ni \" minimiser l'ampleur du massacre des Juifs pendant la Seconde Guerre mondiale \" et annoncé un pourvoi en cassation"
+      }
+     }
+    ]
+   },
    "scores": {
     "economie": {
      "score": 9.0,
@@ -4895,6 +5260,14 @@
     "source_lue": 18,
     "extrait_recherche": 2,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 1,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -5158,6 +5531,10 @@
     }
    ],
    "famille": "gauche",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -5178,6 +5555,14 @@
     "source_lue": 11,
     "extrait_recherche": 1,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -5569,6 +5954,43 @@
      "comptee": true
     }
    ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "raphael-glucksmann-as-01",
+      "nature": "engagement",
+      "date_fait": "2024-06",
+      "resume": "Pendant la campagne des législatives de 2024, Raphaël Glucksmann et Place publique publient une « charte d'engagement républicain » sur l'antisémitisme, qui prévoit notamment de sanctionner immédiatement tout candidat ou élu tenant des propos antisémites, de former les futurs élus et de lancer une commission d'enquête parlementaire. Le texte est signé par le PS, le PCF et les Écologistes, pas par LFI.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Le texte propose de \"sanctionner immédiatement tout candidat ou élu proférant des propos antisémites ou relativisant l'antisémitisme\" , de \"former les futurs élus à la lutte contre l'antisémitisme et toute forme de racisme\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/antisemitisme/antisemitisme-le-nouveau-front-populaire-denonce-une-campagne-de-diffamation-raphael-glucksmann-prefere-lancer-une-charte_6621801.html",
+       "titre": "Antisémitisme : le Nouveau Front populaire dénonce \"une campagne de diffamation\", Raphaël Glucksmann se tourne plutôt vers une \"charte\"",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2024-06-23"
+      }
+     },
+     {
+      "id": "raphael-glucksmann-as-02",
+      "nature": "engagement",
+      "date_fait": "2026",
+      "resume": "Candidat à la présidentielle, Raphaël Glucksmann défend, selon franceinfo (citant 20 Minutes), une peine d'inéligibilité pour les élus condamnés pour une infraction antisémite ou raciste.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "L'idée est aussi portée dans la campagne présidentielle par le candidat de la gauche sociale-démocrate, Raphaël Glucksmann, rappelle 20 Minutes",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/parlement-francais/senat/ineligibilite-circonstances-aggravantes-que-contient-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-etudie-au-senat-a-partir-de-mardi_8327724.html",
+       "titre": "Inéligibilité, circonstances aggravantes… Que contient le projet de loi contre le racisme et l'antisémitisme, étudié au Sénat à partir de mardi ?",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2026-12-15"
+      }
+     }
+    ]
+   },
    "famille": "gauche",
    "scores": {
     "economie": {
@@ -5666,6 +6088,14 @@
     "source_lue": 12,
     "extrait_recherche": 7,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 2,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -6112,6 +6542,75 @@
      "comptee": true
     }
    ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "bruno-retailleau-as-01",
+      "nature": "engagement",
+      "date_fait": "2024-10-01",
+      "resume": "Ministre de l'Intérieur, il adresse aux préfets un télégramme demandant de renforcer la sécurité des offices et sites de la communauté juive pendant les fêtes du mois de Tichri et autour de la commémoration du 7 octobre 2023, avec une présence visible des forces de l'ordre aux entrées et sorties des offices.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Le ministre de l'Intérieur \"demande de veiller à renforcer encore la sécurité des offices et sites d'intérêt de la communauté durant ce mois de Tichri [nouvel an juif]",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/antisemitisme/conflit-au-proche-orient-le-ministre-de-l-interieur-demande-aux-prefets-une-vigilance-renforcee-immediate-en-france_6816188.html",
+       "titre": "Conflit au Proche-Orient : le ministre de l'Intérieur demande aux préfets une vigilance renforcée \"immédiate\" en France – franceinfo",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2024-10-03"
+      }
+     },
+     {
+      "id": "bruno-retailleau-as-02",
+      "nature": "engagement",
+      "date_fait": "2025-03-19",
+      "resume": "Ministre de l'Intérieur, il annonce au Sénat avoir signalé à l'autorité judiciaire l'affiche publiée par La France insoumise représentant l'animateur Cyril Hanouna, dont il dénonce « les relents clairement antisémites ». L'affiche avait été retirée ; le député LFI Paul Vannier a reconnu « une erreur ».",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Le ministre de l’Intérieur, Bruno Retailleau, a annoncé ce mercredi 19 mars avoir signalé à la justice l’affiche publiée par La France insoumise sur les réseaux sociaux",
+      "source": {
+       "url": "https://www.publicsenat.fr/actualites/politique/affiche-de-lfi-sur-cyril-hanouna-bruno-retailleau-annonce-avoir-saisi-la-justice",
+       "titre": "Affiche de LFI sur Cyril Hanouna : Bruno Retailleau annonce l'avoir « signalée à l'autorité judiciaire »",
+       "editeur": "publicsenat.fr",
+       "type": "presse",
+       "date": "2025-03-19"
+      }
+     },
+     {
+      "id": "bruno-retailleau-as-03",
+      "nature": "engagement",
+      "date_fait": "2025-03-25",
+      "resume": "Quatre jours après l'agression du rabbin d'Orléans, il annonce à l'Assemblée nationale l'envoi d'un télégramme à tous les préfets pour qu'ils prennent contact avec les communautés juives et sécurisent les lieux de culte.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Aujourd'hui, dès ce soir, partira un télégramme à tous les préfets de France pour qu'ils puissent prendre l'attache de ces communautés\" afin de \"prendre les mesures nécessaires pour sécuriser les lieux de culte et autres \", a affirmé le ministre",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/antisemitisme/agression-du-rabbin-d-orleans-le-ministre-de-l-interieur-bruno-retailleau-va-demander-aux-prefets-de-securiser-les-lieux-de-culte-juifs_7151049.html",
+       "titre": "Agression du rabbin d'Orléans : le ministre de l'Intérieur Bruno Retailleau va demander aux préfets de sécuriser les lieux de culte juifs – franceinfo",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2025-03-25"
+      }
+     },
+     {
+      "id": "bruno-retailleau-as-04",
+      "nature": "engagement",
+      "date_fait": "2025-06-12",
+      "resume": "Après avoir engagé le 29 avril 2025 des procédures de dissolution, il annonce la dissolution en Conseil des ministres du groupe d'ultradroite Lyon populaire, auquel il reproche notamment « de faire l'apologie de la collaboration avec le nazisme ». Il avait engagé en même temps la dissolution d'Urgence Palestine, qu'il accusait entre autres « de provoquer à la haine, à la violence ou la discrimination contre les juifs » ; ce décret n'a pas été présenté au Conseil des ministres du 12 juin 2025.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "S'agissant de Lyon Populaire, il l'accuse \"de faire l'apologie de la collaboration avec le nazisme et de provoquer à la haine, à la violence et à la discrimination envers les étrangers\"",
+      "source": {
+       "url": "https://www.ici.fr/infos/societe/le-gouvernement-acte-la-dissolution-de-la-jeune-garde-mouvement-antifasciste-et-du-groupe-d-ultradroite-lyon-populaire-9894009",
+       "titre": "Le gouvernement acte la dissolution de la Jeune Garde, mouvement antifasciste, et du groupe d'ultradroite Lyon populaire - ICI",
+       "editeur": "ici.fr",
+       "type": "presse",
+       "date": "2025-06-12"
+      }
+     }
+    ]
+   },
    "famille": "droite",
    "scores": {
     "economie": {
@@ -6202,6 +6701,14 @@
     "source_lue": 16,
     "extrait_recherche": 6,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 4,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -6522,6 +7029,75 @@
      "comptee": true
     }
    ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "fabien-roussel-as-01",
+      "nature": "engagement",
+      "date_fait": "2021-12",
+      "resume": "Candidat à la présidentielle de 2022, il porte avec le groupe communiste une proposition de résolution, présentée à l'Assemblée nationale le 2 décembre 2021, demandant que les personnes condamnées pour incitation à la haine, antisémitisme ou discrimination religieuse soient déclarées inéligibles pour cinq ans. Une résolution exprime une position de principe et ne crée pas de règle nouvelle.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "c'est l'objet de la résolution que prépare Fabien Roussel, candidat du Parti communiste à la présidentielle 2022, qu'il souhaite voir adoptée par l'Assemblée nationale.",
+      "source": {
+       "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/presidentielle-2022-la-resolution-a-deux-coups-de-fabien-roussel-sur-l-antisemitisme_4832353.html",
+       "titre": "Présidentielle 2022 : la résolution à deux coups de Fabien Roussel sur l'antisémitisme – franceinfo",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2021-11-18"
+      }
+     },
+     {
+      "id": "fabien-roussel-as-02",
+      "nature": "engagement",
+      "date_fait": "2022-12-19",
+      "resume": "Il dépose de nouveau à l'Assemblée nationale, avec le groupe de la Gauche démocrate et républicaine, une proposition de résolution visant à renforcer l'application des peines complémentaires d'inéligibilité pour tout élu condamné notamment pour injures ou violences à caractère raciste ou antisémite, ou pour négationnisme.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Cette annonce rejoint la proposition de résolution déposée par Fabien Roussel et le groupe de la Gauche démocrate et républicaine à l’Assemblée nationale le 19 décembre 2022",
+      "source": {
+       "url": "https://www.pcf.fr/ineligibilite_pour_racisme",
+       "titre": "Inéligibilité pour racisme et antisémitisme : il est possible d'agir tout de suite ! — Site Internet du PCF",
+       "editeur": "pcf.fr",
+       "type": "programme",
+       "date": "2026-02-13"
+      }
+     },
+     {
+      "id": "fabien-roussel-as-03",
+      "nature": "engagement",
+      "date_fait": "2026-10-01",
+      "resume": "Dans une déclaration intitulée « Antisémitisme : tolérance zéro ! », publiée après la révélation d'écrits attribués à Jordan Bardella, il demande au garde des Sceaux de faire respecter la loi et s'engage à durcir la loi Gayssot, avec des peines pouvant aller jusqu'à la prison ou l'inéligibilité pour les élus.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Pour notre part, nous la durcirons pour que les peines soient plus sévères, allant jusqu’à la prison ou l’inéligibilité pour les élus, en fonction de la gravité des faits.",
+      "source": {
+       "url": "https://www.pcf.fr/fabien_roussel_antisemitisme_tolerance_zero",
+       "titre": "Antisémitisme : tolérance zéro ! — Site Internet du PCF",
+       "editeur": "pcf.fr",
+       "type": "programme",
+       "date": "2026-10-01"
+      }
+     },
+     {
+      "id": "fabien-roussel-as-04",
+      "nature": "engagement",
+      "date_fait": "2026-11-12",
+      "resume": "Sur franceinfo, il propose d'inscrire dans la loi un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, les responsables politiques devant être rendus inéligibles lorsqu'ils ont tenu de tels propos.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Le communiste propose d'inscrire dans la loi \"un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, et notamment de la part des responsables politiques, qui doivent être rendus inéligibles quand ils ont prononcé de tels propos\".",
+      "source": {
+       "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-raciste-de-trappes-l-extreme-droite-tue-la-democratie-et-l-extreme-droite-tue-meme-celles-et-ceux-qui-l-exercent-denonce-fabien-roussel_8279168.html",
+       "titre": "Attentat raciste de Trappes : \"L'extrême droite tue la démocratie et l'extrême droite tue même celles et ceux qui l'exercent\", dénonce Fabien Roussel – franceinfo",
+       "editeur": "franceinfo.fr",
+       "type": "declaration",
+       "date": "2026-11-12"
+      }
+     }
+    ]
+   },
    "famille": "gauche_radicale",
    "scores": {
     "economie": {
@@ -6612,6 +7188,14 @@
     "source_lue": 12,
     "extrait_recherche": 2,
     "non_verifiee": 1
+   },
+   "antisemitisme_bilan": {
+    "engagement": 4,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -6810,6 +7394,47 @@
      "comptee": true
     }
    ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "jordan-bardella-as-01",
+      "nature": "propos_mis_en_cause",
+      "date_fait": "2013",
+      "resume": "Mediapart publie le 28 septembre 2026 des messages privés de 2013 qu'il attribue à Jordan Bardella, alors âgé de 17-18 ans, dont : « Le juif doit dominé les autres peuples, les écraser et les voler ». Le 26 novembre 2026, Mediapart et Le Monde publient de nouveaux éléments à l'appui de cette attribution. L'intéressé conteste en être l'auteur ; aucune juridiction ne s'est prononcée sur l'authenticité des messages.",
+      "qualifie_par": "Mediapart (enquête du 28 septembre 2026), puis Le Monde (26 novembre 2026) ; Yonathan Arfi, président du Crif, se dit « stupéfait par la virulence des propos » tout en précisant ne pas avoir d'éléments sur leur authenticité",
+      "reponse": "Il conteste « formellement » avoir « tenu, en public, comme en privé, par oral ou par écrit, des propos racistes ou antisémites de ce type » et dénonce des « faux grossiers ». Il a déposé une plainte en diffamation contre Mediapart et une plainte contre X ; le parquet de Paris a indiqué le 2 décembre 2026 avoir ouvert, sur cette plainte, une enquête pour faux et usage de faux. Aucune décision n'a été rendue.",
+      "citation": "Mediapart accuse Jordan Bardella , lorsqu'il était jeune militant du Front national, l'ancien nom du Rassemblement national, d'avoir tenu en 2013 des propos antisémites dans des conversations écrites, dans une longue enquête publiée lundi 28 septembre.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/jordan-bardella/mediapart-rapporte-des-ecrits-antisemites-de-jordan-bardella-datant-de-2013-le-president-du-rn-dement-aupres-du-media_8213504.html",
+       "titre": "Mediapart attribue à Jordan Bardella des écrits antisémites datant de 2013, le président du RN dénonce des \"faux grossiers\" et annonce des poursuites contre le média",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2026-09-28"
+      },
+      "source_reponse": {
+       "url": "https://www.ici.fr/ile-de-france/paris-75/paris/ecrits-antisemites-une-enquete-ouverte-pour-faux-et-usage-de-faux-apres-une-plainte-de-jordan-bardella-5943363",
+       "citation": "Sa plainte contre X a été reçue par le parquet le 10 novembre qui, après analyse, a ouvert une enquête pour faux et usage de faux."
+      }
+     },
+     {
+      "id": "jordan-bardella-as-02",
+      "nature": "engagement",
+      "date_fait": "2023-11-12",
+      "resume": "Il participe, aux côtés de Marine Le Pen, à la marche contre l'antisémitisme du 12 novembre 2023 à Paris.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Marine Le Pen et Jordan Bardella lors d'une marche contre l'antisémitisme, le 12 novembre 2023 à Paris, après les attaques du 7-Octobre menées par le Hamas en Israël.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/front-national/quatre-questions-sur-la-participation-de-jordan-bardella-et-marion-marechal-a-une-conference-sur-l-antisemitisme-a-jerusalem_7149174.html",
+       "titre": "Quatre questions sur la participation de Jordan Bardella et Marion Maréchal à une conférence sur l'antisémitisme à Jérusalem",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2025-03-26"
+      }
+     }
+    ]
+   },
    "famille": "droite_radicale",
    "scores": {
     "economie": {
@@ -6879,6 +7504,14 @@
     "source_lue": 8,
     "extrait_recherche": 1,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 1
    }
   },
   {
@@ -7152,6 +7785,27 @@
      "comptee": true
     }
    ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "xavier-bertrand-as-01",
+      "nature": "engagement",
+      "date_fait": "2023-11-05",
+      "resume": "Président de la région Hauts-de-France, il propose que les jeunes auteurs d'actes antisémites soient sortis de l'école et accueillis dans des structures comme les Epide, avec un encadrement militaire, et que soit recherchée la responsabilité de leurs parents.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Il propose donc de les sortir des écoles : \"On parle de 1 000 jeunes radicalisés\" qui doivent donc être accueillis dans d'autres structures, comme les \"Epide [Établissement pour l'insertion dans l'emploi], ce sont des centres d'insertion et qui pourraient les accueillir",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/antisemitisme/antisemitisme-il-faut-aller-debusquer-ceux-qui-mettent-ces-idees-dans-la-tete-des-jeunes-aller-chercher-la-responsabilite-parentale-insiste-xavier-bertrand_6165303.html",
+       "titre": "Antisémitisme : \"Il faut aller débusquer ceux qui mettent ces idées dans la tête des jeunes, aller chercher la responsabilité parentale\", insiste Xavier Bertrand – franceinfo",
+       "editeur": "franceinfo.fr",
+       "type": "declaration",
+       "date": "2023-11-05"
+      }
+     }
+    ]
+   },
    "famille": "droite",
    "scores": {
     "economie": {
@@ -7235,6 +7889,14 @@
     "source_lue": 10,
     "extrait_recherche": 3,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -7410,6 +8072,59 @@
      "comptee": true
     }
    ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "francois-hollande-as-01",
+      "nature": "engagement",
+      "date_fait": "2014-12-31",
+      "resume": "Dans ses vœux pour 2015, le président François Hollande fait de la lutte contre le racisme et l'antisémitisme une « grande cause nationale ».",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "François Hollande a aussi fait de la lutte contre le racisme et l'antisémitisme une grande cause nationale",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/francois-hollande/les-voeux-de-hollande/voeux-pour-2015-francois-hollande-fait-de-la-lutte-contre-le-racisme-et-l-antisemitisme-une-grande-cause-nationale_785631.html",
+       "titre": "Ce qu'il faut retenir des vœux de François Hollande pour 2015",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2014-12-31"
+      }
+     },
+     {
+      "id": "francois-hollande-as-02",
+      "nature": "engagement",
+      "date_fait": "2015-01-27",
+      "resume": "Au Mémorial de la Shoah, François Hollande annonce un « plan global de lutte contre le racisme et l'antisémitisme » et dit vouloir généraliser la circonstance aggravante raciste et antisémite et faire passer la répression de la parole raciste et antisémite du droit de la presse au droit pénal général.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "ce qui supposera de généraliser la caractérisation raciste et antisémite comme circonstance aggravante d'un délit, et sortir la répression de la parole raciste et antisémite du droit de la presse pour l'intégrer au droit pénal général\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/faits-divers/video-hollande-annonce-un-plan-global-de-lutte-contre-le-racisme-et-l-antisemitisme_808121.html",
+       "titre": "VIDEO. Hollande annonce \"un plan global de lutte contre le racisme et l'antisémitisme\"",
+       "editeur": "franceinfo.fr",
+       "type": "declaration",
+       "date": "2015-01-27"
+      }
+     },
+     {
+      "id": "francois-hollande-as-03",
+      "nature": "engagement",
+      "date_fait": "2015-10-08",
+      "resume": "Au Camp des Milles, François Hollande annonce avoir demandé à la garde des Sceaux un texte réformant le code pénal pour faire de toute inspiration raciste ou antisémite une circonstance aggravante de toute infraction.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "\"J'ai demandé à la garde des Sceaux de préparer d'ici la fin de l'année un texte réformant le code pénal pour faire de toute inspiration raciste ou antisémite une circonstance aggravante pour une infraction, quelle qu'elle soit, quel qu'en soit l'auteur\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/justice/hollande-racisme-et-antisemitisme-seront-plus-durement-punis-par-la-loi_1711347.html",
+       "titre": "Hollande : racisme et antisémitisme seront plus durement punis par la loi",
+       "editeur": "franceinfo.fr",
+       "type": "declaration",
+       "date": "2015-10-08"
+      }
+     }
+    ]
+   },
    "famille": "gauche",
    "scores": {
     "economie": {
@@ -7479,6 +8194,14 @@
     "source_lue": 6,
     "extrait_recherche": 2,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 3,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -7560,6 +8283,10 @@
     }
    ],
    "famille": "divers",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -7573,6 +8300,14 @@
     "source_lue": 3,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -7593,6 +8328,27 @@
    "maj": "2026-12-18",
    "mesures": [],
    "famille": "gauche",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "clementine-autain-as-01",
+      "nature": "engagement",
+      "date_fait": "2023-11-12",
+      "resume": "Alors députée LFI, elle participe à la marche contre l'antisémitisme organisée à Strasbourg à l'appel de la Licra, tandis que la direction de La France insoumise avait refusé de participer à la marche parisienne du même jour.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "les députés LFI Alexis Corbière, Raquel Garrido, François Ruffin et Clémentine Autain notamment, venus comme annoncés dans la capitale européenne plutôt qu'à Paris.",
+      "source": {
+       "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/citoyens-et-personnalites-politiques-defilent-contre-l-antisemitisme-a-strasbourg-2871596.html",
+       "titre": "Près de 7 000 citoyens et personnalités politiques, y compris du RN et de LFI, défilent contre l'antisémitisme en Alsace",
+       "editeur": "france3-regions.franceinfo.fr",
+       "type": "presse",
+       "date": "2023-11-12"
+      }
+     }
+    ]
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -7606,6 +8362,14 @@
     "source_lue": 0,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -7626,6 +8390,75 @@
    "maj": "2026-12-18",
    "mesures": [],
    "famille": "centre",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "gerald-darmanin-as-01",
+      "nature": "engagement",
+      "date_fait": "2021-08-10",
+      "resume": "Ministre de l'Intérieur, Gérald Darmanin signale au procureur un site internet listant des personnalités selon leur appartenance réelle ou supposée à la communauté juive, pour que des poursuites soient engagées et que le site soit fermé.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Je signale ces faits, susceptibles de recevoir une qualification pénale, au procureur pour que des poursuites soient engagées contre ses auteurs et le faire fermer au plus vite\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/gerald-darmanin/gerald-darmanin-condamne-la-mise-en-ligne-d-un-site-antisemite-qui-liste-des-personnalites-en-raison-de-leur-supposee-appartenance-a-la-communaute-juive_4733477.html",
+       "titre": "Gérald Darmanin condamne la mise en ligne d'un \"site antisémite\" qui liste des personnalités selon leur supposée appartenance à la communauté juive",
+       "editeur": "franceinfo.fr",
+       "type": "declaration",
+       "date": "2021-08-10"
+      }
+     },
+     {
+      "id": "gerald-darmanin-as-02",
+      "nature": "engagement",
+      "date_fait": "2023-11-08",
+      "resume": "Ministre de l'Intérieur, Gérald Darmanin annonce au Sénat, après la hausse des actes antisémites consécutive au 7 octobre 2023, le retrait « systématique » du titre de séjour des étrangers auteurs de tels actes et l'ouverture d'une procédure judiciaire pour chaque acte antisémite.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Gérald Darmanin a fait savoir que ce type d’acte entraînerait le retrait « systématique » du titre de séjour pour les étrangers.",
+      "source": {
+       "url": "https://www.publicsenat.fr/actualites/societe/1159-actes-antisemites-recenses-en-france-en-un-mois-annonce-gerald-darmanin",
+       "titre": "1159 actes antisémites recensés en France en un mois, annonce Gérald Darmanin",
+       "editeur": "publicsenat.fr",
+       "type": "presse",
+       "date": "2023-11-08"
+      }
+     },
+     {
+      "id": "gerald-darmanin-as-03",
+      "nature": "engagement",
+      "date_fait": "2024-02-27",
+      "resume": "Auditionné au Sénat, Gérald Darmanin, ministre de l'Intérieur, indique que 4 500 sites rattachés à la confession juive ont été placés sous surveillance permanente après le 7 octobre 2023 et que 47 décrets de dissolution ont été pris ces dernières années sur le fondement de l'antisémitisme, pour moitié contre des structures d'ultradroite et pour moitié contre des structures islamistes.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "en précisant que 4 500 sites rattachés à la confession juive ont été placés sous surveillance 24 heures sur 24 l’an dernier, après les attaques du 7 octobre",
+      "source": {
+       "url": "https://www.publicsenat.fr/actualites/parlementaire/montee-de-lantisemitisme-au-senat-gerald-darmanin-pointe-la-responsabilite-des-reseaux-sociaux-et-lingerence-etrangere",
+       "titre": "Montée de l’antisémitisme : au Sénat, Gérald Darmanin pointe la responsabilité des réseaux sociaux et l’ingérence étrangère",
+       "editeur": "publicsenat.fr",
+       "type": "presse",
+       "date": "2024-02-27"
+      }
+     },
+     {
+      "id": "gerald-darmanin-as-04",
+      "nature": "engagement",
+      "date_fait": "2025-09-19",
+      "resume": "Garde des Sceaux, Gérald Darmanin demande aux procureurs, par circulaire, une « réponse pénale très ferme » face aux actes et discours antisémites, de retenir la circonstance aggravante générale chaque fois que possible et d'ouvrir des enquêtes systématiques sur signalement d'un élu ou d'un fonctionnaire.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Il demande aux procureurs une \"réponse pénale très ferme\" face aux actes et discours antisémites. Le ministre de la Justice démissionnaire, Gérald Darmanin, l'écrit dans une circulaire dont l'AFP a eu connaissance vendredi 19 septembre.",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/antisemitisme/gerald-darmanin-demande-aux-parquets-d-agir-tres-fermement-contre-les-actes-antisemites_7501606.html",
+       "titre": "Gérald Darmanin demande aux parquets d'agir \"très fermement\" contre les actes antisémites",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2025-09-19"
+      }
+     }
+    ]
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -7639,6 +8472,14 @@
     "source_lue": 0,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 4,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -7659,6 +8500,27 @@
    "maj": "2026-12-18",
    "mesures": [],
    "famille": "gauche",
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "francois-ruffin-as-01",
+      "nature": "engagement",
+      "date_fait": "2023-11-12",
+      "resume": "Alors député LFI, il participe à la marche contre l'antisémitisme organisée à Strasbourg à l'appel de la Licra, tandis que la direction de La France insoumise avait refusé de participer à la marche parisienne du même jour.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "\"A Strasbourg, le message lancé par la présidente de la Licra était clair, estime François Ruffin. Elle a dit que les forces d'extrême-droite n'étaient pas les bienvenues dans ce rassemblement contre l'antisémitisme, donc ça nous a paru être le meilleur endroit pour manifester.",
+      "source": {
+       "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/citoyens-et-personnalites-politiques-defilent-contre-l-antisemitisme-a-strasbourg-2871596.html",
+       "titre": "Près de 7 000 citoyens et personnalités politiques, y compris du RN et de LFI, défilent contre l'antisémitisme en Alsace",
+       "editeur": "france3-regions.franceinfo.fr",
+       "type": "presse",
+       "date": "2023-11-12"
+      }
+     }
+    ]
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -7672,6 +8534,14 @@
     "source_lue": 0,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   },
   {
@@ -7691,6 +8561,27 @@
    "programme_officiel": null,
    "maj": "2026-12-18",
    "mesures": [],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "marine-tondelier-as-01",
+      "nature": "propos_mis_en_cause",
+      "date_fait": "2023-08",
+      "resume": "Secrétaire nationale d'EELV, elle maintient l'invitation du rappeur Médine aux Journées d'été du parti au Havre, où elle doit débattre avec lui, malgré un tweet du rappeur sur l'essayiste Rachel Khan dénoncé comme antisémite. Plusieurs responsables politiques lui demandent d'annuler cette participation ; la décision est aussi contestée au sein de son parti.",
+      "qualifie_par": "Clément Beaune, ministre des Transports (jeu de mots « abject », appel à déprogrammer) ; des députés Renaissance (« attaque antisémite indéniable et intolérable ») ; Éric Ciotti, président des Républicains (« Maintenir Médine après ce jeu de mots antisémite sur Rachel Khan serait cautionner cette ignominie »). La mise en cause porte sur le maintien de l'invitation, non sur des propos de Marine Tondelier.",
+      "reponse": "Elle juge la référence du rappeur « extrêmement choquante », l'explique par un « antisémitisme insidieux, qui se colporte par mimétisme, ignorance ou maladresse » et estime qu'il peut avoir « une immense responsabilité » dans la lutte contre l'antisémitisme auprès de publics que les campagnes traditionnelles ne touchent pas.",
+      "citation": "Malgré ces critiques, Marine Tondelier n'annule pas la participation de Médine aux universités d'été, expliquant, dans Le Parisien , les propos du rappeur par un \"antisémitisme insidieux, qui se colporte par mimétisme, ignorance ou maladresse\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/eelv/du-tweet-antisemite-du-rappeur-medine-a-la-reconnaissance-de-son-erreur-on-vous-resume-la-polemique-qui-divise-la-classe-politique_6020915.html",
+       "titre": "Du tweet antisémite du rappeur Médine à la reconnaissance de son \"erreur\", on vous résume la polémique qui divise la classe politique – franceinfo",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2023-08-23"
+      }
+     }
+    ]
+   },
    "famille": "gauche",
    "scores": {
     "economie": null,
@@ -7753,6 +8644,14 @@
     "source_lue": 0,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 1
    }
   },
   {
@@ -7772,6 +8671,27 @@
    "programme_officiel": null,
    "maj": "2026-12-18",
    "mesures": [],
+   "antisemitisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "laurent-wauquiez-as-01",
+      "nature": "engagement",
+      "date_fait": "2019-02-18",
+      "resume": "Alors président des Républicains, il propose de dissoudre les « groupes constitués » qui « prêchent l'antisémitisme » et réclame « un plan spécifique contre l'antisémitisme », distinct de la lutte générale contre le racisme.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "a dénoncé lundi le président des Républicains (LR) Laurent Wauquiez qui prône la dissolution des \"groupes constitués\" proférant l'antisémitisme et un \"plan spécifique\" de lutte.",
+      "source": {
+       "url": "https://www.publicsenat.fr/actualites/politique/wauquiez-lr-l-antisemitisme-ordinaire-n-a-plus-de-sanction-138080",
+       "titre": "Wauquiez (LR): \"l'antisémitisme ordinaire n'a plus de sanction\"",
+       "editeur": "publicsenat.fr",
+       "type": "declaration",
+       "date": "2019-02-18"
+      }
+     }
+    ]
+   },
    "famille": "droite",
    "scores": {
     "economie": null,
@@ -7834,6 +8754,14 @@
     "source_lue": 0,
     "extrait_recherche": 0,
     "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0
    }
   }
  ]
