@@ -607,6 +607,9 @@ function htmlEntree(x) {
       ${x.qualifie_par ? `<p class="pr-justif"><strong>${x.nature === "propos_mis_en_cause" || x.nature === "entourage" ? "Mis en cause par" : "Décidé par"} :</strong> ${esc(x.qualifie_par)}</p>` : ""}
       ${x.nature !== "engagement" ? `<p class="pr-justif"><strong>Réponse du candidat :</strong> ${x.reponse ? esc(x.reponse) : "non trouvée dans les sources lues"}${r && r.url ? ` (<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">source</a>)` : ""}</p>` : ""}
       <blockquote class="pr-quote">${esc(x.citation)}</blockquote>
+      ${(x.decisions || []).map((d) => `<p class="pr-justif"><strong>Décision lue à la source :</strong>
+        <a href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener noreferrer">${esc(d.juridiction)}, ${esc(fmtDate(d.date))}, n° ${esc(d.numero)}</a>
+        (${esc(d.solution.toLowerCase())}) — « ${esc(d.citation)} »</p>`).join("")}
       <p class="pr-source">
         <span class="pr-verif v-source_lue">source lue</span>
         ${esc(TYPES_REGISTRE[s.type] || "Source")} ·
