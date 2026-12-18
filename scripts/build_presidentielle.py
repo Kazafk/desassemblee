@@ -47,7 +47,7 @@ DOMAINES_INTERDITS = [
 
 # Registre « antisémitisme » (protocole, section dédiée) : des faits, pas un score
 NATURES_REGISTRE = ["engagement", "condamnation", "procedure", "decision_favorable",
-                    "sanction", "propos_mis_en_cause"]
+                    "sanction", "propos_mis_en_cause", "entourage"]
 TYPES_REGISTRE = ["texte_officiel", "programme", "declaration", "presse"]
 DATE_FAIT = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
 
@@ -98,6 +98,10 @@ def valider_registre(reg, e, domaines: dict) -> None:
         if nature != "engagement" and not (isinstance(x.get("qualifie_par"), str)
                                            and x["qualifie_par"].strip()):
             e(f"{ref}: « qualifie_par » obligatoire (qui juge ou met en cause)")
+        if nature == "entourage":
+            for champ in ("personne", "decision_candidat"):
+                if not (isinstance(x.get(champ), str) and x[champ].strip()):
+                    e(f"{ref}: « {champ} » obligatoire pour une entrée sur l'entourage")
         if nature == "condamnation" and not isinstance(x.get("definitif"), bool):
             e(f"{ref}: « definitif » (true/false) obligatoire pour une condamnation")
         df = x.get("date_fait")

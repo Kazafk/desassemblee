@@ -83,8 +83,16 @@ l'a jugé ou mis en cause, et ce que le candidat a répondu.
    jugés, sanctionnés ou publiquement mis en cause comme antisémites. Les décisions
    qui lui sont favorables (relaxe, classement, diffamation reconnue) y figurent au
    même titre.
-2. **Personnel.** Uniquement les propos et actes du candidat lui-même. Rien sur son
-   parti, ses proches ou ses soutiens, sauf sa propre décision à leur égard.
+2. **Personnel, avec une exception pour l'entourage choisi.** Les propos et actes du
+   candidat lui-même. Rien sur sa famille, les membres ou élus de son parti, ses
+   soutiens extérieurs. Seule exception, nature `entourage` : les personnes qu'il a
+   personnellement choisies pour sa campagne ou son cabinet et qui y tiennent un rôle
+   officiel (porte-parole, directeur ou trésorier de campagne, conseiller, directeur de
+   cabinet). Trois conditions : le rôle est établi par la source ; les propos ou actes
+   de la personne sont établis et ont été jugés, sanctionnés, suivis d'une conséquence
+   (démission, exclusion) ou qualifiés au sens du point 6 ; l'entrée dit ce qu'a fait
+   le candidat (`decision_candidat` : nommé en connaissance de cause, maintenu, écarté).
+   Un candidat qui a écarté la personne figure aussi : l'entrée documente sa décision.
 3. **L'antisionisme n'est pas l'antisémitisme.** Une position sur Israël, Gaza, le
    sionisme ou la reconnaissance de la Palestine n'entre pas dans le registre en tant
    que telle. Elle n'y entre que si une juridiction l'a jugée, ou si le propos précis
@@ -103,15 +111,21 @@ l'a jugé ou mis en cause, et ce que le candidat a répondu.
    de plusieurs bords politiques. La mise en cause par un seul camp adverse ne suffit
    pas. La réponse du candidat est recherchée et rapportée. Un « engagement » est une
    mesure, un texte, une décision ou un acte, pas une simple déclaration de principe.
+   Les simples votes ne sont pas inscrits, ni pour ni contre : plusieurs des textes
+   concernés étaient contestés précisément sur la frontière entre antisémitisme et
+   critique d'Israël, et n'inscrire que les votes favorables fausserait le registre.
+   Seuls comptent les textes dont le candidat est auteur ou premier signataire.
 7. **Absence d'entrée ≠ blanc-seing.** Un registre vide signifie que rien de sourçable
    n'a été trouvé à la date `verifie_le`, pas qu'il n'existe rien. Le registre dépend
-   des sites qui ont pu être lus ; la première instruction (décembre 2026) n'a eu accès
-   ni aux décisions de justice elles-mêmes ni aux sites parlementaires.
+   des sites qui ont pu être lus : franceinfo, Public Sénat, ICI, les sites des
+   candidats et, depuis la seconde passe (décembre 2026), ceux de la justice et du
+   Parlement.
 
 Natures (`nature`) : `engagement` (mesure, texte, vote ou acte concret contre
 l'antisémitisme), `condamnation`, `procedure` (plainte, enquête, procès non jugé),
 `decision_favorable`, `sanction` (institution, régulateur, parti),
-`propos_mis_en_cause`.
+`propos_mis_en_cause`, `entourage` (champs supplémentaires `personne` et
+`decision_candidat`).
 
 ```json
 "antisemitisme": {

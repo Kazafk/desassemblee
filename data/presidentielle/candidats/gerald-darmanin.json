@@ -82,6 +82,22 @@
           "type": "presse",
           "date": "2025-09-19"
         }
+      },
+      {
+        "id": "gerald-darmanin-as-05",
+        "nature": "engagement",
+        "date_fait": "2023-08-07",
+        "resume": "Ministre de l'Intérieur, Gérald Darmanin saisit le procureur de la République et engage la dissolution de l'organisation catholique intégriste Civitas après des propos tenus à son université d'été sur le statut des juifs en France (« retrouver la situation d'avant 1789 »). La dissolution est prononcée par décret le 4 octobre 2023 ; le Conseil d'État rejette le recours de Civitas le 30 décembre 2024, en relevant des propos « à connotation explicitement ou implicitement antisémite » de ses responsables.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "\"Je condamne fermement ces propos ignominieux et saisis le procureur de la République. Par ailleurs, j’ai demandé à mes services d’instruire la dissolution de Civitas\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/gerald-darmanin/gerald-darmanin-annonce-engager-la-dissolution-de-l-organisation-catholique-integriste-civitas-apres-des-propos-antisemites_5994776.html",
+          "titre": "Gérald Darmanin annonce engager la dissolution de l'organisation catholique intégriste Civitas après des propos antisémites",
+          "editeur": "franceinfo.fr",
+          "type": "declaration",
+          "date": "2023-08-07"
+        }
       }
     ]
   }
