@@ -380,7 +380,27 @@
         "source_reponse": {
           "url": "https://www.ici.fr/infos/faits-divers-justice/petain-sauveur-de-juifs-francais-eric-zemmour-condamne-a-10-000-euros-d-amende-7733430",
           "citation": "Eric Zemmour a affirmé qu'il n'a \" à aucun moment souhaité 'défendre Pétain' \" ni \" minimiser l'ampleur du massacre des Juifs pendant la Seconde Guerre mondiale \" et annoncé un pourvoi en cassation"
-        }
+        },
+        "decisions": [
+          {
+            "juridiction": "Cour de cassation, chambre criminelle",
+            "date": "2023-09-05",
+            "numero": "22-83.959",
+            "solution": "Cassation de la relaxe",
+            "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000048059190",
+            "citation": "CASSE et ANNULE, en toutes ses dispositions, l'arrêt susvisé de la cour d'appel de Paris, en date du 12 mai 2022",
+            "lu_dans": "archives open data de la DILA (echanges.dila.gouv.fr)"
+          },
+          {
+            "juridiction": "Cour de cassation, chambre criminelle",
+            "date": "2026-11-24",
+            "numero": "25-83.105",
+            "solution": "Rejet du pourvoi",
+            "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055143283",
+            "citation": "une telle assertion est historiquement fausse, ce qui n'est d'ailleurs pas contesté en défense, et s'analyse ainsi en une minoration outrancière du nombre des victimes de la Shoah",
+            "lu_dans": "archives open data de la DILA (echanges.dila.gouv.fr)"
+          }
+        ]
       }
     ]
   },
@@ -423,7 +443,27 @@
         "source_reponse": {
           "url": "https://www.ici.fr/infos/societe/la-cedh-confirme-la-condamnation-de-eric-zemmour-pour-propos-discriminatoires-3437274",
           "citation": "s'est vu débouté par la Cour européenne des droits de l'Homme (CEDH), ce mardi, qui valide par la même occasion la décision de la justice française"
-        }
+        },
+        "decisions": [
+          {
+            "juridiction": "Cour de cassation, chambre criminelle",
+            "date": "2019-09-17",
+            "numero": "18-85.299",
+            "solution": "Rejet du pourvoi",
+            "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000039156941",
+            "citation": "les propos incriminés, qui désignaient tous les musulmans se trouvant en France comme des envahisseurs et leur intimaient l'obligation de renoncer à leur religion ou de quitter le territoire de la République, contenaient un appel à la discrimination",
+            "lu_dans": "archives open data de la DILA (echanges.dila.gouv.fr)"
+          },
+          {
+            "juridiction": "Cour européenne des droits de l'homme, cinquième section, Zemmour c. France",
+            "date": "2022-12-20",
+            "numero": "63539/19",
+            "solution": "Non-violation",
+            "url": "https://hudoc.echr.coe.int/fre?i=001-221837",
+            "citation": "qu’il n’y a pas eu violation de l’article 10 de la Convention",
+            "lu_dans": "base HUDOC de la Cour européenne des droits de l'homme"
+          }
+        ]
       },
       {
         "id": "eric-zemmour-ra-03",
@@ -440,7 +480,27 @@
           "type": "presse",
           "date": "2025-09-17"
         },
-        "definitif": true
+        "definitif": true,
+        "decisions": [
+          {
+            "juridiction": "Cour de cassation, chambre criminelle",
+            "date": "2023-02-21",
+            "numero": "21-86.068",
+            "solution": "Cassation de la relaxe",
+            "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000047233639",
+            "citation": "les propos litigieux désignent les immigrés de confession musulmane venant d'Afrique, soit un groupe de personnes déterminé tant par leur origine que par leur religion, entrant dans les prévisions de la loi",
+            "lu_dans": "archives open data de la DILA (echanges.dila.gouv.fr)"
+          },
+          {
+            "juridiction": "Cour de cassation, chambre criminelle",
+            "date": "2025-09-16",
+            "numero": "24-81.809",
+            "solution": "Rejet du pourvoi",
+            "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000052303695",
+            "citation": "l'auteur des propos litigieux appelle expressément au combat et exhorte ainsi explicitement à la discrimination, la haine ou la violence envers cette communauté musulmane à raison de sa religion et de son origine",
+            "lu_dans": "archives open data de la DILA (echanges.dila.gouv.fr)"
+          }
+        ]
       },
       {
         "id": "eric-zemmour-ra-04",
@@ -457,14 +517,25 @@
           "type": "presse",
           "date": "2025-12-02"
         },
-        "definitif": true
+        "definitif": true,
+        "decisions": [
+          {
+            "juridiction": "Cour de cassation, chambre criminelle",
+            "date": "2025-12-02",
+            "numero": "24-86.189",
+            "solution": "Rejet du pourvoi",
+            "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000053029028",
+            "citation": "assimiler une communauté, en l'espèce les mineurs étrangers isolés, en les réduisant au comportement adopté par quelques-uns à l'occasion d'une comparaison hâtive avec un acte violent commis par une personne entrée irrégulièrement en France, en leur imputant les crimes les plus graves tels le viol ou le meurtre, ne relève pas de la liberté d'expression mais constitue un abus de celle-ci",
+            "lu_dans": "archives open data de la DILA (echanges.dila.gouv.fr)"
+          }
+        ]
       },
       {
         "id": "eric-zemmour-ra-05",
         "nature": "condamnation",
         "date_fait": "2018",
-        "resume": "En 2018, il qualifie le prénom de la chroniqueuse Hapsatou Sy d'« insulte à la France ». Condamné par le tribunal correctionnel de Paris en janvier 2023 à 4 000 euros d'amende ; condamnation confirmée par la cour d'appel de Paris le 28 mars 2024. Il a annoncé un pourvoi en cassation, dont l'issue n'a pas pu être lue dans une source admise.",
-        "qualifie_par": "Cour d'appel de Paris (28 mars 2024) : injure publique en raison de l'origine, l'ethnie, la nation, la race ou la religion",
+        "resume": "En 2018, il qualifie le prénom de la chroniqueuse Hapsatou Sy d'« insulte à la France ». Condamné par le tribunal correctionnel de Paris en janvier 2023 à 4 000 euros d'amende ; condamnation confirmée par la cour d'appel de Paris le 28 mars 2024. Son pourvoi est rejeté par la Cour de cassation le 2 septembre 2025 : la condamnation est définitive.",
+        "qualifie_par": "Cour d'appel de Paris (28 mars 2024), confirmée par la Cour de cassation (2 septembre 2025) : injure publique en raison de l'origine, l'ethnie, la nation, la race ou la religion",
         "reponse": "Dans un communiqué, il a dénoncé « ces juges politisés (qui) veulent (le) condamner pour intimider les Français » et annoncé un pourvoi en cassation.",
         "citation": "Eric Zemmour a été condamné jeudi 28 mars par la cour d'appel de Paris pour injure à caractère raciste, pour avoir qualifié en 2018 le prénom de l'ex-chroniqueuse du groupe Canal+ Hapsatou Sy d' \"insulte à la France\"",
         "source": {
@@ -474,7 +545,18 @@
           "type": "presse",
           "date": "2024-03-28"
         },
-        "definitif": false
+        "definitif": true,
+        "decisions": [
+          {
+            "juridiction": "Cour de cassation, chambre criminelle",
+            "date": "2025-09-02",
+            "numero": "24-82.963",
+            "solution": "Rejet du pourvoi",
+            "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000052267048",
+            "citation": "ces derniers, en ce qu'ils stigmatisaient le prénom de la partie civile, attribut essentiel de sa personnalité, en la renvoyant à son ascendance africaine, ne s'inscrivaient plus dans le débat d'intérêt général sur le choix des prénoms qui était le sujet des précédents échanges, étaient injurieux à son égard à raison de son origine supposée",
+            "lu_dans": "archives open data de la DILA (echanges.dila.gouv.fr)"
+          }
+        ]
       },
       {
         "id": "eric-zemmour-ra-06",

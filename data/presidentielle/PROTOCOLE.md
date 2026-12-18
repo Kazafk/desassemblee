@@ -230,3 +230,35 @@ la famille est celle du groupe parlementaire (`groupe_an`), à défaut `divers`.
 
 `programme_officiel` vaut `null` tant qu'aucun programme n'est publié.
 Les dates sont au format ISO ; une date inconnue vaut `null`, jamais une estimation.
+
+## Décisions de justice lues à la source
+
+Une entrée d'un registre peut porter un champ `decisions` : la liste des décisions
+de justice qui la concernent et qui ont été lues dans leur texte intégral.
+
+```json
+"decisions": [{
+  "juridiction": "Cour de cassation, chambre criminelle",
+  "date": "2025-09-02", "numero": "24-82.963", "solution": "Rejet du pourvoi",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000052267048",
+  "citation": "passage exact de la décision",
+  "lu_dans": "archives open data de la DILA (echanges.dila.gouv.fr)"
+}]
+```
+
+- **Où elles sont lues.** Les arrêts de la Cour de cassation et des cours d'appel
+  dans les archives open data de la DILA (`echanges.dila.gouv.fr/OPENDATA`, fonds
+  CASS, INCA et CAPP), téléchargeables sans inscription ; les arrêts de la Cour
+  européenne des droits de l'homme dans sa base HUDOC. Le lien donné est celui de
+  la décision sur Légifrance (même identifiant) ou sur HUDOC.
+- **Citation exacte.** Comme pour toute entrée, le passage cité doit figurer mot
+  pour mot dans le texte téléchargé.
+- **Décisions anonymisées.** Les décisions françaises publiées ne nomment pas les
+  parties. Une décision n'est rattachée à une entrée que si la presse lue a déjà
+  nommé la personne pour cette affaire, et si la décision concorde sur la
+  juridiction d'appel, la date de l'arrêt attaqué, l'infraction, la peine et les
+  propos cités. Le site ne nomme jamais quelqu'un à partir d'une décision seule.
+- **Ce qui manque.** Les jugements des tribunaux correctionnels et la plupart des
+  arrêts d'appel en matière pénale ne sont pas publiés dans ces fonds : pour ces
+  étapes, la presse reste la seule source.
+

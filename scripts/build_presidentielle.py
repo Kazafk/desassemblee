@@ -123,6 +123,19 @@ def valider_registre(reg, e, domaines: dict, nom: str = "antisemitisme") -> None
         r = x.get("source_reponse")
         if r is not None and not (isinstance(r, dict) and _url_ok(r.get("url"))):
             e(f"{ref}: source_reponse doit porter une url")
+        decisions = x.get("decisions", [])
+        if not isinstance(decisions, list):
+            e(f"{ref}: « decisions » doit être une liste")
+            continue
+        for d in decisions:
+            if not isinstance(d, dict) or not _url_ok(d.get("url")):
+                e(f"{ref}: chaque décision doit porter une url")
+                continue
+            for champ in ("juridiction", "numero", "solution", "citation", "lu_dans"):
+                if not (isinstance(d.get(champ), str) and d[champ].strip()):
+                    e(f"{ref}: décision sans « {champ} » ({d['url']})")
+            if not (isinstance(d.get("date"), str) and _date_ok(d["date"])):
+                e(f"{ref}: décision sans date ISO ({d['url']})")
 
 
 def valider(c: dict, fichier: str, domaines: dict | None = None) -> list[str]:

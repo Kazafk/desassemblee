@@ -192,6 +192,19 @@ class TestRegistre(unittest.TestCase):
     def test_nature_inconnue(self):
         self.assertTrue(self._erreurs(lambda r: r["entrees"][0].update(nature="rumeur")))
 
+    DECISION = {"juridiction": "Cour de cassation, chambre criminelle", "date": "2025-09-02",
+                "numero": "24-82.963", "solution": "Rejet",
+                "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000052267048",
+                "citation": "REJETTE le pourvoi", "lu_dans": "archives open data de la DILA"}
+
+    def test_decision_lue_conforme(self):
+        self.assertEqual(self._erreurs(
+            lambda r: r["entrees"][1].update(decisions=[dict(self.DECISION)])), [])
+
+    def test_decision_sans_citation_refusee(self):
+        d = dict(self.DECISION, citation="")
+        self.assertTrue(self._erreurs(lambda r: r["entrees"][1].update(decisions=[d])))
+
     def test_entourage_exige_personne_et_decision(self):
         def modif(r):
             r["entrees"][1].update(nature="entourage")
