@@ -383,5 +383,133 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "eric-zemmour-ra-01",
+        "nature": "condamnation",
+        "date_fait": "2010-03-06",
+        "resume": "Le 6 mars 2010, sur Canal+ (« Salut les Terriens »), il déclare à propos des contrôles d'identité : « la plupart des trafiquants sont noirs et arabes, c'est comme ça, c'est un fait » ; le même jour, sur France Ô, il dit que les employeurs « ont le droit » de refuser des Arabes ou des Noirs. En février 2011, le tribunal correctionnel de Paris le condamne dans ces deux procédures à des amendes avec sursis et le relaxe du chef de diffamation. Il n'a pas fait appel.",
+        "qualifie_par": "Tribunal correctionnel de Paris, février 2011 : provocation à la discrimination raciale (franceinfo écrit aussi « provocation à la haine raciale »)",
+        "reponse": null,
+        "citation": "En février 2011, le tribunal correctionnel de Paris condamne Eric Zemmour dans deux procédures pour \"provocation à la haine raciale\". Il écope de 2 000 euros d'amende avec sursis.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/eric-zemmour/candidature-d-eric-zemmour-a-la-presidentielle-on-fait-le-point-sur-les-procedures-judiciaires-contre-le-polemiste_4855861.html",
+          "titre": "Candidature d'Eric Zemmour à la présidentielle : on fait le point sur les procédures judiciaires contre le polémiste",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2021-12-01"
+        },
+        "definitif": true
+      },
+      {
+        "id": "eric-zemmour-ra-02",
+        "nature": "condamnation",
+        "date_fait": "2016-09-06",
+        "resume": "En septembre 2016, dans « C à vous » (France 5), il affirme que la France vit « depuis trente ans une invasion », qu'une « lutte pour islamiser un territoire » se joue dans les banlieues et qu'il faut donner aux musulmans « le choix entre l'islam et la France ». Condamné en première instance en 2017 puis en appel à 3 000 euros d'amende ; pourvoi rejeté par la Cour de cassation (décision connue le 19 septembre 2019) ; sa requête devant la Cour européenne des droits de l'homme a été rejetée le 20 décembre 2022.",
+        "qualifie_par": "Cour d'appel de Paris, confirmée par la Cour de cassation (2019) : provocation à la haine religieuse envers les musulmans",
+        "reponse": "Il a saisi la Cour européenne des droits de l'homme en estimant que la France violait sa liberté d'expression ; la Cour l'a débouté en décembre 2022.",
+        "citation": "Eric Zemmour est définitivement condamné à 3 000 euros d'amende pour provocation à la haine religieuse. Son pourvoi en cassation a été rejeté, selon une décision consultée par l'AFP jeudi 19 septembre.",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/justice/eric-zemmour-definitivement-condamne-pour-des-propos-anti-musulmans_3623557.html",
+          "titre": "Eric Zemmour définitivement condamné pour des propos anti-musulmans",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2019-09-19"
+        },
+        "definitif": true,
+        "source_reponse": {
+          "url": "https://www.ici.fr/infos/societe/la-cedh-confirme-la-condamnation-de-eric-zemmour-pour-propos-discriminatoires-3437274",
+          "citation": "s'est vu débouté par la Cour européenne des droits de l'Homme (CEDH), ce mardi, qui valide par la même occasion la décision de la justice française"
+        }
+      },
+      {
+        "id": "eric-zemmour-ra-03",
+        "nature": "condamnation",
+        "date_fait": "2019-09",
+        "resume": "Discours à la « Convention de la droite » (septembre 2019) sur l'islam et l'immigration. Condamné par le tribunal correctionnel de Paris en septembre 2020, relaxé en appel en septembre 2021, relaxe cassée en février 2023 ; la cour d'appel de Paris le condamne le 22 février 2024 à 15 000 euros d'amende ; pourvoi rejeté par la Cour de cassation le 16 septembre 2025.",
+        "qualifie_par": "Cour d'appel de Paris (22 février 2024), confirmée par la Cour de cassation : provocation publique à la haine ou à la violence et injure publique à raison de l'origine, de l'ethnie, de la nation, de la race ou de la religion",
+        "reponse": null,
+        "citation": "La Cour de Cassation a rejeté le pourvoi formé par Éric Zemmour, confirmant ainsi la décision de la Cour d’appel de Paris prononcée le 22 février 2024.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-des-propos-racistes-en-2019_7497130.html",
+          "titre": "Éric Zemmour définitivement condamné pour des propos racistes en 2019",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2025-09-17"
+        },
+        "definitif": true
+      },
+      {
+        "id": "eric-zemmour-ra-04",
+        "nature": "condamnation",
+        "date_fait": "2020-09",
+        "resume": "En septembre 2020 sur CNews, il dit des mineurs étrangers isolés : « ils n'ont rien à faire ici, ils sont voleurs, ils sont assassins, ils sont violeurs, c'est tout ce qu'ils sont ». Condamné par le tribunal correctionnel de Paris en janvier 2022, puis par la cour d'appel de Paris en septembre 2024 à 100 jours-amende de 100 euros (10 000 euros) ; pourvoi rejeté par la Cour de cassation le 2 décembre 2025.",
+        "qualifie_par": "Cour d'appel de Paris (septembre 2024), confirmée par la Cour de cassation : complicité d'injure publique et de provocation à la haine",
+        "reponse": null,
+        "citation": "La Cour de cassation a rejeté le pourvoi d'Eric Zemmour contre sa condamnation pour complicité d'injure publique et de provocation à la haine après ses propos sur les mineurs isolés tenus en 2020 sur CNews , la rendant définitive, mardi 2 décembre.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-a-ete-definitivement-condamne-pour-complicite-de-provocation-a-la-haine-apres-ses-propos-tenus-sur-des-mineurs-isoles_7653920.html",
+          "titre": "Eric Zemmour définitivement condamné pour complicité de provocation à la haine, après ses propos sur des mineurs isolés",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2025-12-02"
+        },
+        "definitif": true
+      },
+      {
+        "id": "eric-zemmour-ra-05",
+        "nature": "condamnation",
+        "date_fait": "2018",
+        "resume": "En 2018, il qualifie le prénom de la chroniqueuse Hapsatou Sy d'« insulte à la France ». Condamné par le tribunal correctionnel de Paris en janvier 2023 à 4 000 euros d'amende ; condamnation confirmée par la cour d'appel de Paris le 28 mars 2024. Il a annoncé un pourvoi en cassation, dont l'issue n'a pas pu être lue dans une source admise.",
+        "qualifie_par": "Cour d'appel de Paris (28 mars 2024) : injure publique en raison de l'origine, l'ethnie, la nation, la race ou la religion",
+        "reponse": "Dans un communiqué, il a dénoncé « ces juges politisés (qui) veulent (le) condamner pour intimider les Français » et annoncé un pourvoi en cassation.",
+        "citation": "Eric Zemmour a été condamné jeudi 28 mars par la cour d'appel de Paris pour injure à caractère raciste, pour avoir qualifié en 2018 le prénom de l'ex-chroniqueuse du groupe Canal+ Hapsatou Sy d' \"insulte à la France\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/eric-zemmour/confirmation-en-appel-de-la-condamnation-d-eric-zemmour-pour-injure-raciste-envers-hapsatou-sy_6453914.html",
+          "titre": "Confirmation en appel de la condamnation d'Eric Zemmour pour injure raciste envers Hapsatou Sy",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2024-03-28"
+        },
+        "definitif": false
+      },
+      {
+        "id": "eric-zemmour-ra-06",
+        "nature": "condamnation",
+        "date_fait": "2023-11-30",
+        "resume": "Le 30 novembre 2023, sur RMC et BFMTV, après le meurtre de Thomas à Crépol, il déclare : « Nous avons aujourd'hui deux peuples, deux jeunesses, celle de Thomas et celle de Chahid » et évoque « des dizaines de morts de la main des racailles arabo-musulmanes ». Le tribunal correctionnel de Paris le condamne le 26 mars 2025 à 9 000 euros d'amende. Il a annoncé faire appel ; l'issue de l'appel n'a pas été trouvée.",
+        "qualifie_par": "Tribunal correctionnel de Paris (26 mars 2025) : injure raciale",
+        "reponse": "Il conteste le caractère injurieux des propos et a écrit sur X : « Il est inadmissible que la vérité soit à ce point bâillonnée dans notre pays ».",
+        "citation": "Eric Zemmour est condamné par le tribunal correctionnel de Paris à 9.000 euros d'amende pour injure raciale.",
+        "source": {
+          "url": "https://www.ici.fr/infos/faits-divers-justice/meurtre-de-thomas-a-crepol-eric-zemmour-condamne-pour-injure-raciale-4519526",
+          "titre": "Meurtre de Thomas à Crépol : Eric Zemmour condamné pour injure raciale",
+          "editeur": "ici.fr",
+          "type": "presse",
+          "date": "2025-03-26"
+        },
+        "definitif": false
+      },
+      {
+        "id": "eric-zemmour-ra-07",
+        "nature": "decision_favorable",
+        "date_fait": "2022-01-26",
+        "resume": "Le 26 janvier 2022 sur Public Sénat, il affirme que « si nous avons une délinquance aussi explosive, c'est à cause de l'immigration » et répond « Oui. En tout cas des immigrés ou enfants d'immigrés » à la question de savoir s'il n'y a que des immigrés qui sont délinquants. Poursuivi pour provocation à la haine en raison de l'origine, il est relaxé par le tribunal correctionnel de Paris le 2 juillet 2025. Aucune information sur un éventuel appel n'a été trouvée.",
+        "qualifie_par": "Tribunal correctionnel de Paris, 17e chambre (2 juillet 2025) : relaxe, les propos « ne répondent pas aux caractéristiques du délit de provocation à la haine »",
+        "reponse": null,
+        "citation": "Le tribunal correctionnel de Paris a relaxé mercredi 2 juillet le président du parti d'extrême droite Reconquête. Il était poursuivi pour provocation à la haine en raison de l'origine, à la suite de propos tenus en 2022 liant immigration et délinquance.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/eric-zemmour/poursuivi-pour-provocation-a-la-haine-en-raison-de-l-origine-eric-zemmour-relaxe_7350891.html",
+          "titre": "Poursuivi pour provocation à la haine en raison de l'origine, Eric Zemmour est relaxé",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2025-07-02"
+        },
+        "definitif": null
+      }
+    ]
   }
 }

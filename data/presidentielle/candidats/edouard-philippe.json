@@ -412,5 +412,46 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "edouard-philippe-ra-01",
+        "nature": "engagement",
+        "date_fait": "2018-03-19",
+        "resume": "Premier ministre, il présente le 19 mars 2018 le plan national de lutte contre le racisme et l'antisémitisme 2018-2020 : lutte contre les contenus haineux en ligne, enquête sous pseudonyme, pré-plainte en ligne élargie aux discriminations et injures racistes, formation des enseignants, portail d'aide aux victimes. (Seul le volet racisme est retenu ici.)",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Un dispositif de « pré-plainte en ligne » élargi aux discriminations, aux infractions de provocation à la discrimination, diffamation et injures racistes sera expérimenté au second semestre de cette année.",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/non-classe/lutte-contre-le-racisme-et-l-antisemitisme-que-contient-le-plan-du-gouvernement",
+          "titre": "Lutte contre le racisme et l’antisémitisme : que contient le plan du gouvernement ?",
+          "editeur": "publicsenat.fr",
+          "type": "presse",
+          "date": "2018-03-19"
+        }
+      },
+      {
+        "id": "edouard-philippe-ra-02",
+        "nature": "propos_mis_en_cause",
+        "date_fait": "2026-11-01",
+        "resume": "Après les pillages du 17 octobre 2026, il évoque dans Le Point « la surreprésentation de jeunes issus de l'immigration », puis maintient le 1er novembre sur TF1 : « il y avait, de fait, un certain nombre, et un nombre important, de jeunes Français, sans doute, que je considère comme des Français, issus de l'immigration ». France 3 relève qu'il n'avance aucun chiffre et qu'aucune donnée publique ne renseigne l'origine des personnes interpellées.",
+        "qualifie_par": "Jean-Luc Mélenchon (LFI) : « calomnies racistes » ; Olivier Faure (PS) : « dérive dans les eaux noires des préjugés racistes » ; Dominique de Villepin (La France humaniste, ancien Premier ministre UMP) : « les propos qu'il tient sont une incitation au racisme » (France 2, 5 novembre 2026). Aucune procédure judiciaire relevée.",
+        "reponse": "Il maintient ses propos, dénonce « une police de la pensée imposée par l'extrême gauche, imposée par Jean-Luc Mélenchon » et propose à ce dernier un débat.",
+        "citation": "Jean-Luc Mélenchon avait ensuite dénoncé des \"calomnies racistes d'Edouard Philippe\" et un \"discours dégoûtant\" . Une indignation partagée par Olivier Faure, pour qui Edouard Philippe \"dérive dans les eaux noires des préjugés racistes\".",
+        "source": {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/oui-il-y-a-un-probleme-d-integration-en-france-edouard-philippe-propose-a-jean-luc-melenchon-un-debat-sur-l-immigration_8267711.html",
+          "titre": "\"Oui, il y a un problème d'intégration en France\", estime Edouard Philippe, qui propose à Jean-Luc Mélenchon un débat sur l'immigration",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2026-11-04"
+        },
+        "source_reponse": {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/oui-il-y-a-un-probleme-d-integration-en-france-edouard-philippe-propose-a-jean-luc-melenchon-un-debat-sur-l-immigration_8267711.html",
+          "citation": "Edouard Philippe a également dénoncé \"une police de la pensée imposée par l'extrême gauche, imposée par Jean-Luc Mélenchon\"."
+        }
+      }
+    ]
   }
 }

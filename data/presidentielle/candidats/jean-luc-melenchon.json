@@ -446,5 +446,26 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "jean-luc-melenchon-ra-01",
+        "nature": "engagement",
+        "date_fait": "2026-11",
+        "resume": "Son programme présidentiel « L'Avenir en commun » (édition 2027) consacre un chapitre à la lutte contre le racisme et les discriminations : plan d'action doté d'un milliard d'euros contre « l'islamophobie, l'antisémitisme et toutes les formes de racisme », commissariat à l'égalité doté d'un observatoire des discriminations, généralisation des campagnes de testing assorties de sanctions, récépissé de contrôle d'identité contre le contrôle au faciès, formation des fonctionnaires au contact du public.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Mettre en place le récépissé de contrôle d’identité par les agents de police et la gendarmerie pour lutter contre le contrôle au faciès, accompagné de dispositifs de formation, de contrôle et de sanctions",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l_humanite/chapitre4/",
+          "titre": "L'Avenir en commun — Chapitre 4 : Faire triompher l’égalité contre le racisme et les discriminations",
+          "editeur": "melenchon2027.fr",
+          "type": "programme",
+          "date": null
+        }
+      }
+    ]
   }
 }

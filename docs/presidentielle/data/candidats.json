@@ -28,7 +28,14 @@
    "propos_mis_en_cause",
    "entourage"
   ],
-  "n_registre": 41
+  "registres": [
+   "antisemitisme",
+   "racisme"
+  ],
+  "n_registre": {
+   "antisemitisme": 41,
+   "racisme": 29
+  }
  },
  "candidats": [
   {
@@ -194,6 +201,10 @@
     "verifie_le": "2026-12-18",
     "entrees": []
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -209,6 +220,15 @@
     "non_verifiee": 0
    },
    "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
     "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
@@ -377,6 +397,10 @@
     "verifie_le": "2026-12-18",
     "entrees": []
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -392,6 +416,15 @@
     "non_verifiee": 4
    },
    "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
     "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
@@ -803,6 +836,27 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "gabriel-attal-ra-01",
+      "nature": "engagement",
+      "date_fait": "2026-10",
+      "resume": "Son programme présidentiel prévoit d'expérimenter un audit anti-discrimination des algorithmes de recrutement, de renforcer les sanctions pour les délits de discrimination et de mener des campagnes de testing dans les entreprises et pour l'accès au logement, avec publication des résultats ; la page cite le prénom, l'adresse et la couleur de peau parmi les motifs d'éviction visés.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Les sanctions pour les délits de discrimination seront renforcées. Des campagnes de testing seront menées dans les entreprises et pour l'accès au logement, avec publication des résultats.",
+      "source": {
+       "url": "https://attalpresident.fr/programme/mesures/audit-algorithmes-recrutement",
+       "titre": "Audit des algorithmes de recrutement | Gabriel Attal 2027",
+       "editeur": "attalpresident.fr",
+       "type": "programme",
+       "date": "2026-10-10"
+      }
+     }
+    ]
+   },
    "famille": "centre",
    "scores": {
     "economie": {
@@ -902,6 +956,15 @@
     "sanction": 0,
     "propos_mis_en_cause": 0,
     "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
    }
   },
   {
@@ -986,6 +1049,10 @@
     "verifie_le": "2026-12-18",
     "entrees": []
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -1001,6 +1068,15 @@
     "non_verifiee": 0
    },
    "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
     "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
@@ -1270,6 +1346,28 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "nicolas-dupont-aignan-ra-01",
+      "nature": "decision_favorable",
+      "date_fait": "2017-01-17",
+      "resume": "Le 17 janvier 2017, alors candidat à la présidentielle, il publie ce tweet : « En 2016, les socialistes compensent la baisse de natalité par l'invasion migratoire. Le changement de population, c'est maintenant ! ». Poursuivi par le parquet de Paris après un signalement de la Licra, il est relaxé sur le fond par la 17e chambre du tribunal correctionnel de Paris le 6 juin 2018 ; le parquet avait requis 5 000 euros d'amende avec sursis. Aucune information sur un éventuel appel n'a été trouvée.",
+      "qualifie_par": "Tribunal correctionnel de Paris, 17e chambre (6 juin 2018) : relaxe du chef de provocation à la haine ou à la discrimination",
+      "reponse": "« Ce n'est pas être haineux que de dire simplement qu'il y a un problème migratoire en France » ; il a dénoncé un « parquet politisé ».",
+      "citation": "a été relaxé mercredi par le tribunal de Paris pour ses propos évoquant une \"invasion migratoire\" en France, tenus en janvier 2017 lorsqu'il était candidat à l'élection présidentielle.",
+      "source": {
+       "url": "https://www.publicsenat.fr/actualites/politique/dupont-aignan-relaxe-pour-ses-propos-sur-l-invasion-migratoire-en-france-86680",
+       "titre": "Dupont-Aignan relaxé pour ses propos sur l'\"invasion migratoire\" en France",
+       "editeur": "publicsenat.fr",
+       "type": "presse",
+       "date": "2018-06-06"
+      },
+      "definitif": null
+     }
+    ]
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -1296,6 +1394,15 @@
     "condamnation": 0,
     "procedure": 0,
     "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 1,
     "sanction": 0,
     "propos_mis_en_cause": 0,
     "entourage": 0
@@ -1577,6 +1684,10 @@
     "verifie_le": "2026-12-18",
     "entrees": []
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": {
      "score": -9.17,
@@ -1613,6 +1724,15 @@
     "non_verifiee": 0
    },
    "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
     "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
@@ -2078,6 +2198,10 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": {
      "score": 10.0,
@@ -2135,6 +2259,15 @@
     "sanction": 0,
     "propos_mis_en_cause": 0,
     "entourage": 1
+   },
+   "racisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
    }
   },
   {
@@ -2628,6 +2761,27 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "jean-luc-melenchon-ra-01",
+      "nature": "engagement",
+      "date_fait": "2026-11",
+      "resume": "Son programme présidentiel « L'Avenir en commun » (édition 2027) consacre un chapitre à la lutte contre le racisme et les discriminations : plan d'action doté d'un milliard d'euros contre « l'islamophobie, l'antisémitisme et toutes les formes de racisme », commissariat à l'égalité doté d'un observatoire des discriminations, généralisation des campagnes de testing assorties de sanctions, récépissé de contrôle d'identité contre le contrôle au faciès, formation des fonctionnaires au contact du public.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Mettre en place le récépissé de contrôle d’identité par les agents de police et la gendarmerie pour lutter contre le contrôle au faciès, accompagné de dispositifs de formation, de contrôle et de sanctions",
+      "source": {
+       "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l_humanite/chapitre4/",
+       "titre": "L'Avenir en commun — Chapitre 4 : Faire triompher l’égalité contre le racisme et les discriminations",
+       "editeur": "melenchon2027.fr",
+       "type": "programme",
+       "date": null
+      }
+     }
+    ]
+   },
    "famille": "gauche_radicale",
    "scores": {
     "economie": {
@@ -2740,6 +2894,15 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 2,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
     "entourage": 0
    }
   },
@@ -3229,6 +3392,28 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "marine-le-pen-ra-01",
+      "nature": "decision_favorable",
+      "date_fait": "2010-12",
+      "resume": "En décembre 2010, lors d'une réunion publique à Lyon, elle compare les prières de rue de musulmans à l'Occupation : « s'il s'agit de parler d'Occupation, on pourrait en parler, pour le coup, parce que ça, c'est une occupation du territoire ». Poursuivie après la saisine d'un juge d'instruction par quatre associations (Licra, CCIF, Mrap, Ligue judiciaire de défense des musulmans) et la levée de son immunité européenne en 2013, elle est relaxée par le tribunal correctionnel de Lyon le 15 décembre 2015, conformément aux réquisitions du parquet. Aucune information sur un éventuel appel n'a été trouvée.",
+      "qualifie_par": "Tribunal correctionnel de Lyon (15 décembre 2015) : relaxe du chef de provocation à la discrimination, à la violence ou à la haine envers un groupe de personnes à raison de leur appartenance à une religion",
+      "reponse": "Devant le tribunal, elle a assuré qu'elle ne parlait pas de « l'Occupation avec un grand O », mais de l'occupation de la voie publique, et a accusé le gouvernement d'être responsable du calendrier des poursuites.",
+      "citation": "a été relaxée par le tribunal correctionnel de Lyon (Rhône), mardi 15 décembre, après avoir comparé les prières de rue musulmanes à l'Occupation, lors d'une réunion publique en décembre 2010.",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/justice/marine-le-pen-relaxee-par-la-justice-apres-avoir-compare-en-2010-les-prieres-de-rue-musulmanes-a-l-occupation_1224015.html",
+       "titre": "Marine Le Pen relaxée par la justice, après avoir comparé en 2010 les prières de rue musulmanes à l'Occupation",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2015-12-15"
+      },
+      "definitif": null
+     }
+    ]
+   },
    "famille": "droite_radicale",
    "scores": {
     "economie": {
@@ -3335,6 +3520,15 @@
     "sanction": 0,
     "propos_mis_en_cause": 1,
     "entourage": 2
+   },
+   "racisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 1,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
    }
   },
   {
@@ -3792,6 +3986,47 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "edouard-philippe-ra-01",
+      "nature": "engagement",
+      "date_fait": "2018-03-19",
+      "resume": "Premier ministre, il présente le 19 mars 2018 le plan national de lutte contre le racisme et l'antisémitisme 2018-2020 : lutte contre les contenus haineux en ligne, enquête sous pseudonyme, pré-plainte en ligne élargie aux discriminations et injures racistes, formation des enseignants, portail d'aide aux victimes. (Seul le volet racisme est retenu ici.)",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Un dispositif de « pré-plainte en ligne » élargi aux discriminations, aux infractions de provocation à la discrimination, diffamation et injures racistes sera expérimenté au second semestre de cette année.",
+      "source": {
+       "url": "https://www.publicsenat.fr/actualites/non-classe/lutte-contre-le-racisme-et-l-antisemitisme-que-contient-le-plan-du-gouvernement",
+       "titre": "Lutte contre le racisme et l’antisémitisme : que contient le plan du gouvernement ?",
+       "editeur": "publicsenat.fr",
+       "type": "presse",
+       "date": "2018-03-19"
+      }
+     },
+     {
+      "id": "edouard-philippe-ra-02",
+      "nature": "propos_mis_en_cause",
+      "date_fait": "2026-11-01",
+      "resume": "Après les pillages du 17 octobre 2026, il évoque dans Le Point « la surreprésentation de jeunes issus de l'immigration », puis maintient le 1er novembre sur TF1 : « il y avait, de fait, un certain nombre, et un nombre important, de jeunes Français, sans doute, que je considère comme des Français, issus de l'immigration ». France 3 relève qu'il n'avance aucun chiffre et qu'aucune donnée publique ne renseigne l'origine des personnes interpellées.",
+      "qualifie_par": "Jean-Luc Mélenchon (LFI) : « calomnies racistes » ; Olivier Faure (PS) : « dérive dans les eaux noires des préjugés racistes » ; Dominique de Villepin (La France humaniste, ancien Premier ministre UMP) : « les propos qu'il tient sont une incitation au racisme » (France 2, 5 novembre 2026). Aucune procédure judiciaire relevée.",
+      "reponse": "Il maintient ses propos, dénonce « une police de la pensée imposée par l'extrême gauche, imposée par Jean-Luc Mélenchon » et propose à ce dernier un débat.",
+      "citation": "Jean-Luc Mélenchon avait ensuite dénoncé des \"calomnies racistes d'Edouard Philippe\" et un \"discours dégoûtant\" . Une indignation partagée par Olivier Faure, pour qui Edouard Philippe \"dérive dans les eaux noires des préjugés racistes\".",
+      "source": {
+       "url": "https://www.franceinfo.fr/elections/presidentielle/oui-il-y-a-un-probleme-d-integration-en-france-edouard-philippe-propose-a-jean-luc-melenchon-un-debat-sur-l-immigration_8267711.html",
+       "titre": "\"Oui, il y a un problème d'intégration en France\", estime Edouard Philippe, qui propose à Jean-Luc Mélenchon un débat sur l'immigration",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2026-11-04"
+      },
+      "source_reponse": {
+       "url": "https://www.franceinfo.fr/elections/presidentielle/oui-il-y-a-un-probleme-d-integration-en-france-edouard-philippe-propose-a-jean-luc-melenchon-un-debat-sur-l-immigration_8267711.html",
+       "citation": "Edouard Philippe a également dénoncé \"une police de la pensée imposée par l'extrême gauche, imposée par Jean-Luc Mélenchon\"."
+      }
+     }
+    ]
+   },
    "famille": "centre",
    "scores": {
     "economie": {
@@ -3883,6 +4118,15 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 1,
     "entourage": 0
    }
   },
@@ -4092,6 +4336,10 @@
     "verifie_le": "2026-12-18",
     "entrees": []
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": {
      "score": -5.0,
@@ -4121,6 +4369,15 @@
     "non_verifiee": 0
    },
    "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
     "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
@@ -4809,6 +5066,43 @@
     "verifie_le": "2026-12-18",
     "entrees": []
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "dominique-de-villepin-ra-01",
+      "nature": "engagement",
+      "date_fait": "2006-01-11",
+      "resume": "Premier ministre, il dépose le 11 janvier 2006, après les violences urbaines de l'automne 2005, le projet de loi pour l'égalité des chances : pouvoir de sanction pécuniaire pour la Haute autorité de lutte contre les discriminations (HALDE), légalisation du testing comme preuve de discrimination, création de l'Agence nationale pour la cohésion sociale et l'égalité des chances ; 2006 est déclarée année de l'égalité des chances, grande cause nationale.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "L'article 21 légalise la pratique des « vérifications à l'improviste », aussi appelée testing comme moyen de preuve d'éventuelles discriminations.",
+      "source": {
+       "url": "https://www.assemblee-nationale.fr/12/projets/pl2787.asp",
+       "titre": "N° 2787 - Projet de loi pour l'égalité des chances",
+       "editeur": "assemblee-nationale.fr",
+       "type": "texte_officiel",
+       "date": "2006-01-11"
+      }
+     },
+     {
+      "id": "dominique-de-villepin-ra-02",
+      "nature": "engagement",
+      "date_fait": "2026-11-20",
+      "resume": "Son programme présidentiel (258 propositions) prévoit de convoquer une commission des sages, sur le modèle de la commission Stasi, consacrée à la lutte contre l'antisémitisme, le racisme et l'islamophobie (proposition 35), de donner au Défenseur des droits un pouvoir de sanction financière contre les auteurs de discriminations à l'emploi (36) et de rendre obligatoire le CV anonyme dans les entreprises de plus de 50 salariés (37). (Seul le volet racisme et discriminations est retenu ici.)",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "une commission des sages sur le modèle de la commission Stasi consacrée à la lutte contre l’antisémitisme , le racisme et l’islamophobie\"",
+      "source": {
+       "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+       "titre": "Dominique de Villepin candidat à la présidentielle, que propose-t-il?",
+       "editeur": "lcp.fr",
+       "type": "presse",
+       "date": "2026-11-20"
+      }
+     }
+    ]
+   },
    "scores": {
     "economie": {
      "score": -2.14,
@@ -4867,6 +5161,15 @@
    },
    "antisemitisme_bilan": {
     "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 2,
     "condamnation": 0,
     "procedure": 0,
     "decision_favorable": 0,
@@ -5301,6 +5604,134 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "eric-zemmour-ra-01",
+      "nature": "condamnation",
+      "date_fait": "2010-03-06",
+      "resume": "Le 6 mars 2010, sur Canal+ (« Salut les Terriens »), il déclare à propos des contrôles d'identité : « la plupart des trafiquants sont noirs et arabes, c'est comme ça, c'est un fait » ; le même jour, sur France Ô, il dit que les employeurs « ont le droit » de refuser des Arabes ou des Noirs. En février 2011, le tribunal correctionnel de Paris le condamne dans ces deux procédures à des amendes avec sursis et le relaxe du chef de diffamation. Il n'a pas fait appel.",
+      "qualifie_par": "Tribunal correctionnel de Paris, février 2011 : provocation à la discrimination raciale (franceinfo écrit aussi « provocation à la haine raciale »)",
+      "reponse": null,
+      "citation": "En février 2011, le tribunal correctionnel de Paris condamne Eric Zemmour dans deux procédures pour \"provocation à la haine raciale\". Il écope de 2 000 euros d'amende avec sursis.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/eric-zemmour/candidature-d-eric-zemmour-a-la-presidentielle-on-fait-le-point-sur-les-procedures-judiciaires-contre-le-polemiste_4855861.html",
+       "titre": "Candidature d'Eric Zemmour à la présidentielle : on fait le point sur les procédures judiciaires contre le polémiste",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2021-12-01"
+      },
+      "definitif": true
+     },
+     {
+      "id": "eric-zemmour-ra-02",
+      "nature": "condamnation",
+      "date_fait": "2016-09-06",
+      "resume": "En septembre 2016, dans « C à vous » (France 5), il affirme que la France vit « depuis trente ans une invasion », qu'une « lutte pour islamiser un territoire » se joue dans les banlieues et qu'il faut donner aux musulmans « le choix entre l'islam et la France ». Condamné en première instance en 2017 puis en appel à 3 000 euros d'amende ; pourvoi rejeté par la Cour de cassation (décision connue le 19 septembre 2019) ; sa requête devant la Cour européenne des droits de l'homme a été rejetée le 20 décembre 2022.",
+      "qualifie_par": "Cour d'appel de Paris, confirmée par la Cour de cassation (2019) : provocation à la haine religieuse envers les musulmans",
+      "reponse": "Il a saisi la Cour européenne des droits de l'homme en estimant que la France violait sa liberté d'expression ; la Cour l'a débouté en décembre 2022.",
+      "citation": "Eric Zemmour est définitivement condamné à 3 000 euros d'amende pour provocation à la haine religieuse. Son pourvoi en cassation a été rejeté, selon une décision consultée par l'AFP jeudi 19 septembre.",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/justice/eric-zemmour-definitivement-condamne-pour-des-propos-anti-musulmans_3623557.html",
+       "titre": "Eric Zemmour définitivement condamné pour des propos anti-musulmans",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2019-09-19"
+      },
+      "definitif": true,
+      "source_reponse": {
+       "url": "https://www.ici.fr/infos/societe/la-cedh-confirme-la-condamnation-de-eric-zemmour-pour-propos-discriminatoires-3437274",
+       "citation": "s'est vu débouté par la Cour européenne des droits de l'Homme (CEDH), ce mardi, qui valide par la même occasion la décision de la justice française"
+      }
+     },
+     {
+      "id": "eric-zemmour-ra-03",
+      "nature": "condamnation",
+      "date_fait": "2019-09",
+      "resume": "Discours à la « Convention de la droite » (septembre 2019) sur l'islam et l'immigration. Condamné par le tribunal correctionnel de Paris en septembre 2020, relaxé en appel en septembre 2021, relaxe cassée en février 2023 ; la cour d'appel de Paris le condamne le 22 février 2024 à 15 000 euros d'amende ; pourvoi rejeté par la Cour de cassation le 16 septembre 2025.",
+      "qualifie_par": "Cour d'appel de Paris (22 février 2024), confirmée par la Cour de cassation : provocation publique à la haine ou à la violence et injure publique à raison de l'origine, de l'ethnie, de la nation, de la race ou de la religion",
+      "reponse": null,
+      "citation": "La Cour de Cassation a rejeté le pourvoi formé par Éric Zemmour, confirmant ainsi la décision de la Cour d’appel de Paris prononcée le 22 février 2024.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-des-propos-racistes-en-2019_7497130.html",
+       "titre": "Éric Zemmour définitivement condamné pour des propos racistes en 2019",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2025-09-17"
+      },
+      "definitif": true
+     },
+     {
+      "id": "eric-zemmour-ra-04",
+      "nature": "condamnation",
+      "date_fait": "2020-09",
+      "resume": "En septembre 2020 sur CNews, il dit des mineurs étrangers isolés : « ils n'ont rien à faire ici, ils sont voleurs, ils sont assassins, ils sont violeurs, c'est tout ce qu'ils sont ». Condamné par le tribunal correctionnel de Paris en janvier 2022, puis par la cour d'appel de Paris en septembre 2024 à 100 jours-amende de 100 euros (10 000 euros) ; pourvoi rejeté par la Cour de cassation le 2 décembre 2025.",
+      "qualifie_par": "Cour d'appel de Paris (septembre 2024), confirmée par la Cour de cassation : complicité d'injure publique et de provocation à la haine",
+      "reponse": null,
+      "citation": "La Cour de cassation a rejeté le pourvoi d'Eric Zemmour contre sa condamnation pour complicité d'injure publique et de provocation à la haine après ses propos sur les mineurs isolés tenus en 2020 sur CNews , la rendant définitive, mardi 2 décembre.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-a-ete-definitivement-condamne-pour-complicite-de-provocation-a-la-haine-apres-ses-propos-tenus-sur-des-mineurs-isoles_7653920.html",
+       "titre": "Eric Zemmour définitivement condamné pour complicité de provocation à la haine, après ses propos sur des mineurs isolés",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2025-12-02"
+      },
+      "definitif": true
+     },
+     {
+      "id": "eric-zemmour-ra-05",
+      "nature": "condamnation",
+      "date_fait": "2018",
+      "resume": "En 2018, il qualifie le prénom de la chroniqueuse Hapsatou Sy d'« insulte à la France ». Condamné par le tribunal correctionnel de Paris en janvier 2023 à 4 000 euros d'amende ; condamnation confirmée par la cour d'appel de Paris le 28 mars 2024. Il a annoncé un pourvoi en cassation, dont l'issue n'a pas pu être lue dans une source admise.",
+      "qualifie_par": "Cour d'appel de Paris (28 mars 2024) : injure publique en raison de l'origine, l'ethnie, la nation, la race ou la religion",
+      "reponse": "Dans un communiqué, il a dénoncé « ces juges politisés (qui) veulent (le) condamner pour intimider les Français » et annoncé un pourvoi en cassation.",
+      "citation": "Eric Zemmour a été condamné jeudi 28 mars par la cour d'appel de Paris pour injure à caractère raciste, pour avoir qualifié en 2018 le prénom de l'ex-chroniqueuse du groupe Canal+ Hapsatou Sy d' \"insulte à la France\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/eric-zemmour/confirmation-en-appel-de-la-condamnation-d-eric-zemmour-pour-injure-raciste-envers-hapsatou-sy_6453914.html",
+       "titre": "Confirmation en appel de la condamnation d'Eric Zemmour pour injure raciste envers Hapsatou Sy",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2024-03-28"
+      },
+      "definitif": false
+     },
+     {
+      "id": "eric-zemmour-ra-06",
+      "nature": "condamnation",
+      "date_fait": "2023-11-30",
+      "resume": "Le 30 novembre 2023, sur RMC et BFMTV, après le meurtre de Thomas à Crépol, il déclare : « Nous avons aujourd'hui deux peuples, deux jeunesses, celle de Thomas et celle de Chahid » et évoque « des dizaines de morts de la main des racailles arabo-musulmanes ». Le tribunal correctionnel de Paris le condamne le 26 mars 2025 à 9 000 euros d'amende. Il a annoncé faire appel ; l'issue de l'appel n'a pas été trouvée.",
+      "qualifie_par": "Tribunal correctionnel de Paris (26 mars 2025) : injure raciale",
+      "reponse": "Il conteste le caractère injurieux des propos et a écrit sur X : « Il est inadmissible que la vérité soit à ce point bâillonnée dans notre pays ».",
+      "citation": "Eric Zemmour est condamné par le tribunal correctionnel de Paris à 9.000 euros d'amende pour injure raciale.",
+      "source": {
+       "url": "https://www.ici.fr/infos/faits-divers-justice/meurtre-de-thomas-a-crepol-eric-zemmour-condamne-pour-injure-raciale-4519526",
+       "titre": "Meurtre de Thomas à Crépol : Eric Zemmour condamné pour injure raciale",
+       "editeur": "ici.fr",
+       "type": "presse",
+       "date": "2025-03-26"
+      },
+      "definitif": false
+     },
+     {
+      "id": "eric-zemmour-ra-07",
+      "nature": "decision_favorable",
+      "date_fait": "2022-01-26",
+      "resume": "Le 26 janvier 2022 sur Public Sénat, il affirme que « si nous avons une délinquance aussi explosive, c'est à cause de l'immigration » et répond « Oui. En tout cas des immigrés ou enfants d'immigrés » à la question de savoir s'il n'y a que des immigrés qui sont délinquants. Poursuivi pour provocation à la haine en raison de l'origine, il est relaxé par le tribunal correctionnel de Paris le 2 juillet 2025. Aucune information sur un éventuel appel n'a été trouvée.",
+      "qualifie_par": "Tribunal correctionnel de Paris, 17e chambre (2 juillet 2025) : relaxe, les propos « ne répondent pas aux caractéristiques du délit de provocation à la haine »",
+      "reponse": null,
+      "citation": "Le tribunal correctionnel de Paris a relaxé mercredi 2 juillet le président du parti d'extrême droite Reconquête. Il était poursuivi pour provocation à la haine en raison de l'origine, à la suite de propos tenus en 2022 liant immigration et délinquance.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/eric-zemmour/poursuivi-pour-provocation-a-la-haine-en-raison-de-l-origine-eric-zemmour-relaxe_7350891.html",
+       "titre": "Poursuivi pour provocation à la haine en raison de l'origine, Eric Zemmour est relaxé",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2025-07-02"
+      },
+      "definitif": null
+     }
+    ]
+   },
    "scores": {
     "economie": {
      "score": 9.0,
@@ -5341,6 +5772,15 @@
     "condamnation": 1,
     "procedure": 0,
     "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 0,
+    "condamnation": 6,
+    "procedure": 0,
+    "decision_favorable": 1,
     "sanction": 0,
     "propos_mis_en_cause": 0,
     "entourage": 0
@@ -5611,6 +6051,10 @@
     "verifie_le": "2026-12-18",
     "entrees": []
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -5633,6 +6077,15 @@
     "non_verifiee": 0
    },
    "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
     "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
@@ -6068,6 +6521,10 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "famille": "gauche",
    "scores": {
     "economie": {
@@ -6168,6 +6625,15 @@
    },
    "antisemitisme_bilan": {
     "engagement": 2,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
     "decision_favorable": 0,
@@ -6705,6 +7171,63 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "bruno-retailleau-ra-01",
+      "nature": "propos_mis_en_cause",
+      "date_fait": "2023-07-05",
+      "resume": "Le 5 juillet 2023 sur franceinfo, alors président du groupe LR au Sénat, il déclare au sujet des émeutiers après la mort de Nahel : « Certes, ce sont des Français, mais ce sont des Français par leur identité […] Malheureusement pour la deuxième, la troisième génération, il y a comme une sorte de régression vers les origines ethniques ». Plusieurs élus de gauche dénoncent des propos « racistes » ; à droite, Aurélien Pradié (LR) dit « ne pas accepter » ces propos, et le sénateur centriste Loïc Hervé estime qu'il « s'exclut du champ républicain ».",
+      "qualifie_par": "Plusieurs élus de gauche (propos « racistes », selon Public Sénat) ; Aurélien Pradié (LR) ; Loïc Hervé (sénateur Union centriste)",
+      "reponse": "Il maintient ses propos : « Je ne regrette rien du tout, je n'enlève rien du tout ». Il ajoute une semaine plus tard : « Êtres Français, ça n'a rien à voir avec la couleur de peau, ça n'a rien à voir avec la religion. »",
+      "citation": "il y a comme une sorte de régression vers les origines ethniques », a jaugé le sénateur de la Vendée. Une sortie très commentée sur les réseaux sociaux, plusieurs élus de gauche dénonçant des propos « racistes ».",
+      "source": {
+       "url": "https://www.publicsenat.fr/actualites/societe/violences-urbaines-bruno-retailleau-ne-regrette-rien-du-tout-et-maintient-ses-mots",
+       "titre": "Violences urbaines : Bruno Retailleau « ne regrette rien du tout » et maintient ses mots",
+       "editeur": "publicsenat.fr",
+       "type": "presse",
+       "date": "2023-07-05"
+      },
+      "source_reponse": {
+       "url": "https://www.publicsenat.fr/actualites/politique/profil-des-emeutiers-aurelien-pradie-est-un-apotre-du-deni-tacle-bruno-retailleau",
+       "citation": "Êtres Français, ça n’a rien à voir avec la couleur de peau, ça n’a rien à voir avec la religion."
+      }
+     },
+     {
+      "id": "bruno-retailleau-ra-02",
+      "nature": "engagement",
+      "date_fait": "2025-06-12",
+      "resume": "Ministre de l'Intérieur, il engage le 29 avril 2025 puis obtient en Conseil des ministres, le 12 juin 2025, la dissolution du groupe d'ultradroite Lyon Populaire, auquel il reproche notamment « de faire l'apologie de la collaboration avec le nazisme et de provoquer à la haine, à la violence et à la discrimination envers les étrangers ». Le même Conseil des ministres dissout le mouvement antifasciste la Jeune Garde.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Pour Lyon Populaire, il lui reproche en outre \"de faire l'apologie de la collaboration avec le nazisme et de provoquer à la haine, à la violence et à la discrimination envers les étrangers\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/le-ministre-de-l-interieur-bruno-retailleau-annonce-la-dissolution-de-la-jeune-garde-mouvement-antifasciste-et-de-lyon-populaire-groupe-d-ultradroite_7307928.html",
+       "titre": "Le ministre de l'Intérieur Bruno Retailleau annonce la dissolution de la Jeune Garde, mouvement antifasciste, et de Lyon populaire, groupe d'ultradroite",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2025-06-12"
+      }
+     },
+     {
+      "id": "bruno-retailleau-ra-03",
+      "nature": "engagement",
+      "date_fait": "2025-05-30",
+      "resume": "Ministre de l'Intérieur, il adresse le 30 mai 2025 un télégramme aux préfets demandant de renforcer la sécurité des lieux de culte musulmans pour l'Aïd el-Kebir (présence « renforcée et visible » des forces de sécurité, dispositif Sentinelle aux abords des lieux les plus sensibles), en invoquant l'assassinat d'Aboubakar Cissé dans une mosquée du Gard et la hausse de 72 % des actes antimusulmans au premier trimestre 2025.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Bruno Retailleau demande notamment aux préfets d'assurer \"une présence renforcée et visible des forces de sécurité aux heures d'arrivée et de départ des fidèles ainsi que lors des rassemblements et offices\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/islamophobie/bruno-retailleau-demande-le-renforcement-de-la-securisation-des-lieux-de-culte-musulmans-a-l-occasion-de-l-aid-el-kebir_7281966.html",
+       "titre": "Bruno Retailleau demande le renforcement de la sécurisation des lieux de culte musulmans à l'occasion de l'Aïd el-Kebir",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2025-05-30"
+      }
+     }
+    ]
+   },
    "famille": "droite",
    "scores": {
     "economie": {
@@ -6803,6 +7326,15 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 2,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 1,
     "entourage": 0
    }
   },
@@ -7193,6 +7725,59 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "fabien-roussel-ra-01",
+      "nature": "engagement",
+      "date_fait": "2021-11-09",
+      "resume": "Premier signataire de la proposition de résolution n° 4660 « visant à lutter contre la banalisation des discours de haine dans le débat public », déposée le 9 novembre 2021 : elle invite le garde des Sceaux à faire examiner par les juridictions la peine complémentaire d'inéligibilité contre les responsables politiques condamnés pour provocation à la haine ou à la discrimination. Défendue par lui dans l'hémicycle le 2 décembre 2021, elle est rejetée par 32 voix contre 22.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Fabien Roussel (Gauche démocrate et républicaine), auteur du texte et candidat communiste à l'élection présidentielle, a proposé de \"garantir un débat public sans propos xénophobe\" en systématisant ces peines d'inéligibilité.",
+      "source": {
+       "url": "https://lcp.fr/actualites/ineligibilite-pour-incitation-a-la-haine-dupond-moretti-craint-une-instrumentalisation",
+       "titre": "Inéligibilité pour incitation à la haine : Dupond-Moretti craint \"une instrumentalisation\"",
+       "editeur": "lcp.fr",
+       "type": "presse",
+       "date": "2021-12-03"
+      }
+     },
+     {
+      "id": "fabien-roussel-ra-02",
+      "nature": "engagement",
+      "date_fait": "2022-12-19",
+      "resume": "Premier signataire, avec dix-sept députés du groupe de la Gauche démocrate et républicaine, de la proposition de résolution n° 665 qui redépose sous la XVIe législature le texte rejeté en décembre 2021 sur la peine d'inéligibilité des responsables politiques condamnés pour provocation à la haine ou à la discrimination à raison de l'origine, de l'ethnie, de la nation, de la race ou de la religion.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "En décembre 2021, le groupe GDR défendait dans le cadre de son ordre du jour réservé une proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public.",
+      "source": {
+       "url": "https://www.assemblee-nationale.fr/dyn/opendata/PNREANR5L16B0665.html",
+       "titre": "Proposition de résolution n° 665 visant à lutter contre la banalisation des discours de haine dans le débat public",
+       "editeur": "assemblee-nationale.fr",
+       "type": "texte_officiel",
+       "date": "2022-12-19"
+      }
+     },
+     {
+      "id": "fabien-roussel-ra-03",
+      "nature": "engagement",
+      "date_fait": "2026-11-12",
+      "resume": "Sur franceinfo, après l'attentat raciste de Trappes et La Verrière, il propose d'inscrire dans la loi un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, notamment les responsables politiques, qui devraient être rendus inéligibles.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Le communiste propose d'inscrire dans la loi \"un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, et notamment de la part des responsables politiques, qui doivent être rendus inéligibles quand ils ont prononcé de tels propos\".",
+      "source": {
+       "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-raciste-de-trappes-l-extreme-droite-tue-la-democratie-et-l-extreme-droite-tue-meme-celles-et-ceux-qui-l-exercent-denonce-fabien-roussel_8279168.html",
+       "titre": "Attentat raciste de Trappes : \"L'extrême droite tue la démocratie et l'extrême droite tue même celles et ceux qui l'exercent\", dénonce Fabien Roussel",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2026-11-12"
+      }
+     }
+    ]
+   },
    "famille": "gauche_radicale",
    "scores": {
     "economie": {
@@ -7286,6 +7871,15 @@
    },
    "antisemitisme_bilan": {
     "engagement": 4,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 3,
     "condamnation": 0,
     "procedure": 0,
     "decision_favorable": 0,
@@ -7531,6 +8125,31 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "jordan-bardella-ra-01",
+      "nature": "propos_mis_en_cause",
+      "date_fait": "2024-01",
+      "resume": "Le magazine « Complément d'enquête » (France 2), diffusé le 18 janvier 2024, affirme qu'il possède un second compte anonyme sur X (ex-Twitter) avec lequel il a publié des messages racistes et homophobes ; le journaliste Tristan Waleckx fait état de « plusieurs témoignages concordants et éléments matériels ». L'attribution du compte est contestée par l'intéressé et n'a donné lieu à aucune décision de justice connue ; le RN a mis l'émission en demeure.",
+      "qualifie_par": "Enquête de presse : « Complément d'enquête » (France 2), qui qualifie les messages de racistes et homophobes",
+      "reponse": "Il conteste avoir tenu ce compte ; le député RN Jean-Philippe Tanguy a déclaré : « On ne va pas se laisser mettre en cause sur des choses qui sont fausses » et qu'un des témoins s'est rétracté.",
+      "citation": "Le documentaire révèle que Jordan Bardella possède un deuxième compte sur X (ex-Twitter) avec lequel il profère des messages racistes et homophobes. Une information pour laquelle l’équipe de \"Complément d’enquête\" est mise en demeure par le parti politique.",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/front-national/complement-d-enquete-sur-jordan-bardella-la-mise-en-demeure-est-une-technique-d-intimidation-assez-classique-pointe-tristan-waleckx_6313026.html",
+       "titre": "\"Complément d'enquête\" sur Jordan Bardella : la mise en demeure est \"une technique d'intimidation assez classique\", pointe Tristan Waleckx",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2024-01-19"
+      },
+      "source_reponse": {
+       "url": "https://www.franceinfo.fr/politique/front-national/revelations-de-complement-d-enquete-sur-jordan-bardella-on-ne-va-pas-se-laisser-mettre-en-cause-sur-des-choses-qui-sont-fausses-affirme-jean-philippe-tanguy_6313425.html",
+       "citation": "Jordan Bardella conteste la révélation, dans une enquête de \"Complément d’enquête\" , d’un compte Twitter qu’il a tenu, avec des blagues racistes."
+      }
+     }
+    ]
+   },
    "famille": "droite_radicale",
    "scores": {
     "economie": {
@@ -7603,6 +8222,15 @@
    },
    "antisemitisme_bilan": {
     "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 1,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
     "decision_favorable": 0,
@@ -7903,6 +8531,10 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "famille": "droite",
    "scores": {
     "economie": {
@@ -7989,6 +8621,15 @@
    },
    "antisemitisme_bilan": {
     "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
     "decision_favorable": 0,
@@ -8223,6 +8864,43 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "francois-hollande-ra-01",
+      "nature": "engagement",
+      "date_fait": "2014-12-31",
+      "resume": "Président de la République, il déclare dans ses vœux du 31 décembre 2014 la lutte contre le racisme et l'antisémitisme grande cause nationale pour 2015.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "François Hollande a aussi fait de la lutte contre le racisme et l'antisémitisme une grande cause nationale",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/francois-hollande/les-voeux-de-hollande/voeux-pour-2015-francois-hollande-fait-de-la-lutte-contre-le-racisme-et-l-antisemitisme-une-grande-cause-nationale_785631.html",
+       "titre": "Ce qu'il faut retenir des vœux de François Hollande pour 2015",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2014-12-31"
+      }
+     },
+     {
+      "id": "francois-hollande-ra-02",
+      "nature": "engagement",
+      "date_fait": "2015-10-08",
+      "resume": "Au Camp des Milles, le 8 octobre 2015, il annonce avoir demandé à la garde des Sceaux un texte faisant de toute inspiration raciste une circonstance aggravante pour toute infraction. La généralisation de cette circonstance aggravante à tout crime ou délit a été opérée par la loi n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté (étude d'impact du Sénat, pjl 25-890).",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "\"J'ai demandé à la garde des Sceaux de préparer d'ici la fin de l'année un texte réformant le code pénal pour faire de toute inspiration raciste ou antisémite une circonstance aggravante pour une infraction, quelle qu'elle soit, quel qu'en soit l'auteur\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/societe/justice/hollande-racisme-et-antisemitisme-seront-plus-durement-punis-par-la-loi_1711347.html",
+       "titre": "Hollande : racisme et antisémitisme seront plus durement punis par la loi",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2015-10-08"
+      }
+     }
+    ]
+   },
    "famille": "gauche",
    "scores": {
     "economie": {
@@ -8295,6 +8973,15 @@
    },
    "antisemitisme_bilan": {
     "engagement": 3,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 2,
     "condamnation": 0,
     "procedure": 0,
     "decision_favorable": 0,
@@ -8386,6 +9073,10 @@
     "verifie_le": "2026-12-18",
     "entrees": []
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -8401,6 +9092,15 @@
     "non_verifiee": 0
    },
    "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
     "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
@@ -8449,6 +9149,10 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -8465,6 +9169,15 @@
    },
    "antisemitisme_bilan": {
     "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
     "decision_favorable": 0,
@@ -8576,6 +9289,59 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "gerald-darmanin-ra-01",
+      "nature": "engagement",
+      "date_fait": "2021-03-03",
+      "resume": "Ministre de l'Intérieur, il engage puis présente en Conseil des ministres, le 3 mars 2021, le décret de dissolution de Génération identitaire, motivé par un « discours de haine incitant à la discrimination ou à la violence envers des individus en raison de leur origine, de leur race et de leur religion ». Le juge des référés du Conseil d'État a refusé de suspendre la dissolution le 3 mai 2021, la jugeant « proportionnée à la gravité des risques pour l'ordre public ».",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "\"Cette association et certains de ses militants doivent être regardés comme tenant un discours de haine incitant à la discrimination ou à la violence envers des individus en raison de leur origine, de leur race et de leur religion\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/jean-castex/gouvernement-de-jean-castex/le-groupe-d-extreme-droite-generation-identitaire-dissous-en-conseil-des-ministres-annonce-gerald-darmanin_4318225.html",
+       "titre": "Le groupe d'extrême droite Génération identitaire dissous en Conseil des ministres, annonce Gérald Darmanin",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2021-03-03"
+      }
+     },
+     {
+      "id": "gerald-darmanin-ra-02",
+      "nature": "engagement",
+      "date_fait": "2021-11-17",
+      "resume": "Il fait dissoudre par décret, le 17 novembre 2021, l'association identitaire angevine l'Alvarium, à laquelle le décret reproche un « discours de haine » incitant à la discrimination ou à la violence envers des personnes en raison de leur origine ou de leur religion.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "\"alimente un discours de haine assumé, construit sur un amalgame entre, d'une part, immigration, Français d'origine étrangère et musulmans, et d'autre part, violence et terrorisme, incitant à la discrimination ou à la violence envers des personnes en raison de leur origine ou de leur religion",
+      "source": {
+       "url": "https://www.franceinfo.fr/politique/gerald-darmanin/ultradroite-le-groupuscule-identitaire-l-alvarium-dissout-en-conseil-des-ministres_4848271.html",
+       "titre": "Ultradroite : le groupuscule identitaire l'Alvarium dissous en Conseil des ministres",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2021-11-17"
+      }
+     },
+     {
+      "id": "gerald-darmanin-ra-03",
+      "nature": "engagement",
+      "date_fait": "2023-12-06",
+      "resume": "Il présente en Conseil des ministres, le 6 décembre 2023, le décret de dissolution du groupuscule d'ultradroite Division Martel, après l'expédition menée à Romans-sur-Isère ; selon le décret, le groupe prône la violence « contre les antifas et les personnes issues de l'immigration ou présumées musulmanes ».",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "prône un combat par la violence \"contre les antifas et les personnes issues de l'immigration ou présumées musulmanes\" pour \"favoriser l'avènement d'une suprématie nationaliste et xénophobe\"",
+      "source": {
+       "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attaque-de-romans-sur-isere/le-groupuscule-d-ultradroite-division-martel-a-ete-dissous-en-conseil-des-ministres-annonce-gerald-darmanin_6226548.html",
+       "titre": "Le groupuscule d'ultradroite Division Martel a été dissous en Conseil des ministres, annonce Gérald Darmanin",
+       "editeur": "franceinfo.fr",
+       "type": "presse",
+       "date": "2023-12-06"
+      }
+     }
+    ]
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -8592,6 +9358,15 @@
    },
    "antisemitisme_bilan": {
     "engagement": 5,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 3,
     "condamnation": 0,
     "procedure": 0,
     "decision_favorable": 0,
@@ -8639,6 +9414,47 @@
      }
     ]
    },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+     {
+      "id": "francois-ruffin-ra-01",
+      "nature": "engagement",
+      "date_fait": "2025-09-16",
+      "resume": "Premier signataire de la proposition de loi n° 1828 « visant à ajouter le prénom à la liste des critères légaux de discrimination », déposée le 16 septembre 2025 avec des députés de plusieurs groupes : elle inscrit le prénom parmi les critères de discrimination du code pénal et du code du travail, l'exposé des motifs citant les discriminations à l'embauche et au logement subies par les porteurs de prénoms à consonance maghrébine ou africaine.",
+      "qualifie_par": null,
+      "reponse": null,
+      "citation": "Cette proposition de loi vise à combler cette lacune juridique en ajoutant le prénom à la liste des critères légaux de discrimination dans le code pénal et le code du travail.",
+      "source": {
+       "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B1828.html",
+       "titre": "Proposition de loi n° 1828 visant à ajouter le prénom à la liste des critères légaux de discrimination",
+       "editeur": "assemblee-nationale.fr",
+       "type": "texte_officiel",
+       "date": "2025-09-16"
+      }
+     },
+     {
+      "id": "francois-ruffin-ra-02",
+      "nature": "propos_mis_en_cause",
+      "date_fait": "2026-05",
+      "resume": "Sa bande dessinée « Picardie Splendor », parue le 7 mai 2026, est accusée de reproduire des clichés racistes et de le représenter en « sauveur blanc », notamment une planche où il vient en aide, dans un train, à une femme noire et à un passager qu'il perçoit comme arabe. Les critiques viennent pour une grande part de sa propre famille politique : « François, le temps des colonies c'est fini » (Sabrina Sebaihi), il « ne comprend pas le racisme systémique » (Danielle Simonnet), « Merci bwana Ruffin » (Nadège Abomangoli).",
+      "qualifie_par": "Élus de gauche de deux formations : Sabrina Sebaihi et Danielle Simonnet (groupe Écologiste et social, où il siège), Nadège Abomangoli (La France insoumise) ; accusation de « clichés racistes » rapportée par LCP",
+      "reponse": "Sur son blog le 19 mai 2026, il admet « des passages ratés », notamment une case, et écrit : « je comprends que cette image choque », en invoquant son antiracisme « marqué années 90 ». Sur franceinfo, il dit regretter « 1 case sur 545 ».",
+      "citation": "Accusé de reproduire des clichés racistes et de se représenter lui-même en \"sauveur blanc\", il réactive des critiques déjà anciennes à gauche.",
+      "source": {
+       "url": "https://lcp.fr/actualites/le-temps-des-colonies-c-est-fini-pourquoi-francois-ruffin-crispe-une-partie-de-la-gauche",
+       "titre": "\"Le temps des colonies c’est fini\": Pourquoi François Ruffin crispe une partie de la gauche",
+       "editeur": "lcp.fr",
+       "type": "presse",
+       "date": "2026-05-22"
+      },
+      "source_reponse": {
+       "url": "https://www.franceinfo.fr/economie/medias/quand-des-critiques-apparaissent-legitimes-il-faut-les-recevoir-dit-francois-ruffin-a-propos-de-sa-bd-polemique_8041004.html",
+       "citation": "François Ruffin reconnaît que des \"fautes\" peuvent être commises lorsqu'on s'expose en public \"quasiment tous les jours\", et dit regretter \"1 case sur 545\" dans la BD polémique \"Picardie Splendor\"."
+      }
+     }
+    ]
+   },
    "scores": {
     "economie": null,
     "societe": null,
@@ -8660,6 +9476,15 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 1,
     "entourage": 0
    }
   },
@@ -8700,6 +9525,10 @@
       }
      }
     ]
+   },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
    },
    "famille": "gauche",
    "scores": {
@@ -8772,6 +9601,15 @@
     "sanction": 0,
     "propos_mis_en_cause": 1,
     "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
    }
   },
   {
@@ -8811,6 +9649,10 @@
       }
      }
     ]
+   },
+   "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": []
    },
    "famille": "droite",
    "scores": {
@@ -8877,6 +9719,15 @@
    },
    "antisemitisme_bilan": {
     "engagement": 1,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0
+   },
+   "racisme_bilan": {
+    "engagement": 0,
     "condamnation": 0,
     "procedure": 0,
     "decision_favorable": 0,

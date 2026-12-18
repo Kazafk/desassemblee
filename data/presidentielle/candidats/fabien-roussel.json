@@ -354,5 +354,58 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "fabien-roussel-ra-01",
+        "nature": "engagement",
+        "date_fait": "2021-11-09",
+        "resume": "Premier signataire de la proposition de résolution n° 4660 « visant à lutter contre la banalisation des discours de haine dans le débat public », déposée le 9 novembre 2021 : elle invite le garde des Sceaux à faire examiner par les juridictions la peine complémentaire d'inéligibilité contre les responsables politiques condamnés pour provocation à la haine ou à la discrimination. Défendue par lui dans l'hémicycle le 2 décembre 2021, elle est rejetée par 32 voix contre 22.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Fabien Roussel (Gauche démocrate et républicaine), auteur du texte et candidat communiste à l'élection présidentielle, a proposé de \"garantir un débat public sans propos xénophobe\" en systématisant ces peines d'inéligibilité.",
+        "source": {
+          "url": "https://lcp.fr/actualites/ineligibilite-pour-incitation-a-la-haine-dupond-moretti-craint-une-instrumentalisation",
+          "titre": "Inéligibilité pour incitation à la haine : Dupond-Moretti craint \"une instrumentalisation\"",
+          "editeur": "lcp.fr",
+          "type": "presse",
+          "date": "2021-12-03"
+        }
+      },
+      {
+        "id": "fabien-roussel-ra-02",
+        "nature": "engagement",
+        "date_fait": "2022-12-19",
+        "resume": "Premier signataire, avec dix-sept députés du groupe de la Gauche démocrate et républicaine, de la proposition de résolution n° 665 qui redépose sous la XVIe législature le texte rejeté en décembre 2021 sur la peine d'inéligibilité des responsables politiques condamnés pour provocation à la haine ou à la discrimination à raison de l'origine, de l'ethnie, de la nation, de la race ou de la religion.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "En décembre 2021, le groupe GDR défendait dans le cadre de son ordre du jour réservé une proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public.",
+        "source": {
+          "url": "https://www.assemblee-nationale.fr/dyn/opendata/PNREANR5L16B0665.html",
+          "titre": "Proposition de résolution n° 665 visant à lutter contre la banalisation des discours de haine dans le débat public",
+          "editeur": "assemblee-nationale.fr",
+          "type": "texte_officiel",
+          "date": "2022-12-19"
+        }
+      },
+      {
+        "id": "fabien-roussel-ra-03",
+        "nature": "engagement",
+        "date_fait": "2026-11-12",
+        "resume": "Sur franceinfo, après l'attentat raciste de Trappes et La Verrière, il propose d'inscrire dans la loi un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, notamment les responsables politiques, qui devraient être rendus inéligibles.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Le communiste propose d'inscrire dans la loi \"un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, et notamment de la part des responsables politiques, qui doivent être rendus inéligibles quand ils ont prononcé de tels propos\".",
+        "source": {
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-raciste-de-trappes-l-extreme-droite-tue-la-democratie-et-l-extreme-droite-tue-meme-celles-et-ceux-qui-l-exercent-denonce-fabien-roussel_8279168.html",
+          "titre": "Attentat raciste de Trappes : \"L'extrême droite tue la démocratie et l'extrême droite tue même celles et ceux qui l'exercent\", dénonce Fabien Roussel",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2026-11-12"
+        }
+      }
+    ]
   }
 }

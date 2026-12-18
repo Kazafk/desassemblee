@@ -235,5 +235,27 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "nicolas-dupont-aignan-ra-01",
+        "nature": "decision_favorable",
+        "date_fait": "2017-01-17",
+        "resume": "Le 17 janvier 2017, alors candidat à la présidentielle, il publie ce tweet : « En 2016, les socialistes compensent la baisse de natalité par l'invasion migratoire. Le changement de population, c'est maintenant ! ». Poursuivi par le parquet de Paris après un signalement de la Licra, il est relaxé sur le fond par la 17e chambre du tribunal correctionnel de Paris le 6 juin 2018 ; le parquet avait requis 5 000 euros d'amende avec sursis. Aucune information sur un éventuel appel n'a été trouvée.",
+        "qualifie_par": "Tribunal correctionnel de Paris, 17e chambre (6 juin 2018) : relaxe du chef de provocation à la haine ou à la discrimination",
+        "reponse": "« Ce n'est pas être haineux que de dire simplement qu'il y a un problème migratoire en France » ; il a dénoncé un « parquet politisé ».",
+        "citation": "a été relaxé mercredi par le tribunal de Paris pour ses propos évoquant une \"invasion migratoire\" en France, tenus en janvier 2017 lorsqu'il était candidat à l'élection présidentielle.",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/dupont-aignan-relaxe-pour-ses-propos-sur-l-invasion-migratoire-en-france-86680",
+          "titre": "Dupont-Aignan relaxé pour ses propos sur l'\"invasion migratoire\" en France",
+          "editeur": "publicsenat.fr",
+          "type": "presse",
+          "date": "2018-06-06"
+        },
+        "definitif": null
+      }
+    ]
   }
 }

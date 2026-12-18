@@ -608,5 +608,42 @@
   "antisemitisme": {
     "verifie_le": "2026-12-18",
     "entrees": []
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "dominique-de-villepin-ra-01",
+        "nature": "engagement",
+        "date_fait": "2006-01-11",
+        "resume": "Premier ministre, il dépose le 11 janvier 2006, après les violences urbaines de l'automne 2005, le projet de loi pour l'égalité des chances : pouvoir de sanction pécuniaire pour la Haute autorité de lutte contre les discriminations (HALDE), légalisation du testing comme preuve de discrimination, création de l'Agence nationale pour la cohésion sociale et l'égalité des chances ; 2006 est déclarée année de l'égalité des chances, grande cause nationale.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "L'article 21 légalise la pratique des « vérifications à l'improviste », aussi appelée testing comme moyen de preuve d'éventuelles discriminations.",
+        "source": {
+          "url": "https://www.assemblee-nationale.fr/12/projets/pl2787.asp",
+          "titre": "N° 2787 - Projet de loi pour l'égalité des chances",
+          "editeur": "assemblee-nationale.fr",
+          "type": "texte_officiel",
+          "date": "2006-01-11"
+        }
+      },
+      {
+        "id": "dominique-de-villepin-ra-02",
+        "nature": "engagement",
+        "date_fait": "2026-11-20",
+        "resume": "Son programme présidentiel (258 propositions) prévoit de convoquer une commission des sages, sur le modèle de la commission Stasi, consacrée à la lutte contre l'antisémitisme, le racisme et l'islamophobie (proposition 35), de donner au Défenseur des droits un pouvoir de sanction financière contre les auteurs de discriminations à l'emploi (36) et de rendre obligatoire le CV anonyme dans les entreprises de plus de 50 salariés (37). (Seul le volet racisme et discriminations est retenu ici.)",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "une commission des sages sur le modèle de la commission Stasi consacrée à la lutte contre l’antisémitisme , le racisme et l’islamophobie\"",
+        "source": {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+          "titre": "Dominique de Villepin candidat à la présidentielle, que propose-t-il?",
+          "editeur": "lcp.fr",
+          "type": "presse",
+          "date": "2026-11-20"
+        }
+      }
+    ]
   }
 }

@@ -445,5 +445,27 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "marine-le-pen-ra-01",
+        "nature": "decision_favorable",
+        "date_fait": "2010-12",
+        "resume": "En décembre 2010, lors d'une réunion publique à Lyon, elle compare les prières de rue de musulmans à l'Occupation : « s'il s'agit de parler d'Occupation, on pourrait en parler, pour le coup, parce que ça, c'est une occupation du territoire ». Poursuivie après la saisine d'un juge d'instruction par quatre associations (Licra, CCIF, Mrap, Ligue judiciaire de défense des musulmans) et la levée de son immunité européenne en 2013, elle est relaxée par le tribunal correctionnel de Lyon le 15 décembre 2015, conformément aux réquisitions du parquet. Aucune information sur un éventuel appel n'a été trouvée.",
+        "qualifie_par": "Tribunal correctionnel de Lyon (15 décembre 2015) : relaxe du chef de provocation à la discrimination, à la violence ou à la haine envers un groupe de personnes à raison de leur appartenance à une religion",
+        "reponse": "Devant le tribunal, elle a assuré qu'elle ne parlait pas de « l'Occupation avec un grand O », mais de l'occupation de la voie publique, et a accusé le gouvernement d'être responsable du calendrier des poursuites.",
+        "citation": "a été relaxée par le tribunal correctionnel de Lyon (Rhône), mardi 15 décembre, après avoir comparé les prières de rue musulmanes à l'Occupation, lors d'une réunion publique en décembre 2010.",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/justice/marine-le-pen-relaxee-par-la-justice-apres-avoir-compare-en-2010-les-prieres-de-rue-musulmanes-a-l-occupation_1224015.html",
+          "titre": "Marine Le Pen relaxée par la justice, après avoir comparé en 2010 les prières de rue musulmanes à l'Occupation",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2015-12-15"
+        },
+        "definitif": null
+      }
+    ]
   }
 }

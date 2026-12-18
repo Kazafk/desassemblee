@@ -482,5 +482,62 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "bruno-retailleau-ra-01",
+        "nature": "propos_mis_en_cause",
+        "date_fait": "2023-07-05",
+        "resume": "Le 5 juillet 2023 sur franceinfo, alors président du groupe LR au Sénat, il déclare au sujet des émeutiers après la mort de Nahel : « Certes, ce sont des Français, mais ce sont des Français par leur identité […] Malheureusement pour la deuxième, la troisième génération, il y a comme une sorte de régression vers les origines ethniques ». Plusieurs élus de gauche dénoncent des propos « racistes » ; à droite, Aurélien Pradié (LR) dit « ne pas accepter » ces propos, et le sénateur centriste Loïc Hervé estime qu'il « s'exclut du champ républicain ».",
+        "qualifie_par": "Plusieurs élus de gauche (propos « racistes », selon Public Sénat) ; Aurélien Pradié (LR) ; Loïc Hervé (sénateur Union centriste)",
+        "reponse": "Il maintient ses propos : « Je ne regrette rien du tout, je n'enlève rien du tout ». Il ajoute une semaine plus tard : « Êtres Français, ça n'a rien à voir avec la couleur de peau, ça n'a rien à voir avec la religion. »",
+        "citation": "il y a comme une sorte de régression vers les origines ethniques », a jaugé le sénateur de la Vendée. Une sortie très commentée sur les réseaux sociaux, plusieurs élus de gauche dénonçant des propos « racistes ».",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/societe/violences-urbaines-bruno-retailleau-ne-regrette-rien-du-tout-et-maintient-ses-mots",
+          "titre": "Violences urbaines : Bruno Retailleau « ne regrette rien du tout » et maintient ses mots",
+          "editeur": "publicsenat.fr",
+          "type": "presse",
+          "date": "2023-07-05"
+        },
+        "source_reponse": {
+          "url": "https://www.publicsenat.fr/actualites/politique/profil-des-emeutiers-aurelien-pradie-est-un-apotre-du-deni-tacle-bruno-retailleau",
+          "citation": "Êtres Français, ça n’a rien à voir avec la couleur de peau, ça n’a rien à voir avec la religion."
+        }
+      },
+      {
+        "id": "bruno-retailleau-ra-02",
+        "nature": "engagement",
+        "date_fait": "2025-06-12",
+        "resume": "Ministre de l'Intérieur, il engage le 29 avril 2025 puis obtient en Conseil des ministres, le 12 juin 2025, la dissolution du groupe d'ultradroite Lyon Populaire, auquel il reproche notamment « de faire l'apologie de la collaboration avec le nazisme et de provoquer à la haine, à la violence et à la discrimination envers les étrangers ». Le même Conseil des ministres dissout le mouvement antifasciste la Jeune Garde.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Pour Lyon Populaire, il lui reproche en outre \"de faire l'apologie de la collaboration avec le nazisme et de provoquer à la haine, à la violence et à la discrimination envers les étrangers\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/le-ministre-de-l-interieur-bruno-retailleau-annonce-la-dissolution-de-la-jeune-garde-mouvement-antifasciste-et-de-lyon-populaire-groupe-d-ultradroite_7307928.html",
+          "titre": "Le ministre de l'Intérieur Bruno Retailleau annonce la dissolution de la Jeune Garde, mouvement antifasciste, et de Lyon populaire, groupe d'ultradroite",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2025-06-12"
+        }
+      },
+      {
+        "id": "bruno-retailleau-ra-03",
+        "nature": "engagement",
+        "date_fait": "2025-05-30",
+        "resume": "Ministre de l'Intérieur, il adresse le 30 mai 2025 un télégramme aux préfets demandant de renforcer la sécurité des lieux de culte musulmans pour l'Aïd el-Kebir (présence « renforcée et visible » des forces de sécurité, dispositif Sentinelle aux abords des lieux les plus sensibles), en invoquant l'assassinat d'Aboubakar Cissé dans une mosquée du Gard et la hausse de 72 % des actes antimusulmans au premier trimestre 2025.",
+        "qualifie_par": null,
+        "reponse": null,
+        "citation": "Bruno Retailleau demande notamment aux préfets d'assurer \"une présence renforcée et visible des forces de sécurité aux heures d'arrivée et de départ des fidèles ainsi que lors des rassemblements et offices\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/islamophobie/bruno-retailleau-demande-le-renforcement-de-la-securisation-des-lieux-de-culte-musulmans-a-l-occasion-de-l-aid-el-kebir_7281966.html",
+          "titre": "Bruno Retailleau demande le renforcement de la sécurisation des lieux de culte musulmans à l'occasion de l'Aïd el-Kebir",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2025-05-30"
+        }
+      }
+    ]
   }
 }

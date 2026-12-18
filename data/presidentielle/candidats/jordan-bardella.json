@@ -216,5 +216,30 @@
         }
       }
     ]
+  },
+  "racisme": {
+    "verifie_le": "2026-12-18",
+    "entrees": [
+      {
+        "id": "jordan-bardella-ra-01",
+        "nature": "propos_mis_en_cause",
+        "date_fait": "2024-01",
+        "resume": "Le magazine « Complément d'enquête » (France 2), diffusé le 18 janvier 2024, affirme qu'il possède un second compte anonyme sur X (ex-Twitter) avec lequel il a publié des messages racistes et homophobes ; le journaliste Tristan Waleckx fait état de « plusieurs témoignages concordants et éléments matériels ». L'attribution du compte est contestée par l'intéressé et n'a donné lieu à aucune décision de justice connue ; le RN a mis l'émission en demeure.",
+        "qualifie_par": "Enquête de presse : « Complément d'enquête » (France 2), qui qualifie les messages de racistes et homophobes",
+        "reponse": "Il conteste avoir tenu ce compte ; le député RN Jean-Philippe Tanguy a déclaré : « On ne va pas se laisser mettre en cause sur des choses qui sont fausses » et qu'un des témoins s'est rétracté.",
+        "citation": "Le documentaire révèle que Jordan Bardella possède un deuxième compte sur X (ex-Twitter) avec lequel il profère des messages racistes et homophobes. Une information pour laquelle l’équipe de \"Complément d’enquête\" est mise en demeure par le parti politique.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/front-national/complement-d-enquete-sur-jordan-bardella-la-mise-en-demeure-est-une-technique-d-intimidation-assez-classique-pointe-tristan-waleckx_6313026.html",
+          "titre": "\"Complément d'enquête\" sur Jordan Bardella : la mise en demeure est \"une technique d'intimidation assez classique\", pointe Tristan Waleckx",
+          "editeur": "franceinfo.fr",
+          "type": "presse",
+          "date": "2024-01-19"
+        },
+        "source_reponse": {
+          "url": "https://www.franceinfo.fr/politique/front-national/revelations-de-complement-d-enquete-sur-jordan-bardella-on-ne-va-pas-se-laisser-mettre-en-cause-sur-des-choses-qui-sont-fausses-affirme-jean-philippe-tanguy_6313425.html",
+          "citation": "Jordan Bardella conteste la révélation, dans une enquête de \"Complément d’enquête\" , d’un compte Twitter qu’il a tenu, avec des blagues racistes."
+        }
+      }
+    ]
   }
 }
