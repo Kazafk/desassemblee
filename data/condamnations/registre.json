@@ -41,6 +41,30 @@
     "valeur": 9.3,
     "motif": "Pas de groupe à l'Assemblée, donc pas de score mesuré : placé à l'extrême droite de l'axe, repère creux."
    }
+  },
+  "renaissance": {
+   "nom": "Renaissance",
+   "anciens_noms": [
+    "La République en marche (2016-2022)"
+   ],
+   "collecte": "partielle"
+  },
+  "horizons": {
+   "nom": "Horizons",
+   "anciens_noms": [],
+   "collecte": "partielle"
+  },
+  "gdr": {
+   "nom": "Parti communiste français",
+   "anciens_noms": [],
+   "collecte": "partielle"
+  },
+  "eelv": {
+   "nom": "Les Écologistes",
+   "anciens_noms": [
+    "Europe Écologie-Les Verts"
+   ],
+   "collecte": "partielle"
   }
  },
  "entrees": [
@@ -1485,6 +1509,267 @@
     "Date exacte de chaque décision à reporter dans « parcours »."
    ],
    "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "horizons-soumission-guerriau",
+   "personne": "Joël Guerriau",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "horizons",
+    "role_au_moment_des_faits": "sénateur Horizons",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2023-11-14"
+   },
+   "affaire": "Soumission chimique d'une députée",
+   "infractions": [
+    "administration de substance en vue d'un viol ou d'une agression sexuelle",
+    "détention de stupéfiants"
+   ],
+   "categorie": "violences_sexuelles",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": {
+    "date": "2027-06-07",
+    "objet": "procès en appel (7 et 8 juin 2027, à confirmer)"
+   },
+   "etat": "condamnation_frappee_d_appel",
+   "definitif": false,
+   "parcours": [
+    {
+     "date": "2026-01-27",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "4 ans d'emprisonnement dont 18 mois ferme, mandat de dépôt différé sans exécution provisoire"
+    }
+   ],
+   "resume": "Reconnu coupable d'avoir drogué une députée en 2023. Il a fait appel, ce qui suspend la peine ; procès en appel annoncé pour juin 2027. Suspendu puis écarté d'Horizons.",
+   "reponse": "A soutenu la thèse de l'inadvertance ; fait appel.",
+   "citations": [
+    {
+     "texte": "Le tribunal correctionnel de Paris a condamné mardi soir à quatre ans de prison, dont 18 mois ferme, sans exécution provisoire, l’ancien sénateur Joël Guerriau",
+     "source": {
+      "url": "https://www.publicsenat.fr/actualites/politique/soumission-chimique-lancien-senateur-joel-guerriau-condamne-a-4-ans-de-prison-va-faire-appel",
+      "titre": "Soumission chimique : l’ancien sénateur, Joël Guerriau condamné à 4 ans de prison, va faire appel",
+      "editeur": "publicsenat.fr",
+      "type": "presse",
+      "date": "2026-01-28"
+     }
+    },
+    {
+     "texte": "l’ex-élu Horizons de 68 ans a fait l’objet d’un mandat de dépôt à effet différé, mais sans exécution provisoire.",
+     "source": {
+      "url": "https://www.publicsenat.fr/actualites/politique/soumission-chimique-lancien-senateur-joel-guerriau-condamne-a-4-ans-de-prison-va-faire-appel",
+      "titre": "Soumission chimique : l’ancien sénateur, Joël Guerriau condamné à 4 ans de prison, va faire appel",
+      "editeur": "publicsenat.fr",
+      "type": "presse",
+      "date": "2026-01-28"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Date du procès en appel : vue en recherche seulement (franceinfo)."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "renaissance-abus-laabid",
+   "personne": "Mustapha Laabid",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "renaissance",
+    "role_au_moment_des_faits": "député LREM",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": null
+   },
+   "affaire": "Fonds d'une association",
+   "infractions": [
+    "abus de confiance"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2019-08-06",
+     "juridiction": "Tribunal correctionnel de Rennes",
+     "issue": "condamnation",
+     "peine": "6 mois avec sursis, 3 ans d'inéligibilité"
+    },
+    {
+     "date": "2020-11-05",
+     "juridiction": "Cour d'appel de Rennes",
+     "issue": "condamnation",
+     "peine": "8 mois avec sursis, 3 ans d'inéligibilité, 10 000 € d'amende"
+    },
+    {
+     "date": "2021-06-16",
+     "juridiction": "Cour de cassation",
+     "issue": "condamnation confirmée",
+     "peine": null
+    }
+   ],
+   "resume": "Condamné définitivement pour avoir prélevé à des fins personnelles environ 22 000 € sur les comptes d'une association financée par des subventions publiques.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Cette demande fait suite à la condamnation définitive du député LREM d'Ille-et-Vilaine Mustapha Laabid. La cour de cassation avait confirmé le 16 juin dernier sa condamnation à huit mois de prison avec sursis, trois ans d'inéligibilité et 10 000 euros d'amende dans une affaire d'abus de confiance.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/le-depute-d-ille-et-vilaine-mustapha-laabid-sera-t-il-dechu-de-son-mandat-1630516841",
+      "titre": "Le député d'Ille-et-Vilaine Mustapha Laabid sera t-il déchu de son mandat ?",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-01"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Faits antérieurs à son élection (association) : période à préciser."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "pcf-ivresse-sansu",
+   "personne": "Nicolas Sansu",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "gdr",
+    "role_au_moment_des_faits": "député communiste du Cher",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2023-02-28"
+   },
+   "affaire": "Conduite en état d'ivresse",
+   "infractions": [
+    "conduite en état d'ivresse",
+    "outrage à agent"
+   ],
+   "categorie": "routiere",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2023-05-02",
+     "juridiction": "Tribunal judiciaire de Bourges (plaider-coupable)",
+     "issue": "condamnation",
+     "peine": "2 mois avec sursis, 4 mois de suspension de permis"
+    }
+   ],
+   "resume": "Condamné en plaider-coupable après une interpellation au volant en état d'ivresse et des insultes aux policiers.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Le député communiste du Cher, Nicolas Sansu, a été condamné mardi 2 mai à deux mois de prison avec sursis et à une suspension de quatre mois de son permis de conduire, selon France Bleu Berry , après sa comparution sur reconnaissance préalable de culpabilité (CRPC).",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/le-depute-communiste-nicolas-sansu-condamne-a-deux-mois-de-prison-avec-sursis-pour-conduite-en-etat-d-ivresse-et-outrage-a-agent_5803454.html",
+      "titre": "Le député communiste Nicolas Sansu condamné à deux mois de prison avec sursis pour conduite en état d'ivresse et outrage à agent",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2023-05-02"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Caractère définitif : probable (plaider-coupable), non dit par la source.",
+    "Enquête ouverte en décembre 2025 pour harcèlement : à saisir comme affaire en cours."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "pcf-agression-petit",
+   "personne": "Marc Petit",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "gdr",
+    "role_au_moment_des_faits": "maire PCF de Firminy",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2019"
+   },
+   "affaire": "Agression sexuelle",
+   "infractions": [
+    "agression sexuelle"
+   ],
+   "categorie": "violences_sexuelles",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2019-02-14",
+     "juridiction": "Tribunal correctionnel de Saint-Étienne",
+     "issue": "condamnation",
+     "peine": "1 mois avec sursis (selon la recherche, à confirmer)"
+    }
+   ],
+   "resume": "Condamné en première instance pour agression sexuelle ; le PCF lui a retiré sa carte en attendant l'appel.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Les instances nationales du Parti Communiste ont décidé d'exclure temporairement le maire de Firminy Marc Petit après sa condamnation pour agression sexuelle le 14 février dernier .",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/firminy-le-parti-communiste-retire-sa-carte-a-marc-petit-1555753675",
+      "titre": "Firminy : le Parti Communiste retire sa carte à Marc Petit",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2019-04-20"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Issue de l'appel à lire (condamnation confirmée selon la recherche).",
+    "Peine exacte à lire.",
+    "Période des faits."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "ecologistes-mineur-hammou",
+   "personne": "Hassen Hammou",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "eelv",
+    "role_au_moment_des_faits": "militant et élu écologiste à Marseille (fonction au moment des faits à préciser)",
+    "role_etabli_par": "a_etablir",
+    "periode_des_faits": null
+   },
+   "affaire": "Corruption de mineur",
+   "infractions": [
+    "incitation d'un mineur à commettre un acte de nature sexuelle par un moyen électronique"
+   ],
+   "categorie": "violences_sexuelles",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_frappee_d_appel",
+   "definitif": false,
+   "parcours": [
+    {
+     "date": "2025-12-16",
+     "juridiction": "Tribunal correctionnel de Marseille",
+     "issue": "condamnation",
+     "peine": "15 mois avec sursis, interdiction d'exercer auprès de mineurs pendant 3 ans"
+    }
+   ],
+   "resume": "Condamné en première instance ; son avocat a annoncé un appel.",
+   "reponse": "Clame son innocence.",
+   "citations": [
+    {
+     "texte": "Hassen Hammou a été condamné ce mardi à 15 mois de prison avec sursis pour corruption de mineur. L'avocat du militant écologiste marseillais a annoncé que son client allait interjeter appel.",
+     "source": {
+      "url": "https://www.ici.fr/provence-alpes-cote-d-azur/bouches-du-rhone-13/marseille/hassen-hammou-condamne-a-15-mois-de-prison-avec-sursis-pour-corruption-de-mineur-4860612",
+      "titre": "Hassen Hammou, figure marseillaise écologiste, condamné à 15 mois de prison avec sursis pour corruption de mineur",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2025-12-16"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Mandat et rôle aux Écologistes à la date des faits.",
+    "Condamnation de janvier 2026 (usurpation d'identité) : à saisir."
+   ],
+   "verifie_le": "2026-12-21"
   }
  ],
  "ecartees": [
@@ -1508,6 +1793,19 @@
    "affaire": "Prise illégale d'intérêts (CJR, relaxe définitive 2023)",
    "motif": "Ministre sans fonction partisane établie au moment des faits : hors périmètre « parti ». Page non lue.",
    "source": null
+  },
+  {
+   "personne": "Ary Chalus",
+   "affaire": "Campagne des régionales 2015 en Guadeloupe (condamnation définitive, Cour de cassation, 16 décembre 2026)",
+   "motif": "Rattachement non établi : membre du bureau exécutif de LREM plus tard, mais parti au moment des faits (2015) non sourcé.",
+   "source": {
+    "url": "https://la1ere.franceinfo.fr/guadeloupe/ineligible-le-president-de-region-ary-chalus-annonce-sa-demission-1768178.html",
+    "titre": "Inéligible, le président de région Ary Chalus annonce sa démission",
+    "editeur": "la1ere.franceinfo.fr",
+    "type": "presse",
+    "date": "2026-12-17"
+   },
+   "citation": "Dans son arrêt de mercredi, la Cour de cassation a rendu définitive la condamnation d'Ary Chalus à deux ans d'inéligibilité, deux ans d'emprisonnement avec sursis et 25.000 euros d'amende"
   }
  ]
 }
