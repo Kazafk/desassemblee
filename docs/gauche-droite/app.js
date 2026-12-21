@@ -43,6 +43,13 @@ const FAMILY_BLOCS = {
 };
 
 async function main() {
+  if (typeof d3 === "undefined") {
+    document.getElementById("chart").innerHTML =
+      `<p style="padding:2rem;font-family:monospace;color:#888">
+        Le graphique n'a pas pu se charger (bibliothèque d3 manquante). Rechargez la page.
+      </p>`;
+    return;
+  }
   let data;
   try {
     data = await d3.json(DATA_URL);
