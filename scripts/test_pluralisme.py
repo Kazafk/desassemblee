@@ -55,6 +55,23 @@ class Masquage(unittest.TestCase):
         self.assertEqual(self.m(t), t)
 
 
+class LectureDila(unittest.TestCase):
+    XML = ("<PublicationDANBlanc><Metadonnees><LegislatureNumero>15</LegislatureNumero></Metadonnees>"
+           "<CompteRendu><Metadonnees><dateSeance>2018-01-16</dateSeance><numSeanceJour>1</numSeanceJour></Metadonnees>"
+           "<Para><Orateur href='http://x/15/tribun/fiches_id/123.asp'><Nom>M. Jean Test.</Nom></Orateur> Premier.</Para>"
+           "<Para>Suite de la même intervention.</Para>"
+           "<Para><Orateur href='http://x/15/tribun/fiches_id/456.asp'><Nom>Mme Autre.</Nom></Orateur> Réponse.</Para>"
+           "</CompteRendu></PublicationDANBlanc>").encode()
+
+    def test_continuation_rattachee(self):
+        (uid, jour, _, paras), = list(ep.lire_cri_dila(self.XML, "CRI_20180117_001.xml"))
+        self.assertEqual(jour, date(2018, 1, 16))
+        self.assertEqual(len(paras), 2)
+        self.assertEqual(paras[0][0], "123")
+        self.assertIn("Suite de la même intervention", paras[0][2])
+        self.assertNotIn("Jean Test", paras[0][2])
+
+
 class Groupes(unittest.TestCase):
     def test_groupe_a_date(self):
         mandats = {"123": [(date(2024, 7, 8), date(2024, 7, 18), "X"), (date(2024, 7, 19), date(2100, 1, 1), "Y")]}

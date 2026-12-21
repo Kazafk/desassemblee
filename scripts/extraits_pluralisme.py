@@ -191,6 +191,11 @@ def lire_cri_dila(contenu: bytes, nom: str):
         for p in cr.iter("Para"):
             o = p.find("Orateur")
             if o is None:
+                # paragraphe suivant d'une même intervention : rattaché à l'orateur précédent,
+                # pour que l'unité soit l'intervention, comme dans le XML de la 17e
+                if paras:
+                    num_p, nom_p, texte_p = paras[-1]
+                    paras[-1] = (num_p, nom_p, texte_p + " " + "".join(p.itertext()))
                 continue
             num = re.search(r"/(\d+)\.asp", o.get("href", ""))
             nom_o = " ".join(o.find("Nom").itertext()) if o.find("Nom") is not None else ""
@@ -233,7 +238,9 @@ PARTIS_SIGLES = ["RN", "FN", "LFI", "FI", "PS", "SOC", "SER", "LR", "DR", "LaREM
 
 def construire_masque(noms: set, groupes: dict):
     # noms longs d'abord, pour que « Marine Le Pen » passe avant « Le Pen »
-    complets = sorted((n for n in noms if not n.startswith("§") and len(n) >= 4), key=len, reverse=True)
+    # Chefs de l'État, absents du référentiel des députés mais très cités, masqués même seuls
+    autres = {"Emmanuel Macron", "Macron", "Nicolas Sarkozy", "Sarkozy", "Mélenchon", "Le Pen", "Bardella", "Zemmour"}
+    complets = sorted({n for n in noms if not n.startswith("§") and len(n) >= 4} | autres, key=len, reverse=True)
     seuls = sorted((n[1:] for n in noms if n.startswith("§") and len(n) >= 3), key=len, reverse=True)
     motif_noms = re.compile(r"(?<![\w-])(" + "|".join(map(re.escape, complets)) + r")(?![\w-])")
     motif_civ_nom = re.compile(r"\b(M\.|Mme|monsieur|madame|messieurs|mesdames|MM\.)\s+(" +
