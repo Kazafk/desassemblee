@@ -46,6 +46,7 @@ body.accueil { overflow-x: hidden; }
   text-transform: uppercase;
   color: var(--accent);
   margin-bottom: 0.75rem;
+  text-wrap: balance;
 }
 
 .une-titre {
@@ -95,7 +96,7 @@ body.accueil { overflow-x: hidden; }
   position: relative;
   width: min(100%, max(560px, calc((100svh - 24rem) * 1.778)));
   margin: 0 auto;
-  aspect-ratio: 1344 / 756;
+  aspect-ratio: 16 / 9;
 }
 
 .tranche {
@@ -182,7 +183,8 @@ body.accueil { overflow-x: hidden; }
 .chapitre {
   position: relative;
   padding: clamp(3rem, 8vw, 6rem) 0 clamp(3.5rem, 8vw, 6rem);
-  scroll-margin-top: 3rem;
+  /* Hauteur du sommaire collant, pour que l'ancre ne passe pas dessous */
+  scroll-margin-top: 4.5rem;
 }
 
 .chapitre-bandeau {
@@ -530,7 +532,8 @@ body.accueil { overflow-x: hidden; }
   list-style: none;
   counter-reset: p;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  /* 4 principes : 4 colonnes, puis 2, puis 1, jamais un orphelin */
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.5rem 2rem;
   font-size: 0.97rem;
 }
@@ -558,7 +561,17 @@ body.accueil { overflow-x: hidden; }
 
 .reveal-ok .reveal.vu { opacity: 1; transform: none; }
 
+@media (max-width: 560px) {
+  /* Le sommaire passe sur deux lignes : il est plus haut */
+  .chapitre { scroll-margin-top: 6rem; }
+}
+
+@media (max-width: 900px) {
+  .principes ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 640px) {
+  .principes ol { grid-template-columns: 1fr; }
   .une { min-height: auto; padding-bottom: 0; }
   .une-scene { width: 150%; margin: 1.5rem 0 0 -25%; padding: 0; }
   .une-batiment { width: 100%; }
