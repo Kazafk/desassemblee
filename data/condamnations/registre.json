@@ -1,0 +1,1513 @@
+{
+ "verifie_le": "2026-12-21",
+ "partis": {
+  "rn": {
+   "nom": "Rassemblement national",
+   "anciens_noms": [
+    "Front national (jusqu'en 2018)"
+   ],
+   "collecte": "partielle"
+  },
+  "lr": {
+   "nom": "Les Républicains",
+   "anciens_noms": [
+    "UMP (2002-2015)"
+   ],
+   "collecte": "partielle"
+  },
+  "modem": {
+   "nom": "Mouvement démocrate",
+   "anciens_noms": [],
+   "lies": [
+    "UDF"
+   ],
+   "collecte": "partielle"
+  },
+  "lfi": {
+   "nom": "La France insoumise",
+   "anciens_noms": [],
+   "collecte": "partielle"
+  },
+  "ps": {
+   "nom": "Parti socialiste",
+   "anciens_noms": [],
+   "collecte": "partielle"
+  },
+  "reconquete": {
+   "nom": "Reconquête",
+   "anciens_noms": [],
+   "collecte": "partielle",
+   "position_manuelle": {
+    "valeur": 9.3,
+    "motif": "Pas de groupe à l'Assemblée, donc pas de score mesuré : placé à l'extrême droite de l'axe, repère creux."
+   }
+  }
+ },
+ "entrees": [
+  {
+   "id": "rn-assistants-le-pen",
+   "personne": "Marine Le Pen",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "rn",
+    "role_au_moment_des_faits": "dirigeante (présidente du FN) et députée européenne",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2004-2016"
+   },
+   "affaire": "Assistants d'eurodéputés du FN",
+   "infractions": [
+    "détournement de fonds publics"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": {
+    "date": "2027-03-04",
+    "objet": "examen du pourvoi par la Cour de cassation, décision attendue environ quatre semaines après"
+   },
+   "etat": "condamnation_frappee_de_pourvoi",
+   "definitif": false,
+   "parcours": [
+    {
+     "date": "2025-03-31",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "4 ans d'emprisonnement dont 2 ferme, 100 000 € d'amende, 5 ans d'inéligibilité avec exécution provisoire"
+    },
+    {
+     "date": "2026-07-07",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": "3 ans d'emprisonnement dont 1 an ferme aménageable sous bracelet électronique, 100 000 € d'amende, 45 mois d'inéligibilité dont 30 avec sursis"
+    },
+    {
+     "date": "2027-03-04",
+     "juridiction": "Cour de cassation",
+     "issue": "audience prévue (pourvoi suspensif)",
+     "peine": null
+    }
+   ],
+   "resume": "Reconnue coupable en appel de détournement de fonds publics européens, aux côtés de dix autres cadres du parti. Elle s'est pourvue en cassation ; le pourvoi suspend la peine. Audience fixée au 4 mars 2027.",
+   "reponse": "Conteste les faits et a formé un pourvoi en cassation.",
+   "citations": [
+    {
+     "texte": "Déclarée coupable de détournement de fonds publics européens, aux côtés de dix autres cadres du parti d'extrême droite, Marine Le Pen a écopé, en appel , de trois ans de prison, dont un an ferme aménageable sous bracelet électronique, d'une amende de 100 000 euros et d'une peine d'inéligibilité de 45 mois, dont 15 mois ferme et 30 mois avec sursis. Mais elle a immédiatement annoncé se pourvoir en cassation, ce qui suspend sa peine le temps que cet ultime recours en droit français soit examiné.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+      "titre": "Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate après la décision de la Cour de cassation",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Source du rôle au moment des faits (présidente du FN depuis 2011, eurodéputée) : à citer depuis une page lue.",
+    "Peine de première instance reprise de la recherche, page non encore lue."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "rn-assistants-personne-morale",
+   "personne": "Rassemblement national (ex-Front national)",
+   "type_personne": "personne_morale",
+   "rattachement": {
+    "parti": "rn",
+    "role_au_moment_des_faits": "le parti lui-même",
+    "role_etabli_par": "decision",
+    "periode_des_faits": "2004-2016"
+   },
+   "affaire": "Assistants d'eurodéputés du FN",
+   "infractions": [
+    "complicité et recel de détournement de fonds publics"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2025-03-31",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "2 M€ d'amende dont 1 M€ avec sursis"
+    },
+    {
+     "date": "2026-07-07",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": "2 M€ d'amende dont 1 M€ avec sursis (peine confirmée)"
+    }
+   ],
+   "resume": "Le parti, jugé comme personne morale, est condamné en appel à la même amende qu'en première instance. Un éventuel pourvoi du parti n'a pas été trouvé.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Franceinfo revient en détail sur ces condamnations, qui s'ajoutent à celle du parti, jugé en tant que personne morale. Le RN est condamné, comme en première instance, à une amende de 2 millions d'euros, dont 1 million d'euros avec sursis.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+      "titre": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-07-07"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Le RN s'est-il pourvu en cassation ? Si non, la condamnation est définitive depuis juillet 2026."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "rn-assistants-odoul",
+   "personne": "Julien Odoul",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "rn",
+    "role_au_moment_des_faits": "assistant parlementaire de Marine Le Pen (staff)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2014-2016"
+   },
+   "affaire": "Assistants d'eurodéputés du FN",
+   "infractions": [
+    "recel de détournement de fonds publics (à préciser)"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2025-03-31",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "8 mois avec sursis"
+    },
+    {
+     "date": "2026-07-07",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": "8 mois d'emprisonnement avec sursis, 1 an d'inéligibilité avec sursis"
+    }
+   ],
+   "resume": "Ex-assistant parlementaire de Marine Le Pen, aujourd'hui député de l'Yonne et porte-parole du RN. Condamné en appel comme en première instance.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Julien Odoul, député de l'Yonne. La cour d'appel de Paris a condamné l'ex-assistant parlementaire de Marine Le Pen à huit mois de prison avec sursis, comme en première instance, et un an d'inéligibilité avec sursis.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+      "titre": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-07-07"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Qualification exacte retenue contre lui ; pourvoi éventuel.",
+    "Les 8 autres condamnés de ce dossier restent à saisir (Aliot, Gollnisch, Bay, Houssin…)."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "rn-kits-personne-morale",
+   "personne": "Rassemblement national (ex-Front national)",
+   "type_personne": "personne_morale",
+   "rattachement": {
+    "parti": "rn",
+    "role_au_moment_des_faits": "le parti lui-même",
+    "role_etabli_par": "decision",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Kits de campagne des législatives 2012 (affaire « Jeanne »)",
+   "infractions": [
+    "recel d'abus de biens sociaux"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2023-03",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation (relaxe pour escroquerie)",
+     "peine": "250 000 € d'amende"
+    },
+    {
+     "date": "2024-06-19",
+     "juridiction": "Cour de cassation",
+     "issue": "rejet du pourvoi",
+     "peine": null
+    }
+   ],
+   "resume": "Kits électoraux vendus aux candidats du FN par le micro-parti Jeanne et fournis par la société Riwal. Le RN, relaxé pour escroquerie, est condamné pour recel d'abus de biens sociaux ; condamnation définitive.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Jugé en appel pour recel d'abus de biens sociaux en mars 2023, le RN avait été condamné à une amende de 250 000 euros . Cette condamnation est désormais définitive.",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/la-cour-de-cassation-valide-la-condamnation-du-rn-dans-l-affaire-des-kits-de-campagne_6613695.html",
+      "titre": "La Cour de cassation valide la condamnation du RN dans l'affaire des kits de campagne",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2024-06-19"
+     }
+    }
+   ],
+   "a_verifier": [],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "rn-kits-chatillon",
+   "personne": "Frédéric Chatillon",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "rn",
+    "role_au_moment_des_faits": "prestataire (dirigeant de la société Riwal, fournisseur des kits)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Kits de campagne des législatives 2012 (affaire « Jeanne »)",
+   "infractions": [
+    "à préciser (escroquerie, abus de biens sociaux…)"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2024",
+     "juridiction": "Cour de cassation",
+     "issue": "condamnation devenue définitive",
+     "peine": null
+    }
+   ],
+   "resume": "Prestataire historique en communication du parti, définitivement condamné en 2024 dans l'affaire des kits de campagne.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Frédéric Chatillon , ami de jeunesse de Marine Le Pen – avec qui la candidate à la présidentielle dit avoir rompu – prestataire historique en communication du RN, a déjà été définitivement condamné en 2024 pour une affaire de kits de campagne remontant aux élections législatives de 2012.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html",
+      "titre": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12-04"
+     }
+    },
+    {
+     "texte": "fournis par la société de communication Riwal, dirigée par Frédéric Chatillon",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/la-cour-de-cassation-valide-la-condamnation-du-rn-dans-l-affaire-des-kits-de-campagne_6613695.html",
+      "titre": "La Cour de cassation valide la condamnation du RN dans l'affaire des kits de campagne",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2024-06-19"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Infractions et peine exactes : à lire dans une source qui les détaille."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "rn-frais-campagne-2022-2024",
+   "personne": "Frédéric Chatillon et Axel Loustau",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "rn",
+    "role_au_moment_des_faits": "prestataires de campagne",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2022-2024"
+   },
+   "affaire": "Frais des campagnes RN 2022 et 2024",
+   "infractions": [
+    "détournement de fonds publics en bande organisée",
+    "escroqueries au préjudice d'une personne publique",
+    "blanchiment en bande organisée"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "instruction en cours"
+   },
+   "etat": "mise_en_examen",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2026-12-04",
+     "juridiction": "Juges d'instruction, Paris",
+     "issue": "mise en examen, contrôle judiciaire",
+     "peine": null
+    }
+   ],
+   "resume": "Mis en examen pour des soupçons de surfacturations lors des campagnes présidentielle 2022 et législatives 2024 du RN. Ils sont présumés innocents ; le parti n'est pas mis en cause à ce stade dans la source lue.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Ils ont notamment été mis en examen des chefs de \"détournement de fonds publics en bande organisée\", \"escroqueries au préjudice d'une personne publique\" et \"blanchiment en bande organisée\", selon la même source.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html",
+      "titre": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12-04"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Le lien de prestataire en 2022-2024 est-il établi par la source ? Elle parle d'« anciens proches » et de « prestataire historique »."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "lr-bygmalion-sarkozy",
+   "personne": "Nicolas Sarkozy",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "candidat de l'UMP à la présidentielle 2012",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "financement illégal de campagne électorale"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2024-02-14",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": "1 an d'emprisonnement dont 6 mois ferme"
+    },
+    {
+     "date": "2025-11-26",
+     "juridiction": "Cour de cassation",
+     "issue": "rejet du pourvoi",
+     "peine": null
+    }
+   ],
+   "resume": "Dépenses de campagne de près de 43 M€ pour un plafond de 22,5 M€ ; une grande partie imputée à l'UMP par des conventions fictives. Condamné comme candidat bénéficiaire.",
+   "reponse": "A contesté « vigoureusement toute responsabilité pénale », dénonçant des « fables » et des « mensonges ».",
+   "citations": [
+    {
+     "texte": "Cette décision rend ainsi définitive sa condamnation pour le financement illégal de sa seconde campagne présidentielle, en 2012, qu'il avait perdue face à François Hollande.",
+     "source": {
+      "url": "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/affaire-bygmalion-nicolas-sarkozy-definitivement-condamne-pour-le-financement-illegal-de-sa-campagne-presidentielle-de-2012-apres-le-rejet-de-son-pourvoi-en-cassation_7638986.html",
+      "titre": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné pour le financement illégal de sa campagne de 2012, après le rejet de son pourvoi en cassation",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-11-26"
+     }
+    },
+    {
+     "texte": "Une grosse partie du coût des meetings avait été imputée à son parti, l'UMP (devenu depuis Les Républicains), sous couvert de conventions fictives.",
+     "source": {
+      "url": "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/affaire-bygmalion-nicolas-sarkozy-definitivement-condamne-pour-le-financement-illegal-de-sa-campagne-presidentielle-de-2012-apres-le-rejet-de-son-pourvoi-en-cassation_7638986.html",
+      "titre": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné pour le financement illégal de sa campagne de 2012, après le rejet de son pourvoi en cassation",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-11-26"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Les autres condamnés (directeur de campagne, dirigeants de l'UMP, cadres de Bygmalion = prestataire) restent à saisir."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "lr-ecoutes-sarkozy",
+   "personne": "Nicolas Sarkozy",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "ancien président de la République, membre de l'UMP (rôle partisan en 2014 à établir)",
+    "role_etabli_par": "a_etablir",
+    "periode_des_faits": "2014"
+   },
+   "affaire": "Écoutes (« Paul Bismuth »)",
+   "infractions": [
+    "corruption",
+    "trafic d'influence"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2024-12",
+     "juridiction": "Cour de cassation",
+     "issue": "condamnation rendue définitive",
+     "peine": "1 an d'emprisonnement ferme sous bracelet électronique"
+    }
+   ],
+   "resume": "Condamnation définitive pour corruption et trafic d'influence ; il a porté le bracelet de février à mai 2025 et saisi la CEDH.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Il y a près d'un an, la Cour de cassation a rendu définitive sa condamnation à un an d'emprisonnement ferme sous bracelet électronique pour corruption et trafic d'influence dans l'affaire des écoutes, également appelée affaire \"Paul Bismuth\".",
+     "source": {
+      "url": "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/affaire-bygmalion-nicolas-sarkozy-definitivement-condamne-pour-le-financement-illegal-de-sa-campagne-presidentielle-de-2012-apres-le-rejet-de-son-pourvoi-en-cassation_7638986.html",
+      "titre": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné pour le financement illégal de sa campagne de 2012, après le rejet de son pourvoi en cassation",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-11-26"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Rattachement : quel rôle à l'UMP au moment des faits (début 2014) ? Sans source, l'entrée n'est pas publiable sous LR."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "lr-libye-sarkozy",
+   "personne": "Nicolas Sarkozy",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "candidat de l'UMP à la présidentielle 2007",
+    "role_etabli_par": "a_etablir",
+    "periode_des_faits": "2005-2007"
+   },
+   "affaire": "Financement libyen de la campagne 2007",
+   "infractions": [
+    "association de malfaiteurs"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "arrêt de la Cour de cassation (plus d'un an selon Public Sénat)"
+   },
+   "etat": "condamnation_frappee_de_pourvoi",
+   "definitif": false,
+   "parcours": [
+    {
+     "date": "2025-09-25",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "5 ans d'emprisonnement"
+    },
+    {
+     "date": "2026-11-30",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation (relaxe pour corruption, financement illégal, recel)",
+     "peine": "5 ans d'emprisonnement, 100 000 € d'amende, 5 ans d'inéligibilité"
+    },
+    {
+     "date": null,
+     "juridiction": "Cour de cassation",
+     "issue": "pourvoi formé (suspensif)",
+     "peine": null
+    }
+   ],
+   "resume": "Condamné en appel pour association de malfaiteurs, relaxé des autres chefs. Pourvoi en cassation, suspensif.",
+   "reponse": "Clame son innocence.",
+   "citations": [
+    {
+     "texte": "L'ex-président de la République a été condamné lundi à une peine de cinq ans de prison ferme pour association de malfaiteurs, la même peine qu'en première instance. La cour d'appel confirme également l'amende de 100 000 euros et la peine de cinq ans d'inéligibilité prononcées à son encontre. Il a en revanche été relaxé pour financement illégal de campagne, recel de détournement de fonds publics libyens et corruption, comme en première instance .",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-claude-gueant-brice-hortefeux-eric-woerth-decouvrez-toutes-les-condamnations-en-appel-dans-l-affaire-des-soupcons-de-financement-libyen_8306877.html",
+      "titre": "Nicolas Sarkozy, Claude Guéant, Brice Hortefeux, Eric Woerth… Découvrez toutes les condamnations en appel dans l'affaire des soupçons de financement libyen",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "texte": "L’ancien chef de l’État, se pourvoit en cassation ont annoncé ses avocats, il évitera donc la prison dans l’attente de la décision de la Cour de cassation.",
+     "source": {
+      "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel",
+      "titre": "Affaire du financement libyen : condamné à cinq ans de prison en appel, Nicolas Sarkozy se pourvoit en cassation",
+      "editeur": "publicsenat.fr",
+      "type": "presse",
+      "date": "2026-11-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Citation établissant qu'il était candidat et président de l'UMP en 2007."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "lr-libye-gueant",
+   "personne": "Claude Guéant",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "directeur de campagne 2007",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2005-2007"
+   },
+   "affaire": "Financement libyen de la campagne 2007",
+   "infractions": [
+    "association de malfaiteurs"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2025-09-25",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "6 ans d'emprisonnement"
+    },
+    {
+     "date": "2026-11-30",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": "5 ans d'emprisonnement"
+    }
+   ],
+   "resume": "Ex-directeur de la campagne de 2007, condamné en appel pour association de malfaiteurs.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "L'ex-directeur de campagne de 2007 a été reconnu coupable d'association de malfaiteurs et condamné à cinq ans de prison par la cour d'appel de Paris.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-claude-gueant-brice-hortefeux-eric-woerth-decouvrez-toutes-les-condamnations-en-appel-dans-l-affaire-des-soupcons-de-financement-libyen_8306877.html",
+      "titre": "Nicolas Sarkozy, Claude Guéant, Brice Hortefeux, Eric Woerth… Découvrez toutes les condamnations en appel dans l'affaire des soupçons de financement libyen",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-11-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Pourvoi éventuel.",
+    "Campagne d'un candidat UMP : rattacher l'équipe de campagne au parti est une hypothèse (voir protocole, point 4)."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "lr-libye-hortefeux",
+   "personne": "Brice Hortefeux",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "ministre, proche du candidat (rôle partisan à établir)",
+    "role_etabli_par": "a_etablir",
+    "periode_des_faits": "2005"
+   },
+   "affaire": "Financement libyen de la campagne 2007",
+   "infractions": [
+    "association de malfaiteurs (à confirmer)"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2025-09-25",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "2 ans d'emprisonnement"
+    },
+    {
+     "date": "2026-11-30",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": "2 ans d'emprisonnement ferme, aménageables sous bracelet"
+    }
+   ],
+   "resume": "Condamné en appel à la même peine qu'en première instance ; affirme n'avoir jamais reçu d'argent à Tripoli en 2005.",
+   "reponse": "Dit avoir été victime « d'un piège ».",
+   "citations": [
+    {
+     "texte": "Il est condamné en appel à deux ans de prison ferme, la même peine que lors du premier procès.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-claude-gueant-brice-hortefeux-eric-woerth-decouvrez-toutes-les-condamnations-en-appel-dans-l-affaire-des-soupcons-de-financement-libyen_8306877.html",
+      "titre": "Nicolas Sarkozy, Claude Guéant, Brice Hortefeux, Eric Woerth… Découvrez toutes les condamnations en appel dans l'affaire des soupçons de financement libyen",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-11-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Infraction retenue en appel et rôle à l'UMP en 2005 (secrétaire général adjoint ?) à sourcer."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "lr-libye-woerth",
+   "personne": "Éric Woerth",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "trésorier de la campagne 2007 (aujourd'hui député Renaissance)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2007"
+   },
+   "affaire": "Financement libyen de la campagne 2007",
+   "infractions": [
+    "complicité de financement illégal de campagne"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2025-09-25",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "relaxe",
+     "peine": null
+    },
+    {
+     "date": "2026-11-30",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": "6 mois d'emprisonnement avec sursis"
+    }
+   ],
+   "resume": "Relaxé en première instance, condamné en appel sur appel du parquet. Rattaché au parti au moment des faits (UMP), non à son parti actuel.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Agé de 70 ans, l'ancien trésorier de la campagne de Nicolas Sarkozy en 2007, a été condamné à une peine de six mois de prison avec sursis pour complicité de financement illégal de campagne.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-claude-gueant-brice-hortefeux-eric-woerth-decouvrez-toutes-les-condamnations-en-appel-dans-l-affaire-des-soupcons-de-financement-libyen_8306877.html",
+      "titre": "Nicolas Sarkozy, Claude Guéant, Brice Hortefeux, Eric Woerth… Découvrez toutes les condamnations en appel dans l'affaire des soupçons de financement libyen",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-11-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Pourvoi éventuel."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "lr-emplois-fictifs-fillon",
+   "personne": "François Fillon",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "député (RPR puis UMP), candidat LR en 2017",
+    "role_etabli_par": "a_etablir",
+    "periode_des_faits": "1998-2013"
+   },
+   "affaire": "Emplois fictifs de Penelope Fillon",
+   "infractions": [
+    "détournement de fonds publics"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2024-04",
+     "juridiction": "Cour de cassation",
+     "issue": "culpabilité définitive, peine renvoyée",
+     "peine": null
+    },
+    {
+     "date": "2025-06-17",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "peine",
+     "peine": "4 ans avec sursis, 375 000 € d'amende, 5 ans d'inéligibilité"
+    },
+    {
+     "date": "2026-02-16",
+     "juridiction": null,
+     "issue": "désistement du pourvoi : peine définitive",
+     "peine": null
+    }
+   ],
+   "resume": "Culpabilité définitive depuis 2024, peine définitive depuis son désistement en février 2026.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Près de neuf ans plus tard, François Fillon se désiste de son pourvoi dans le dossier , rendant ainsi définitive la peine formulée en juin 2025 par la cour d'appel de Paris. Elle l'avait alors condamné à quatre ans de prison avec sursis , 375.000 euros d'amende et cinq ans d'inéligibilité.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/emplois-fictifs-francois-fillon-renonce-a-son-pourvoi-sa-peine-devient-definitive-5865183",
+      "titre": "Emplois fictifs : François Fillon renonce à son pourvoi, sa peine devient définitive",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2026-02-16"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Étiquette au moment des faits : citation à trouver.",
+    "Son épouse (salariée) et son suppléant ont aussi été condamnés : les inscrire comme « staff » ?"
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "modem-assistants-personnes-morales",
+   "personne": "MoDem et UDF",
+   "type_personne": "personne_morale",
+   "rattachement": {
+    "parti": "modem",
+    "role_au_moment_des_faits": "les partis eux-mêmes",
+    "role_etabli_par": "decision",
+    "periode_des_faits": "2005-2017"
+   },
+   "affaire": "Assistants d'eurodéputés du MoDem",
+   "infractions": [
+    "complicité et recel de détournement de fonds publics"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "fin du délai de pourvoi contre l'arrêt du 17 décembre 2026"
+   },
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2024-02-05",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": null
+    },
+    {
+     "date": "2026-12-17",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation partielle",
+     "peine": "200 000 € (MoDem) et 100 000 € (UDF) d'amende"
+    }
+   ],
+   "resume": "Les deux partis sont partiellement relaxés mais condamnés pour complicité et recel de détournement de fonds publics ; amendes moins lourdes qu'en première instance. Délai de pourvoi en cours à la date de vérification.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "L'UDF et le MoDem sont partiellement relaxés pour plusieurs contrats litigieux, mais condamnés tout de même pour complicité et recel de détournement de fonds publics. Les deux partis sont condamnés respectivement à 100 000 et 200 000 euros d'amende , 100 000 pour l'UDF, 200 000 pour le MoDem.",
+     "source": {
+      "url": "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/pau/proces-des-assistants-parlementaires-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-7785382",
+      "titre": "Procès des assistants parlementaires du MoDem : François Bayrou à nouveau relaxé en appel",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2026-12-17"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Période des faits à sourcer.",
+    "Six personnes physiques condamnées (dont Michel Mercier, ex-trésorier) restent à saisir."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "modem-assistants-bayrou",
+   "personne": "François Bayrou",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "modem",
+    "role_au_moment_des_faits": "président du MoDem",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2005-2017"
+   },
+   "affaire": "Assistants d'eurodéputés du MoDem",
+   "infractions": [
+    "complicité de détournement de fonds publics (poursuite)"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "relaxe",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2024-02-05",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "relaxe au bénéfice du doute",
+     "peine": null
+    },
+    {
+     "date": "2026-12-17",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "relaxe confirmée",
+     "peine": null
+    }
+   ],
+   "resume": "Relaxé en appel comme en première instance, pour « absence de preuves suffisantes ». Le parquet avait requis deux ans avec sursis. La cour a relevé un défaut de contrôle dans la gouvernance du parti.",
+   "reponse": "A salué une « victoire judiciaire » tout en déplorant un « gâchis » « en termes de réputation ».",
+   "citations": [
+    {
+     "texte": "La cour d'appel de Paris a rendu sa décision ce jeudi 17 décembre : François Bayrou est relaxé, comme en première instance, par \"l'absence de preuves suffisantes\" .",
+     "source": {
+      "url": "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/pau/proces-des-assistants-parlementaires-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-7785382",
+      "titre": "Procès des assistants parlementaires du MoDem : François Bayrou à nouveau relaxé en appel",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2026-12-17"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Pourvoi éventuel du parquet général."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "lfi-perquisition-melenchon",
+   "personne": "Jean-Luc Mélenchon",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lfi",
+    "role_au_moment_des_faits": "dirigeant de La France insoumise",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2018-10-16"
+   },
+   "affaire": "Perquisition au siège de LFI",
+   "infractions": [
+    "rébellion",
+    "provocation"
+   ],
+   "categorie": "atteinte_autorite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_premiere_instance_sans_appel_annonce",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2019-12-09",
+     "juridiction": "Tribunal correctionnel de Bobigny",
+     "issue": "condamnation",
+     "peine": "3 mois d'emprisonnement avec sursis, 8 000 € d'amende"
+    }
+   ],
+   "resume": "Condamné pour son attitude lors de la perquisition du siège de son mouvement. Quatre autres membres ou salariés ont reçu des amendes ; Alexis Corbière a été relaxé.",
+   "reponse": "« C'est un jugement politique » ; a annoncé ne pas faire appel.",
+   "citations": [
+    {
+     "texte": "Le leader de la France insoumise Jean-Luc Mélenchon a été condamné lundi à trois mois de prison avec sursis par le tribunal correctionnel de Bobigny pour rébellion et provocation lors de la perquisition agitée au siège de son mouvement en octobre 2018. Il a annoncé ne pas faire appel.",
+     "source": {
+      "url": "https://www.publicsenat.fr/actualites/politique/melenchon-condamne-a-trois-mois-avec-sursis-pour-la-perquisition-houleuse-a-lfi",
+      "titre": "Mélenchon condamné à trois mois avec sursis pour la perquisition houleuse à LFI",
+      "editeur": "publicsenat.fr",
+      "type": "presse",
+      "date": "2019-12-09"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Caractère définitif à confirmer (appel du parquet ?).",
+    "Les co-condamnés (Bompard, Lachaud, attachée de presse…) : à saisir ?"
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "lfi-violences-quatennens",
+   "personne": "Adrien Quatennens",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lfi",
+    "role_au_moment_des_faits": "député, coordinateur de LFI",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2022"
+   },
+   "affaire": "Violences conjugales",
+   "infractions": [
+    "violences sur conjoint",
+    "messages malveillants réitérés"
+   ],
+   "categorie": "violences",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2022-12-13",
+     "juridiction": "Tribunal correctionnel de Lille (plaider-coupable)",
+     "issue": "condamnation",
+     "peine": "4 mois d'emprisonnement avec sursis"
+    }
+   ],
+   "resume": "Condamné en comparution sur reconnaissance préalable de culpabilité pour une gifle et des SMS répétés ; il a reconnu les faits. Le groupe LFI l'a suspendu quatre mois.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "L'ancien numéro deux de la France Insoumise Adrien Quatennens a été condamné ce mardi à quatre mois de prison avec sursis pour une gifle à son épouse et des SMS répétés.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/violences-conjugales-adrien-quatennens-condamne-a-quatre-mois-de-prison-avec-sursis-9179470",
+      "titre": "Violences conjugales : Adrien Quatennens condamné à quatre mois de prison avec sursis",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2022-12-13"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Caractère définitif : très probable (faits reconnus, pas d'appel connu), mais aucune source lue ne le dit."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "lfi-documents-delogu",
+   "personne": "Sébastien Delogu",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lfi",
+    "role_au_moment_des_faits": "député LFI",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": null
+   },
+   "affaire": "Divulgation de documents privés d'un chef d'entreprise",
+   "infractions": [
+    "recel",
+    "divulgation d'informations personnelles"
+   ],
+   "categorie": "autre",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "procès en appel, date non connue"
+   },
+   "etat": "condamnation_frappee_d_appel",
+   "definitif": false,
+   "parcours": [
+    {
+     "date": "2026-12-11",
+     "juridiction": "Tribunal correctionnel de Marseille",
+     "issue": "condamnation",
+     "peine": "2 ans d'emprisonnement avec sursis, 1 an d'inéligibilité sans exécution immédiate"
+    }
+   ],
+   "resume": "Condamné pour avoir divulgué des documents privés dérobés à un chef d'entreprise lors d'un conflit social. Son avocat a annoncé un appel, suspensif.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Le député LFI Sébastien Delogu a été condamné ce vendredi à deux ans de prison avec sursis et une inéligibilité d'un an sans exécution immédiate pour avoir divulgué des documents privés, dérobés à un chef d'entreprise lors d'un conflit social.",
+     "source": {
+      "url": "https://www.ici.fr/provence-alpes-cote-d-azur/bouches-du-rhone-13/marseille/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-une-ineligibilite-d-un-an-7102008",
+      "titre": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et une inéligibilité d'un an",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2026-12-11"
+     }
+    },
+    {
+     "texte": "Son avocat a annoncé qu'il allait interjeter appel de ce jugement",
+     "source": {
+      "url": "https://www.ici.fr/provence-alpes-cote-d-azur/bouches-du-rhone-13/marseille/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-une-ineligibilite-d-un-an-7102008",
+      "titre": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et une inéligibilité d'un an",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2026-12-11"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Date des faits.",
+    "Condamnation de 2025 pour violences (blocus lycéen 2023) : à saisir."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "ps-fraude-cahuzac",
+   "personne": "Jérôme Cahuzac",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "ps",
+    "role_au_moment_des_faits": "membre du PS (exclu en 2013), député puis ministre du Budget",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "1992-2013"
+   },
+   "affaire": "Compte caché à l'étranger",
+   "infractions": [
+    "fraude fiscale",
+    "blanchiment de fraude fiscale"
+   ],
+   "categorie": "fraude_fiscale",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2016-12-08",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "3 ans ferme"
+    },
+    {
+     "date": "2018-05-15",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": "4 ans dont 2 avec sursis, 300 000 € d'amende, 5 ans d'inéligibilité"
+    }
+   ],
+   "resume": "Condamné en appel ; peine exécutée sous bracelet électronique, purgée depuis décembre 2020.",
+   "reponse": "Estime avoir « payé sa dette ».",
+   "citations": [
+    {
+     "texte": "L'avocat général avait requis contre l'ex-politique trois années de prison et cinq ans de privation de droits civiques.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/cahuzac/l-ancien-ministre-du-budget-jerome-cahuzac-est-condamne-en-appel-a-quatre-ans-de-prison-dont-deux-avec-sursis-pour-fraude-fiscale-et-blanchiment-de-fraude-fiscale_2753503.html",
+      "titre": "Jérôme Cahuzac condamné en appel à deux ans de prison ferme pour \"fraude fiscale\"",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2018-05-15"
+     }
+    },
+    {
+     "texte": "Jérôme Cahuzac avait été condamné pour fraude fiscale en 2018 à quatre ans de prison dont deux avec sursis, avant de bénéficier d'un aménagement de sa peine sous forme de bracelet électronique , échappant ainsi à la prison.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/cahuzac/video-jerome-cahuzac-estime-avoir-paye-sa-dette-et-n-espere-pas-un-bannissement-a-perpetuite-de-la-societe_4967430.html",
+      "titre": "VIDEO. Jérôme Cahuzac estime avoir \"payé sa dette\" et n'espère \"pas un bannissement à perpétuité\" de la société",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2022-02-17"
+     }
+    },
+    {
+     "texte": "Harlem Désir a annoncé ce matin que Jérôme Cahuzac était exclu du Parti Socialiste.",
+     "source": {
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/2013/03/20/un-compte-en-suisse-jerome-cahuzac-dans-la-tourmente-judiciaire-219573.html",
+      "titre": "Jérôme Cahuzac, exclu du Parti Socialiste",
+      "editeur": "france3-regions.franceinfo.fr",
+      "type": "presse",
+      "date": "2013-03-20"
+     }
+    }
+   ],
+   "a_verifier": [
+    "« Définitif » est déduit de l'exécution de la peine : à confirmer par une source explicite.",
+    "Réhabilitation légale : à vérifier (voir protocole, point 9)."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "ps-mutuelles-ferrand",
+   "personne": "Richard Ferrand",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "ps",
+    "role_au_moment_des_faits": "directeur général des Mutuelles de Bretagne ; membre du PS à l'époque (à sourcer), passé à LREM en 2016",
+    "role_etabli_par": "a_etablir",
+    "periode_des_faits": "2010-2012"
+   },
+   "affaire": "Mutuelles de Bretagne",
+   "infractions": [
+    "prise illégale d'intérêts (poursuite)"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "prescription",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2019",
+     "juridiction": "Juges d'instruction",
+     "issue": "mise en examen",
+     "peine": null
+    },
+    {
+     "date": "2022-10-05",
+     "juridiction": "Cour de cassation",
+     "issue": "prescription confirmée",
+     "peine": null
+    }
+   ],
+   "resume": "Faits jugés prescrits ; fin des poursuites sans jugement sur le fond. Ni condamnation ni relaxe.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "La Cour de cassation a confirmé, mercredi 5 octobre, la prescription pour le délit de \"prise illégale d'intérêts\" visant Richard Ferrand dans l'affaire des Mutuelles de Bretagne , ce qui devrait entraîner la fin des poursuites contre cet ancien pilier de la macronie, mis en examen depuis 2019 dans cette affaire.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/affaire-richard-ferrand/affaire-richard-ferrand-la-cour-de-cassation-confirme-la-prescription-dans-le-dossier-des-mutuelles-de-bretagne_5399044.html",
+      "titre": "Affaire Richard Ferrand : la Cour de cassation confirme la prescription dans le dossier des Mutuelles de Bretagne",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2022-10-05"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Non-lieu formel : à confirmer."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "reconquete-crepol-zemmour",
+   "personne": "Éric Zemmour",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "reconquete",
+    "role_au_moment_des_faits": "président de Reconquête",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2023-11-30"
+   },
+   "affaire": "Propos après le meurtre de Thomas à Crépol",
+   "infractions": [
+    "injure raciale"
+   ],
+   "categorie": "haine_discrimination",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "procès en appel, date non connue"
+   },
+   "etat": "condamnation_frappee_d_appel",
+   "definitif": false,
+   "parcours": [
+    {
+     "date": "2025-03-26",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "9 000 € d'amende"
+    }
+   ],
+   "resume": "Entrée reprise du registre « racisme » (fiche candidat), où elle a déjà été vérifiée. Appel annoncé, issue non trouvée.",
+   "reponse": "Conteste le caractère injurieux des propos.",
+   "citations": [
+    {
+     "texte": "Eric Zemmour est condamné par le tribunal correctionnel de Paris à 9.000 euros d'amende pour injure raciale.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/meurtre-de-thomas-a-crepol-eric-zemmour-condamne-pour-injure-raciale-4519526",
+      "titre": "Meurtre de Thomas à Crépol : Eric Zemmour condamné pour injure raciale",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2025-03-26"
+     }
+    },
+    {
+     "texte": "Dans une interview en direct sur RMC et BFMTV le 30 novembre 2023, le président de Reconquête avait opposé deux France.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/meurtre-de-thomas-a-crepol-eric-zemmour-condamne-pour-injure-raciale-4519526",
+      "titre": "Meurtre de Thomas à Crépol : Eric Zemmour condamné pour injure raciale",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2025-03-26"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Issue de l'appel à rechercher."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "reconquete-eric-zemmour-ra-01",
+   "personne": "Éric Zemmour",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "reconquete",
+    "role_au_moment_des_faits": "fondateur et président de Reconquête (faits antérieurs à la fondation, décembre 2021)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2010-03-06"
+   },
+   "affaire": "Registre « racisme » de la fiche candidat : eric-zemmour-ra-01",
+   "infractions": [
+    "Tribunal correctionnel de Paris, février 2011 : provocation à la discrimination raciale (franceinfo écrit aussi « provocation à la haine raciale »)"
+   ],
+   "categorie": "haine_discrimination",
+   "anterieur_au_parti": true,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [],
+   "resume": "Le 6 mars 2010, sur Canal+ (« Salut les Terriens »), il déclare à propos des contrôles d'identité : « la plupart des trafiquants sont noirs et arabes, c'est comme ça, c'est un fait » ; le même jour, sur France Ô, il dit que les employeurs « ont le droit » de refuser des Arabes ou des Noirs. En février 2011, le tribunal correctionnel de Paris le condamne dans ces deux procédures à des amendes avec sursis et le relaxe du chef de diffamation. Il n'a pas fait appel.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "En février 2011, le tribunal correctionnel de Paris condamne Eric Zemmour dans deux procédures pour \"provocation à la haine raciale\". Il écope de 2 000 euros d'amende avec sursis.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/candidature-d-eric-zemmour-a-la-presidentielle-on-fait-le-point-sur-les-procedures-judiciaires-contre-le-polemiste_4855861.html",
+      "titre": "Candidature d'Eric Zemmour à la présidentielle : on fait le point sur les procédures judiciaires contre le polémiste",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2021-12-01"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Date exacte de chaque décision à reporter dans « parcours »."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "reconquete-eric-zemmour-ra-02",
+   "personne": "Éric Zemmour",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "reconquete",
+    "role_au_moment_des_faits": "fondateur et président de Reconquête (faits antérieurs à la fondation, décembre 2021)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2016-09-06"
+   },
+   "affaire": "Registre « racisme » de la fiche candidat : eric-zemmour-ra-02",
+   "infractions": [
+    "Cour d'appel de Paris, confirmée par la Cour de cassation (2019) : provocation à la haine religieuse envers les musulmans"
+   ],
+   "categorie": "haine_discrimination",
+   "anterieur_au_parti": true,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [],
+   "resume": "En septembre 2016, dans « C à vous » (France 5), il affirme que la France vit « depuis trente ans une invasion », qu'une « lutte pour islamiser un territoire » se joue dans les banlieues et qu'il faut donner aux musulmans « le choix entre l'islam et la France ». Condamné en première instance en 2017 puis en appel à 3 000 euros d'amende ; pourvoi rejeté par la Cour de cassation (décision connue le 19 septembre 2019) ; sa requête devant la Cour européenne des droits de l'homme a été rejetée le 20 décembre 2022.",
+   "reponse": "Il a saisi la Cour européenne des droits de l'homme en estimant que la France violait sa liberté d'expression ; la Cour l'a débouté en décembre 2022.",
+   "citations": [
+    {
+     "texte": "Eric Zemmour est définitivement condamné à 3 000 euros d'amende pour provocation à la haine religieuse. Son pourvoi en cassation a été rejeté, selon une décision consultée par l'AFP jeudi 19 septembre.",
+     "source": {
+      "url": "https://www.franceinfo.fr/societe/justice/eric-zemmour-definitivement-condamne-pour-des-propos-anti-musulmans_3623557.html",
+      "titre": "Eric Zemmour définitivement condamné pour des propos anti-musulmans",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2019-09-19"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Date exacte de chaque décision à reporter dans « parcours »."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "reconquete-eric-zemmour-ra-03",
+   "personne": "Éric Zemmour",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "reconquete",
+    "role_au_moment_des_faits": "fondateur et président de Reconquête (faits antérieurs à la fondation, décembre 2021)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2019-09"
+   },
+   "affaire": "Registre « racisme » de la fiche candidat : eric-zemmour-ra-03",
+   "infractions": [
+    "Cour d'appel de Paris (22 février 2024), confirmée par la Cour de cassation : provocation publique à la haine ou à la violence et injure publique à raison de l'origine, de l'ethnie, de la nation, de la race ou de la religion"
+   ],
+   "categorie": "haine_discrimination",
+   "anterieur_au_parti": true,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [],
+   "resume": "Discours à la « Convention de la droite » (septembre 2019) sur l'islam et l'immigration. Condamné par le tribunal correctionnel de Paris en septembre 2020, relaxé en appel en septembre 2021, relaxe cassée en février 2023 ; la cour d'appel de Paris le condamne le 22 février 2024 à 15 000 euros d'amende ; pourvoi rejeté par la Cour de cassation le 16 septembre 2025.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "La Cour de Cassation a rejeté le pourvoi formé par Éric Zemmour, confirmant ainsi la décision de la Cour d’appel de Paris prononcée le 22 février 2024.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-des-propos-racistes-en-2019_7497130.html",
+      "titre": "Éric Zemmour définitivement condamné pour des propos racistes en 2019",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-09-17"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Date exacte de chaque décision à reporter dans « parcours »."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "reconquete-eric-zemmour-ra-04",
+   "personne": "Éric Zemmour",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "reconquete",
+    "role_au_moment_des_faits": "fondateur et président de Reconquête (faits antérieurs à la fondation, décembre 2021)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2020-09"
+   },
+   "affaire": "Registre « racisme » de la fiche candidat : eric-zemmour-ra-04",
+   "infractions": [
+    "Cour d'appel de Paris (septembre 2024), confirmée par la Cour de cassation : complicité d'injure publique et de provocation à la haine"
+   ],
+   "categorie": "haine_discrimination",
+   "anterieur_au_parti": true,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [],
+   "resume": "En septembre 2020 sur CNews, il dit des mineurs étrangers isolés : « ils n'ont rien à faire ici, ils sont voleurs, ils sont assassins, ils sont violeurs, c'est tout ce qu'ils sont ». Condamné par le tribunal correctionnel de Paris en janvier 2022, puis par la cour d'appel de Paris en septembre 2024 à 100 jours-amende de 100 euros (10 000 euros) ; pourvoi rejeté par la Cour de cassation le 2 décembre 2025.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "La Cour de cassation a rejeté le pourvoi d'Eric Zemmour contre sa condamnation pour complicité d'injure publique et de provocation à la haine après ses propos sur les mineurs isolés tenus en 2020 sur CNews , la rendant définitive, mardi 2 décembre.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-a-ete-definitivement-condamne-pour-complicite-de-provocation-a-la-haine-apres-ses-propos-tenus-sur-des-mineurs-isoles_7653920.html",
+      "titre": "Eric Zemmour définitivement condamné pour complicité de provocation à la haine, après ses propos sur des mineurs isolés",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-12-02"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Date exacte de chaque décision à reporter dans « parcours »."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "reconquete-eric-zemmour-ra-05",
+   "personne": "Éric Zemmour",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "reconquete",
+    "role_au_moment_des_faits": "fondateur et président de Reconquête (faits antérieurs à la fondation, décembre 2021)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2018"
+   },
+   "affaire": "Registre « racisme » de la fiche candidat : eric-zemmour-ra-05",
+   "infractions": [
+    "Cour d'appel de Paris (28 mars 2024), confirmée par la Cour de cassation (2 septembre 2025) : injure publique en raison de l'origine, l'ethnie, la nation, la race ou la religion"
+   ],
+   "categorie": "haine_discrimination",
+   "anterieur_au_parti": true,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [],
+   "resume": "En 2018, il qualifie le prénom de la chroniqueuse Hapsatou Sy d'« insulte à la France ». Condamné par le tribunal correctionnel de Paris en janvier 2023 à 4 000 euros d'amende ; condamnation confirmée par la cour d'appel de Paris le 28 mars 2024. Son pourvoi est rejeté par la Cour de cassation le 2 septembre 2025 : la condamnation est définitive.",
+   "reponse": "Dans un communiqué, il a dénoncé « ces juges politisés (qui) veulent (le) condamner pour intimider les Français » et annoncé un pourvoi en cassation.",
+   "citations": [
+    {
+     "texte": "Eric Zemmour a été condamné jeudi 28 mars par la cour d'appel de Paris pour injure à caractère raciste, pour avoir qualifié en 2018 le prénom de l'ex-chroniqueuse du groupe Canal+ Hapsatou Sy d' \"insulte à la France\"",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/confirmation-en-appel-de-la-condamnation-d-eric-zemmour-pour-injure-raciste-envers-hapsatou-sy_6453914.html",
+      "titre": "Confirmation en appel de la condamnation d'Eric Zemmour pour injure raciste envers Hapsatou Sy",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2024-03-28"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Date exacte de chaque décision à reporter dans « parcours »."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "reconquete-eric-zemmour-ra-07",
+   "personne": "Éric Zemmour",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "reconquete",
+    "role_au_moment_des_faits": "président de Reconquête",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2022-01-26"
+   },
+   "affaire": "Registre « racisme » de la fiche candidat : eric-zemmour-ra-07",
+   "infractions": [
+    "Tribunal correctionnel de Paris, 17e chambre (2 juillet 2025) : relaxe, les propos « ne répondent pas aux caractéristiques du délit de provocation à la haine »"
+   ],
+   "categorie": "haine_discrimination",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "relaxe",
+   "definitif": null,
+   "parcours": [],
+   "resume": "Le 26 janvier 2022 sur Public Sénat, il affirme que « si nous avons une délinquance aussi explosive, c'est à cause de l'immigration » et répond « Oui. En tout cas des immigrés ou enfants d'immigrés » à la question de savoir s'il n'y a que des immigrés qui sont délinquants. Poursuivi pour provocation à la haine en raison de l'origine, il est relaxé par le tribunal correctionnel de Paris le 2 juillet 2025. Aucune information sur un éventuel appel n'a été trouvée.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Le tribunal correctionnel de Paris a relaxé mercredi 2 juillet le président du parti d'extrême droite Reconquête. Il était poursuivi pour provocation à la haine en raison de l'origine, à la suite de propos tenus en 2022 liant immigration et délinquance.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/poursuivi-pour-provocation-a-la-haine-en-raison-de-l-origine-eric-zemmour-relaxe_7350891.html",
+      "titre": "Poursuivi pour provocation à la haine en raison de l'origine, Eric Zemmour est relaxé",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-07-02"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Date exacte de chaque décision à reporter dans « parcours »."
+   ],
+   "verifie_le": "2026-12-21"
+  },
+  {
+   "id": "reconquete-eric-zemmour-as-01",
+   "personne": "Éric Zemmour",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "reconquete",
+    "role_au_moment_des_faits": "fondateur et président de Reconquête (faits antérieurs à la fondation, décembre 2021)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2026-11-24"
+   },
+   "affaire": "Registre « antisemitisme » de la fiche candidat : eric-zemmour-as-01",
+   "infractions": [
+    "Cour d'appel de Paris (2 avril 2025), condamnation pour contestation de crime contre l'humanité ; pourvoi rejeté par la Cour de cassation (24 novembre 2026)"
+   ],
+   "categorie": "haine_discrimination",
+   "anterieur_au_parti": true,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [],
+   "resume": "La Cour de cassation rejette le 24 novembre 2026 le pourvoi d'Éric Zemmour : sa condamnation pour contestation de crime contre l'humanité devient définitive. Elle porte sur des propos du 21 octobre 2019 sur CNews, où il soutenait que le maréchal Pétain avait « sauvé les juifs français ». Il avait été relaxé en 2021 puis en appel en 2022, relaxe annulée par la Cour de cassation, avant d'être condamné à 10 000 euros d'amende par la cour d'appel de Paris en avril 2025.",
+   "reponse": "Après l'arrêt d'appel d'avril 2025, il a affirmé n'avoir « à aucun moment souhaité \"défendre Pétain\" » ni « minimiser l'ampleur du massacre des Juifs pendant la Seconde Guerre mondiale », et dénoncé un procès fait « pour des raisons politiques ».",
+   "citations": [
+    {
+     "texte": "La Cour de cassation a rejeté , mardi 24 novembre, le pourvoi d'Eric Zemmour, qui est donc définitivement condamné pour \"contestation de crime contre l'humanité\", après avoir déclaré que le maréchal Pétain \"avait sauvé les juifs français\" durant la Seconde Guerre mondiale.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-contestation-de-l-existence-de-crime-contre-l-humanite-apres-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_8297988.html",
+      "titre": "Eric Zemmour définitivement condamné pour \"contestation de l'existence de crime contre l'humanité\" après avoir affirmé que le maréchal Pétain \"avait sauvé les juifs français\"",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-11-24"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Date exacte de chaque décision à reporter dans « parcours »."
+   ],
+   "verifie_le": "2026-12-21"
+  }
+ ],
+ "ecartees": [
+  {
+   "personne": "Jean-Vincent Placé",
+   "affaire": "Agressions sexuelles (faits vers 2016-2017)",
+   "etat": "condamnation_frappee_d_appel",
+   "date_decision": "2026-12-10",
+   "motif": "Rattachement non établi : la source le dit « ancien numéro deux d'EELV », mais il avait quitté ce parti avant les faits (à vérifier). Sans parti établi au moment des faits, l'entrée ne peut être rattachée.",
+   "citation": "l'ancien secrétaire d'État écologiste Jean-Vincent Placé a été condamné jeudi 10 décembre à Paris à deux ans de prison, dont huit mois sous bracelet électronique, pour avoir agressé sexuellement deux femmes, dont une proche collaboratrice.",
+   "source": {
+    "url": "https://www.franceinfo.fr/faits-divers/justice-proces/jean-vincent-place-condamne-a-huit-mois-sous-bracelet-pour-agressions-sexuelles-sur-deux-femmes-l-ancien-elu-ecologiste-fait-appel_8323644.html",
+    "titre": "Jean-Vincent Placé condamné à huit mois sous bracelet électronique pour agressions sexuelles sur deux femmes, l'ancien élu écologiste fait appel",
+    "editeur": "franceinfo.fr",
+    "type": "presse",
+    "date": "2026-12-10"
+   }
+  },
+  {
+   "personne": "Éric Dupond-Moretti",
+   "affaire": "Prise illégale d'intérêts (CJR, relaxe définitive 2023)",
+   "motif": "Ministre sans fonction partisane établie au moment des faits : hors périmètre « parti ». Page non lue.",
+   "source": null
+  }
+ ]
+}
