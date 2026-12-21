@@ -6,7 +6,7 @@
 2. `passe_a_<leg>.csv` (Claude Opus, consigne `../consignes/consigne_A.md`) et
    `passe_b_<leg>.csv` (Claude Sonnet, consigne `../consignes/consigne_B.md`, ordre inverse) :
    deux codages automatiques indépendants, chacun fait dans des sessions neuves qui ne
-   voyaient que le fichier masqué, par lots de 120 extraits (60 pour les lots refaits).
+   voyaient que le fichier masqué, par lots de 120 extraits pour la 17e (60 pour les lots refaits), de 80 pour la 15e.
    Jamais modifiés après dépôt.
 3. `accord_<leg>.json` : accord entre les deux passes avant arbitrage (test 1 de la grille).
 4. `a_arbitrer_<leg>.csv` : extraits soumis à Florent, à savoir tous les désaccords et les
@@ -22,3 +22,13 @@ Incident de la 17e, passe B : trois lots (08, 10, 11) avaient été codés en bl
 raison générique répétée, sans lecture réelle de chaque extrait. Ils ont été écartés avant
 toute comparaison et recodés en lots de 60 avec une consigne qui interdit tout codage
 automatique.
+
+Incident de la 15e, passe A : le lot 12 rendu ne correspondait pas au lot (78 lignes, ids
+dans un autre ordre). Il a été écarté avant toute comparaison et recodé en entier. Les
+autres lots des deux passes ont été vérifiés : mêmes ids, même ordre, une raison propre à
+chaque extrait.
+
+Fuites du masquage relevées par les codeurs de la 15e : quelques noms restent en clair
+(« M'jid El Guerrab », nom avec apostrophe ; « Olivia Grégoire » ; un prénom seul,
+« Jean-Luc », en interjection). Les extraits concernés sont marqués `reconnu` = 1. À
+corriger dans `construire_masque` pour la prochaine extraction.
