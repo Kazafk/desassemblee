@@ -122,7 +122,7 @@ SENAT_META = {
         "name": "Rassemblement démocratique et social européen",
         "name_short": "RDSE",
         "color": "#C9A227",
-        "family": "divers_gauche",
+        "family": "divers_centre",
         "order": 4.5,
     },
     "renaissance": {"name": "RDPI (Renaissance, ex-LREM)", "name_short": "RDPI"},

@@ -52,7 +52,7 @@ const AXIS_Y_LABELS = {
 // Blocs politiques pour le filtre rapide (champ family de scores.json)
 const FAMILY_BLOCS = {
   gauche: ["gauche_radicale", "gauche", "centre_gauche", "divers_gauche"],
-  centre: ["centre", "centre_droit"],
+  centre: ["centre", "centre_droit", "divers_centre"],
   droite: ["droite", "droite_radicale"],
 };
 
