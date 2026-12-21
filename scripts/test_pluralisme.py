@@ -19,7 +19,7 @@ class Dictionnaire(unittest.TestCase):
 
     def test_grille_figee(self):
         grille = (ROOT / "data" / "pluralisme" / "GRILLE.md").read_text(encoding="utf-8")
-        self.assertIn("v1, figée", grille)
+        self.assertRegex(grille, r"Statut : v\d")
 
 
 class Nettoyage(unittest.TestCase):

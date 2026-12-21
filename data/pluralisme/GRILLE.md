@@ -1,8 +1,10 @@
 # Grille de l'indicateur anti-pluralisme (chapitre III)
 
-> **Statut : v1, figée le 21/12/2026**, validée par Florent avant tout calcul.
-> Ce commit, dont le message commence par `Grille figée`, vaut pré-enregistrement.
-> Toute modification ultérieure crée une version v2, publiée à côté de celle-ci (règle 2).
+> **Statut : v2, brouillon** (21/12/2026). La v1, figée le 21/12/2026 (commit `851971c`),
+> prévoyait un double codage complet par Claude et Florent. Abandonnée avant tout calcul
+> pour une raison de charge (plus de 100 heures de codage humain), elle n'a produit aucun
+> résultat. La v2 ne change que la procédure de codage et le test d'accord ; elle sera figée
+> par un commit `Grille figée : v2` avant tout calcul de note.
 
 Ce document fixe les règles de l'indicateur. Il s'applique à toute mise à jour, faite à
 la main ou par un agent, comme `data/presidentielle/PROTOCOLE.md` pour le chapitre II.
@@ -178,14 +180,28 @@ seule caractéristique ?*
   personnes, de groupes et de partis cités sont remplacés par `[ORATEUR]`, `[PERSONNE]`,
   `[GROUPE]` ou `[PARTI]`. Les mentions de bancs (« sur les bancs du groupe RN ») sont
   retirées. L'ordre des extraits est tiré au sort, avec une graine publiée.
-- **Deux codeurs indépendants.** Claude et Florent codent chacun **tous** les extraits,
-  sans se concerter ni voir le codage de l'autre. Chacun dépose son codage dans un
-  fichier séparé (`codage/claude.csv`, `codage/florent.csv`) avant toute comparaison.
-- **Comparaison.** L'accord est mesuré (test 1), puis les désaccords sont discutés un par
-  un. La décision finale et sa raison sont consignées dans `codage/final.csv`.
-  Les codages initiaux ne sont jamais modifiés après dépôt.
-- **Contrôle du masquage.** Avant de coder, chaque codeur note les extraits où il
-  reconnaît l'orateur ou son groupe malgré le masquage. Leur part est publiée.
+- **Deux codages automatiques indépendants.** Chaque extrait masqué est codé deux fois,
+  par deux modèles d'IA différents, chacun dans des sessions neuves qui ne voient que le
+  fichier masqué (`codage/a_coder_<leg>.csv`) et cette grille :
+  - **passe A** (Claude Opus) : la question du critère telle qu'écrite ci-dessus, extraits
+    dans l'ordre du tirage ;
+  - **passe B** (Claude Sonnet) : consigne reformulée, qui demande d'abord qui vise qui et
+    avec quels mots, puis la réponse ; extraits dans l'ordre inverse.
+  Chaque passe dépose son fichier (`codage/passe_a_<leg>.csv`, `codage/passe_b_<leg>.csv`)
+  avant toute comparaison ; ils ne sont plus jamais modifiés.
+- **Arbitrage humain.** Florent tranche, à l'aveugle, chaque extrait où les deux passes
+  divergent ou où l'une répond `incertain`. Il ne voit pas laquelle des deux passes a
+  répondu quoi.
+- **Contrôle des accords.** Comme deux modèles d'une même famille peuvent partager les mêmes
+  biais, Florent recode aussi, à l'aveugle, 100 extraits tirés au sort parmi ceux où les deux
+  passes sont d'accord (test 1b).
+- **Décision finale.** Accord des deux passes, sinon décision de Florent, consignée avec sa
+  raison dans `codage/final_<leg>.csv`.
+- **Contrôle du masquage.** Chaque codeur, passe automatique comme arbitre, signale les
+  extraits où il reconnaît l'orateur ou son groupe malgré le masquage. Leur part est publiée.
+- **Limite connue.** Claude a écrit le script d'extraction et a vu une vingtaine d'extraits
+  non masqués pendant sa mise au point ; les passes de codage tournent dans des sessions
+  qui n'ont pas cet historique.
 
 ## Calcul
 
@@ -210,8 +226,10 @@ seule caractéristique ?*
 Un critère n'est publié que s'il passe les cinq tests. Les résultats sont publiés, réussis
 ou non, dans `docs/pluralisme/data/tests.json`.
 
-1. **Accord entre codeurs** : alpha de Krippendorff ≥ 0,67 entre le codage de Claude et
-   celui de Florent, par critère, avant discussion des désaccords.
+1. **Accord entre codeurs** : alpha de Krippendorff ≥ 0,67 entre les passes A et B, par
+   critère, avant arbitrage. **1b.** Sur les 100 accords recodés par Florent, au moins
+   90 % d'accord avec la réponse commune des deux passes, par législature ; sinon le
+   critère concerné n'est pas publié.
 2. **Validité externe** : corrélation de rang de Spearman ≥ 0,6 entre les notes des
    groupes en 2017–2018 et les valeurs V-Party des partis correspondants à l'élection de
    2017, par critère. Avec une dizaine de partis, ce test est un garde-fou, pas une
@@ -237,7 +255,7 @@ data/pluralisme/
   dictionnaire.json       entrées de repérage, par critère
   decisions_cc.json       décisions retenues, articles censurés, motif, critère
   extraits/               extraits repérés et masqués, par législature
-  codage/                 claude.csv, florent.csv, final.csv
+  codage/                 passe_a_<leg>.csv, passe_b_<leg>.csv, final_<leg>.csv
 ```
 
 ## Versions
@@ -245,4 +263,5 @@ data/pluralisme/
 | Version | Date | Changement |
 |---|---|---|
 | v0 (brouillon) | 2026-12-21 | Première rédaction |
-| v1 | 2026-12-21 | Figée sans changement de fond, validée par Florent |
+| v1 | 2026-12-21 | Figée sans changement de fond, validée par Florent (commit 851971c) |
+| v2 (brouillon) | 2026-12-21 | Deux codages IA indépendants, arbitrage et contrôle par Florent ; test 1b |
