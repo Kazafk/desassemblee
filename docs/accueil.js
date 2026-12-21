@@ -8,7 +8,7 @@
 
 const SVGNS = "http://www.w3.org/2000/svg";
 const reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const PREMIER_TOUR = new Date("2027-04-18T08:00:00+02:00");
+const PREMIER_TOUR = new Date(window.DESASSEMBLEE.premierTour); // docs/config.js
 
 const FAMILLES = {
   gauche_radicale: "#B3261E",

@@ -4,7 +4,7 @@
    ============================================================ */
 
 const DATA_URL = "data/candidats.json";
-const PREMIER_TOUR = new Date("2027-04-18T00:00:00");
+const PREMIER_TOUR = new Date(window.DESASSEMBLEE.premierTour); // docs/config.js
 
 const AXES = {
   general:      { nom: "Général",      neg: "Gauche",             pos: "Droite",
