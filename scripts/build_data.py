@@ -1,5 +1,7 @@
 """
-Assemble le fichier final scores.json pour la visualisation web.
+Assemble les fichiers finaux pour la visualisation web :
+  - docs/data/scores.json        (Assemblée nationale)
+  - docs/data/scores_senat.json  (Sénat, si compute_scores.py --chambre senat a tourné)
 Combine les scores calculés avec les métadonnées de partis (couleurs, noms).
 """
 import json
@@ -10,6 +12,8 @@ ROOT = Path(__file__).parent.parent
 COMPUTED = ROOT / "data" / "processed" / "scores_computed.json"
 OUT_DIR = ROOT / "docs" / "data"
 OUT = OUT_DIR / "scores.json"
+SENAT_COMPUTED = ROOT / "data" / "processed" / "scores_senat_computed.json"
+SENAT_OUT = OUT_DIR / "scores_senat.json"
 
 # Métadonnées statiques par slug canonique
 PARTY_META = {
@@ -107,15 +111,46 @@ ELECTIONS = [
 ]
 
 
-def main() -> None:
-    if not COMPUTED.exists():
-        print(f"ERREUR : {COMPUTED} introuvable — lance d'abord compute_scores.py")
-        return
+# Sénat : mêmes lignes canoniques, libellés des groupes du Sénat
+# (choix de classement arrêtés avec Florent le 21/12/2026, voir la
+# section "senat" de groups_mapping.json)
+SENAT_META = {
+    "gdr": {"name": "Groupe communiste (CRCE-K)", "name_short": "CRCE-K"},
+    "eelv": {"name": "Groupe écologiste (Écologiste puis GEST)", "name_short": "Écologistes"},
+    "ps": {"name": "Groupe socialiste (SER)", "name_short": "SER (PS)"},
+    "rdse": {
+        "name": "Rassemblement démocratique et social européen",
+        "name_short": "RDSE",
+        "color": "#C9A227",
+        "family": "divers_gauche",
+        "order": 4.5,
+    },
+    "renaissance": {"name": "RDPI (Renaissance, ex-LREM)", "name_short": "RDPI"},
+    "horizons": {"name": "Les Indépendants - République et Territoires (Horizons)", "name_short": "Indépendants"},
+    "uc": {
+        "name": "Union centriste (majorité UDI)",
+        "name_short": "Union centriste",
+        "color": "#42A5F5",
+        "family": "centre_droit",
+        "order": 9,
+    },
+    "lr": {"name": "Les Républicains", "name_short": "LR"},
+    "rn": {"name": "Union nationale pour les territoires (RN et UDR)", "name_short": "UNT (RN)"},
+}
 
-    computed = json.loads(COMPUTED.read_text(encoding="utf-8"))
+SENAT_ELECTIONS = [
+    {"year": 2014, "label": "Sénatoriales sept. 2014", "note": "Renouvellement de moitié"},
+    {"year": 2017, "label": "Sénatoriales sept. 2017", "note": "Renouvellement de moitié"},
+    {"year": 2020, "label": "Sénatoriales sept. 2020", "note": "Renouvellement de moitié"},
+    {"year": 2023, "label": "Sénatoriales sept. 2023", "note": "Renouvellement de moitié"},
+    {"year": 2026, "label": "Sénatoriales sept. 2026", "note": "Renouvellement de moitié"},
+]
 
+
+def build_parties(computed: dict, meta_by_slug: dict) -> list[dict]:
+    """Liste des partis, dans l'ordre d'affichage, avec leurs scores."""
     parties = []
-    for slug, meta in sorted(PARTY_META.items(), key=lambda x: x[1]["order"]):
+    for slug, meta in sorted(meta_by_slug.items(), key=lambda x: x[1]["order"]):
         if slug not in computed:
             print(f"  Avertissement : aucun score pour '{slug}' — parti exclu")
             continue
@@ -132,29 +167,77 @@ def main() -> None:
             "family": meta["family"],
             "scores": scores,
         })
+    return parties
 
+
+def senat_party_meta() -> dict:
+    """SENAT_META complété par PARTY_META (couleur, famille, ordre)."""
+    return {slug: {**PARTY_META.get(slug, {}), **meta} for slug, meta in SENAT_META.items()}
+
+
+def trim_senat_anchors(scores: list[dict]) -> list[dict]:
+    """
+    Au Sénat, une ancre CHES n'a de sens que si le groupe existe : on retire
+    les ancres antérieures au premier score de votes (ex. : pas de losanges
+    RN avant la création de l'UNT en 2026).
+    """
+    pca_years = [s["year"] for s in scores if s["source"].startswith("pca")]
+    if not pca_years:
+        return []
+    first = min(pca_years)
+    return [s for s in scores if s["source"] != "ches_anchor" or s["year"] >= first]
+
+
+def write_output(out: Path, parties: list[dict], elections: list[dict], sources: list[str], method: str) -> None:
     output = {
         "meta": {
             "updated": str(date.today()),
-            "sources": [
-                "API CLAIR — votes AN (sessions 14-17)",
-                "Chapel Hill Expert Survey, vagues 2014/2019/2024 (chesdata.eu)",
-            ],
-            "method": "PCA sur votes parlementaires AN, calibrée sur CHES (variable lrgen)",
+            "sources": sources,
+            "method": method,
             "scale": "[-10, +10] — gauche (négatif) à droite (positif)",
             "note": "Points ◆ = ancre CHES (enquête académique). Points ● = PCA sur votes.",
         },
         "parties": parties,
-        "elections": ELECTIONS,
+        "elections": elections,
     }
-
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"scores.json exporte -> {OUT}")
+    out.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"{out.name} exporte -> {out}")
     print(f"{len(parties)} partis, années couvertes :")
     for p in parties:
         years = [s["year"] for s in p["scores"]]
         print(f"  {p['name_short']:20s} {min(years)}–{max(years)} ({len(years)} pts)")
+
+
+def main() -> None:
+    if not COMPUTED.exists():
+        print(f"ERREUR : {COMPUTED} introuvable — lance d'abord compute_scores.py")
+        return
+
+    computed = json.loads(COMPUTED.read_text(encoding="utf-8"))
+    write_output(
+        OUT, build_parties(computed, PARTY_META), ELECTIONS,
+        sources=[
+            "API CLAIR — votes AN (sessions 14-17)",
+            "Chapel Hill Expert Survey, vagues 2014/2019/2024 (chesdata.eu)",
+        ],
+        method="PCA sur votes parlementaires AN, calibrée sur CHES (variable lrgen)",
+    )
+
+    if not SENAT_COMPUTED.exists():
+        print(f"(Sénat : {SENAT_COMPUTED.name} absent, scores_senat.json non reconstruit)")
+        return
+
+    senat = json.loads(SENAT_COMPUTED.read_text(encoding="utf-8"))
+    senat = {slug: trim_senat_anchors(scores) for slug, scores in senat.items()}
+    write_output(
+        SENAT_OUT, build_parties(senat, senat_party_meta()), SENAT_ELECTIONS,
+        sources=[
+            "Open data du Sénat (data.senat.fr) — bases DOSLEG et Sénateurs, depuis 2012",
+            "Chapel Hill Expert Survey, vagues 2014/2019/2024 (chesdata.eu)",
+        ],
+        method="PCA sur votes au Sénat par année civile, calibrée sur CHES (variable lrgen)",
+    )
 
 
 if __name__ == "__main__":

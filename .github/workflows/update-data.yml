@@ -35,7 +35,7 @@ jobs:
       - name: Calculer les scores gauche-droite
         run: python scripts/compute_scores.py
 
-      # Sénat (étape 1 : calcul seul, le site ne l'affiche pas encore).
+      # Sénat : affiché sur la page gauche-droite (bascule Assemblée / Sénat).
       # continue-on-error : une panne de data.senat.fr ne doit pas bloquer
       # la mise à jour des scores de l'Assemblée.
       - name: Télécharger les votes du Sénat (data.senat.fr)
@@ -58,6 +58,6 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "data: mise à jour scores politiques [${{ github.event.schedule || 'manuel' }}]"
-          file_pattern: docs/data/scores.json data/processed/scores_computed.json docs/presidentielle/data/candidats.json data/processed/scores_senat_computed.json data/raw/senat/*.json
+          file_pattern: docs/data/scores.json data/processed/scores_computed.json docs/presidentielle/data/candidats.json data/processed/scores_senat_computed.json data/raw/senat/*.json docs/data/scores_senat.json
           commit_user_name: "github-actions[bot]"
           commit_user_email: "github-actions[bot]@users.noreply.github.com"
