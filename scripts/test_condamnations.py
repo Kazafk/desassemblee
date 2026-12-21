@@ -67,6 +67,14 @@ class TestRegistre(unittest.TestCase):
         self.assertEqual(out["partis"]["tst"]["x"], 3.1)
         self.assertEqual(out["entrees"][0]["groupe"], "definitive")
 
+    def test_source_officielle_exige_fiche(self):
+        self.assertTrue(self._err(lambda r: r["entrees"][0]["rattachement"].update(role_etabli_par="source_officielle")))
+
+        def avec_fiche(r):
+            r["entrees"][0]["rattachement"]["role_etabli_par"] = "source_officielle"
+            r["entrees"][0]["citations"][0]["source"]["type"] = "texte_officiel"
+        self.assertFalse(self._err(avec_fiche))
+
     def test_registre_du_depot_conforme(self):
         reg = json.loads(bc.SRC.read_text(encoding="utf-8"))
         self.assertEqual(bc.valider(reg, bc.charger_medias()), [])

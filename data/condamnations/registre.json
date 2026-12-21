@@ -781,8 +781,8 @@
    "type_personne": "personne_physique",
    "rattachement": {
     "parti": "lr",
-    "role_au_moment_des_faits": "député (RPR puis UMP), candidat LR en 2017",
-    "role_etabli_par": "a_etablir",
+    "role_au_moment_des_faits": "député de la Sarthe, groupe RPR puis groupe UMP ; candidat LR à la présidentielle 2017",
+    "role_etabli_par": "source_officielle",
     "periode_des_faits": "1998-2013"
    },
    "affaire": "Emplois fictifs de Penelope Fillon",
@@ -836,10 +836,29 @@
       "type": "presse",
       "date": null
      }
+    },
+    {
+     "texte": "XIe législature Mandat Du 1 juin 1997 au 7 juin 2002 Département Sarthe Groupe Rassemblement pour la République",
+     "source": {
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=3009",
+      "titre": "François Fillon - Base de données des députés français depuis 1789 - Assemblée nationale",
+      "editeur": "assemblee-nationale.fr",
+      "type": "texte_officiel",
+      "date": null
+     }
+    },
+    {
+     "texte": "XIIe législature Mandat Du 19 juin 2002 au 19 juillet 2002 Département Sarthe Groupe Union pour la majorité présidentielle",
+     "source": {
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=3009",
+      "titre": "François Fillon - Base de données des députés français depuis 1789 - Assemblée nationale",
+      "editeur": "assemblee-nationale.fr",
+      "type": "texte_officiel",
+      "date": null
+     }
     }
    ],
    "a_verifier": [
-    "Étiquette au moment des faits : citation à trouver.",
     "Son épouse (salariée) et son suppléant ont aussi été condamnés : les inscrire comme « staff » ?"
    ],
    "verifie_le": "2026-12-21"

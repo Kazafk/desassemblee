@@ -58,7 +58,13 @@ fiches candidats.
    la personne relevait **à la date des faits**, pas à son parti actuel (exemple :
    Éric Woerth, trésorier de la campagne UMP de 2007, aujourd'hui député Renaissance,
    est rattaché à LR/UMP). Le rôle est établi par une source (`role_etabli_par`) ; un
-   rôle seulement supposé (`a_etablir`) rend l'entrée **non publiable**. Rôles admis :
+   rôle seulement supposé (`a_etablir`) rend l'entrée **non publiable**.
+   Sources admises pour le rôle : la décision (`decision`), un article de presse
+   (`source_presse`) ou une **fiche officielle** datée (`source_officielle` : fiche de
+   l'Assemblée nationale ou du Sénat, du Parlement européen, Journal officiel), citée
+   mot pour mot comme un article (décision de Florent du 21/12/2026). Le groupe
+   parlementaire vaut rattachement au parti qui le forme (groupe RPR → RPR, groupe UMP
+   → UMP) ; une fiche qui ne couvre pas la date des faits ne suffit pas. Rôles admis :
    - le parti lui-même (personne morale) et ses micro-partis ;
    - dirigeant national ou local, élu ou candidat investi par le parti ;
    - collaborateur rémunéré par le parti, un groupe ou un élu du parti, ou membre
@@ -142,7 +148,7 @@ fiches candidats.
   "rattachement": {
     "parti": "slug du parti (partis.json)",
     "role_au_moment_des_faits": "texte court",
-    "role_etabli_par": "decision | source_presse | a_etablir",
+    "role_etabli_par": "decision | source_presse | source_officielle | a_etablir",
     "periode_des_faits": "2004-2016 ou date ISO, ou null"
   },
   "affaire": "Nom usuel de l'affaire",
