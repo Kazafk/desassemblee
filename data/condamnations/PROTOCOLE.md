@@ -82,9 +82,13 @@ fiches candidats.
    « privées ». Le site propose seulement des **filtres par typologie** (champ
    `categorie`) : probité, financement politique, fraude fiscale, violences, violences
    sexuelles et sexistes, haine et discrimination, atteinte à l'autorité de l'État,
-   diffamation et injure, routière, autre. Pour le staff et les prestataires (personnes
-   sans mandat), l'entrée n'est admise que si les faits sont liés au parti ou à ses
-   campagnes. **[hypothèse]**
+   diffamation et injure, routière, autre.
+   Le staff et les prestataires sont inclus eux aussi, quelle que soit l'affaire
+   (décision de Florent du 21/12/2026, par déontologie) ; le lien exact avec le parti
+   est toujours indiqué (« assistant parlementaire du député X », « prestataire de la
+   campagne Y ») et la réaction du parti ou de l'élu employeur est rapportée quand elle
+   est connue. Une personne sans mandat n'est nommée que si la presse lue la nomme en
+   entier ; sinon elle est désignée par sa fonction.
 
 6. **Source lue et citation exacte, sans exception.** Mêmes règles que les registres
    existants : chaque entrée porte au moins une `citation` mot pour mot d'une page

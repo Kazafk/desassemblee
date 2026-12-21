@@ -508,7 +508,7 @@
    "rattachement": {
     "parti": "lr",
     "role_au_moment_des_faits": "candidat de l'UMP à la présidentielle 2007",
-    "role_etabli_par": "a_etablir",
+    "role_etabli_par": "source_presse",
     "periode_des_faits": "2005-2007"
    },
    "affaire": "Financement libyen de la campagne 2007",
@@ -565,11 +565,19 @@
       "type": "presse",
       "date": "2026-11-30"
      }
+    },
+    {
+     "texte": "il a participé, selon les juges, au système de financement illégal en faisant circuler de l'argent liquide au sein de l'équipe du candidat UMP.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-sur-les-soupcons-de-financement-libyen-de-la-campagne-de-nicolas-sarkozy-qui-sont-les-protagonistes-de-l-affaire_6985112.html",
+      "titre": "PORTRAITS. Procès sur les soupçons de financement libyen de la campagne de Nicolas Sarkozy : qui sont les protagonistes de l'affaire ?",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-01-06"
+     }
     }
    ],
-   "a_verifier": [
-    "Citation établissant qu'il était candidat et président de l'UMP en 2007."
-   ],
+   "a_verifier": [],
    "verifie_le": "2026-12-21"
   },
   {
@@ -617,11 +625,20 @@
       "type": "presse",
       "date": "2026-11-30"
      }
+    },
+    {
+     "texte": "il a participé, selon les juges, au système de financement illégal en faisant circuler de l'argent liquide au sein de l'équipe du candidat UMP.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-sur-les-soupcons-de-financement-libyen-de-la-campagne-de-nicolas-sarkozy-qui-sont-les-protagonistes-de-l-affaire_6985112.html",
+      "titre": "PORTRAITS. Procès sur les soupçons de financement libyen de la campagne de Nicolas Sarkozy : qui sont les protagonistes de l'affaire ?",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-01-06"
+     }
     }
    ],
    "a_verifier": [
-    "Pourvoi éventuel.",
-    "Campagne d'un candidat UMP : rattacher l'équipe de campagne au parti est une hypothèse (voir protocole, point 4)."
+    "Pourvoi éventuel."
    ],
    "verifie_le": "2026-12-21"
   },
@@ -721,6 +738,16 @@
       "editeur": "franceinfo.fr",
       "type": "presse",
       "date": "2026-11-30"
+     }
+    },
+    {
+     "texte": "il a participé, selon les juges, au système de financement illégal en faisant circuler de l'argent liquide au sein de l'équipe du candidat UMP.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-sur-les-soupcons-de-financement-libyen-de-la-campagne-de-nicolas-sarkozy-qui-sont-les-protagonistes-de-l-affaire_6985112.html",
+      "titre": "PORTRAITS. Procès sur les soupçons de financement libyen de la campagne de Nicolas Sarkozy : qui sont les protagonistes de l'affaire ?",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-01-06"
      }
     }
    ],
@@ -1770,6 +1797,115 @@
     "Condamnation de janvier 2026 (usurpation d'identité) : à saisir."
    ],
    "verifie_le": "2026-12-21"
+  },
+  {
+   "type_personne": "personne_physique",
+   "categorie": "violences",
+   "anterieur_au_parti": false,
+   "reponse": null,
+   "verifie_le": "2026-12-21",
+   "definitif": null,
+   "id": "lfi-lyon-favrot",
+   "personne": "Jacques-Elie Favrot",
+   "rattachement": {
+    "parti": "lfi",
+    "role_au_moment_des_faits": "assistant parlementaire du député LFI Raphaël Arnault (staff)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2026-02"
+   },
+   "affaire": "Mort d'un militant nationaliste à Lyon (février 2026)",
+   "infractions": [
+    "complicité de meurtre par instigation"
+   ],
+   "etat": "mise_en_examen",
+   "parcours": [
+    {
+     "date": "2026-02-19",
+     "juridiction": "Juges d'instruction, Lyon",
+     "issue": "mise en examen, détention provisoire",
+     "peine": null
+    }
+   ],
+   "resume": "Mis en examen pour complicité de meurtre par instigation et placé en détention provisoire ; il est présumé innocent. Son avocat affirme qu'il n'a pas porté de coups. Le député qui l'employait a été entendu en audition libre par la police antiterroriste en octobre 2026 ; il n'est pas mis en examen.",
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "instruction en cours"
+   },
+   "citations": [
+    {
+     "texte": "Jacques-Elie Favrot, assistant parlementaire du député insoumis Raphaël Arnault, a été mis en examen pour complicité de meurtre par instigation, jeudi 19 février, a appris France Télévisions auprès du procureur de Lyon.",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-l-assistant-parlementaire-du-depute-insoumis-raphael-arnault-mis-en-examen-pour-complicite-de-meurtre_7817069.html",
+      "titre": "Mort de Quentin Deranque : l'assistant parlementaire du député insoumis Raphaël Arnault mis en examen pour complicité de meurtre",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-02-19"
+     }
+    },
+    {
+     "texte": "L'élu du Vaucluse a été convoqué en audition libre durant plusieurs heures selon franceinfo par la sous-direction anti-terroriste (Sdat).",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/meurtre-de-quentin-deranque-le-depute-insoumis-raphael-arnault-entendu-en-audition-libre-plusieurs-heures-par-la-police-antiterroriste-mercredi_8258525.html",
+      "titre": "Meurtre de Quentin Deranque : le député insoumis Raphaël Arnault convoqué en audition libre plusieurs heures par la police antiterroriste mercredi",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-10-29"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Réaction de LFI et rupture du contrat par le député : à sourcer.",
+    "État de l'instruction (14 mis en examen selon la recherche)."
+   ]
+  },
+  {
+   "type_personne": "personne_physique",
+   "categorie": "violences",
+   "anterieur_au_parti": false,
+   "reponse": null,
+   "verifie_le": "2026-12-21",
+   "definitif": null,
+   "id": "lfi-lyon-collaborateur-2",
+   "personne": "Un second collaborateur parlementaire de Raphaël Arnault",
+   "rattachement": {
+    "parti": "lfi",
+    "role_au_moment_des_faits": "collaborateur parlementaire du député LFI Raphaël Arnault (staff)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2026-02"
+   },
+   "affaire": "Mort d'un militant nationaliste à Lyon (février 2026)",
+   "infractions": [
+    "mise à disposition de moyens pour se soustraire aux recherches (soupçon)"
+   ],
+   "etat": "garde_a_vue",
+   "parcours": [
+    {
+     "date": "2026-02",
+     "juridiction": "Parquet de Lyon",
+     "issue": "garde à vue",
+     "peine": null
+    }
+   ],
+   "resume": "Placé en garde à vue, soupçonné d'avoir aidé des suspects à se soustraire aux recherches ; il est présumé innocent. Nom non retenu : la source lue ne le donne pas en entier.",
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "suites judiciaires à rechercher"
+   },
+   "citations": [
+    {
+     "texte": "Ce deuxième collaborateur été interpellé mardi pour \"mise à disposition de moyens pour se soustraire aux recherches\".",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-un-deuxieme-collaborateur-parlementaire-de-raphael-arnault-fait-partie-des-gardes-a-vue_7814150.html",
+      "titre": "Mort de Quentin Deranque : un deuxième collaborateur parlementaire de Raphaël Arnault fait partie des gardés à vue",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": null
+     }
+    }
+   ],
+   "a_verifier": [
+    "Suites après la garde à vue (convocation, mise en examen ?)."
+   ]
   }
  ],
  "ecartees": [

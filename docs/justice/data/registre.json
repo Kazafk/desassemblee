@@ -141,7 +141,7 @@
  },
  "partis_sans_position": [],
  "en_verification": {
-  "lr": 4,
+  "lr": 3,
   "ps": 1,
   "eelv": 1
  },
@@ -540,6 +540,86 @@
    "groupe": "definitive"
   },
   {
+   "id": "lr-libye-sarkozy",
+   "personne": "Nicolas Sarkozy",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "candidat de l'UMP à la présidentielle 2007",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2005-2007"
+   },
+   "affaire": "Financement libyen de la campagne 2007",
+   "infractions": [
+    "association de malfaiteurs"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "arrêt de la Cour de cassation (plus d'un an selon Public Sénat)"
+   },
+   "etat": "condamnation_frappee_de_pourvoi",
+   "definitif": false,
+   "parcours": [
+    {
+     "date": "2025-09-25",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "5 ans d'emprisonnement"
+    },
+    {
+     "date": "2026-11-30",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation (relaxe pour corruption, financement illégal, recel)",
+     "peine": "5 ans d'emprisonnement, 100 000 € d'amende, 5 ans d'inéligibilité"
+    },
+    {
+     "date": null,
+     "juridiction": "Cour de cassation",
+     "issue": "pourvoi formé (suspensif)",
+     "peine": null
+    }
+   ],
+   "resume": "Condamné en appel pour association de malfaiteurs, relaxé des autres chefs. Pourvoi en cassation, suspensif.",
+   "reponse": "Clame son innocence.",
+   "citations": [
+    {
+     "texte": "L'ex-président de la République a été condamné lundi à une peine de cinq ans de prison ferme pour association de malfaiteurs, la même peine qu'en première instance. La cour d'appel confirme également l'amende de 100 000 euros et la peine de cinq ans d'inéligibilité prononcées à son encontre. Il a en revanche été relaxé pour financement illégal de campagne, recel de détournement de fonds publics libyens et corruption, comme en première instance .",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-claude-gueant-brice-hortefeux-eric-woerth-decouvrez-toutes-les-condamnations-en-appel-dans-l-affaire-des-soupcons-de-financement-libyen_8306877.html",
+      "titre": "Nicolas Sarkozy, Claude Guéant, Brice Hortefeux, Eric Woerth… Découvrez toutes les condamnations en appel dans l'affaire des soupçons de financement libyen",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "texte": "L’ancien chef de l’État, se pourvoit en cassation ont annoncé ses avocats, il évitera donc la prison dans l’attente de la décision de la Cour de cassation.",
+     "source": {
+      "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel",
+      "titre": "Affaire du financement libyen : condamné à cinq ans de prison en appel, Nicolas Sarkozy se pourvoit en cassation",
+      "editeur": "publicsenat.fr",
+      "type": "presse",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "texte": "il a participé, selon les juges, au système de financement illégal en faisant circuler de l'argent liquide au sein de l'équipe du candidat UMP.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-sur-les-soupcons-de-financement-libyen-de-la-campagne-de-nicolas-sarkozy-qui-sont-les-protagonistes-de-l-affaire_6985112.html",
+      "titre": "PORTRAITS. Procès sur les soupçons de financement libyen de la campagne de Nicolas Sarkozy : qui sont les protagonistes de l'affaire ?",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-01-06"
+     }
+    }
+   ],
+   "a_verifier": [],
+   "verifie_le": "2026-12-21",
+   "groupe": "non_definitive"
+  },
+  {
    "id": "lr-libye-gueant",
    "personne": "Claude Guéant",
    "type_personne": "personne_physique",
@@ -584,11 +664,20 @@
       "type": "presse",
       "date": "2026-11-30"
      }
+    },
+    {
+     "texte": "il a participé, selon les juges, au système de financement illégal en faisant circuler de l'argent liquide au sein de l'équipe du candidat UMP.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-sur-les-soupcons-de-financement-libyen-de-la-campagne-de-nicolas-sarkozy-qui-sont-les-protagonistes-de-l-affaire_6985112.html",
+      "titre": "PORTRAITS. Procès sur les soupçons de financement libyen de la campagne de Nicolas Sarkozy : qui sont les protagonistes de l'affaire ?",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-01-06"
+     }
     }
    ],
    "a_verifier": [
-    "Pourvoi éventuel.",
-    "Campagne d'un candidat UMP : rattacher l'équipe de campagne au parti est une hypothèse (voir protocole, point 4)."
+    "Pourvoi éventuel."
    ],
    "verifie_le": "2026-12-21",
    "groupe": "non_definitive"
@@ -637,6 +726,16 @@
       "editeur": "franceinfo.fr",
       "type": "presse",
       "date": "2026-11-30"
+     }
+    },
+    {
+     "texte": "il a participé, selon les juges, au système de financement illégal en faisant circuler de l'argent liquide au sein de l'équipe du candidat UMP.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/proces-sur-les-soupcons-de-financement-libyen-de-la-campagne-de-nicolas-sarkozy-qui-sont-les-protagonistes-de-l-affaire_6985112.html",
+      "titre": "PORTRAITS. Procès sur les soupçons de financement libyen de la campagne de Nicolas Sarkozy : qui sont les protagonistes de l'affaire ?",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2025-01-06"
      }
     }
    ],
@@ -1547,6 +1646,117 @@
    ],
    "verifie_le": "2026-12-21",
    "groupe": "non_definitive"
+  },
+  {
+   "type_personne": "personne_physique",
+   "categorie": "violences",
+   "anterieur_au_parti": false,
+   "reponse": null,
+   "verifie_le": "2026-12-21",
+   "definitif": null,
+   "id": "lfi-lyon-favrot",
+   "personne": "Jacques-Elie Favrot",
+   "rattachement": {
+    "parti": "lfi",
+    "role_au_moment_des_faits": "assistant parlementaire du député LFI Raphaël Arnault (staff)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2026-02"
+   },
+   "affaire": "Mort d'un militant nationaliste à Lyon (février 2026)",
+   "infractions": [
+    "complicité de meurtre par instigation"
+   ],
+   "etat": "mise_en_examen",
+   "parcours": [
+    {
+     "date": "2026-02-19",
+     "juridiction": "Juges d'instruction, Lyon",
+     "issue": "mise en examen, détention provisoire",
+     "peine": null
+    }
+   ],
+   "resume": "Mis en examen pour complicité de meurtre par instigation et placé en détention provisoire ; il est présumé innocent. Son avocat affirme qu'il n'a pas porté de coups. Le député qui l'employait a été entendu en audition libre par la police antiterroriste en octobre 2026 ; il n'est pas mis en examen.",
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "instruction en cours"
+   },
+   "citations": [
+    {
+     "texte": "Jacques-Elie Favrot, assistant parlementaire du député insoumis Raphaël Arnault, a été mis en examen pour complicité de meurtre par instigation, jeudi 19 février, a appris France Télévisions auprès du procureur de Lyon.",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-l-assistant-parlementaire-du-depute-insoumis-raphael-arnault-mis-en-examen-pour-complicite-de-meurtre_7817069.html",
+      "titre": "Mort de Quentin Deranque : l'assistant parlementaire du député insoumis Raphaël Arnault mis en examen pour complicité de meurtre",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-02-19"
+     }
+    },
+    {
+     "texte": "L'élu du Vaucluse a été convoqué en audition libre durant plusieurs heures selon franceinfo par la sous-direction anti-terroriste (Sdat).",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/meurtre-de-quentin-deranque-le-depute-insoumis-raphael-arnault-entendu-en-audition-libre-plusieurs-heures-par-la-police-antiterroriste-mercredi_8258525.html",
+      "titre": "Meurtre de Quentin Deranque : le député insoumis Raphaël Arnault convoqué en audition libre plusieurs heures par la police antiterroriste mercredi",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-10-29"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Réaction de LFI et rupture du contrat par le député : à sourcer.",
+    "État de l'instruction (14 mis en examen selon la recherche)."
+   ],
+   "groupe": "en_cours"
+  },
+  {
+   "type_personne": "personne_physique",
+   "categorie": "violences",
+   "anterieur_au_parti": false,
+   "reponse": null,
+   "verifie_le": "2026-12-21",
+   "definitif": null,
+   "id": "lfi-lyon-collaborateur-2",
+   "personne": "Un second collaborateur parlementaire de Raphaël Arnault",
+   "rattachement": {
+    "parti": "lfi",
+    "role_au_moment_des_faits": "collaborateur parlementaire du député LFI Raphaël Arnault (staff)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2026-02"
+   },
+   "affaire": "Mort d'un militant nationaliste à Lyon (février 2026)",
+   "infractions": [
+    "mise à disposition de moyens pour se soustraire aux recherches (soupçon)"
+   ],
+   "etat": "garde_a_vue",
+   "parcours": [
+    {
+     "date": "2026-02",
+     "juridiction": "Parquet de Lyon",
+     "issue": "garde à vue",
+     "peine": null
+    }
+   ],
+   "resume": "Placé en garde à vue, soupçonné d'avoir aidé des suspects à se soustraire aux recherches ; il est présumé innocent. Nom non retenu : la source lue ne le donne pas en entier.",
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "suites judiciaires à rechercher"
+   },
+   "citations": [
+    {
+     "texte": "Ce deuxième collaborateur été interpellé mardi pour \"mise à disposition de moyens pour se soustraire aux recherches\".",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-un-deuxieme-collaborateur-parlementaire-de-raphael-arnault-fait-partie-des-gardes-a-vue_7814150.html",
+      "titre": "Mort de Quentin Deranque : un deuxième collaborateur parlementaire de Raphaël Arnault fait partie des gardés à vue",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": null
+     }
+    }
+   ],
+   "a_verifier": [
+    "Suites après la garde à vue (convocation, mise en examen ?)."
+   ],
+   "groupe": "en_cours"
   }
  ]
 }
