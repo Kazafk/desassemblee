@@ -6,7 +6,9 @@ Calcule les scores gauche-droite par groupe et par année :
 
 Sortie : data/processed/scores_computed.json
 """
+import argparse
 import json
+import sys
 import warnings
 from collections import defaultdict
 from pathlib import Path
@@ -18,12 +20,16 @@ from sklearn.decomposition import PCA
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import StandardScaler
 
-from common import ROOT, SESSIONS, SESSION_YEARS
+from common import ROOT, SESSIONS, SESSION_YEARS, senat_years
 
 CACHE_DIR = ROOT / "data" / "raw" / "clair"
 CHES_FILE = ROOT / "data" / "processed" / "ches_france.json"
 MAPPING_FILE = Path(__file__).parent / "groups_mapping.json"
 OUT = ROOT / "data" / "processed" / "scores_computed.json"
+
+# Sénat : matrices par année civile (fetch_senat.py), sortie séparée
+SENAT_CACHE_DIR = ROOT / "data" / "raw" / "senat"
+SENAT_OUT = ROOT / "data" / "processed" / "scores_senat_computed.json"
 
 # Nombre de rééchantillonnages bootstrap pour les intervalles de confiance
 N_BOOTSTRAP = 200
@@ -39,17 +45,23 @@ CLIP_TOLERANCE = 0.0
 # Par opposition à SPO (scrutin public ordinaire : amendements de routine).
 SOLENNEL_CODES = {"SPS", "MOC", "SAT", "SSG"}
 
+# Sénat : pas de code officiel, types déduits de l'intitulé par fetch_senat.py.
+# Vote sur l'ensemble d'un texte, motion, déclaration du Gouvernement.
+SENAT_SOLENNEL_CODES = {"ENS", "MOT", "DEC"}
+
 # Seuil annuel plus bas pour le scope solennel : ~15-30 scrutins/an seulement
 MIN_SCRUTINS_YEAR = {"tous": 10, "solennels": 8}
 
 
-def load_vote_matrix(session: str) -> tuple[list[str], list[str], np.ndarray, dict[str, str]]:
+def load_vote_matrix(
+    session: str, cache_dir: Path = CACHE_DIR, prefix: str = "session"
+) -> tuple[list[str], list[str], np.ndarray, dict[str, str]]:
     """
     Retourne (groupe_slugs, scrutin_keys, matrix_np, types)
     matrix_np shape : (n_groupes, n_scrutins), valeurs +1/-1/0
     types : {"numero|date": codeTypeVote} (vide si sidecar absent)
     """
-    path = CACHE_DIR / f"session_{session}_vote_matrix.json"
+    path = cache_dir / f"{prefix}_{session}_vote_matrix.json"
     if not path.exists():
         return [], [], np.array([]), {}
 
@@ -67,7 +79,7 @@ def load_vote_matrix(session: str) -> tuple[list[str], list[str], np.ndarray, di
         for j, s in enumerate(scrutins):
             mat[i, j] = raw[g].get(s, np.nan)
 
-    types_path = CACHE_DIR / f"session_{session}_scrutin_types.json"
+    types_path = cache_dir / f"{prefix}_{session}_scrutin_types.json"
     types = json.loads(types_path.read_text(encoding="utf-8")) if types_path.exists() else {}
 
     return groupes, scrutins, mat, types
@@ -255,7 +267,8 @@ def ches_score_field(axis: str) -> str:
 
 
 def get_ches_scores_for_session(
-    ches_data: list[dict], session: str, mapping: dict, axis: str = "lrgen"
+    ches_data: list[dict], session: str, mapping: dict, axis: str = "lrgen",
+    session_years: dict[str, tuple[int, int]] | None = None,
 ) -> dict[str, float]:
     """
     Pour une session donnée, trouve les scores CHES les plus proches.
@@ -264,7 +277,7 @@ def get_ches_scores_for_session(
     axis : "lrgen" (général), "lrecon" (économique) ou "galtan" (sociétal).
     Retourne {slug_canonique: score_calibré}.
     """
-    year_start, year_end = SESSION_YEARS[session]
+    year_start, year_end = (session_years or SESSION_YEARS)[session]
     midpoint = (year_start + min(year_end, 2026)) / 2
     field = ches_score_field(axis)
 
@@ -301,6 +314,7 @@ def compute_session_scores(
     scope: str = "tous",
     include_ches: bool = True,
     axis: str = "lrgen",
+    session_years: dict[str, tuple[int, int]] | None = None,
 ) -> dict[str, list[dict]]:
     """
     Retourne {canonical_slug: [{year, score, source, scope, axis?}]}
@@ -314,7 +328,9 @@ def compute_session_scores(
         return {}
 
     api_to_canonical = slugs_for_session(session, mapping)
-    ches_anchor = get_ches_scores_for_session(ches_data, session, mapping, axis=axis)
+    session_years = session_years or SESSION_YEARS
+    ches_anchor = get_ches_scores_for_session(ches_data, session, mapping, axis=axis,
+                                              session_years=session_years)
 
     print(f"\n  === Session {session} [{scope}/{axis}] (matrice {mat.shape[0]}×{mat.shape[1]}) ===")
 
@@ -336,7 +352,7 @@ def compute_session_scores(
     ci_global = bootstrap_ci(mat, groupes, api_to_canonical, ches_anchor)
 
     # Scores annuels : sous-matrice par année civile
-    year_start, year_end = SESSION_YEARS[session]
+    year_start, year_end = session_years[session]
     results: dict[str, list[dict]] = defaultdict(list)
 
     min_year_scrutins = MIN_SCRUTINS_YEAR.get(scope, 10)
@@ -428,18 +444,24 @@ def dedupe_entries(entries: list[dict]) -> list[dict]:
     return sorted(seen.values(), key=lambda x: (x["year"], x["source"], x.get("scope") or "", x.get("axis") or ""))
 
 
-def main() -> None:
-    if not CHES_FILE.exists():
-        print(f"ERREUR : {CHES_FILE} introuvable — lance d'abord fetch_ches.py")
-        return
-
-    ches_data = json.loads(CHES_FILE.read_text(encoding="utf-8"))
-    mapping = json.loads(MAPPING_FILE.read_text(encoding="utf-8"))
-
+def compute_chamber(
+    sessions: list[str],
+    ches_data: list[dict],
+    mapping: dict,
+    cache_dir: Path = CACHE_DIR,
+    prefix: str = "session",
+    session_years: dict[str, tuple[int, int]] | None = None,
+    solennel_codes: set[str] = SOLENNEL_CODES,
+) -> dict[str, list[dict]]:
+    """
+    Calcule tous les scores d'une chambre : trois axes CHES sur tous les
+    scrutins, puis l'axe général sur les seuls scrutins solennels.
+    Retourne {canonical_slug: [entrées dédupliquées]}.
+    """
     all_scores: dict[str, list[dict]] = defaultdict(list)
 
-    for session in SESSIONS:
-        groupes, scrutins, mat, types = load_vote_matrix(session)
+    for session in sessions:
+        groupes, scrutins, mat, types = load_vote_matrix(session, cache_dir, prefix)
         if mat.size == 0:
             print(f"Session {session} : pas de matrice de votes disponible")
             continue
@@ -450,19 +472,19 @@ def main() -> None:
         for axis in ("lrgen", "lrecon", "galtan"):
             session_scores = compute_session_scores(
                 session, groupes, scrutins, mat, ches_data, mapping,
-                scope="tous", include_ches=True, axis=axis,
+                scope="tous", include_ches=True, axis=axis, session_years=session_years,
             )
             for canon, entries in session_scores.items():
                 all_scores[canon].extend(entries)
 
         # Passe solennels (axe général uniquement : trop peu de scrutins
         # pour décliner la haute salience par axe thématique)
-        sol_indices = [j for j, s in enumerate(scrutins) if types.get(s, "SPO") in SOLENNEL_CODES]
+        sol_indices = [j for j, s in enumerate(scrutins) if types.get(s, "SPO") in solennel_codes]
         if len(sol_indices) >= 10:
             sol_scrutins = [scrutins[j] for j in sol_indices]
             sol_scores = compute_session_scores(
                 session, groupes, sol_scrutins, mat[:, sol_indices], ches_data, mapping,
-                scope="solennels", include_ches=False,
+                scope="solennels", include_ches=False, session_years=session_years,
             )
             for canon, entries in sol_scores.items():
                 all_scores[canon].extend(entries)
@@ -472,15 +494,66 @@ def main() -> None:
     # Dédupliquer et trier par année
     for canon in all_scores:
         all_scores[canon] = dedupe_entries(all_scores[canon])
+    return dict(all_scores)
 
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(dict(all_scores), ensure_ascii=False, indent=2), encoding="utf-8")
 
-    print(f"\nScores exportes -> {OUT}")
+def senat_mapping(mapping: dict, years: list[str]) -> dict:
+    """
+    Les codes de groupe du Sénat sont stables dans le temps (section
+    "senat" de groups_mapping.json) : on la recopie pour chaque année,
+    au format {"session_<année>": {...}} attendu par slugs_for_session.
+    """
+    section = {k: v for k, v in mapping.get("senat", {}).items() if not k.startswith("_")}
+    return {f"session_{y}": section for y in years}
+
+
+def senat_available_years(cache_dir: Path = SENAT_CACHE_DIR) -> list[str]:
+    """Années pour lesquelles fetch_senat.py a écrit une matrice."""
+    return sorted(p.name.split("_")[1] for p in cache_dir.glob("annee_*_vote_matrix.json"))
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[1])
+    parser.add_argument("--chambre", choices=("an", "senat"), default="an",
+                        help="an : Assemblée nationale (défaut) ; senat : Sénat, sortie séparée")
+    args = parser.parse_args()
+
+    if not CHES_FILE.exists():
+        print(f"ERREUR : {CHES_FILE} introuvable — lance d'abord fetch_ches.py")
+        return
+
+    ches_data = json.loads(CHES_FILE.read_text(encoding="utf-8"))
+    mapping = json.loads(MAPPING_FILE.read_text(encoding="utf-8"))
+
+    if args.chambre == "senat":
+        years = senat_available_years()
+        if not years:
+            print(f"ERREUR : aucune matrice dans {SENAT_CACHE_DIR} — lance d'abord fetch_senat.py")
+            sys.exit(1)
+        all_scores = compute_chamber(
+            years, ches_data, senat_mapping(mapping, years),
+            cache_dir=SENAT_CACHE_DIR, prefix="annee",
+            session_years=senat_years(int(years[-1])),
+            solennel_codes=SENAT_SOLENNEL_CODES,
+        )
+        # Les ancres CHES des partis sans groupe au Sénat (RN, LFI, MoDem...)
+        # n'ont rien à faire dans la sortie Sénat.
+        senat_canonicals = {v.get("canonical") for k, v in mapping.get("senat", {}).items()
+                            if not k.startswith("_")}
+        all_scores = {g: e for g, e in all_scores.items() if g in senat_canonicals}
+        out = SENAT_OUT
+    else:
+        all_scores = compute_chamber(SESSIONS, ches_data, mapping)
+        out = OUT
+
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(all_scores, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    print(f"\nScores exportes -> {out}")
     for canon, entries in sorted(all_scores.items()):
-        years = [e["year"] for e in entries]
+        years_seen = [e["year"] for e in entries]
         scores = [e["score"] for e in entries]
-        print(f"  {canon:20s} années={min(years)}-{max(years)}, score moyen={np.mean(scores):+.1f}")
+        print(f"  {canon:20s} années={min(years_seen)}-{max(years_seen)}, score moyen={np.mean(scores):+.1f}")
 
 
 if __name__ == "__main__":

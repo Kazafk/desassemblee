@@ -61,5 +61,20 @@
     "UDR":    { "canonical": null,           "ches_name": null,   "name": "UDR - Ciotti (variante de sigle)" },
     "LIOT":   { "canonical": "liot",         "ches_name": null,   "name": "LIOT" },
     "NI":     { "canonical": null,           "ches_name": null,   "name": "Non inscrits" }
+  },
+  "senat": {
+    "_comment": "Codes de groupe du Sénat (grppolcod, base Sénateurs de data.senat.fr), stables dans le temps : une seule section pour toutes les années. Lue par compute_scores.py --chambre senat.",
+    "_familles": "Choix de Florent (21/12/2026) : RDSE en divers gauche, Union centriste en centre droit, UNT rattaché au RN. Rattachements financiers des sénateurs (déclarations 2025-2027, senat.fr) : UC ~2/3 UDI et ~12 % Horizons ; Les Indépendants 70 à 100 % Horizons ; UNT 12 RN et 3 UDR sur 15 ; RDSE majoritairement Alliance centriste.",
+    "CRC":    { "canonical": "gdr",          "ches_name": "PCF",  "family": "gauche_radicale", "name": "Communiste républicain citoyen et écologiste - Kanaky (CRCE-K, ex-CRC)" },
+    "ECO":    { "canonical": "eelv",         "ches_name": "EELV", "family": "gauche", "name": "Écologiste (2012-2017)" },
+    "GEST":   { "canonical": "eelv",         "ches_name": "EELV", "family": "gauche", "name": "Écologiste - Solidarité et Territoires (depuis 2020)" },
+    "SOC":    { "canonical": "ps",           "ches_name": "PS",   "family": "gauche", "name": "Socialiste, écologiste et républicain (SER)" },
+    "RDSE":   { "canonical": "rdse",         "ches_name": null,   "family": "divers_gauche", "name": "Rassemblement démocratique et social européen (hétérogène, sans ancre CHES)" },
+    "LREM":   { "canonical": "renaissance",  "ches_name": "RE",   "family": "centre", "name": "RDPI, ex-La République en marche" },
+    "RTLI":   { "canonical": "horizons",     "ches_name": "Horizons", "family": "centre_droit", "name": "Les Indépendants - République et Territoires (70 à 100 % Horizons ; ancre Horizons : vague CHES 2024 seulement)" },
+    "UC":     { "canonical": "uc",           "ches_name": null,   "family": "centre_droit", "name": "Union centriste (environ 2/3 UDI ; sans ancre : l'UDI est absente des vagues CHES 2019 et 2024)" },
+    "UMP":    { "canonical": "lr",           "ches_name": "LR",   "family": "droite", "name": "Les Républicains (le Sénat a gardé le code UMP)" },
+    "UNT":    { "canonical": "rn",           "ches_name": "RN",   "family": "droite_radicale", "name": "Union nationale pour les territoires (créé le 5 octobre 2026 : 12 RN et 3 UDR)" },
+    "NI":     { "canonical": null,           "ches_name": null,   "name": "Réunion administrative des non-inscrits" }
   }
 }
