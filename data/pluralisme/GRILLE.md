@@ -1,9 +1,8 @@
 # Grille de l'indicateur anti-pluralisme (chapitre III)
 
-> **Statut : brouillon v0, non figée.** Cette grille n'est pas encore pré-enregistrée.
-> Elle le sera par un commit dédié, dont le message commencera par `Grille figée`,
-> une fois validée par Florent et **avant tout calcul**. Jusque-là, rien n'est calculé
-> ni publié.
+> **Statut : v1, figée le 21/12/2026**, validée par Florent avant tout calcul.
+> Ce commit, dont le message commence par `Grille figée`, vaut pré-enregistrement.
+> Toute modification ultérieure crée une version v2, publiée à côté de celle-ci (règle 2).
 
 Ce document fixe les règles de l'indicateur. Il s'applique à toute mise à jour, faite à
 la main ou par un agent, comme `data/presidentielle/PROTOCOLE.md` pour le chapitre II.
@@ -245,4 +244,5 @@ data/pluralisme/
 
 | Version | Date | Changement |
 |---|---|---|
-| v0 (brouillon) | 2026-12-21 | Première rédaction, à valider |
+| v0 (brouillon) | 2026-12-21 | Première rédaction |
+| v1 | 2026-12-21 | Figée sans changement de fond, validée par Florent |
