@@ -1,20 +1,24 @@
-# Comment coder les extraits
+# Codage des extraits (grille v2)
 
-1. Copier `a_coder_17.csv` (puis `a_coder_15.csv`) sous le nom `<votre prénom>_17.csv`,
-   par exemple `florent_17.csv`. Ne jamais modifier `a_coder_*.csv`.
-2. L'ouvrir dans un tableur (séparateur `;`, encodage UTF-8).
-3. Pour chaque ligne, lire la question du critère dans `../GRILLE.md`, section
-   « Questions de codage », et remplir la colonne `code` avec `oui`, `non` ou `incertain`.
-   En cas d'`incertain`, dire pourquoi dans `note`.
-4. Le texte entre « » est le paragraphe repéré ; ce qui est avant et après donne le contexte.
-   `[PERSONNE]`, `[GROUPE]` et `[PARTI]` remplacent les noms masqués.
-5. Si vous reconnaissez l'orateur ou son groupe malgré le masquage, écrivez `reconnu` dans
-   `note` (contrôle du masquage, voir la grille).
-6. **Ne pas ouvrir `../extraits/cle_*.jsonl`** avant d'avoir déposé votre codage : ce
-   fichier lève l'aveugle (orateur, groupe, date, lien vers le compte rendu).
-7. Déposer le fichier terminé (commit), sans regarder le codage de l'autre codeur.
-   La comparaison se fait ensuite, et les décisions finales vont dans `final_<leg>.csv`.
+1. `a_coder_<leg>.csv` : extraits masqués, ordre tiré au sort (produits par
+   `scripts/extraits_pluralisme.py`, graine publiée ; rejouer la 17e avec
+   `--jusquau` et la date `seances_jusqu_au` de `../extraits/volumes_<leg>.json`).
+2. `passe_a_<leg>.csv` (Claude Opus, consigne `../consignes/consigne_A.md`) et
+   `passe_b_<leg>.csv` (Claude Sonnet, consigne `../consignes/consigne_B.md`, ordre inverse) :
+   deux codages automatiques indépendants, chacun fait dans des sessions neuves qui ne
+   voyaient que le fichier masqué, par lots de 120 extraits (60 pour les lots refaits).
+   Jamais modifiés après dépôt.
+3. `accord_<leg>.json` : accord entre les deux passes avant arbitrage (test 1 de la grille).
+4. `a_arbitrer_<leg>.csv` : extraits soumis à Florent, à savoir tous les désaccords et les
+   `incertain`, plus 100 accords tirés au sort (contrôle, test 1b). **L'arbitre ne doit
+   pas ouvrir ce fichier** : il dit lesquels sont des contrôles. L'arbitrage se fait dans
+   l'outil d'arbitrage, qui ne montre ni les réponses des passes ni le motif.
+5. `final_<leg>.csv` : décision finale (accord des passes, sinon arbitrage), avec sa raison.
 
-Les fichiers ont été produits par `scripts/extraits_pluralisme.py` (grille v1, graine
-du tirage publiée dans le script). Les relancer redonne les mêmes extraits dans le même
-ordre, en passant `--jusquau` avec la date `seances_jusqu_au` de `../extraits/volumes_<leg>.json` (l'archive de la 17e grossit chaque semaine).
+Ne pas ouvrir `../extraits/cle_*.jsonl` avant la fin de l'arbitrage : ce fichier lève
+l'aveugle (orateur, groupe, date, lien vers le compte rendu).
+
+Incident de la 17e, passe B : trois lots (08, 10, 11) avaient été codés en bloc, avec une
+raison générique répétée, sans lecture réelle de chaque extrait. Ils ont été écartés avant
+toute comparaison et recodés en lots de 60 avec une consigne qui interdit tout codage
+automatique.
