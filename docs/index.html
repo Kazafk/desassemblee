@@ -7,128 +7,145 @@
   <meta name="description" content="Positionnement des partis d'après leurs votes à l'Assemblée nationale, programmes des candidats à la présidentielle 2027 : des mesures sourcées, reproductibles et contestables." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="img/assemblee.webp" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="accueil.css" />
 </head>
-<body>
+<body class="accueil">
 
-  <div class="page-wrapper">
+  <!-- ── Ouverture : l'Assemblée se désassemble au défilement ───────── -->
+  <header class="une" id="une">
+    <div class="une-texte">
+      <p class="kicker">Analyse politique · France · 2012–2027</p>
+      <h1 class="une-titre">La Dés<span class="une-coupe">assemblée</span></h1>
+      <p class="une-chapo">Les partis disent où ils se situent. Leurs votes, leurs programmes et leurs actes disent parfois autre chose. Ce projet démonte la vie politique française pièce par pièce, <em>pour la mesurer</em>.</p>
+      <p class="une-signature"><span id="uneMaj">Données mises à jour chaque semaine</span></p>
+    </div>
+    <div class="une-scene" aria-hidden="true">
+      <div class="une-batiment" id="batiment"></div>
+      <div class="une-sol"></div>
+    </div>
+    <a class="une-suite" href="#chapitre-1">Lire <span aria-hidden="true">↓</span></a>
+  </header>
 
-    <header class="masthead">
-      <div class="masthead-rule top"></div>
-      <div class="masthead-inner">
-        <p class="section-label">Analyse politique · France · 2012–présent</p>
-        <h1>La Désassemblée</h1>
-        <p class="subtitle">Situer les partis et les candidats d'après ce qu'ils votent et ce qu'ils proposent,<br>
-          avec des méthodes publiques, des sources citées et des marges d'incertitude</p>
+  <main>
+
+    <!-- ── Sommaire ─────────────────────────────────────────────────── -->
+    <nav class="sommaire" aria-label="Axes de travail">
+      <a href="#chapitre-1"><span class="sommaire-num">I</span><span>Ce qu'ils votent</span></a>
+      <a href="#chapitre-2"><span class="sommaire-num">II</span><span>Ce qu'ils proposent</span></a>
+      <a href="#chapitre-3"><span class="sommaire-num">III</span><span>Les règles du jeu</span></a>
+    </nav>
+
+    <!-- ── Chapitre 1 · Assemblée ───────────────────────────────────── -->
+    <section class="chapitre" id="chapitre-1" aria-labelledby="titre-1">
+      <div class="chapitre-bandeau bandeau-assemblee" aria-hidden="true">
+        <img src="img/assemblee.webp" alt="" loading="lazy" width="1344" height="756" />
       </div>
-      <div class="masthead-rule bottom"></div>
-    </header>
+      <div class="chapitre-corps">
+        <p class="chapitre-num reveal">Chapitre I · <span class="statut en-ligne">En ligne</span></p>
+        <h2 id="titre-1" class="reveal"><a href="gauche-droite/">Ce qu'ils votent</a></h2>
+        <p class="chapitre-chapo reveal">Oublions les étiquettes. On place les partis sur l'axe gauche-droite <strong>d'après leurs seuls votes</strong> à l'Assemblée nationale depuis 2012 : des milliers de scrutins réduits à une position, calibrée sur les notes d'experts du Chapel Hill Expert Survey.</p>
 
-    <main class="home">
+        <figure class="graphe reveal" id="grapheVotes">
+          <figcaption>
+            <span class="graphe-titre">Où les votes placent les groupes, <span id="anneeVotes">dernière année</span></span>
+            <span class="graphe-note">Score de −10 (gauche) à +10 (droite), tous scrutins</span>
+          </figcaption>
+          <div class="graphe-zone" id="stripVotes"></div>
+        </figure>
 
-      <p class="home-lede">Le projet mesure plutôt qu'il ne qualifie. Chaque axe de travail part de données ouvertes ou sourcées, documente sa méthode et ses limites, et renvoie aux éléments qui composent chaque score.</p>
+        <div class="chiffres reveal">
+          <div><span class="chiffre" id="nPartis">12</span><span class="chiffre-legende">partis suivis</span></div>
+          <div><span class="chiffre">4</span><span class="chiffre-legende">législatures, de 2012 à aujourd'hui</span></div>
+          <div><span class="chiffre">95&nbsp;%</span><span class="chiffre-legende">intervalles de confiance affichés</span></div>
+        </div>
 
-      <section class="axes" aria-label="Axes de travail">
-
-        <article class="axe">
-          <p class="axe-num">Axe 1 · <span class="axe-statut en-ligne">En ligne</span></p>
-          <h2><a href="gauche-droite/">Le positionnement gauche-droite</a></h2>
-          <p class="axe-desc">Où se situent les partis d'après leurs votes réels à l'Assemblée nationale, de 2012 à aujourd'hui. Analyse en composantes principales des scrutins, calibrée sur les notes d'experts du Chapel Hill Expert Survey, avec intervalles de confiance.</p>
-          <dl class="axe-chiffres">
-            <div><dt>Partis suivis</dt><dd id="nPartis">—</dd></div>
-            <div><dt>Législatures</dt><dd>14<sup>e</sup>–17<sup>e</sup></dd></div>
-            <div><dt>Mis à jour</dt><dd id="majScores">—</dd></div>
-          </dl>
-          <ul class="axe-liens">
-            <li><a href="gauche-droite/">Le graphique : axes général, économie, société</a></li>
-            <li><a href="gauche-droite/#methodologie">Méthodologie</a></li>
-          </ul>
-          <a class="axe-cta" href="gauche-droite/">Voir le positionnement →</a>
-        </article>
-
-        <article class="axe">
-          <p class="axe-num">Axe 2 · <span class="axe-statut en-ligne">En ligne</span></p>
-          <h2><a href="presidentielle/">Présidentielle 2027 : les programmes sur la carte</a></h2>
-          <p class="axe-desc">Ce que proposent les candidats, mesure par mesure et source à l'appui, puis où cela les place sur cinq axes, comparé à ce que leur parti a voté. Deux registres de faits recensent, sans verdict, les éléments relevant de l'antisémitisme et du racisme.</p>
-          <dl class="axe-chiffres">
-            <div><dt>Candidats</dt><dd id="nCandidats">—</dd></div>
-            <div><dt>Mesures relevées</dt><dd id="nMesures">—</dd></div>
-            <div><dt>Mis à jour</dt><dd id="majCandidats">—</dd></div>
-          </dl>
-          <ul class="axe-liens">
-            <li><a href="presidentielle/#carte">La carte</a></li>
-            <li><a href="presidentielle/#axes">Axe par axe</a></li>
-            <li><a href="presidentielle/#fiches">Les fiches candidats</a></li>
-            <li><a href="presidentielle/#themes">Qui propose quoi</a></li>
-            <li><a href="presidentielle/#antisemitisme">Antisémitisme : le registre des faits</a></li>
-            <li><a href="presidentielle/#racisme">Racisme : le registre des faits</a></li>
-            <li><a href="presidentielle/#methode">Méthode et limites</a></li>
-          </ul>
-          <a class="axe-cta" href="presidentielle/">Voir les programmes →</a>
-        </article>
-
-        <article class="axe axe-a-venir">
-          <p class="axe-num">Axe 3 · <span class="axe-statut">En préparation</span></p>
-          <h2>Les comportements anti-pluralistes à l'Assemblée</h2>
-          <p class="axe-desc">Un indicateur, groupe par groupe et année par année, des comportements observables en séance qui correspondent aux quatre critères de Linz : engagement envers le processus démocratique, diabolisation des adversaires, tolérance envers la violence politique, droits des minorités. Il prolonge en France l'indice V-Party.</p>
-          <p class="axe-note">La grille est pré-enregistrée avant tout calcul. L'indicateur ne sera publié que s'il passe ses tests de validation ; sinon, ce sont les résultats des tests qui seront publiés.</p>
-        </article>
-
-      </section>
-
-      <section class="home-principes">
-        <h2>Principes communs</h2>
-        <ul>
-          <li><strong>Données ouvertes.</strong> Open data de l'Assemblée nationale, enquêtes académiques, sources citées pour chaque mesure.</li>
-          <li><strong>Méthodes publiques.</strong> Le code, les données et les protocoles sont dans le dépôt ; l'historique git garde la trace de chaque correction.</li>
-          <li><strong>Incertitude affichée.</strong> Les scores sont donnés avec leurs marges, et les limites de chaque méthode sont écrites.</li>
-          <li><strong>Contestable.</strong> Une erreur, une source manquante : <a href="https://github.com/Kazafk/desassemblee/issues" target="_blank" rel="noopener">signalez-la</a>.</li>
+        <ul class="liens reveal">
+          <li><a href="gauche-droite/">Le graphique : axes général, économie, société</a></li>
+          <li><a href="gauche-droite/#methodologie">La méthodologie</a></li>
         </ul>
-      </section>
+        <a class="cta reveal" href="gauche-droite/">Explorer le positionnement <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
 
-    </main>
+    <!-- ── Chapitre 2 · Élysée ──────────────────────────────────────── -->
+    <section class="chapitre chapitre-sombre" id="chapitre-2" aria-labelledby="titre-2">
+      <div class="compte-a-rebours reveal" aria-live="polite">
+        <span class="car-jours" id="jours">—</span>
+        <span class="car-legende">jours avant le premier tour<br>de l'élection présidentielle, le 18 avril 2027</span>
+      </div>
+      <div class="chapitre-bandeau bandeau-elysee" aria-hidden="true">
+        <img src="img/elysee.webp" alt="" loading="lazy" width="1344" height="756" />
+      </div>
+      <div class="chapitre-corps">
+        <p class="chapitre-num reveal">Chapitre II · <span class="statut en-ligne">En ligne</span></p>
+        <h2 id="titre-2" class="reveal"><a href="presidentielle/">Ce qu'ils proposent</a></h2>
+        <p class="chapitre-chapo reveal">Les candidats à l'Élysée, <strong>mesure par mesure et source à l'appui</strong>. Chaque proposition relevée est codée sur cinq axes, puis comparée à ce que le parti du candidat a réellement voté.</p>
 
-    <footer>
-      <div class="footer-rule"></div>
-      <p class="footer-text">
-        Données : <a href="https://data.assemblee-nationale.fr" target="_blank" rel="noopener">Open data AN</a> &amp; <a href="https://chesdata.eu" target="_blank" rel="noopener">CHES</a>
-        &ensp;·&ensp;
-        Code et données : <a href="https://github.com/Kazafk/desassemblee" target="_blank" rel="noopener">github.com/Kazafk/desassemblee</a>
-      </p>
-    </footer>
+        <figure class="graphe reveal" id="grapheCandidats">
+          <figcaption>
+            <span class="graphe-titre">Où les programmes placent les candidats déclarés</span>
+            <span class="graphe-note">Axe général, de −10 (gauche) à +10 (droite), d'après les mesures relevées</span>
+          </figcaption>
+          <div class="graphe-zone" id="stripCandidats"></div>
+        </figure>
 
-  </div>
+        <div class="chiffres reveal">
+          <div><span class="chiffre" id="nCandidats">—</span><span class="chiffre-legende">candidats et pressentis suivis</span></div>
+          <div><span class="chiffre" id="nMesures">—</span><span class="chiffre-legende">mesures relevées et sourcées</span></div>
+          <div><span class="chiffre">2</span><span class="chiffre-legende">registres de faits : antisémitisme, racisme</span></div>
+        </div>
 
-  <script>
-    // Chiffres clés lus dans les fichiers produits par le pipeline ; en cas d'échec, les tirets restent.
-    const fmtDate = (iso) => {
-      if (!iso) return "—";
-      const d = new Date(iso + "T00:00:00");
-      return isNaN(d) ? iso : d.toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" });
-    };
-    const set = (id, v) => { const el = document.getElementById(id); if (el && v != null) el.textContent = v; };
-    const nf = new Intl.NumberFormat("fr-FR");
+        <ul class="liens reveal">
+          <li><a href="presidentielle/#carte">La carte</a></li>
+          <li><a href="presidentielle/#fiches">Les fiches candidats</a></li>
+          <li><a href="presidentielle/#themes">Qui propose quoi</a></li>
+          <li><a href="presidentielle/#antisemitisme">Antisémitisme : le registre des faits</a></li>
+          <li><a href="presidentielle/#racisme">Racisme : le registre des faits</a></li>
+          <li><a href="presidentielle/#methode">Méthode et limites</a></li>
+        </ul>
+        <a class="cta reveal" href="presidentielle/">Voir les programmes <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
 
-    fetch("data/scores.json", { cache: "no-cache" })
-      .then((r) => r.ok ? r.json() : Promise.reject(r.status))
-      .then((d) => {
-        const parties = d.parties;
-        set("nPartis", Array.isArray(parties) ? parties.length : Object.keys(parties || {}).length || null);
-        set("majScores", fmtDate(d.meta && d.meta.updated));
-      })
-      .catch(() => {});
+    <!-- ── Chapitre 3 · Hémicycle ───────────────────────────────────── -->
+    <section class="chapitre" id="chapitre-3" aria-labelledby="titre-3">
+      <div class="hemicycle reveal" id="hemicycle" aria-hidden="true"></div>
+      <div class="chapitre-corps">
+        <p class="chapitre-num reveal">Chapitre III · <span class="statut">En préparation</span></p>
+        <h2 id="titre-3" class="reveal">Les règles du jeu</h2>
+        <p class="chapitre-chapo reveal">Un indicateur des comportements anti-pluralistes observables en séance, groupe par groupe et année par année, d'après les quatre critères de Linz : rapport au processus démocratique, diabolisation des adversaires, tolérance envers la violence politique, droits des minorités. Il prolonge en France l'indice V-Party.</p>
+        <blockquote class="exergue reveal">
+          <p>Si les tests échouent, l'indicateur n'est pas publié, et on le dit.</p>
+          <cite>Règle n<sup>o</sup> 5 de la grille, pré-enregistrée avant tout calcul</cite>
+        </blockquote>
+      </div>
+    </section>
 
-    fetch("presidentielle/data/candidats.json", { cache: "no-cache" })
-      .then((r) => r.ok ? r.json() : Promise.reject(r.status))
-      .then((d) => {
-        const m = d.meta || {};
-        if (m.n_candidats != null) set("nCandidats", nf.format(m.n_candidats));
-        if (m.n_mesures != null) set("nMesures", nf.format(m.n_mesures));
-        set("majCandidats", fmtDate(m.donnees_au || m.genere_le));
-      })
-      .catch(() => {});
-  </script>
+    <!-- ── Principes ────────────────────────────────────────────────── -->
+    <section class="principes" aria-labelledby="titre-principes">
+      <h2 id="titre-principes">Principes communs</h2>
+      <ol>
+        <li><strong>Données ouvertes.</strong> Open data de l'Assemblée nationale, enquêtes académiques, sources citées pour chaque mesure.</li>
+        <li><strong>Méthodes publiques.</strong> Le code, les données et les protocoles sont dans le dépôt ; l'historique git garde la trace de chaque correction.</li>
+        <li><strong>Incertitude affichée.</strong> Les scores sont donnés avec leurs marges, et les limites de chaque méthode sont écrites.</li>
+        <li><strong>Contestable.</strong> Une erreur, une source manquante : <a href="https://github.com/Kazafk/desassemblee/issues" target="_blank" rel="noopener">signalez-la</a>.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="page-wrapper">
+    <div class="footer-rule"></div>
+    <p class="footer-text">
+      Données : <a href="https://data.assemblee-nationale.fr" target="_blank" rel="noopener">Open data AN</a> &amp; <a href="https://chesdata.eu" target="_blank" rel="noopener">CHES</a>
+      &ensp;·&ensp;
+      Code et données : <a href="https://github.com/Kazafk/desassemblee" target="_blank" rel="noopener">github.com/Kazafk/desassemblee</a>
+    </p>
+  </footer>
+
+  <script src="accueil.js"></script>
 </body>
 </html>
