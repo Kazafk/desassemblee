@@ -54,10 +54,13 @@ jobs:
       - name: Reconstruire les données présidentielle (validation des fiches + scores de votes à jour)
         run: python scripts/build_presidentielle.py
 
+      - name: Reconstruire le registre judiciaire (validation + positions des partis à jour)
+        run: python scripts/build_condamnations.py
+
       - name: Commit automatique si scores.json modifié
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "data: mise à jour scores politiques [${{ github.event.schedule || 'manuel' }}]"
-          file_pattern: docs/data/scores.json data/processed/scores_computed.json docs/presidentielle/data/candidats.json data/processed/scores_senat_computed.json data/raw/senat/*.json docs/data/scores_senat.json
+          file_pattern: docs/data/scores.json data/processed/scores_computed.json docs/presidentielle/data/candidats.json docs/justice/data/registre.json data/processed/scores_senat_computed.json data/raw/senat/*.json docs/data/scores_senat.json
           commit_user_name: "github-actions[bot]"
           commit_user_email: "github-actions[bot]@users.noreply.github.com"
