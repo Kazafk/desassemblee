@@ -15,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
+from build_data import PARTY_META, SENAT_META, senat_party_meta, trim_senat_anchors
 from common import senat_years
 from compute_scores import senat_available_years, senat_mapping, slugs_for_session
 from fetch_senat import (
@@ -188,6 +189,43 @@ class TestCalculSenat(unittest.TestCase):
                 (Path(tmp) / f"annee_{y}_vote_matrix.json").write_text("{}")
             (Path(tmp) / "annee_2012_scrutin_types.json").write_text("{}")
             self.assertEqual(senat_available_years(Path(tmp)), ["2012", "2013"])
+
+
+class TestAffichageSenat(unittest.TestCase):
+    def test_ancres_avant_le_groupe_retirees(self):
+        scores = [
+            {"year": 2019, "score": 9.5, "source": "ches_anchor"},
+            {"year": 2024, "score": 7.6, "source": "ches_anchor"},
+            {"year": 2026, "score": 7.6, "source": "pca_calibrated"},
+        ]
+        self.assertEqual([s["year"] for s in trim_senat_anchors(scores)], [2026])
+
+    def test_ancres_conservees_quand_le_groupe_existe(self):
+        scores = [
+            {"year": 2014, "score": -2.3, "source": "ches_anchor"},
+            {"year": 2012, "score": -3.4, "source": "pca_calibrated"},
+        ]
+        self.assertEqual(len(trim_senat_anchors(scores)), 2)
+
+    def test_sans_votes_rien(self):
+        self.assertEqual(trim_senat_anchors([{"year": 2024, "score": 1.0, "source": "ches_anchor"}]), [])
+
+    def test_meta_complete_pour_chaque_ligne_du_senat(self):
+        mapping = json.loads(MAPPING_FILE.read_text(encoding="utf-8"))
+        canonicals = {v["canonical"] for k, v in mapping["senat"].items()
+                      if not k.startswith("_") and v.get("canonical")}
+        self.assertEqual(canonicals, set(SENAT_META))
+        for slug, meta in senat_party_meta().items():
+            for field in ("name", "name_short", "color", "family", "order"):
+                self.assertIn(field, meta, f"{slug} : {field}")
+
+    def test_familles_coherentes_avec_le_mapping(self):
+        mapping = json.loads(MAPPING_FILE.read_text(encoding="utf-8"))
+        meta = senat_party_meta()
+        for code, entry in mapping["senat"].items():
+            if code.startswith("_") or not entry.get("canonical"):
+                continue
+            self.assertEqual(meta[entry["canonical"]]["family"], entry["family"], code)
 
 
 if __name__ == "__main__":
