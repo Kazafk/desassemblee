@@ -2,7 +2,7 @@
 
 Visualisation de l'évolution du positionnement **gauche-droite** des partis politiques français depuis 2012, calculée de façon **scientifiquement indépendante** à partir des votes à l'Assemblée Nationale.
 
-**[→ Voir le site](https://kazafk.github.io/desassemblee/)**
+**[→ Voir le site](https://kazafk.github.io/desassemblee/)** · **[→ Positionnement gauche-droite](https://kazafk.github.io/desassemblee/gauche-droite/)**
 
 ---
 
@@ -85,9 +85,13 @@ Le score de programme est un **codage éditorial assisté par IA**, reproductibl
 désassemblée/
 │
 ├── docs/                          # Site GitHub Pages
-│   ├── index.html                 # Page principale (style journal)
-│   ├── style.css                  # Design variables (palette crème + serif)
-│   ├── app.js                     # Visualisation D3.js v7 (courbes + bandes IC 95 %)
+│   ├── index.html                 # Page d'accueil : renvoie vers les axes de travail
+│   ├── accueil.css                # Styles propres à la page d'accueil
+│   ├── style.css                  # Design variables (palette crème + serif), partagé
+│   ├── gauche-droite/
+│   │   ├── index.html             # Positionnement gauche-droite (style journal)
+│   │   └── app.js                 # Visualisation D3.js v7 (courbes + bandes IC 95 %)
+│   ├── presidentielle/            # Présidentielle 2027 : les programmes sur la carte
 │   └── data/
 │       └── scores.json            # Données finales (générées par le pipeline)
 │

@@ -2,7 +2,7 @@
    DÉSASSEMBLÉE — Visualisation D3.js v7
    ============================================================ */
 
-const DATA_URL = "data/scores.json";
+const DATA_URL = "../data/scores.json";
 
 const MARGIN = { top: 30, right: 60, bottom: 56, left: 55 };
 const ASPECT  = 0.48; // hauteur / largeur
