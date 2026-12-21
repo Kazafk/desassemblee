@@ -61,5 +61,19 @@
     "UDR":    { "canonical": null,           "ches_name": null,   "name": "UDR - Ciotti (variante de sigle)" },
     "LIOT":   { "canonical": "liot",         "ches_name": null,   "name": "LIOT" },
     "NI":     { "canonical": null,           "ches_name": null,   "name": "Non inscrits" }
+  },
+  "senat": {
+    "_comment": "Codes de groupe du Sénat (grppolcod, base Sénateurs de data.senat.fr), stables dans le temps : une seule section pour toutes les années. Lue par compute_scores.py --chambre senat.",
+    "CRC":    { "canonical": "gdr",          "ches_name": "PCF",  "name": "Communiste républicain citoyen et écologiste - Kanaky (CRCE-K, ex-CRC)" },
+    "ECO":    { "canonical": "eelv",         "ches_name": "EELV", "name": "Écologiste (2012-2017)" },
+    "GEST":   { "canonical": "eelv",         "ches_name": "EELV", "name": "Écologiste - Solidarité et Territoires (depuis 2020)" },
+    "SOC":    { "canonical": "ps",           "ches_name": "PS",   "name": "Socialiste, écologiste et républicain (SER)" },
+    "RDSE":   { "canonical": "rdse",         "ches_name": null,   "name": "Rassemblement démocratique et social européen (hétérogène, sans ancre CHES)" },
+    "LREM":   { "canonical": "renaissance",  "ches_name": "RE",   "name": "RDPI, ex-La République en marche" },
+    "RTLI":   { "canonical": "horizons",     "ches_name": "Horizons", "name": "Les Indépendants - République et Territoires (ancre Horizons : vague CHES 2024 seulement)" },
+    "UC":     { "canonical": "uc",           "ches_name": null,   "name": "Union centriste (UDI, MoDem et divers centre, sans ancre CHES)" },
+    "UMP":    { "canonical": "lr",           "ches_name": "LR",   "name": "Les Républicains (le Sénat a gardé le code UMP)" },
+    "UNT":    { "canonical": "unt",          "ches_name": null,   "name": "Union nationale pour les territoires (créé le 5 octobre 2026, sans ancre CHES)" },
+    "NI":     { "canonical": null,           "ches_name": null,   "name": "Réunion administrative des non-inscrits" }
   }
 }
