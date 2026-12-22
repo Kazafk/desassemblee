@@ -404,6 +404,7 @@
       {
         "id": "bruno-retailleau-as-01",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2024-10-01",
         "resume": "Ministre de l'Intérieur, il adresse aux préfets un télégramme demandant de renforcer la sécurité des offices et sites de la communauté juive pendant les fêtes du mois de Tichri et autour de la commémoration du 7 octobre 2023, avec une présence visible des forces de l'ordre aux entrées et sorties des offices.",
         "qualifie_par": null,
@@ -420,6 +421,7 @@
       {
         "id": "bruno-retailleau-as-02",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2025-03-19",
         "resume": "Ministre de l'Intérieur, il annonce au Sénat avoir signalé à l'autorité judiciaire l'affiche publiée par La France insoumise représentant l'animateur Cyril Hanouna, dont il dénonce « les relents clairement antisémites ». L'affiche avait été retirée ; le député LFI Paul Vannier a reconnu « une erreur ».",
         "qualifie_par": null,
@@ -436,6 +438,7 @@
       {
         "id": "bruno-retailleau-as-03",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2025-03-25",
         "resume": "Quatre jours après l'agression du rabbin d'Orléans, il annonce à l'Assemblée nationale l'envoi d'un télégramme à tous les préfets pour qu'ils prennent contact avec les communautés juives et sécurisent les lieux de culte.",
         "qualifie_par": null,
@@ -452,6 +455,7 @@
       {
         "id": "bruno-retailleau-as-04",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2025-06-12",
         "resume": "Après avoir engagé le 29 avril 2025 des procédures de dissolution, il annonce la dissolution en Conseil des ministres du groupe d'ultradroite Lyon populaire, auquel il reproche notamment « de faire l'apologie de la collaboration avec le nazisme ». Il avait engagé en même temps la dissolution d'Urgence Palestine, qu'il accusait entre autres « de provoquer à la haine, à la violence ou la discrimination contre les juifs » ; ce décret n'a pas été présenté au Conseil des ministres du 12 juin 2025.",
         "qualifie_par": null,
@@ -468,6 +472,7 @@
       {
         "id": "bruno-retailleau-as-05",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2021-10-05",
         "resume": "Président du groupe Les Républicains du Sénat, il dépose le 17 juin 2021, avec Hervé Marseille et plusieurs de leurs collègues, une proposition de résolution « portant sur la lutte contre toutes les formes d'antisémitisme », qui invite à s'appuyer sur la définition de l'antisémitisme de l'Alliance internationale pour la mémoire de l'Holocauste (IHRA) ; le Sénat l'adopte le 5 octobre 2021. D'après Public Sénat, le texte précise que cette définition « ne remet pas en cause la liberté fondamentale de critiquer les politiques menées par l'État d'Israël » ; des sénateurs écologistes et communistes ont contesté le choix de cette définition.",
         "qualifie_par": null,
@@ -509,6 +514,7 @@
       {
         "id": "bruno-retailleau-ra-02",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2025-06-12",
         "resume": "Ministre de l'Intérieur, il engage le 29 avril 2025 puis obtient en Conseil des ministres, le 12 juin 2025, la dissolution du groupe d'ultradroite Lyon Populaire, auquel il reproche notamment « de faire l'apologie de la collaboration avec le nazisme et de provoquer à la haine, à la violence et à la discrimination envers les étrangers ». Le même Conseil des ministres dissout le mouvement antifasciste la Jeune Garde.",
         "qualifie_par": null,
@@ -525,6 +531,7 @@
       {
         "id": "bruno-retailleau-ra-03",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2025-05-30",
         "resume": "Ministre de l'Intérieur, il adresse le 30 mai 2025 un télégramme aux préfets demandant de renforcer la sécurité des lieux de culte musulmans pour l'Aïd el-Kebir (présence « renforcée et visible » des forces de sécurité, dispositif Sentinelle aux abords des lieux les plus sensibles), en invoquant l'assassinat d'Aboubakar Cissé dans une mosquée du Gard et la hausse de 72 % des actes antimusulmans au premier trimestre 2025.",
         "qualifie_par": null,

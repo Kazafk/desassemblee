@@ -396,6 +396,7 @@
       {
         "id": "jean-luc-melenchon-as-01",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2026-11",
         "resume": "Son programme présidentiel « L'Avenir en commun » (édition 2027) prévoit un plan d'action contre l'islamophobie, l'antisémitisme et toutes les formes de racisme, doté d'un milliard d'euros, ainsi qu'un organisme indépendant, placé sous l'égide de l'Arcom, consacré à la lutte contre les complotismes et les haines antisémites et islamophobes en ligne.",
         "qualifie_par": null,
@@ -453,6 +454,7 @@
       {
         "id": "jean-luc-melenchon-ra-01",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2026-11",
         "resume": "Son programme présidentiel « L'Avenir en commun » (édition 2027) consacre un chapitre à la lutte contre le racisme et les discriminations : plan d'action doté d'un milliard d'euros contre « l'islamophobie, l'antisémitisme et toutes les formes de racisme », commissariat à l'égalité doté d'un observatoire des discriminations, généralisation des campagnes de testing assorties de sanctions, récépissé de contrôle d'identité contre le contrôle au faciès, formation des fonctionnaires au contact du public.",
         "qualifie_par": null,

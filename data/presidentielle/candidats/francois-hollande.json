@@ -161,6 +161,7 @@
       {
         "id": "francois-hollande-as-01",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2014-12-31",
         "resume": "Dans ses vœux pour 2015, le président François Hollande fait de la lutte contre le racisme et l'antisémitisme une « grande cause nationale ».",
         "qualifie_par": null,
@@ -177,6 +178,7 @@
       {
         "id": "francois-hollande-as-02",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2015-01-27",
         "resume": "Au Mémorial de la Shoah, François Hollande annonce un « plan global de lutte contre le racisme et l'antisémitisme » et dit vouloir généraliser la circonstance aggravante raciste et antisémite et faire passer la répression de la parole raciste et antisémite du droit de la presse au droit pénal général.",
         "qualifie_par": null,
@@ -193,6 +195,7 @@
       {
         "id": "francois-hollande-as-03",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2015-10-08",
         "resume": "Au Camp des Milles, François Hollande annonce avoir demandé à la garde des Sceaux un texte réformant le code pénal pour faire de toute inspiration raciste ou antisémite une circonstance aggravante de toute infraction.",
         "qualifie_par": null,
@@ -214,6 +217,7 @@
       {
         "id": "francois-hollande-ra-01",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2014-12-31",
         "resume": "Président de la République, il déclare dans ses vœux du 31 décembre 2014 la lutte contre le racisme et l'antisémitisme grande cause nationale pour 2015.",
         "qualifie_par": null,
@@ -230,6 +234,7 @@
       {
         "id": "francois-hollande-ra-02",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2015-10-08",
         "resume": "Au Camp des Milles, le 8 octobre 2015, il annonce avoir demandé à la garde des Sceaux un texte faisant de toute inspiration raciste une circonstance aggravante pour toute infraction. La généralisation de cette circonstance aggravante à tout crime ou délit a été opérée par la loi n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté (étude d'impact du Sénat, pjl 25-890).",
         "qualifie_par": null,

@@ -355,6 +355,7 @@
       {
         "id": "raphael-glucksmann-as-01",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2024-06",
         "resume": "Pendant la campagne des législatives de 2024, Raphaël Glucksmann et Place publique publient une « charte d'engagement républicain » sur l'antisémitisme, qui prévoit notamment de sanctionner immédiatement tout candidat ou élu tenant des propos antisémites, de former les futurs élus et de lancer une commission d'enquête parlementaire. Le texte est signé par le PS, le PCF et les Écologistes, pas par LFI.",
         "qualifie_par": null,
@@ -371,6 +372,7 @@
       {
         "id": "raphael-glucksmann-as-02",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2026",
         "resume": "Candidat à la présidentielle, Raphaël Glucksmann défend, selon franceinfo (citant 20 Minutes), une peine d'inéligibilité pour les élus condamnés pour une infraction antisémite ou raciste.",
         "qualifie_par": null,
