@@ -1,0 +1,7 @@
+{
+  "name": "desassemblee-palais3d",
+  "private": true,
+  "description": "Façade du Palais Bourbon en 3D style BD pour l'accueil",
+  "scripts": { "build": "sh build.sh" },
+  "devDependencies": { "esbuild": "0.28.2", "three": "0.188.0" }
+}

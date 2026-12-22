@@ -1,7 +1,7 @@
 // ============================================================
 // DÉSASSEMBLÉE — Page d'accueil
-// 1. Ouverture : l'Assemblée découpée en tranches qui se mettent en place
-//    au chargement, puis se désassemblent au défilement.
+// 1. Ouverture : le titre se décale au défilement ; le palais en 3D
+//    (palais3d.js) se monte au chargement puis se désassemble.
 // 2. Graphiques en bande sur les données réelles (scores.json, candidats.json).
 // 3. Compte à rebours, hémicycle de 577 sièges, apparitions au défilement.
 // ============================================================
@@ -34,71 +34,33 @@ const fmtDate = (iso) => {
   return isNaN(d) ? iso : d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
 };
 
-// Pseudo-aléatoire déterministe : le désassemblage est le même à chaque visite
-const alea = (i) => {
-  const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453;
-  return x - Math.floor(x);
-};
-
 document.documentElement.classList.toggle("reveal-ok", !reduit && "IntersectionObserver" in window);
 
 // ── 1. Ouverture ─────────────────────────────────────────────
+// Le palais en 3D (palais3d.js) se monte au chargement et se désassemble
+// au défilement. Sans WebGL, l'illustration fixe reste affichée.
 
-const N_TRANCHES = window.innerWidth < 640 ? 9 : 15;
-const batiment = document.getElementById("batiment");
-const tranches = [];
-
-for (let i = 0; i < N_TRANCHES; i++) {
-  const t = document.createElement("div");
-  t.className = "tranche";
-  t.style.left = `${(i / N_TRANCHES) * 100}%`;
-  t.style.width = `calc(${100 / N_TRANCHES}% + 1px)`;
-  t.style.backgroundSize = `${N_TRANCHES * 100}% 100%`;
-  t.style.backgroundPosition = `${(i / (N_TRANCHES - 1)) * 100}% 0`;
-  batiment.appendChild(t);
-  // Amplitude propre à chaque tranche : le centre s'élève, les ailes tombent
-  const centre = Math.abs(i - (N_TRANCHES - 1) / 2) / ((N_TRANCHES - 1) / 2);
-  tranches.push({
-    n: t,
-    dy: (alea(i) - 0.35) * 220 + (centre - 0.5) * 120,
-    rot: (alea(i + 50) - 0.5) * 10,
-  });
-}
+const webgl = (() => {
+  try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); }
+  catch (e) { return false; }
+})();
+document.documentElement.classList.toggle("palais-3d", webgl);
 
 const coupe = document.querySelector(".une-coupe");
 const une = document.getElementById("une");
-let mise = reduit ? 1 : 0; // 0 = éparpillé, 1 = assemblé (animation d'arrivée)
-
 function dessinerUne() {
   const h = une.offsetHeight || window.innerHeight;
   const p = Math.min(1, Math.max(0, window.scrollY / (h * 0.75)));
-  const ecart = reduit ? 0 : Math.max(1 - mise, p); // éparpillement total
-  tranches.forEach(({ n, dy, rot }) => {
-    n.style.transform = `translateY(${(dy * ecart).toFixed(1)}px) rotate(${(rot * ecart).toFixed(2)}deg)`;
-    n.style.opacity = (1 - 0.35 * p).toFixed(2);
-  });
   if (coupe && !reduit) {
     coupe.style.setProperty("--decal", `${(p * 40).toFixed(1)}px`);
     coupe.style.setProperty("--penche", `${(p * 6).toFixed(2)}deg`);
   }
 }
 
-if (!reduit) {
-  const debut = performance.now();
-  const duree = 1400;
-  const pas = (t) => {
-    const x = Math.min(1, (t - debut) / duree);
-    mise = 1 - Math.pow(1 - x, 3);
-    dessinerUne();
-    if (x < 1) requestAnimationFrame(pas);
-  };
-  requestAnimationFrame(pas);
-}
 dessinerUne();
 
 // ── Parallaxe des bandeaux et sommaire actif ─────────────────
 
-const bandeauA = document.querySelector(".bandeau-assemblee img");
 const bandeauE = document.querySelector(".bandeau-elysee img");
 const liensSommaire = [...document.querySelectorAll(".sommaire a")];
 const chapitres = liensSommaire.map((a) => document.querySelector(a.getAttribute("href")));
@@ -112,10 +74,6 @@ function progression(node) {
 function auDefilement() {
   dessinerUne();
   if (!reduit) {
-    if (bandeauA) {
-      const p = progression(bandeauA.parentElement);
-      bandeauA.style.setProperty("--parallaxe", `${((p - 0.5) * -140).toFixed(1)}px`);
-    }
     if (bandeauE) {
       const p = progression(bandeauE.parentElement);
       bandeauE.style.setProperty("--parallaxe", `${((p - 0.5) * -50).toFixed(1)}px`);

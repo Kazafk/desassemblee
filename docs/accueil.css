@@ -99,14 +99,25 @@ body.accueil { overflow-x: hidden; }
   aspect-ratio: 16 / 9;
 }
 
-.tranche {
+/* Palais en 3D (palais3d.js) ; l'illustration fixe sert sans WebGL */
+.palais-canvas {
   position: absolute;
-  top: 0;
+  inset: 0;
+  width: 100%;
   height: 100%;
-  background-image: url("img/assemblee.webp");
-  background-repeat: no-repeat;
-  will-change: transform;
+  display: block;
 }
+
+.palais-affiche {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.palais-3d .palais-affiche { display: none; }
+html:not(.palais-3d) .palais-canvas { display: none; }
 
 .une-sol {
   height: 6px;
@@ -204,10 +215,12 @@ body.accueil { overflow-x: hidden; }
   will-change: transform;
 }
 
-/* Gros plan sur le fronton et la colonnade, qui glisse au défilement */
-.bandeau-assemblee img {
-  height: 210%;
-  transform: translate(-50%, calc(-38% + var(--parallaxe, 0px)));
+/* Gros plan 3D sur le fronton et la colonnade, qui pivote au défilement */
+.bandeau-assemblee img.palais-affiche {
+  left: 0; top: 0;
+  width: 100%;
+  max-width: 100%;
+  will-change: auto;
 }
 
 /* L'Élysée en entier, posé comme une scène */
@@ -584,6 +597,5 @@ body.accueil { overflow-x: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .reveal-ok .reveal,
   .reveal-ok .graphe-zone * { opacity: 1 !important; transform: none !important; transition: none !important; }
-  .tranche, .une-coupe, .chapitre-bandeau img { transform: none !important; }
-  .bandeau-assemblee img { transform: translate(-50%, -38%) !important; }
+  .une-coupe, .chapitre-bandeau img { transform: none !important; }
 }
