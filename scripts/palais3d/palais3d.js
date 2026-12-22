@@ -10,7 +10,7 @@ import {
   WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, LineSegments,
   BoxGeometry, CylinderGeometry, SphereGeometry, CapsuleGeometry, PlaneGeometry, TorusGeometry,
   ExtrudeGeometry, Shape, BufferGeometry, Float32BufferAttribute, EdgesGeometry,
-  MeshToonMaterial, ShaderMaterial, LineBasicMaterial, DataTexture, RedFormat,
+  MeshToonMaterial, MeshBasicMaterial, CanvasTexture, SRGBColorSpace, ShaderMaterial, LineBasicMaterial, DataTexture, RedFormat,
   NearestFilter, DirectionalLight, AmbientLight, Color, BackSide, DoubleSide,
   Vector3, Euler, Quaternion, MathUtils, PCFShadowMap,
 } from "three";
@@ -210,11 +210,11 @@ function construirePalais() {
     bloc.add(solide([boite(l, 0.36, 7.4, 0, 0.18, -0.1), boite(l, 0.36, 7.5, 0, 0.54, -0.05), boite(l, 0.38, 7.6, 0, 0.91, 0)], PIERRE));
     bloc.add(solide([boite(l, 1.1, 7.2, 0, 1.65, -0.2)], PIERRE_SOMBRE));
     const orn = [];
-    for (let x = -l / 2 + 0.8; x < l / 2 - 0.3; x += 1.6) {
+    for (let x = -l / 2 + 0.8; x < l / 2 - 0.3 && x0 !== 0; x += 1.6) {
       orn.push(new SphereGeometry(0.24, 8, 6).scale(1, 1, 0.5).translate(x, 1.8, 3.42));
       if (x + 1.6 < l / 2 - 0.3) orn.push(new TorusGeometry(0.55, 0.1, 5, 10, Math.PI).rotateZ(Math.PI).translate(x + 0.8, 1.95, 3.42));
     }
-    bloc.add(solide(orn, PIERRE_CLAIRE, { aretes: 0, ombre: false }));
+    if (orn.length) bloc.add(solide(orn, PIERRE_CLAIRE, { aretes: 0, ombre: false }));
     const dents = [boite(l, 0.3, 7.6, 0, 2.35, 0)];
     for (let x = -l / 2 + 0.25; x < l / 2; x += 0.5) dents.push(boite(0.25, 0.3, 0.2, x, 2.35, 3.88));
     bloc.add(solide(dents, PIERRE, { aretes: 0, ombre: false }));
@@ -222,6 +222,26 @@ function construirePalais() {
     piece(bloc, x0, Y_ENT, -1.2);
   }
   const Y_FR = Y_ENT + 3.0;
+
+  // Inscription dorée sur la frise : « ASSEMBLÉE NATIONALE »
+  {
+    const c = document.createElement("canvas");
+    c.width = 2048; c.height = 128;
+    const x = c.getContext("2d");
+    x.font = "600 92px Georgia, 'Times New Roman', serif";
+    x.textAlign = "center"; x.textBaseline = "middle";
+    x.lineWidth = 10; x.strokeStyle = "#1B1712";
+    x.strokeText("ASSEMBLÉE  NATIONALE", 1024, 68);
+    x.fillStyle = "#D9A72E";
+    x.fillText("ASSEMBLÉE  NATIONALE", 1024, 68);
+    const tex = new CanvasTexture(c);
+    tex.colorSpace = SRGBColorSpace;
+    tex.anisotropy = 4;
+    const plaque = new Mesh(new PlaneGeometry(17, 1.06), new MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false }));
+    plaque.position.set(0, 1.65, 3.43);
+    const g = new Group(); g.add(plaque);
+    piece(g, 0, Y_ENT, -1.2);
+  }
 
   // Fronton : cadre mouluré, tympan en retrait, figures sculptées
   {
@@ -247,11 +267,12 @@ function construirePalais() {
     // des figures en marche, assises, en armes, agenouillées, accoudées, et un lion dans chaque angle
     // [écart au centre, [pose, attributs] à gauche, [pose, attributs] à droite, hauteur]
     const cortege = [
-      [2.75, ["liberte", ["torche"]], ["ordre", ["glaive_bas", "bouclier"]], 4.35],
-      [5.5, ["justice", ["balance"]], ["eloquence", ["rouleau"]], 4.5],
-      [8.2, ["force", ["massue"]], ["commerce", ["caducee"]], 3.15],
-      [10.8, ["agriculture", ["gerbe", "faucille"]], ["industrie", ["marteau"]], 3.0],
-      [13.6, ["guerre", ["bouclier_sol", "lance_sol"]], ["paix", ["rameau", "corne"]], 3.2],
+      [2.6, ["liberte", ["torche"]], ["ordre", ["glaive_bas", "bouclier"]], 4.3],
+      [4.9, ["justice", ["balance"]], ["eloquence", ["rouleau"]], 4.6],
+      [7.0, ["force", ["massue"]], ["liberte", ["rameau"]], 3.3],
+      [9.0, ["agriculture", ["gerbe", "faucille"]], ["industrie", ["marteau"]], 3.4],
+      [11.1, ["eloquence", ["rouleau"]], ["commerce", ["caducee"]], 2.75],
+      [13.5, ["guerre", ["bouclier_sol", "lance_sol"]], ["paix", ["rameau", "corne"]], 3.2],
     ];
     const poser = (geo, plis, x, H) => {
       const fig = solide(geo, PIERRE_CLAIRE, { aretes: 0 });
@@ -259,9 +280,10 @@ function construirePalais() {
       piece(fig, x, Y_FR + 0.75, 1.0 + 0.12 * H);
     };
     {
-      const corps = personnage("france", 4.9, 1, ["couronne", "tables"]);
-      corps.push(new BoxGeometry(4.2, 0.35, 1.4).translate(0, 0.17, 0)); // socle
-      poser(corps, [], 0, 4.9);
+      const corps = personnage("trone", 5.4, 1, ["sceptre", "tables"]);
+      corps.forEach((g) => g.translate(0, 0.4, 0));
+      corps.push(new BoxGeometry(3.4, 0.4, 1.6).translate(0, 0.2, 0)); // estrade
+      poser(corps, [], 0, 5.4);
     }
     for (const [d, gauche, droite, H] of cortege) {
       for (const [sx, [pose, attrs]] of [[-1, gauche], [1, droite]]) poser(personnage(pose, H, -sx, attrs), [], sx * d, H);
