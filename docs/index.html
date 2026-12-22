@@ -11,6 +11,7 @@
   <link rel="preload" as="image" href="img/assemblee.webp" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="accueil.css" />
+  <link rel="stylesheet" href="registres.css" />
 </head>
 <body class="accueil">
 
@@ -36,6 +37,7 @@
       <a href="#chapitre-1"><span class="sommaire-num">I</span><span>Ce qu'ils votent</span></a>
       <a href="#chapitre-2"><span class="sommaire-num">II</span><span>Ce qu'ils proposent</span></a>
       <a href="#chapitre-3"><span class="sommaire-num">III</span><span>Les règles du jeu</span></a>
+      <a href="#registres" class="sommaire-dossier"><span class="sommaire-num">§</span><span>Ce qu'ils traînent</span></a>
     </nav>
 
     <!-- ── Chapitre 1 · Assemblée ───────────────────────────────────── -->
@@ -95,15 +97,14 @@
         <div class="chiffres reveal">
           <div><span class="chiffre" id="nCandidats">—</span><span class="chiffre-legende">candidats et pressentis suivis</span></div>
           <div><span class="chiffre" id="nMesures">—</span><span class="chiffre-legende">mesures relevées et sourcées</span></div>
-          <div><span class="chiffre">2</span><span class="chiffre-legende">registres de faits : antisémitisme, racisme</span></div>
+          <div><span class="chiffre"><a class="chiffre-lien" href="#registres">§</a></span><span class="chiffre-legende">antisémitisme, racisme : leurs registres sont rassemblés dans « Ce qu'ils traînent »</span></div>
         </div>
 
         <ul class="liens reveal">
           <li><a href="presidentielle/#carte">La carte</a></li>
           <li><a href="presidentielle/#fiches">Les fiches candidats</a></li>
           <li><a href="presidentielle/#themes">Qui propose quoi</a></li>
-          <li><a href="presidentielle/#antisemitisme">Antisémitisme : le registre des faits</a></li>
-          <li><a href="presidentielle/#racisme">Racisme : le registre des faits</a></li>
+          <li><a href="#registres">Antisémitisme, racisme : voir « Ce qu'ils traînent »</a></li>
           <li><a href="presidentielle/#methode">Méthode et limites</a></li>
         </ul>
         <a class="cta reveal" href="presidentielle/">Voir les programmes <span aria-hidden="true">→</span></a>
@@ -117,10 +118,58 @@
         <p class="chapitre-num reveal">Chapitre III · <span class="statut">En préparation</span></p>
         <h2 id="titre-3" class="reveal">Les règles du jeu</h2>
         <p class="chapitre-chapo reveal">Un indicateur des comportements anti-pluralistes observables en séance, groupe par groupe et année par année, d'après les quatre critères de Linz : rapport au processus démocratique, diabolisation des adversaires, tolérance envers la violence politique, droits des minorités. Il prolonge en France l'indice V-Party.</p>
+        <p class="renvoi reveal">Les faits relevés sur les candidats n'entrent pas dans cette note. Ils sont tenus à part, dans <a href="#registres">« Ce qu'ils traînent »</a>.</p>
         <blockquote class="exergue reveal">
           <p>Si les tests échouent, l'indicateur n'est pas publié, et on le dit.</p>
           <cite>Règle n<sup>o</sup> 5 de la grille, pré-enregistrée avant tout calcul</cite>
         </blockquote>
+      </div>
+    </section>
+
+    <!-- ── Rubrique · Registres des faits ──────────────────────────── -->
+    <section class="registres" id="registres" aria-labelledby="titre-registres">
+      <div class="registres-corps">
+        <p class="chapitre-num reveal">Registres des faits · revus chaque lundi</p>
+        <h2 id="titre-registres" class="reveal">Ce qu'ils traînent</h2>
+        <p class="registres-sous reveal">Condamnations, affaires en cours, antisémitisme, racisme</p>
+        <p class="chapitre-chapo reveal">Ce que la justice a retenu contre les partis, leurs élus et leurs équipes ; ce que les candidats ont dit ou fait, et qui a été jugé ou publiquement mis en cause. <strong>Rien n'y est noté ni classé</strong>, rien n'entre dans les scores. Chaque entrée cite une page lue, et ce qui joue en leur faveur, relaxe ou engagement, y est inscrit au même titre.</p>
+
+        <div class="registres-grille">
+          <article class="registre reveal" id="regJustice">
+            <p class="registre-unite">Compté par parti</p>
+            <h3><a href="justice/">Condamnations et affaires</a></h3>
+            <p class="registre-chiffre"><span class="chiffre" data-n="total">—</span><span class="chiffre-legende" data-n="legende">entrées publiées</span></p>
+            <div class="registre-cases" data-cases aria-hidden="true"></div>
+            <ul class="registre-legende" data-legende></ul>
+            <p class="registre-porte">Le parti comme personne morale, ses élus, ses collaborateurs et ses prestataires, rattachés au parti au moment des faits.</p>
+            <a class="registre-lien" href="justice/">Le registre, parti par parti <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="registre reveal" id="regAntisemitisme">
+            <p class="registre-unite">Compté par candidat</p>
+            <h3><a href="presidentielle/#antisemitisme">Antisémitisme</a></h3>
+            <p class="registre-chiffre"><span class="chiffre" data-n="total">—</span><span class="chiffre-legende" data-n="legende">entrées</span></p>
+            <div class="registre-cases" data-cases aria-hidden="true"></div>
+            <ul class="registre-legende" data-legende></ul>
+            <p class="registre-porte">Les propos et actes du candidat et de l'entourage qu'il a choisi, ce qu'il a fait contre. L'antisionisme n'y est pas retenu.</p>
+            <a class="registre-lien" href="presidentielle/#antisemitisme">Le registre, candidat par candidat <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="registre reveal" id="regRacisme">
+            <p class="registre-unite">Compté par candidat</p>
+            <h3><a href="presidentielle/#racisme">Racisme</a></h3>
+            <p class="registre-chiffre"><span class="chiffre" data-n="total">—</span><span class="chiffre-legende" data-n="legende">entrées</span></p>
+            <div class="registre-cases" data-cases aria-hidden="true"></div>
+            <ul class="registre-legende" data-legende></ul>
+            <p class="registre-porte">Même principe. Une position sur l'immigration, la laïcité ou une religion n'y entre pas en tant que telle.</p>
+            <a class="registre-lien" href="presidentielle/#racisme">Le registre, candidat par candidat <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+
+        <div class="registres-regles reveal">
+          <p><strong>Trois registres, pas de total.</strong> Les condamnations sont comptées par parti, l'antisémitisme et le racisme par candidat : un même fait peut figurer deux fois, et les additionner le compterait double.</p>
+          <p><strong>Présomption d'innocence.</strong> Tant qu'un appel ou un pourvoi est possible, et pour toute affaire en cours, la personne est présumée innocente. Une case vide ne veut pas dire qu'il n'y a rien : la collecte continue.</p>
+        </div>
       </div>
     </section>
 
@@ -148,5 +197,6 @@
 
   <script src="config.js"></script>
   <script src="accueil.js"></script>
+  <script src="registres.js"></script>
 </body>
 </html>
