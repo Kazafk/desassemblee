@@ -382,6 +382,7 @@
       {
         "id": "edouard-philippe-as-01",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2017-10-02",
         "resume": "Premier ministre, Édouard Philippe annonce à la synagogue de la rue Buffault à Paris un nouveau plan pluriannuel de lutte contre l'antisémitisme pour 2018-2020, avec pour objectif notamment de combattre l'antisémitisme sur internet.",
         "qualifie_par": null,
@@ -398,6 +399,7 @@
       {
         "id": "edouard-philippe-as-02",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2018-03-19",
         "resume": "Premier ministre, Édouard Philippe présente le plan national contre le racisme et l'antisémitisme : projet de contraindre les réseaux sociaux à retirer les contenus haineux, enquêtes sous pseudonyme en ligne, pré-plainte en ligne, équipe nationale de réaction dans l'éducation et création d'un prix national Ilan Halimi.",
         "qualifie_par": null,
@@ -419,6 +421,7 @@
       {
         "id": "edouard-philippe-ra-01",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2018-03-19",
         "resume": "Premier ministre, il présente le 19 mars 2018 le plan national de lutte contre le racisme et l'antisémitisme 2018-2020 : lutte contre les contenus haineux en ligne, enquête sous pseudonyme, pré-plainte en ligne élargie aux discriminations et injures racistes, formation des enseignants, portail d'aide aux victimes. (Seul le volet racisme est retenu ici.)",
         "qualifie_par": null,

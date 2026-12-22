@@ -33,13 +33,21 @@
 .registre h3 a { color: inherit; text-decoration: none; }
 .registre h3 a:hover { color: var(--accent); }
 .registre-chiffre { display: flex; align-items: baseline; gap: 0.6rem; }
-.registre-cases { display: flex; flex-wrap: wrap; gap: 3px; min-height: 14px; }
-.registre-cases i { width: 11px; height: 11px; display: block; border: 1.5px solid var(--r-noir); }
-.registre-legende { list-style: none; font-family: var(--font-mono); font-size: 0.7rem; line-height: 1.5; color: var(--ink); }
-.registre-legende li { display: flex; gap: 0.5rem; align-items: baseline; }
-.registre-legende i { width: 9px; height: 9px; flex: none; display: inline-block; border: 1.5px solid var(--r-noir); transform: translateY(1px); }
-.registre-legende b { font-weight: 500; min-width: 1.6rem; text-align: right; font-variant-numeric: tabular-nums; }
-.registre-legende .sep { margin-top: 0.25rem; padding-top: 0.25rem; border-top: 1px dotted var(--rule); }
+.rg-lignes { display: flex; flex-direction: column; gap: 0.15rem; font-family: var(--font-mono); font-size: 0.7rem; }
+.rg-titre {
+  font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--ink-light); margin: 0.55rem 0 0.15rem; padding-top: 0.35rem; border-top: 1px solid var(--rule);
+}
+.rg-titre.rg-eng { border-top-style: dashed; }
+.rg-ligne { display: grid; grid-template-columns: minmax(0, 9.5rem) 1.6rem minmax(0, 1fr); gap: 0.5rem; align-items: start; line-height: 1.35; }
+.rg-ligne b { font-weight: 500; text-align: right; font-variant-numeric: tabular-nums; }
+.rg-cases { display: flex; flex-wrap: wrap; gap: 2px; padding-top: 2px; }
+.rg-cases i { width: 10px; height: 10px; display: block; border: 1.5px solid var(--r-noir); }
+.rg-cases em { font-style: normal; color: var(--ink-light); }
+.rg-eng .rg-lab, .rg-eng b { color: #4A5563; }
+.rg-k { color: var(--accent); }
+.rg-cases i.c-eng { border-color: #7C8796; background: #DCE1E8; border-radius: 50%; }
+.rg-cases i.c-eng.conteste { border-color: var(--accent); background: transparent; }
 .c-noir { background: var(--r-noir); }
 .c-rouge { background: var(--r-rouge); border-color: var(--r-rouge) !important; }
 .c-ocre { background: var(--r-ocre); border-color: var(--r-ocre) !important; }

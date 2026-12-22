@@ -355,6 +355,7 @@
       {
         "id": "marine-le-pen-as-01",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2015-08",
         "resume": "Présidente du Front national, elle annonce en avril 2015 s'opposer à la candidature de son père aux régionales après qu'il a réitéré ses propos sur les chambres à gaz, « détail » de l'histoire ; le bureau exécutif du parti le suspend en mai puis l'exclut en août 2015. La justice a validé cette exclusion en novembre 2016, tout en maintenant son titre de président d'honneur.",
         "qualifie_par": null,
@@ -371,6 +372,7 @@
       {
         "id": "marine-le-pen-as-02",
         "nature": "engagement",
+        "type_engagement": "presence",
         "date_fait": "2023-11-12",
         "resume": "Elle participe à la marche contre l'antisémitisme du 12 novembre 2023 à Paris. Sa présence est contestée par la gauche et la majorité en raison du passé de son parti, et des militants du collectif juif de gauche Golem tentent brièvement de s'y opposer ; elle répond : « Nous sommes exactement là où nous devons être ».",
         "qualifie_par": null,
@@ -382,6 +384,18 @@
           "editeur": "franceinfo.fr",
           "type": "presse",
           "date": "2023-11-12"
+        },
+        "contestation": {
+          "par": "la gauche et la majorité présidentielle, selon franceinfo",
+          "motif": "le passé antisémite de son parti",
+          "citation": "Marine Le Pen, dont la présence dans ce cortège est contestée par la gauche et la majorité en raison du passé antisémite de son parti, a estimé qu'il s'agissait de \"petite politique politicienne\".",
+          "source": {
+            "url": "https://www.franceinfo.fr/societe/antisemitisme/marche-contre-l-antisemitisme-marine-le-pen-bousculee-par-des-membres-de-golem-un-collectif-de-jeunes-juifs-de-gauche-dans-le-cortege-parisien_6179616.html",
+            "titre": "Marche contre l'antisémitisme : Marine Le Pen ciblée par des membres de Golem, un collectif de jeunes juifs de gauche, dans le cortège parisien",
+            "editeur": "franceinfo.fr",
+            "type": "presse",
+            "date": "2023-11-12"
+          }
         }
       },
       {

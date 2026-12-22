@@ -1,8 +1,8 @@
 {
  "meta": {
-  "genere_le": "2026-12-18",
+  "genere_le": "2026-12-22",
   "donnees_au": "2026-12-18",
-  "scores_partis_au": "2026-12-15",
+  "scores_partis_au": "2026-12-21",
   "axes": [
    "economie",
    "societe",
@@ -226,7 +226,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -235,7 +241,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -422,7 +434,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -431,7 +449,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -821,6 +845,7 @@
      {
       "id": "gabriel-attal-as-01",
       "nature": "engagement",
+      "type_engagement": "presence",
       "date_fait": "2024-05-06",
       "resume": "Premier ministre, Gabriel Attal consacre son discours au dîner annuel du Crif à l'antisémitisme : il annonce 366 faits antisémites recensés au premier trimestre 2024 (+300 % en un an) et dénonce une « déferlante antisémite », le jour où le gouvernement lance des « assises de lutte contre l'antisémitisme ».",
       "qualifie_par": null,
@@ -842,6 +867,7 @@
      {
       "id": "gabriel-attal-ra-01",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2026-10",
       "resume": "Son programme présidentiel prévoit d'expérimenter un audit anti-discrimination des algorithmes de recrutement, de renforcer les sanctions pour les délits de discrimination et de mener des campagnes de testing dans les entreprises et pour l'accès au logement, avec publication des résultats ; la page cite le prénom, l'adresse et la couleur de peau parmi les motifs d'éviction visés.",
       "qualifie_par": null,
@@ -955,7 +981,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 1,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 1,
@@ -964,7 +996,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 1,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -1074,7 +1112,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -1083,7 +1127,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -1331,6 +1381,7 @@
      {
       "id": "nicolas-dupont-aignan-as-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2019-02-20",
       "resume": "Debout la France, qu'il préside, renonce en février 2019 à investir Emmanuelle Gave aux élections européennes après la révélation de messages jugés racistes ; l'un de ses tweets effacés demandait si la liberté d'expression devait « pouvoir s'étendre à la réfutation de la Shoah ». Il déclare : « je suis intransigeant ». Il avait dit quelques jours plus tôt qu'elle avait « de fortes chances » de figurer sur sa liste.",
       "qualifie_par": null,
@@ -1396,7 +1447,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 1,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -1405,7 +1462,13 @@
     "decision_favorable": 1,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -1730,7 +1793,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -1739,7 +1808,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -2165,6 +2240,7 @@
      {
       "id": "david-lisnard-as-01",
       "nature": "engagement",
+      "type_engagement": "presence",
       "date_fait": "2023-11-12",
       "resume": "Président de l'Association des maires de France, qui avait appelé le 9 novembre 2023 à des rassemblements contre l'antisémitisme devant toutes les préfectures, il participe à celui de Nice et y déclare : « Comme on disait pendant les attentats de 2015, je suis Charlie. Aujourd'hui je dis, je suis Juif. »",
       "qualifie_par": null,
@@ -2277,7 +2353,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 1
+    "entourage": 1,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 1,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -2286,7 +2368,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 1
+    "entourage": 1,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -2729,6 +2817,7 @@
      {
       "id": "jean-luc-melenchon-as-01",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2026-11",
       "resume": "Son programme présidentiel « L'Avenir en commun » (édition 2027) prévoit un plan d'action contre l'islamophobie, l'antisémitisme et toutes les formes de racisme, doté d'un milliard d'euros, ainsi qu'un organisme indépendant, placé sous l'égide de l'Arcom, consacré à la lutte contre les complotismes et les haines antisémites et islamophobes en ligne.",
       "qualifie_par": null,
@@ -2786,6 +2875,7 @@
      {
       "id": "jean-luc-melenchon-ra-01",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2026-11",
       "resume": "Son programme présidentiel « L'Avenir en commun » (édition 2027) consacre un chapitre à la lutte contre le racisme et les discriminations : plan d'action doté d'un milliard d'euros contre « l'islamophobie, l'antisémitisme et toutes les formes de racisme », commissariat à l'égalité doté d'un observatoire des discriminations, généralisation des campagnes de testing assorties de sanctions, récépissé de contrôle d'identité contre le contrôle au faciès, formation des fonctionnaires au contact du public.",
       "qualifie_par": null,
@@ -2913,7 +3003,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 2,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 1,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 1,
@@ -2922,7 +3018,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 1,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -3320,6 +3422,7 @@
      {
       "id": "marine-le-pen-as-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2015-08",
       "resume": "Présidente du Front national, elle annonce en avril 2015 s'opposer à la candidature de son père aux régionales après qu'il a réitéré ses propos sur les chambres à gaz, « détail » de l'histoire ; le bureau exécutif du parti le suspend en mai puis l'exclut en août 2015. La justice a validé cette exclusion en novembre 2016, tout en maintenant son titre de président d'honneur.",
       "qualifie_par": null,
@@ -3336,6 +3439,7 @@
      {
       "id": "marine-le-pen-as-02",
       "nature": "engagement",
+      "type_engagement": "presence",
       "date_fait": "2023-11-12",
       "resume": "Elle participe à la marche contre l'antisémitisme du 12 novembre 2023 à Paris. Sa présence est contestée par la gauche et la majorité en raison du passé de son parti, et des militants du collectif juif de gauche Golem tentent brièvement de s'y opposer ; elle répond : « Nous sommes exactement là où nous devons être ».",
       "qualifie_par": null,
@@ -3347,6 +3451,18 @@
        "editeur": "franceinfo.fr",
        "type": "presse",
        "date": "2023-11-12"
+      },
+      "contestation": {
+       "par": "la gauche et la majorité présidentielle, selon franceinfo",
+       "motif": "le passé antisémite de son parti",
+       "citation": "Marine Le Pen, dont la présence dans ce cortège est contestée par la gauche et la majorité en raison du passé antisémite de son parti, a estimé qu'il s'agissait de \"petite politique politicienne\".",
+       "source": {
+        "url": "https://www.franceinfo.fr/societe/antisemitisme/marche-contre-l-antisemitisme-marine-le-pen-bousculee-par-des-membres-de-golem-un-collectif-de-jeunes-juifs-de-gauche-dans-le-cortege-parisien_6179616.html",
+        "titre": "Marche contre l'antisémitisme : Marine Le Pen ciblée par des membres de Golem, un collectif de jeunes juifs de gauche, dans le cortège parisien",
+        "editeur": "franceinfo.fr",
+        "type": "presse",
+        "date": "2023-11-12"
+       }
       }
      },
      {
@@ -3630,7 +3746,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 1,
-    "entourage": 2
+    "entourage": 2,
+    "engagements": {
+     "acte": 1,
+     "promesse": 0,
+     "presence": 1,
+     "contestes": 1
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -3639,7 +3761,13 @@
     "decision_favorable": 1,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 4
+    "entourage": 4,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -4066,6 +4194,7 @@
      {
       "id": "edouard-philippe-as-01",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2017-10-02",
       "resume": "Premier ministre, Édouard Philippe annonce à la synagogue de la rue Buffault à Paris un nouveau plan pluriannuel de lutte contre l'antisémitisme pour 2018-2020, avec pour objectif notamment de combattre l'antisémitisme sur internet.",
       "qualifie_par": null,
@@ -4082,6 +4211,7 @@
      {
       "id": "edouard-philippe-as-02",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2018-03-19",
       "resume": "Premier ministre, Édouard Philippe présente le plan national contre le racisme et l'antisémitisme : projet de contraindre les réseaux sociaux à retirer les contenus haineux, enquêtes sous pseudonyme en ligne, pré-plainte en ligne, équipe nationale de réaction dans l'éducation et création d'un prix national Ilan Halimi.",
       "qualifie_par": null,
@@ -4103,6 +4233,7 @@
      {
       "id": "edouard-philippe-ra-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2018-03-19",
       "resume": "Premier ministre, il présente le 19 mars 2018 le plan national de lutte contre le racisme et l'antisémitisme 2018-2020 : lutte contre les contenus haineux en ligne, enquête sous pseudonyme, pré-plainte en ligne élargie aux discriminations et injures racistes, formation des enseignants, portail d'aide aux victimes. (Seul le volet racisme est retenu ici.)",
       "qualifie_par": null,
@@ -4229,7 +4360,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 1,
+     "promesse": 1,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 1,
@@ -4238,7 +4375,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 1,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 1,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -4486,7 +4629,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -4495,7 +4644,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -5183,6 +5338,7 @@
      {
       "id": "dominique-de-villepin-ra-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2006-01-11",
       "resume": "Premier ministre, il dépose le 11 janvier 2006, après les violences urbaines de l'automne 2005, le projet de loi pour l'égalité des chances : pouvoir de sanction pécuniaire pour la Haute autorité de lutte contre les discriminations (HALDE), légalisation du testing comme preuve de discrimination, création de l'Agence nationale pour la cohésion sociale et l'égalité des chances ; 2006 est déclarée année de l'égalité des chances, grande cause nationale.",
       "qualifie_par": null,
@@ -5199,6 +5355,7 @@
      {
       "id": "dominique-de-villepin-ra-02",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2026-11-20",
       "resume": "Son programme présidentiel (258 propositions) prévoit de convoquer une commission des sages, sur le modèle de la commission Stasi, consacrée à la lutte contre l'antisémitisme, le racisme et l'islamophobie (proposition 35), de donner au Défenseur des droits un pouvoir de sanction financière contre les auteurs de discriminations à l'emploi (36) et de rendre obligatoire le CV anonyme dans les entreprises de plus de 50 salariés (37). (Seul le volet racisme et discriminations est retenu ici.)",
       "qualifie_par": null,
@@ -5277,7 +5434,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 2,
@@ -5286,7 +5449,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 1,
+     "promesse": 1,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -5967,7 +6136,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -5976,7 +6151,13 @@
     "decision_favorable": 1,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -6276,7 +6457,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -6285,7 +6472,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -6683,6 +6876,7 @@
      {
       "id": "raphael-glucksmann-as-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2024-06",
       "resume": "Pendant la campagne des législatives de 2024, Raphaël Glucksmann et Place publique publient une « charte d'engagement républicain » sur l'antisémitisme, qui prévoit notamment de sanctionner immédiatement tout candidat ou élu tenant des propos antisémites, de former les futurs élus et de lancer une commission d'enquête parlementaire. Le texte est signé par le PS, le PCF et les Écologistes, pas par LFI.",
       "qualifie_par": null,
@@ -6699,6 +6893,7 @@
      {
       "id": "raphael-glucksmann-as-02",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2026",
       "resume": "Candidat à la présidentielle, Raphaël Glucksmann défend, selon franceinfo (citant 20 Minutes), une peine d'inéligibilité pour les élus condamnés pour une infraction antisémite ou raciste.",
       "qualifie_par": null,
@@ -6823,7 +7018,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 1,
+     "promesse": 1,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -6832,7 +7033,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -7285,6 +7492,7 @@
      {
       "id": "bruno-retailleau-as-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2024-10-01",
       "resume": "Ministre de l'Intérieur, il adresse aux préfets un télégramme demandant de renforcer la sécurité des offices et sites de la communauté juive pendant les fêtes du mois de Tichri et autour de la commémoration du 7 octobre 2023, avec une présence visible des forces de l'ordre aux entrées et sorties des offices.",
       "qualifie_par": null,
@@ -7301,6 +7509,7 @@
      {
       "id": "bruno-retailleau-as-02",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2025-03-19",
       "resume": "Ministre de l'Intérieur, il annonce au Sénat avoir signalé à l'autorité judiciaire l'affiche publiée par La France insoumise représentant l'animateur Cyril Hanouna, dont il dénonce « les relents clairement antisémites ». L'affiche avait été retirée ; le député LFI Paul Vannier a reconnu « une erreur ».",
       "qualifie_par": null,
@@ -7317,6 +7526,7 @@
      {
       "id": "bruno-retailleau-as-03",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2025-03-25",
       "resume": "Quatre jours après l'agression du rabbin d'Orléans, il annonce à l'Assemblée nationale l'envoi d'un télégramme à tous les préfets pour qu'ils prennent contact avec les communautés juives et sécurisent les lieux de culte.",
       "qualifie_par": null,
@@ -7333,6 +7543,7 @@
      {
       "id": "bruno-retailleau-as-04",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2025-06-12",
       "resume": "Après avoir engagé le 29 avril 2025 des procédures de dissolution, il annonce la dissolution en Conseil des ministres du groupe d'ultradroite Lyon populaire, auquel il reproche notamment « de faire l'apologie de la collaboration avec le nazisme ». Il avait engagé en même temps la dissolution d'Urgence Palestine, qu'il accusait entre autres « de provoquer à la haine, à la violence ou la discrimination contre les juifs » ; ce décret n'a pas été présenté au Conseil des ministres du 12 juin 2025.",
       "qualifie_par": null,
@@ -7349,6 +7560,7 @@
      {
       "id": "bruno-retailleau-as-05",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2021-10-05",
       "resume": "Président du groupe Les Républicains du Sénat, il dépose le 17 juin 2021, avec Hervé Marseille et plusieurs de leurs collègues, une proposition de résolution « portant sur la lutte contre toutes les formes d'antisémitisme », qui invite à s'appuyer sur la définition de l'antisémitisme de l'Alliance internationale pour la mémoire de l'Holocauste (IHRA) ; le Sénat l'adopte le 5 octobre 2021. D'après Public Sénat, le texte précise que cette définition « ne remet pas en cause la liberté fondamentale de critiquer les politiques menées par l'État d'Israël » ; des sénateurs écologistes et communistes ont contesté le choix de cette définition.",
       "qualifie_par": null,
@@ -7390,6 +7602,7 @@
      {
       "id": "bruno-retailleau-ra-02",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2025-06-12",
       "resume": "Ministre de l'Intérieur, il engage le 29 avril 2025 puis obtient en Conseil des ministres, le 12 juin 2025, la dissolution du groupe d'ultradroite Lyon Populaire, auquel il reproche notamment « de faire l'apologie de la collaboration avec le nazisme et de provoquer à la haine, à la violence et à la discrimination envers les étrangers ». Le même Conseil des ministres dissout le mouvement antifasciste la Jeune Garde.",
       "qualifie_par": null,
@@ -7406,6 +7619,7 @@
      {
       "id": "bruno-retailleau-ra-03",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2025-05-30",
       "resume": "Ministre de l'Intérieur, il adresse le 30 mai 2025 un télégramme aux préfets demandant de renforcer la sécurité des lieux de culte musulmans pour l'Aïd el-Kebir (présence « renforcée et visible » des forces de sécurité, dispositif Sentinelle aux abords des lieux les plus sensibles), en invoquant l'assassinat d'Aboubakar Cissé dans une mosquée du Gard et la hausse de 72 % des actes antimusulmans au premier trimestre 2025.",
       "qualifie_par": null,
@@ -7519,7 +7733,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 5,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 2,
@@ -7528,7 +7748,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 1,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 2,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -7855,6 +8081,7 @@
      {
       "id": "fabien-roussel-as-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2021-12-02",
       "resume": "Premier signataire de la proposition de résolution n° 4660 « visant à lutter contre la banalisation des discours de haine dans le débat public », déposée le 9 novembre 2021 avec des députés du groupe de la Gauche démocrate et républicaine, il la défend en séance le 2 décembre 2021. Le texte invite le garde des Sceaux à préciser aux juridictions les conditions d'application de la peine complémentaire d'inéligibilité pour les délits de provocation à la haine ou à la discrimination (article 24 de la loi de 1881) ; son exposé des motifs cite notamment les injures à caractère raciste ou antisémite et le négationnisme. L'Assemblée nationale l'a rejetée par 32 voix contre 22.",
       "qualifie_par": null,
@@ -7871,6 +8098,7 @@
      {
       "id": "fabien-roussel-as-02",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2022-12-19",
       "resume": "Premier signataire, avec dix-sept députés du groupe de la Gauche démocrate et républicaine, de la proposition de résolution n° 665 « visant à lutter contre la banalisation des discours de haine dans le débat public », enregistrée à l'Assemblée nationale le 19 décembre 2022, qui reprend le texte rejeté en décembre 2021. Elle invite le garde des Sceaux à préciser au ministère public et aux juridictions les conditions d'application de la loi contre les responsables politiques coupables des délits de l'article 24 de la loi de 1881, et à faire requérir et retenir la peine complémentaire d'inéligibilité. Aucune trace d'un examen en séance n'a été trouvée.",
       "qualifie_par": null,
@@ -7887,6 +8115,7 @@
      {
       "id": "fabien-roussel-as-03",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2026-10-01",
       "resume": "Dans une déclaration intitulée « Antisémitisme : tolérance zéro ! », publiée après la révélation d'écrits attribués à Jordan Bardella, il demande au garde des Sceaux de faire respecter la loi et s'engage à durcir la loi Gayssot, avec des peines pouvant aller jusqu'à la prison ou l'inéligibilité pour les élus.",
       "qualifie_par": null,
@@ -7903,6 +8132,7 @@
      {
       "id": "fabien-roussel-as-04",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2026-11-12",
       "resume": "Sur franceinfo, il propose d'inscrire dans la loi un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, les responsables politiques devant être rendus inéligibles lorsqu'ils ont tenu de tels propos.",
       "qualifie_par": null,
@@ -7924,6 +8154,7 @@
      {
       "id": "fabien-roussel-ra-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2021-11-09",
       "resume": "Premier signataire de la proposition de résolution n° 4660 « visant à lutter contre la banalisation des discours de haine dans le débat public », déposée le 9 novembre 2021 : elle invite le garde des Sceaux à faire examiner par les juridictions la peine complémentaire d'inéligibilité contre les responsables politiques condamnés pour provocation à la haine ou à la discrimination. Défendue par lui dans l'hémicycle le 2 décembre 2021, elle est rejetée par 32 voix contre 22.",
       "qualifie_par": null,
@@ -7940,6 +8171,7 @@
      {
       "id": "fabien-roussel-ra-02",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2022-12-19",
       "resume": "Premier signataire, avec dix-sept députés du groupe de la Gauche démocrate et républicaine, de la proposition de résolution n° 665 qui redépose sous la XVIe législature le texte rejeté en décembre 2021 sur la peine d'inéligibilité des responsables politiques condamnés pour provocation à la haine ou à la discrimination à raison de l'origine, de l'ethnie, de la nation, de la race ou de la religion.",
       "qualifie_par": null,
@@ -7956,6 +8188,7 @@
      {
       "id": "fabien-roussel-ra-03",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2026-11-12",
       "resume": "Sur franceinfo, après l'attentat raciste de Trappes et La Verrière, il propose d'inscrire dans la loi un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, notamment les responsables politiques, qui devraient être rendus inéligibles.",
       "qualifie_par": null,
@@ -8069,7 +8302,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 2,
+     "promesse": 2,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 3,
@@ -8078,7 +8317,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 2,
+     "promesse": 1,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -8303,6 +8548,7 @@
      {
       "id": "jordan-bardella-as-02",
       "nature": "engagement",
+      "type_engagement": "presence",
       "date_fait": "2023-11-12",
       "resume": "Il participe, aux côtés de Marine Le Pen, à la marche contre l'antisémitisme du 12 novembre 2023 à Paris.",
       "qualifie_par": null,
@@ -8420,7 +8666,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 1,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 1,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -8429,7 +8681,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 1,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -8709,6 +8967,7 @@
      {
       "id": "xavier-bertrand-as-01",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2023-11-05",
       "resume": "Président de la région Hauts-de-France, il propose que les jeunes auteurs d'actes antisémites soient sortis de l'école et accueillis dans des structures comme les Epide, avec un encadrement militaire, et que soit recherchée la responsabilité de leurs parents.",
       "qualifie_par": null,
@@ -8819,7 +9078,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 1,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -8828,7 +9093,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -9010,6 +9281,7 @@
      {
       "id": "francois-hollande-as-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2014-12-31",
       "resume": "Dans ses vœux pour 2015, le président François Hollande fait de la lutte contre le racisme et l'antisémitisme une « grande cause nationale ».",
       "qualifie_par": null,
@@ -9026,6 +9298,7 @@
      {
       "id": "francois-hollande-as-02",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2015-01-27",
       "resume": "Au Mémorial de la Shoah, François Hollande annonce un « plan global de lutte contre le racisme et l'antisémitisme » et dit vouloir généraliser la circonstance aggravante raciste et antisémite et faire passer la répression de la parole raciste et antisémite du droit de la presse au droit pénal général.",
       "qualifie_par": null,
@@ -9042,6 +9315,7 @@
      {
       "id": "francois-hollande-as-03",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2015-10-08",
       "resume": "Au Camp des Milles, François Hollande annonce avoir demandé à la garde des Sceaux un texte réformant le code pénal pour faire de toute inspiration raciste ou antisémite une circonstance aggravante de toute infraction.",
       "qualifie_par": null,
@@ -9063,6 +9337,7 @@
      {
       "id": "francois-hollande-ra-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2014-12-31",
       "resume": "Président de la République, il déclare dans ses vœux du 31 décembre 2014 la lutte contre le racisme et l'antisémitisme grande cause nationale pour 2015.",
       "qualifie_par": null,
@@ -9079,6 +9354,7 @@
      {
       "id": "francois-hollande-ra-02",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2015-10-08",
       "resume": "Au Camp des Milles, le 8 octobre 2015, il annonce avoir demandé à la garde des Sceaux un texte faisant de toute inspiration raciste une circonstance aggravante pour toute infraction. La généralisation de cette circonstance aggravante à tout crime ou délit a été opérée par la loi n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté (étude d'impact du Sénat, pjl 25-890).",
       "qualifie_par": null,
@@ -9171,7 +9447,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 1,
+     "promesse": 2,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 2,
@@ -9180,7 +9462,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 2,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -9291,7 +9579,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -9300,7 +9594,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -9327,6 +9627,7 @@
      {
       "id": "clementine-autain-as-01",
       "nature": "engagement",
+      "type_engagement": "presence",
       "date_fait": "2023-11-12",
       "resume": "Alors députée LFI, elle participe à la marche contre l'antisémitisme organisée à Strasbourg à l'appel de la Licra, tandis que la direction de La France insoumise avait refusé de participer à la marche parisienne du même jour.",
       "qualifie_par": null,
@@ -9367,7 +9668,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 1,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -9376,7 +9683,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -9403,6 +9716,7 @@
      {
       "id": "gerald-darmanin-as-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2021-08-10",
       "resume": "Ministre de l'Intérieur, Gérald Darmanin signale au procureur un site internet listant des personnalités selon leur appartenance réelle ou supposée à la communauté juive, pour que des poursuites soient engagées et que le site soit fermé.",
       "qualifie_par": null,
@@ -9419,6 +9733,7 @@
      {
       "id": "gerald-darmanin-as-02",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2023-11-08",
       "resume": "Ministre de l'Intérieur, Gérald Darmanin annonce au Sénat, après la hausse des actes antisémites consécutive au 7 octobre 2023, le retrait « systématique » du titre de séjour des étrangers auteurs de tels actes et l'ouverture d'une procédure judiciaire pour chaque acte antisémite.",
       "qualifie_par": null,
@@ -9435,6 +9750,7 @@
      {
       "id": "gerald-darmanin-as-03",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2024-02-27",
       "resume": "Auditionné au Sénat, Gérald Darmanin, ministre de l'Intérieur, indique que 4 500 sites rattachés à la confession juive ont été placés sous surveillance permanente après le 7 octobre 2023 et que 47 décrets de dissolution ont été pris ces dernières années sur le fondement de l'antisémitisme, pour moitié contre des structures d'ultradroite et pour moitié contre des structures islamistes.",
       "qualifie_par": null,
@@ -9451,6 +9767,7 @@
      {
       "id": "gerald-darmanin-as-04",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2025-09-19",
       "resume": "Garde des Sceaux, Gérald Darmanin demande aux procureurs, par circulaire, une « réponse pénale très ferme » face aux actes et discours antisémites, de retenir la circonstance aggravante générale chaque fois que possible et d'ouvrir des enquêtes systématiques sur signalement d'un élu ou d'un fonctionnaire.",
       "qualifie_par": null,
@@ -9467,6 +9784,7 @@
      {
       "id": "gerald-darmanin-as-05",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2023-08-07",
       "resume": "Ministre de l'Intérieur, Gérald Darmanin saisit le procureur de la République et engage la dissolution de l'organisation catholique intégriste Civitas après des propos tenus à son université d'été sur le statut des juifs en France (« retrouver la situation d'avant 1789 »). La dissolution est prononcée par décret le 4 octobre 2023 ; le Conseil d'État rejette le recours de Civitas le 30 décembre 2024, en relevant des propos « à connotation explicitement ou implicitement antisémite » de ses responsables.",
       "qualifie_par": null,
@@ -9488,6 +9806,7 @@
      {
       "id": "gerald-darmanin-ra-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2021-03-03",
       "resume": "Ministre de l'Intérieur, il engage puis présente en Conseil des ministres, le 3 mars 2021, le décret de dissolution de Génération identitaire, motivé par un « discours de haine incitant à la discrimination ou à la violence envers des individus en raison de leur origine, de leur race et de leur religion ». Le juge des référés du Conseil d'État a refusé de suspendre la dissolution le 3 mai 2021, la jugeant « proportionnée à la gravité des risques pour l'ordre public ».",
       "qualifie_par": null,
@@ -9504,6 +9823,7 @@
      {
       "id": "gerald-darmanin-ra-02",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2021-11-17",
       "resume": "Il fait dissoudre par décret, le 17 novembre 2021, l'association identitaire angevine l'Alvarium, à laquelle le décret reproche un « discours de haine » incitant à la discrimination ou à la violence envers des personnes en raison de leur origine ou de leur religion.",
       "qualifie_par": null,
@@ -9520,6 +9840,7 @@
      {
       "id": "gerald-darmanin-ra-03",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2023-12-06",
       "resume": "Il présente en Conseil des ministres, le 6 décembre 2023, le décret de dissolution du groupuscule d'ultradroite Division Martel, après l'expédition menée à Romans-sur-Isère ; selon le décret, le groupe prône la violence « contre les antifas et les personnes issues de l'immigration ou présumées musulmanes ».",
       "qualifie_par": null,
@@ -9556,7 +9877,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 4,
+     "promesse": 1,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 3,
@@ -9565,7 +9892,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 3,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -9592,6 +9925,7 @@
      {
       "id": "francois-ruffin-as-01",
       "nature": "engagement",
+      "type_engagement": "presence",
       "date_fait": "2023-11-12",
       "resume": "Alors député LFI, il participe à la marche contre l'antisémitisme organisée à Strasbourg à l'appel de la Licra, tandis que la direction de La France insoumise avait refusé de participer à la marche parisienne du même jour.",
       "qualifie_par": null,
@@ -9613,6 +9947,7 @@
      {
       "id": "francois-ruffin-ra-01",
       "nature": "engagement",
+      "type_engagement": "acte",
       "date_fait": "2025-09-16",
       "resume": "Premier signataire de la proposition de loi n° 1828 « visant à ajouter le prénom à la liste des critères légaux de discrimination », déposée le 16 septembre 2025 avec des députés de plusieurs groupes : elle inscrit le prénom parmi les critères de discrimination du code pénal et du code du travail, l'exposé des motifs citant les discriminations à l'embauche et au logement subies par les porteurs de prénoms à consonance maghrébine ou africaine.",
       "qualifie_par": null,
@@ -9669,7 +10004,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 1,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 1,
@@ -9678,7 +10019,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 1,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 1,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -9793,7 +10140,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 1,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -9802,7 +10155,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   },
   {
@@ -9828,6 +10187,7 @@
      {
       "id": "laurent-wauquiez-as-01",
       "nature": "engagement",
+      "type_engagement": "promesse",
       "date_fait": "2019-02-18",
       "resume": "Alors président des Républicains, il propose de dissoudre les « groupes constitués » qui « prêchent l'antisémitisme » et réclame « un plan spécifique contre l'antisémitisme », distinct de la lutte générale contre le racisme.",
       "qualifie_par": null,
@@ -9917,7 +10277,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 1,
+     "presence": 0,
+     "contestes": 0
+    }
    },
    "racisme_bilan": {
     "engagement": 0,
@@ -9926,7 +10292,13 @@
     "decision_favorable": 0,
     "sanction": 0,
     "propos_mis_en_cause": 0,
-    "entourage": 0
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
    }
   }
  ]

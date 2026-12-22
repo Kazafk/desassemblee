@@ -50,6 +50,9 @@ REGISTRES = ["antisemitisme", "racisme"]
 NATURES_REGISTRE = ["engagement", "condamnation", "procedure", "decision_favorable",
                     "sanction", "propos_mis_en_cause", "entourage"]
 TYPES_REGISTRE = ["texte_officiel", "programme", "declaration", "presse"]
+# Un engagement n'est ni à charge ni à décharge : on dit de quel type il est
+# (acte accompli, promesse, présence ou discours) et s'il a été contesté.
+TYPES_ENGAGEMENT = ["acte", "promesse", "presence"]
 DATE_FAIT = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
 
 MIN_MESURES = 3        # en dessous, pas de score affiché sur l'axe
@@ -99,6 +102,24 @@ def valider_registre(reg, e, domaines: dict, nom: str = "antisemitisme") -> None
         if nature != "engagement" and not (isinstance(x.get("qualifie_par"), str)
                                            and x["qualifie_par"].strip()):
             e(f"{ref}: « qualifie_par » obligatoire (qui juge ou met en cause)")
+        if nature == "engagement":
+            if x.get("type_engagement") not in TYPES_ENGAGEMENT:
+                e(f"{ref}: « type_engagement » obligatoire ({', '.join(TYPES_ENGAGEMENT)})")
+        elif "type_engagement" in x or "contestation" in x:
+            e(f"{ref}: « type_engagement » et « contestation » sont réservés aux engagements")
+        k = x.get("contestation")
+        if k is not None:
+            if not isinstance(k, dict):
+                e(f"{ref}: « contestation » doit être un objet")
+            else:
+                for champ in ("par", "motif", "citation"):
+                    if not (isinstance(k.get(champ), str) and k[champ].strip()):
+                        e(f"{ref}: contestation.{champ} obligatoire")
+                ks = k.get("source")
+                if not (isinstance(ks, dict) and _url_ok(ks.get("url"))):
+                    e(f"{ref}: contestation.source.url manquante ou invalide")
+                elif media_prudence(ks["url"], domaines) or any(d in ks["url"] for d in DOMAINES_INTERDITS):
+                    e(f"{ref}: source de contestation non admise ({ks['url']})")
         if nature == "entourage":
             for champ in ("personne", "decision_candidat"):
                 if not (isinstance(x.get(champ), str) and x[champ].strip()):
@@ -294,8 +315,14 @@ def bilan_registre(reg: dict | None) -> dict | None:
     if reg is None:
         return None
     bilan = {n: 0 for n in NATURES_REGISTRE}
+    types = {t: 0 for t in TYPES_ENGAGEMENT}
+    contestes = 0
     for x in reg["entrees"]:
         bilan[x["nature"]] += 1
+        if x["nature"] == "engagement":
+            types[x["type_engagement"]] += 1
+            contestes += x.get("contestation") is not None
+    bilan["engagements"] = {**types, "contestes": contestes}
     return bilan
 
 
