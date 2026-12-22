@@ -15,6 +15,7 @@ import {
   Vector3, Euler, Quaternion, MathUtils, PCFShadowMap,
 } from "three";
 import { mergeGeometries, mergeVertices } from "three/addons/utils/BufferGeometryUtils.js";
+import { personnage, lion } from "./personnages.js";
 
 const ENCRE = new Color("#1B1712");
 const PIERRE = "#EFE2C4";
@@ -242,31 +243,30 @@ function construirePalais() {
     fronton.add(solide([corps], "#C9B184", { aretes: 0 }));
     piece(fronton, 0, Y_FR, -1.2);
 
-    // Allégorie : la France au centre, debout, et deux cortèges qui s'inclinent vers les angles
-    const figures = [[0, 1, 0]];
-    for (let i = 1; i <= 6; i++) for (const s of [-1, 1]) figures.push([s * i * 2.6, 1 - i / 7.2, s]);
-    for (const [x, f, s] of figures) {
-      const haut = Math.max(0.9, 4.6 * f);
-      const couche = f < 0.35;
-      // Figure allongée près des angles, sinon debout : drapé évasé, buste, bras, tête
-      const geo = couche
-        ? [new CapsuleGeometry(0.45, 1.6, 4, 8).rotateZ(Math.PI / 2 * s * 0.9).translate(0, 0.55, 0),
-           new CapsuleGeometry(0.14, 0.7, 3, 6).rotateZ(s * 0.5).translate(-s * 0.6, 1.0, 0.3),
-           new SphereGeometry(0.42, 10, 8).translate(-s * 1.2, 1.1, 0.1)]
-        : [new CylinderGeometry(0.42, 0.85, haut * 0.55, 10).translate(0, haut * 0.275, 0),
-           new CapsuleGeometry(0.42, haut * 0.32, 4, 8).rotateZ(-s * 0.15).translate(-s * 0.08, haut * 0.66, 0),
-           x === 0 // la France lève le bras droit et tient un bouclier
-             ? new CapsuleGeometry(0.16, haut * 0.3, 3, 6).rotateZ(-0.45).translate(0.75, haut * 0.86, 0.25)
-             : new CapsuleGeometry(0.16, haut * 0.3, 3, 6).rotateZ(s * 0.7).translate(s * 0.45, haut * 0.72, 0.25),
-           new CapsuleGeometry(0.15, haut * 0.25, 3, 6).rotateZ(-s * 0.3).translate(-s * 0.5, haut * 0.55, 0.3),
-           new SphereGeometry(0.4, 10, 8).translate(-s * 0.18, haut * 0.66 + haut * 0.16 + 0.55, 0.05)];
-      if (x === 0) geo.push(new BoxGeometry(5, 0.4, 0.6).translate(0, 0.2, 0), new CylinderGeometry(0.75, 0.75, 0.15, 14).rotateX(Math.PI / 2).translate(-0.9, 1.6, 0.45));
-      if (!couche && x !== 0 && Math.abs(x) % 5.2 < 1) geo.push(new CylinderGeometry(0.06, 0.06, haut * 1.05, 5).translate(s * 0.8, haut * 0.5, 0.35)); // lances
-      const fig = solide(geo, PIERRE_CLAIRE, { aretes: 0, ombre: false });
-      // plis du drapé
-      if (!couche) { const pl = []; for (let j = -2; j <= 2; j++) pl.push(j * 0.16, 0.05, 0.86 - Math.abs(j) * 0.05, j * 0.1, haut * 0.5, 0.5); fig.add(traits(pl)); }
-      piece(fig, x, Y_FR + 0.75, 1.6);
+    // Allégorie : la France au centre, couronne levée ; de part et d'autre,
+    // des figures en marche, assises, en armes, agenouillées, accoudées, et un lion dans chaque angle
+    // [écart au centre, [pose, attributs] à gauche, [pose, attributs] à droite, hauteur]
+    const cortege = [
+      [2.75, ["liberte", ["torche"]], ["ordre", ["glaive_bas", "bouclier"]], 4.35],
+      [5.5, ["justice", ["balance"]], ["eloquence", ["rouleau"]], 4.5],
+      [8.2, ["force", ["massue"]], ["commerce", ["caducee"]], 3.15],
+      [10.8, ["agriculture", ["gerbe", "faucille"]], ["industrie", ["marteau"]], 3.0],
+      [13.6, ["guerre", ["bouclier_sol", "lance_sol"]], ["paix", ["rameau", "corne"]], 3.2],
+    ];
+    const poser = (geo, plis, x, H) => {
+      const fig = solide(geo, PIERRE_CLAIRE, { aretes: 0 });
+      if (plis.length) fig.add(traits(plis));
+      piece(fig, x, Y_FR + 0.75, 1.0 + 0.12 * H);
+    };
+    {
+      const corps = personnage("france", 4.9, 1, ["couronne", "tables"]);
+      corps.push(new BoxGeometry(4.2, 0.35, 1.4).translate(0, 0.17, 0)); // socle
+      poser(corps, [], 0, 4.9);
     }
+    for (const [d, gauche, droite, H] of cortege) {
+      for (const [sx, [pose, attrs]] of [[-1, gauche], [1, droite]]) poser(personnage(pose, H, -sx, attrs), [], sx * d, H);
+    }
+    for (const sx of [-1, 1]) poser(lion(1.1, -sx), [], sx * 16.3, 1.1);
   }
 
   // Les deux ailes : rez-de-chaussée à bossages et baies cintrées, frise sculptée, étage à pilastres
@@ -464,16 +464,17 @@ function creerVue(conteneur, type) {
   function placerCamera() {
     const t = reduit ? 0 : etat.t;
     if (type === "une") {
-      const a = -0.16 + Math.sin(t * 0.18) * 0.05;
+      // De face ; seul un léger souffle vertical anime la vue
       const d = 122;
-      camera.position.set(Math.sin(a) * d, 25 + etat.defile * 6, Math.cos(a) * d);
+      camera.position.set(0, 25 + etat.defile * 6 + Math.sin(t * 0.3) * 0.4, d);
       camera.lookAt(0, 15.5 + etat.defile * 3, 0);
     } else {
       // Gros plan sur le fronton et la colonnade, qui glisse au défilement
-      const a = MathUtils.lerp(0.32, -0.32, etat.vue) + Math.sin(t * 0.25) * 0.02;
-      const d = 52 * Math.pow(Math.max(1, 2.1 / camera.aspect), 0.6); // recule sur mobile
-      camera.position.set(Math.sin(a) * d, 13 + etat.vue * 4, Math.cos(a) * d + 2);
-      camera.lookAt(0, 19.5 - etat.vue * 2, 0);
+      // De face, gros plan sur le fronton ; le défilement descend vers les chapiteaux
+      const d = 34 * Math.pow(Math.max(1, 2.1 / camera.aspect), 0.6); // recule sur mobile
+      const y = MathUtils.lerp(22.5, 17.5, etat.vue);
+      camera.position.set(0, y - 1.5, d);
+      camera.lookAt(0, y, 0);
     }
   }
 
