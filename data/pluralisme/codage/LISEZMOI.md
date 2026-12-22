@@ -9,11 +9,11 @@
    voyaient que le fichier masqué, par lots de 120 extraits pour la 17e (60 pour les lots refaits), de 80 pour la 15e.
    Jamais modifiés après dépôt.
 3. `accord_<leg>.json` : accord entre les deux passes avant arbitrage (test 1 de la grille).
-4. `a_arbitrer_<leg>.csv` : extraits soumis à Florent, à savoir tous les désaccords et les
+4. (abandonné le 22/12/2026, conservé pour trace) `a_arbitrer_<leg>.csv` : extraits soumis à Florent, à savoir tous les désaccords et les
    `incertain`, plus 100 accords tirés au sort (contrôle, test 1b). **L'arbitre ne doit
    pas ouvrir ce fichier** : il dit lesquels sont des contrôles. L'arbitrage se fait dans
    l'outil d'arbitrage, qui ne montre ni les réponses des passes ni le motif.
-5. `final_<leg>.csv` : décision finale (accord des passes, sinon arbitrage), avec sa raison.
+5. `final_<leg>.csv` : décision finale, `oui` seulement si les deux passes disent `oui` (grille v2, sans arbitrage humain), avec les deux réponses et leurs raisons ; `une_seule_passe_oui` = 1 marque les cas laissés de côté par cette règle prudente.
 
 Ne pas ouvrir `../extraits/cle_*.jsonl` avant la fin de l'arbitrage : ce fichier lève
 l'aveugle (orateur, groupe, date, lien vers le compte rendu).

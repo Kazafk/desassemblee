@@ -3,7 +3,7 @@
 > **Statut : v2, brouillon** (21/12/2026). La v1, figée le 21/12/2026 (commit `851971c`),
 > prévoyait un double codage complet par Claude et Florent. Abandonnée avant tout calcul
 > pour une raison de charge (plus de 100 heures de codage humain), elle n'a produit aucun
-> résultat. La v2 ne change que la procédure de codage et le test d'accord ; elle sera figée
+> résultat. La v2 ne change que la procédure de codage ; elle sera figée
 > par un commit `Grille figée : v2` avant tout calcul de note.
 
 Ce document fixe les règles de l'indicateur. Il s'applique à toute mise à jour, faite à
@@ -189,15 +189,17 @@ seule caractéristique ?*
     avec quels mots, puis la réponse ; extraits dans l'ordre inverse.
   Chaque passe dépose son fichier (`codage/passe_a_<leg>.csv`, `codage/passe_b_<leg>.csv`)
   avant toute comparaison ; ils ne sont plus jamais modifiés.
-- **Arbitrage humain.** Florent tranche, à l'aveugle, chaque extrait où les deux passes
-  divergent ou où l'une répond `incertain`. Il ne voit pas laquelle des deux passes a
-  répondu quoi.
-- **Contrôle des accords.** Comme deux modèles d'une même famille peuvent partager les mêmes
-  biais, Florent recode aussi, à l'aveugle, 100 extraits tirés au sort parmi ceux où les deux
-  passes sont d'accord (test 1b).
-- **Décision finale.** Accord des deux passes, sinon décision de Florent, consignée avec sa
-  raison dans `codage/final_<leg>.csv`.
-- **Contrôle du masquage.** Chaque codeur, passe automatique comme arbitre, signale les
+- **Décision finale, sans arbitrage humain.** Un extrait compte `oui` seulement si les
+  deux passes répondent `oui`. Tout autre cas (désaccord, `incertain` d'un côté ou des deux)
+  compte `non`. La règle est volontairement prudente : elle sous-estime les propos
+  anti-pluralistes plutôt que de les surestimer. Le résultat est consigné, avec les deux
+  réponses et leurs raisons, dans `codage/final_<leg>.csv`. Choix de Florent du
+  22/12/2026 (charge de l'arbitrage, environ 600 extraits) ; les 26 extraits qu'il avait
+  déjà arbitrés ne sont pas utilisés.
+- **Part des désaccords publiée.** Pour chaque critère, la part des extraits où l'une des
+  deux passes seulement a répondu `oui` est publiée à côté de la note : c'est l'ordre de
+  grandeur de ce que la règle prudente peut laisser de côté.
+- **Contrôle du masquage.** Chaque passe signale les
   extraits où il reconnaît l'orateur ou son groupe malgré le masquage. Leur part est publiée.
 - **Limite connue.** Claude a écrit le script d'extraction et a vu une vingtaine d'extraits
   non masqués pendant sa mise au point ; les passes de codage tournent dans des sessions
@@ -215,8 +217,9 @@ seule caractéristique ?*
 - **Pas de chiffre unique.** Quatre notes par groupe et par an, publiées séparément. Pas
   d'agrégat en v1.
 - **Incertitude.** Intervalle à 95 % par bootstrap sur les séances (1 000
-  rééchantillonnages avec remise). Les extraits restés `incertain` après comparaison
-  sont comptés `oui` ou `non` au hasard à chaque réplicat.
+  rééchantillonnages avec remise). Les extraits où une seule passe répond `oui`
+  servent de borne haute : la note est aussi calculée en les comptant `oui`, et publiée
+  comme fourchette.
 - **Volume minimal.** Pas de note de propos sous 50 000 mots prononcés par le groupe dans
   l'année ; pas de note de vote sous 5 scrutins éligibles. La case est affichée vide,
   avec la raison.
@@ -227,9 +230,7 @@ Un critère n'est publié que s'il passe les cinq tests. Les résultats sont pub
 ou non, dans `docs/pluralisme/data/tests.json`.
 
 1. **Accord entre codeurs** : alpha de Krippendorff ≥ 0,67 entre les passes A et B, par
-   critère, avant arbitrage. **1b.** Sur les 100 accords recodés par Florent, au moins
-   90 % d'accord avec la réponse commune des deux passes, par législature ; sinon le
-   critère concerné n'est pas publié.
+   critère.
 2. **Validité externe** : corrélation de rang de Spearman ≥ 0,6 entre les notes des
    groupes en 2017–2018 et les valeurs V-Party des partis correspondants à l'élection de
    2017, par critère. Avec une dizaine de partis, ce test est un garde-fou, pas une
@@ -264,4 +265,4 @@ data/pluralisme/
 |---|---|---|
 | v0 (brouillon) | 2026-12-21 | Première rédaction |
 | v1 | 2026-12-21 | Figée sans changement de fond, validée par Florent (commit 851971c) |
-| v2 (brouillon) | 2026-12-21 | Deux codages IA indépendants, arbitrage et contrôle par Florent ; test 1b |
+| v2 (brouillon) | 2026-12-22 | Deux codages IA indépendants ; `oui` seulement si les deux passes l'accordent, sans arbitrage humain |
