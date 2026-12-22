@@ -141,9 +141,7 @@
  },
  "partis_sans_position": [],
  "en_verification": {
-  "lr": 5,
-  "ps": 1,
-  "eelv": 1
+  "lr": 5
  },
  "entrees": [
   {
@@ -1178,6 +1176,69 @@
    "groupe": "definitive"
   },
   {
+   "id": "ps-mutuelles-ferrand",
+   "personne": "Richard Ferrand",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "ps",
+    "role_au_moment_des_faits": "directeur général des Mutuelles de Bretagne et élu local PS (passé à LREM en 2016)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2010-2012"
+   },
+   "affaire": "Mutuelles de Bretagne",
+   "infractions": [
+    "prise illégale d'intérêts (poursuite)"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "prescription",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2019",
+     "juridiction": "Juges d'instruction",
+     "issue": "mise en examen",
+     "peine": null
+    },
+    {
+     "date": "2022-10-05",
+     "juridiction": "Cour de cassation",
+     "issue": "prescription confirmée",
+     "peine": null
+    }
+   ],
+   "resume": "Faits jugés prescrits ; fin des poursuites sans jugement sur le fond. Ni condamnation ni relaxe.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "La Cour de cassation a confirmé, mercredi 5 octobre, la prescription pour le délit de \"prise illégale d'intérêts\" visant Richard Ferrand dans l'affaire des Mutuelles de Bretagne , ce qui devrait entraîner la fin des poursuites contre cet ancien pilier de la macronie, mis en examen depuis 2019 dans cette affaire.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/affaire/affaire-richard-ferrand/affaire-richard-ferrand-la-cour-de-cassation-confirme-la-prescription-dans-le-dossier-des-mutuelles-de-bretagne_5399044.html",
+      "titre": "Affaire Richard Ferrand : la Cour de cassation confirme la prescription dans le dossier des Mutuelles de Bretagne",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2022-10-05"
+     }
+    },
+    {
+     "texte": "à l'époque où il était directeur général (1998-2012) des Mutuelles de Bretagne et élu local PS.",
+     "source": {
+      "url": "https://www.publicsenat.fr/actualites/politique/affaire-ferrand-enquete-classee-l-ex-ministre-se-rejouit-78590",
+      "titre": "Affaire Ferrand: enquête classée, l'ex-ministre se réjouit",
+      "editeur": "publicsenat.fr",
+      "type": "presse",
+      "date": "2017-10-13"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Non-lieu formel : à confirmer."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "favorable"
+  },
+  {
    "id": "reconquete-crepol-zemmour",
    "personne": "Éric Zemmour",
    "type_personne": "personne_physique",
@@ -1731,6 +1792,84 @@
     "Issue de l'appel à lire (condamnation confirmée selon la recherche).",
     "Peine exacte à lire.",
     "Période des faits."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "non_definitive"
+  },
+  {
+   "id": "ecologistes-mineur-hammou",
+   "personne": "Hassen Hammou",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "eelv",
+    "role_au_moment_des_faits": "élu écologiste à Marseille, figure locale des Écologistes",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2024-06"
+   },
+   "affaire": "Corruption de mineur",
+   "infractions": [
+    "incitation d'un mineur à commettre un acte de nature sexuelle par un moyen électronique"
+   ],
+   "categorie": "violences_sexuelles",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_frappee_d_appel",
+   "definitif": false,
+   "parcours": [
+    {
+     "date": "2025-12-16",
+     "juridiction": "Tribunal correctionnel de Marseille",
+     "issue": "condamnation",
+     "peine": "15 mois avec sursis, interdiction d'exercer auprès de mineurs pendant 3 ans"
+    }
+   ],
+   "resume": "Condamné en première instance ; son avocat a annoncé un appel.",
+   "reponse": "Clame son innocence.",
+   "citations": [
+    {
+     "texte": "Hassen Hammou a été condamné ce mardi à 15 mois de prison avec sursis pour corruption de mineur. L'avocat du militant écologiste marseillais a annoncé que son client allait interjeter appel.",
+     "source": {
+      "url": "https://www.ici.fr/provence-alpes-cote-d-azur/bouches-du-rhone-13/marseille/hassen-hammou-condamne-a-15-mois-de-prison-avec-sursis-pour-corruption-de-mineur-4860612",
+      "titre": "Hassen Hammou, figure marseillaise écologiste, condamné à 15 mois de prison avec sursis pour corruption de mineur",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2025-12-16"
+     }
+    },
+    {
+     "texte": "Affaire Hassen Hammou : 18 mois de prison requis contre l'élu écologiste pour corruption de mineur",
+     "source": {
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/affaire-hassen-hammou-18-mois-de-prison-requis-contre-l-elu-ecologiste-pour-corruption-de-mineur-3248926.html",
+      "titre": "Affaire Hassen Hammou : 18 mois de prison requis contre l'élu écologiste pour corruption de mineur",
+      "editeur": "france3-regions.franceinfo.fr",
+      "type": "presse",
+      "date": "2025-11-13"
+     }
+    },
+    {
+     "texte": "Les faits remonteraient à juin 2024, impliquant une personne mineure âgée de 16 ans.",
+     "source": {
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/ce-que-l-on-sait-sur-les-accusations-de-corruption-de-mineur-visant-hassen-hammou-chef-de-file-d-eelv-a-marseille-3234179.html",
+      "titre": "\"J’annonce me mettre en retrait de ma fonction de chef de file\" annonce l'écologiste Hassen Hammou après les accusations qui le visent",
+      "editeur": "france3-regions.franceinfo.fr",
+      "type": "presse",
+      "date": "2025-10-16"
+     }
+    },
+    {
+     "texte": "Cette affaire lui a coûté sa place, à Marseille, de chef de file des écologistes au sein d'une coalition de gauche pour les municipales de mars.",
+     "source": {
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/l-ex-chef-de-file-ecologiste-a-marseille-hassen-hammou-condamne-pour-avoir-usurpe-l-identite-d-amine-kessaci-3278804.html",
+      "titre": "L'ex-chef de file écologiste à Marseille Hassen Hammou condamné pour avoir usurpé l'identité d'Amine Kessaci",
+      "editeur": "france3-regions.franceinfo.fr",
+      "type": "presse",
+      "date": "2026-01-09"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Mandat exact détenu en juin 2024 (la presse dit « l'élu » en 2025).",
+    "Issue de l'appel devant la cour d'appel d'Aix-en-Provence."
    ],
    "verifie_le": "2026-12-21",
    "groupe": "non_definitive"
@@ -3094,9 +3233,15 @@
      "juridiction": "Tribunal correctionnel de Paris",
      "issue": "condamnation",
      "peine": "3 ans d'emprisonnement dont 1 avec sursis, 3 ans d'inéligibilité"
+    },
+    {
+     "date": "2024-02-14",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": "2 ans d'emprisonnement dont 18 mois avec sursis"
     }
    ],
-   "resume": "Seul responsable de l'UMP à avoir reconnu la fraude. Avait dit ne pas vouloir faire appel ; suite de la procédure à sourcer.",
+   "resume": "Seul responsable de l'UMP à avoir reconnu la fraude. Condamné en appel le 14/02/2024 à 2 ans dont 18 mois avec sursis.",
    "reponse": null,
    "citations": [
     {
@@ -3118,10 +3263,20 @@
       "type": "presse",
       "date": "2021-09-30"
      }
+    },
+    {
+     "texte": "Jérôme Lavrilleux, ex-directeur adjoint de la campagne, également jugé en appel, a écopé de deux ans de prison, dont 18 mois avec sursis.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/proces-bygmalion-condamne-a-un-an-de-prison-nicolas-sarkozy-se-pourvoit-en-cassation_6365938.html",
+      "titre": "Procès Bygmalion : condamné à un an de prison, Nicolas Sarkozy se pourvoit en cassation",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2024-02-14"
+     }
     }
    ],
    "a_verifier": [
-    "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
+    "Pourvoi en cassation : il ne figure pas parmi les trois coprévenus joints au pourvoi de N. Sarkozy (ICI, 26/11/2025) ; caractère définitif à confirmer par une source explicite."
    ],
    "verifie_le": "2026-12-21",
    "groupe": "non_definitive"
@@ -3420,6 +3575,159 @@
     "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
    ],
    "verifie_le": "2026-12-21",
+   "groupe": "non_definitive"
+  },
+  {
+   "id": "ecologistes-usurpation-hammou",
+   "personne": "Hassen Hammou",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "eelv",
+    "role_au_moment_des_faits": "élu écologiste, chef de file des Écologistes pour les municipales à Marseille mis en retrait",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2025-11"
+   },
+   "affaire": "Faux compte Snapchat au nom d'Amine Kessaci",
+   "infractions": [
+    "usurpation d'identité numérique"
+   ],
+   "categorie": "autre",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_premiere_instance_sans_appel_annonce",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2026-01-08",
+     "juridiction": "Tribunal judiciaire de Marseille (plaider-coupable, CRPC)",
+     "issue": "condamnation",
+     "peine": "2 mois d'emprisonnement avec sursis, 750 € d'amende, 3 ans d'inéligibilité"
+    }
+   ],
+   "resume": "Condamné en plaider-coupable pour un faux compte Snapchat se faisant passer pour le militant anti-narcotrafic Amine Kessaci (faits de fin novembre 2025).",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Cette affaire lui a coûté sa place, à Marseille, de chef de file des écologistes au sein d'une coalition de gauche pour les municipales de mars.",
+     "source": {
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/l-ex-chef-de-file-ecologiste-a-marseille-hassen-hammou-condamne-pour-avoir-usurpe-l-identite-d-amine-kessaci-3278804.html",
+      "titre": "L'ex-chef de file écologiste à Marseille Hassen Hammou condamné pour avoir usurpé l'identité d'Amine Kessaci",
+      "editeur": "france3-regions.franceinfo.fr",
+      "type": "presse",
+      "date": "2026-01-09"
+     }
+    },
+    {
+     "texte": "M. Hammou a été condamné à deux mois de prison avec sursis, 750 euros d'amende et trois ans d'inéligibilité.",
+     "source": {
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/l-ex-chef-de-file-ecologiste-a-marseille-hassen-hammou-condamne-pour-avoir-usurpe-l-identite-d-amine-kessaci-3278804.html",
+      "titre": "L'ex-chef de file écologiste à Marseille Hassen Hammou condamné pour avoir usurpé l'identité d'Amine Kessaci",
+      "editeur": "france3-regions.franceinfo.fr",
+      "type": "presse",
+      "date": "2026-01-09"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Caractère définitif à confirmer (aucun recours annoncé dans la source).",
+    "Statut au parti en novembre 2025 : suspendu à titre conservatoire selon la presse, à citer."
+   ],
+   "verifie_le": "2026-12-22",
+   "groupe": "non_definitive"
+  },
+  {
+   "id": "lr-chantage-perdriau",
+   "personne": "Gaël Perdriau",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "maire de Saint-Étienne élu en 2014, membre de l'UMP devenue LR (a quitté le parti depuis)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2015-01"
+   },
+   "affaire": "Chantage à la vidéo intime à la mairie de Saint-Étienne",
+   "infractions": [
+    "chantage",
+    "association de malfaiteurs",
+    "détournement de fonds publics"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": {
+    "date": "2026-12-30",
+    "objet": "décision sur la demande de remise en liberté"
+   },
+   "etat": "condamnation_frappee_de_pourvoi",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2025-12-01",
+     "juridiction": "Tribunal correctionnel de Lyon",
+     "issue": "condamnation",
+     "peine": "5 ans d'emprisonnement dont 1 avec sursis, 5 ans d'inéligibilité avec exécution provisoire"
+    },
+    {
+     "date": "2026-09-10",
+     "juridiction": "Cour d'appel de Lyon",
+     "issue": "condamnation",
+     "peine": "5 ans d'emprisonnement dont 1 avec sursis, mandat de dépôt, 10 ans d'inéligibilité"
+    },
+    {
+     "date": null,
+     "juridiction": "Cour de cassation",
+     "issue": "pourvoi formé",
+     "peine": null
+    }
+   ],
+   "resume": "Condamné pour avoir participé au chantage, à l'aide d'une vidéo intime tournée à son insu en 2015, contre son premier adjoint, et pour avoir financé le piège avec des fonds publics. Pourvoi en cassation formé ; incarcéré.",
+   "reponse": "Se dit innocent : « Madame, vous venez de condamner un innocent. »",
+   "citations": [
+    {
+     "texte": "L'ex-maire Les Républicains a aussi été jugé coupable d'avoir \"participé à la préparation\" du piège",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/l-ex-maire-de-saint-etienne-gael-perdriau-a-nouveau-condamne-a-quatre-ans-de-prison-ferme-en-appel-dans-l-affaire-du-chantage-a-la-sextape_8185934.html",
+      "titre": "L'ex-maire de Saint-Etienne Gaël Perdriau à nouveau condamné à quatre ans de prison ferme en appel dans l'affaire du chantage à la sextape",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-09-10"
+     }
+    },
+    {
+     "texte": "La cour d'appel de Lyon a prononcé exactement la même peine d'emprisonnement qu'en première instance, mais porté l'inéligibilité de l'ancien maire de 5 à 10 ans.",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/chantage-a-la-sextape-a-saint-etienne-la-demande-de-remise-en-liberte-de-gael-perdriau-mise-en-delibere-au-30-decembre_8328891.html",
+      "titre": "Chantage à la sextape à Saint-Étienne : la demande de remise en liberté de Gaël Perdriau mise en délibéré au 30 décembre",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12-14"
+     }
+    },
+    {
+     "texte": "L'ancien élu LR de 54 ans a formé un pourvoi en cassation.",
+     "source": {
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/chantage-a-la-sextape-a-saint-etienne-la-demande-de-remise-en-liberte-de-gael-perdriau-mise-en-delibere-au-30-decembre_8328891.html",
+      "titre": "Chantage à la sextape à Saint-Étienne : la demande de remise en liberté de Gaël Perdriau mise en délibéré au 30 décembre",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12-14"
+     }
+    },
+    {
+     "texte": "Gaël Perdriau, maire de Saint-Étienne et ancien membre des Républicains",
+     "source": {
+      "url": "https://france3-regions.franceinfo.fr/faits-divers/chantage-a-la-sextape-a-saint-etienne/rappel-des-faits",
+      "titre": "Rappel des faits de l'affaire de la sextape",
+      "editeur": "france3-regions.franceinfo.fr",
+      "type": "presse",
+      "date": null
+     }
+    }
+   ],
+   "a_verifier": [
+    "Co-condamnés (collaborateurs de la mairie) : lien avec le parti à établir avant de les inscrire.",
+    "Peine de première instance : citation à ajouter."
+   ],
+   "verifie_le": "2026-12-22",
    "groupe": "non_definitive"
   }
  ]
