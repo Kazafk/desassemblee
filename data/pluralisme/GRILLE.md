@@ -189,6 +189,17 @@ seule caractéristique ?*
     avec quels mots, puis la réponse ; extraits dans l'ordre inverse.
   Chaque passe dépose son fichier (`codage/passe_a_<leg>.csv`, `codage/passe_b_<leg>.csv`)
   avant toute comparaison ; ils ne sont plus jamais modifiés.
+- **Règles de décision.** Les deux consignes (`consignes/consigne_A.md`, `consignes/consigne_B.md`)
+  se terminent par les mêmes règles de décision, écrites le 22/12/2026 à partir des seuls
+  désaccords de la 17e lors d'un premier essai (conservé dans `codage/essai1/`, alpha 0,66
+  pour la 17e et 0,60 pour la 15e). En résumé : `incertain` réservé aux passages
+  inintelligibles ; un gouvernement dit « illégitime » parce que minoritaire ne compte pas
+  pour C1b, seuls la fraude alléguée et l'appel à désobéir comptent ; les mots de la liste
+  C2b visant un adversaire français comptent, y compris en interjection, mais pas la
+  « trahison » d'une promesse ; « submersion » ou « invasion migratoire » ne comptent pour
+  C4b que si le passage prête une nature au groupe. La 15e, dont les désaccords n'ont pas
+  servi à écrire ces règles, sert de test : les deux législatures ont été entièrement
+  recodées avec elles.
 - **Décision finale, sans arbitrage humain.** Un extrait compte `oui` seulement si les
   deux passes répondent `oui`. Tout autre cas (désaccord, `incertain` d'un côté ou des deux)
   compte `non`. La règle est volontairement prudente : elle sous-estime les propos
@@ -230,7 +241,9 @@ Un critère n'est publié que s'il passe les cinq tests. Les résultats sont pub
 ou non, dans `docs/pluralisme/data/tests.json`.
 
 1. **Accord entre codeurs** : alpha de Krippendorff ≥ 0,67 entre les passes A et B, par
-   critère.
+   critère. Quand les deux passes réunies comptent moins de 10 `oui` sur un critère, l'alpha
+   n'a pas de sens (un seul désaccord le fait tomber à 0) : il est publié, mais le critère
+   est signalé « trop rare pour être mesuré » et sa note de propos n'est pas publiée.
 2. **Validité externe** : corrélation de rang de Spearman ≥ 0,6 entre les notes des
    groupes en 2017–2018 et les valeurs V-Party des partis correspondants à l'élection de
    2017, par critère. Avec une dizaine de partis, ce test est un garde-fou, pas une
@@ -265,4 +278,4 @@ data/pluralisme/
 |---|---|---|
 | v0 (brouillon) | 2026-12-21 | Première rédaction |
 | v1 | 2026-12-21 | Figée sans changement de fond, validée par Florent (commit 851971c) |
-| v2 (brouillon) | 2026-12-22 | Deux codages IA indépendants ; `oui` seulement si les deux passes l'accordent, sans arbitrage humain |
+| v2 (brouillon) | 2026-12-22 | Deux codages IA indépendants ; `oui` seulement si les deux passes l'accordent, sans arbitrage humain ; règles de décision dans les consignes ; critère trop rare non noté |

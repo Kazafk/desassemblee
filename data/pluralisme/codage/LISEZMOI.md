@@ -9,7 +9,7 @@
    voyaient que le fichier masqué, par lots de 120 extraits pour la 17e (60 pour les lots refaits), de 80 pour la 15e.
    Jamais modifiés après dépôt.
 3. `accord_<leg>.json` : accord entre les deux passes avant arbitrage (test 1 de la grille).
-4. (abandonné le 22/12/2026, conservé pour trace) `a_arbitrer_<leg>.csv` : extraits soumis à Florent, à savoir tous les désaccords et les
+4. (abandonné le 22/12/2026) `a_arbitrer_<leg>.csv` : extraits soumis à Florent, à savoir tous les désaccords et les
    `incertain`, plus 100 accords tirés au sort (contrôle, test 1b). **L'arbitre ne doit
    pas ouvrir ce fichier** : il dit lesquels sont des contrôles. L'arbitrage se fait dans
    l'outil d'arbitrage, qui ne montre ni les réponses des passes ni le motif.
@@ -32,3 +32,10 @@ Fuites du masquage relevées par les codeurs de la 15e : quelques noms restent e
 (« M'jid El Guerrab », nom avec apostrophe ; « Olivia Grégoire » ; un prénom seul,
 « Jean-Luc », en interjection). Les extraits concernés sont marqués `reconnu` = 1. À
 corriger dans `construire_masque` pour la prochaine extraction.
+
+Essai 1 (`essai1/`) : premières passes A et B, faites avec les consignes sans règles de
+décision. L'accord était insuffisant (alpha 0,66 pour la 17e, 0,60 pour la 15e). Les
+règles de décision ont été écrites d'après les désaccords de la 17e, puis les deux
+législatures ont été recodées entièrement, en sessions neuves, par lots de 80 extraits
+(passe B dans l'ordre inverse). Les fichiers à la racine de `codage/` sont ceux de ce
+second codage. La liste d'arbitrage de l'essai 1 n'a plus d'usage.
