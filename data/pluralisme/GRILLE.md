@@ -1,10 +1,10 @@
 # Grille de l'indicateur anti-pluralisme (chapitre III)
 
-> **Statut : v2, brouillon** (21/12/2026). La v1, figée le 21/12/2026 (commit `851971c`),
+> **Statut : v2, figée le 22/12/2026** (commit `Grille figée : v2`), validée par Florent. La v1, figée le 21/12/2026 (commit `851971c`),
 > prévoyait un double codage complet par Claude et Florent. Abandonnée avant tout calcul
 > pour une raison de charge (plus de 100 heures de codage humain), elle n'a produit aucun
-> résultat. La v2 ne change que la procédure de codage ; elle sera figée
-> par un commit `Grille figée : v2` avant tout calcul de note.
+> résultat. La v2 ne change que la procédure de codage. Toute modification ultérieure
+> sera publiée comme une v3, à côté, sans réécrire celle-ci.
 
 Ce document fixe les règles de l'indicateur. Il s'applique à toute mise à jour, faite à
 la main ou par un agent, comme `data/presidentielle/PROTOCOLE.md` pour le chapitre II.
@@ -139,7 +139,10 @@ appliquer une décision de justice ou du Conseil constitutionnel ?*
   lui obéirons pas », « nous n'appliquerons pas cette décision ».
 - Non : critique d'une procédure prévue par la Constitution (49.3, vote bloqué), même
   sévère (« déni de démocratie ») ; appel à une motion de censure, à la dissolution, à un
-  référendum ; critique argumentée d'une décision de justice.
+  référendum ; critique argumentée d'une décision de justice ; contestation d'une
+  élection ou d'un pouvoir **étranger** (fraude dénoncée au Venezuela, junte au Mali) :
+  le critère ne porte que sur les élections et institutions françaises (décision de
+  Florent, 22/12/2026).
 
 **C2b. Diabolisation.** *L'orateur prête-t-il à un adversaire politique (député, groupe,
 parti, gouvernement, membre du gouvernement) une nature qui l'exclut du jeu démocratique :
@@ -243,7 +246,8 @@ ou non, dans `docs/pluralisme/data/tests.json`.
 1. **Accord entre codeurs** : alpha de Krippendorff ≥ 0,67 entre les passes A et B, par
    critère. Quand les deux passes réunies comptent moins de 10 `oui` sur un critère, l'alpha
    n'a pas de sens (un seul désaccord le fait tomber à 0) : il est publié, mais le critère
-   est signalé « trop rare pour être mesuré » et sa note de propos n'est pas publiée.
+   est signalé « trop rare pour être mesuré » et sa note de propos n'est pas publiée
+   (règle validée par Florent le 22/12/2026, écrite après avoir vu les premiers chiffres).
 2. **Validité externe** : corrélation de rang de Spearman ≥ 0,6 entre les notes des
    groupes en 2017–2018 et les valeurs V-Party des partis correspondants à l'élection de
    2017, par critère. Avec une dizaine de partis, ce test est un garde-fou, pas une
@@ -278,4 +282,4 @@ data/pluralisme/
 |---|---|---|
 | v0 (brouillon) | 2026-12-21 | Première rédaction |
 | v1 | 2026-12-21 | Figée sans changement de fond, validée par Florent (commit 851971c) |
-| v2 (brouillon) | 2026-12-22 | Deux codages IA indépendants ; `oui` seulement si les deux passes l'accordent, sans arbitrage humain ; règles de décision dans les consignes ; critère trop rare non noté |
+| v2 | 2026-12-22 | Figée, validée par Florent.  Deux codages IA indépendants ; `oui` seulement si les deux passes l'accordent, sans arbitrage humain ; règles de décision dans les consignes ; critère trop rare non noté |

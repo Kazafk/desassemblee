@@ -39,3 +39,5 @@ règles de décision ont été écrites d'après les désaccords de la 17e, puis
 législatures ont été recodées entièrement, en sessions neuves, par lots de 80 extraits
 (passe B dans l'ordre inverse). Les fichiers à la racine de `codage/` sont ceux de ce
 second codage. La liste d'arbitrage de l'essai 1 n'a plus d'usage.
+
+Règle ajoutée à la grille v2 après le codage (élections étrangères hors C1b) : aucune décision finale n'est changée, le seul `oui` C1b retenu (15e) vise le Gouvernement français.
