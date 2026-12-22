@@ -141,7 +141,7 @@
  },
  "partis_sans_position": [],
  "en_verification": {
-  "lr": 3,
+  "lr": 5,
   "ps": 1,
   "eelv": 1
  },
@@ -743,6 +743,95 @@
    ],
    "verifie_le": "2026-12-21",
    "groupe": "non_definitive"
+  },
+  {
+   "id": "lr-emplois-fictifs-fillon",
+   "personne": "François Fillon",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "député de la Sarthe, groupe RPR puis groupe UMP ; candidat LR à la présidentielle 2017",
+    "role_etabli_par": "source_officielle",
+    "periode_des_faits": "1998-2013"
+   },
+   "affaire": "Emplois fictifs de Penelope Fillon",
+   "infractions": [
+    "détournement de fonds publics"
+   ],
+   "categorie": "probite",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2024-04",
+     "juridiction": "Cour de cassation",
+     "issue": "culpabilité définitive, peine renvoyée",
+     "peine": null
+    },
+    {
+     "date": "2025-06-17",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "peine",
+     "peine": "4 ans avec sursis, 375 000 € d'amende, 5 ans d'inéligibilité"
+    },
+    {
+     "date": "2026-02-16",
+     "juridiction": null,
+     "issue": "désistement du pourvoi : peine définitive",
+     "peine": null
+    }
+   ],
+   "resume": "Culpabilité définitive depuis 2024, peine définitive depuis son désistement en février 2026.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Près de neuf ans plus tard, François Fillon se désiste de son pourvoi dans le dossier , rendant ainsi définitive la peine formulée en juin 2025 par la cour d'appel de Paris. Elle l'avait alors condamné à quatre ans de prison avec sursis , 375.000 euros d'amende et cinq ans d'inéligibilité.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/emplois-fictifs-francois-fillon-renonce-a-son-pourvoi-sa-peine-devient-definitive-5865183",
+      "titre": "Emplois fictifs : François Fillon renonce à son pourvoi, sa peine devient définitive",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2026-02-16"
+     }
+    },
+    {
+     "texte": "L'ex-Premier ministre François Fillon s'est désisté de son pourvoi en cassation dans le dossier des emplois fictifs de son épouse Penelope, rendant sa peine définitive, sa culpabilité l'étant déjà",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/francois-fillon/affaires-fillon/emplois-fictifs-francois-fillon-se-desiste-de-son-pourvoi-en-cassation-sa-peine-devient-definitive_7809797.html",
+      "titre": "Emplois fictifs : François Fillon se désiste de son pourvoi en cassation, sa peine devient définitive",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": null
+     }
+    },
+    {
+     "texte": "XIe législature Mandat Du 1 juin 1997 au 7 juin 2002 Département Sarthe Groupe Rassemblement pour la République",
+     "source": {
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=3009",
+      "titre": "François Fillon - Base de données des députés français depuis 1789 - Assemblée nationale",
+      "editeur": "assemblee-nationale.fr",
+      "type": "texte_officiel",
+      "date": null
+     }
+    },
+    {
+     "texte": "XIIe législature Mandat Du 19 juin 2002 au 19 juillet 2002 Département Sarthe Groupe Union pour la majorité présidentielle",
+     "source": {
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=3009",
+      "titre": "François Fillon - Base de données des députés français depuis 1789 - Assemblée nationale",
+      "editeur": "assemblee-nationale.fr",
+      "type": "texte_officiel",
+      "date": null
+     }
+    }
+   ],
+   "a_verifier": [
+    "Son épouse (salariée) et son suppléant ont aussi été condamnés : les inscrire comme « staff » ?"
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "definitive"
   },
   {
    "id": "modem-assistants-personnes-morales",
@@ -2748,6 +2837,587 @@
    "a_verifier": [
     "Pourvoi éventuel.",
     "Période des faits."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "non_definitive"
+  },
+  {
+   "id": "lr-bygmalion-lambert",
+   "personne": "Guillaume Lambert",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "directeur de la campagne présidentielle 2012 du candidat UMP (staff de campagne)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "qualification exacte à préciser"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2021-09-30",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "3 ans et demi d'emprisonnement dont 2 avec sursis"
+    },
+    {
+     "date": "2024-02-14",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": null
+    },
+    {
+     "date": "2025-11-26",
+     "juridiction": "Cour de cassation",
+     "issue": "rejet du pourvoi",
+     "peine": null
+    }
+   ],
+   "resume": "Directeur de la campagne 2012 de Nicolas Sarkozy, condamné en première instance puis en appel ; condamnation définitive après le rejet du pourvoi le 26/11/2025.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Guillaume Lambert , ex-directeur de la campagne, a été condamné à trois ans et demi de prison, dont deux avec sursis .",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/bygmalion-nicolas-sarkozy-reconnu-coupable-de-financement-illegal-de-campagne-electorale-1632992149",
+      "titre": "Bygmalion : Nicolas Sarkozy condamné à un an de prison ferme pour financement illégal de sa campagne de 2012",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    },
+    {
+     "texte": "Trois des dix condamnés en appel du procès Bygmalion s'étaient joints au pourvoi : le directeur de campagne, Guillaume Lambert, et les ex-cadres de l'UMP Eric Cesari et Pierre Chassat.",
+     "source": {
+      "url": "https://www.ici.fr/ile-de-france/paris-75/paris/affaire-bygmalion-nicolas-sarkozy-risque-une-condamnation-definitive-la-cour-de-cassation-se-prononce-ce-mercredi-1986611",
+      "titre": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné, après le rejet de son pourvoi en cassation",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2025-11-26"
+     }
+    },
+    {
+     "texte": "\"le candidat, le directeur de sa campagne et les deux directeurs du parti politique qui soutenait le candidat sont donc définitivement condamnés\"",
+     "source": {
+      "url": "https://www.ici.fr/ile-de-france/paris-75/paris/affaire-bygmalion-nicolas-sarkozy-risque-une-condamnation-definitive-la-cour-de-cassation-se-prononce-ce-mercredi-1986611",
+      "titre": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné, après le rejet de son pourvoi en cassation",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2025-11-26"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Peine prononcée en appel le 14/02/2024 : à sourcer."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "definitive"
+  },
+  {
+   "id": "lr-bygmalion-cesari",
+   "personne": "Éric Cesari",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "directeur général de l'UMP (staff du parti)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "qualification exacte à préciser"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2021-09-30",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "3 ans d'emprisonnement dont 1 avec sursis"
+    },
+    {
+     "date": "2024-02-14",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": null
+    },
+    {
+     "date": "2025-11-26",
+     "juridiction": "Cour de cassation",
+     "issue": "rejet du pourvoi",
+     "peine": null
+    }
+   ],
+   "resume": "Ex-cadre de l'UMP ; condamnation définitive après le rejet du pourvoi le 26/11/2025.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Trois des dix condamnés en appel du procès Bygmalion s'étaient joints au pourvoi : le directeur de campagne, Guillaume Lambert, et les ex-cadres de l'UMP Eric Cesari et Pierre Chassat.",
+     "source": {
+      "url": "https://www.ici.fr/ile-de-france/paris-75/paris/affaire-bygmalion-nicolas-sarkozy-risque-une-condamnation-definitive-la-cour-de-cassation-se-prononce-ce-mercredi-1986611",
+      "titre": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné, après le rejet de son pourvoi en cassation",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2025-11-26"
+     }
+    },
+    {
+     "texte": "\"le candidat, le directeur de sa campagne et les deux directeurs du parti politique qui soutenait le candidat sont donc définitivement condamnés\"",
+     "source": {
+      "url": "https://www.ici.fr/ile-de-france/paris-75/paris/affaire-bygmalion-nicolas-sarkozy-risque-une-condamnation-definitive-la-cour-de-cassation-se-prononce-ce-mercredi-1986611",
+      "titre": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné, après le rejet de son pourvoi en cassation",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2025-11-26"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Peine prononcée en appel le 14/02/2024 : à sourcer.",
+    "La page ICI de 2021 l'appelle « Pierre Cesari, ancien directeur général de l'UMP » : prénom erroné dans cette page, peine de première instance à confirmer sur une autre source."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "definitive"
+  },
+  {
+   "id": "lr-bygmalion-chassat",
+   "personne": "Pierre Chassat",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "directeur de la communication de l'UMP (staff du parti)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "qualification exacte à préciser"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_definitive",
+   "definitif": true,
+   "parcours": [
+    {
+     "date": "2021-09-30",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "3 ans d'emprisonnement dont 2 avec sursis, 5 ans d'inéligibilité"
+    },
+    {
+     "date": "2024-02-14",
+     "juridiction": "Cour d'appel de Paris",
+     "issue": "condamnation",
+     "peine": null
+    },
+    {
+     "date": "2025-11-26",
+     "juridiction": "Cour de cassation",
+     "issue": "rejet du pourvoi",
+     "peine": null
+    }
+   ],
+   "resume": "Ancien directeur de la communication de l'UMP ; condamnation définitive après le rejet du pourvoi le 26/11/2025.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "L'ancien directeur de la communication de l'UMP Pierre Chassat est condamné à trois ans de prison dont deux avec sursis, et à une peine d'inéligibilité de cinq ans.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/bygmalion-nicolas-sarkozy-reconnu-coupable-de-financement-illegal-de-campagne-electorale-1632992149",
+      "titre": "Bygmalion : Nicolas Sarkozy condamné à un an de prison ferme pour financement illégal de sa campagne de 2012",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    },
+    {
+     "texte": "Trois des dix condamnés en appel du procès Bygmalion s'étaient joints au pourvoi : le directeur de campagne, Guillaume Lambert, et les ex-cadres de l'UMP Eric Cesari et Pierre Chassat.",
+     "source": {
+      "url": "https://www.ici.fr/ile-de-france/paris-75/paris/affaire-bygmalion-nicolas-sarkozy-risque-une-condamnation-definitive-la-cour-de-cassation-se-prononce-ce-mercredi-1986611",
+      "titre": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné, après le rejet de son pourvoi en cassation",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2025-11-26"
+     }
+    },
+    {
+     "texte": "\"le candidat, le directeur de sa campagne et les deux directeurs du parti politique qui soutenait le candidat sont donc définitivement condamnés\"",
+     "source": {
+      "url": "https://www.ici.fr/ile-de-france/paris-75/paris/affaire-bygmalion-nicolas-sarkozy-risque-une-condamnation-definitive-la-cour-de-cassation-se-prononce-ce-mercredi-1986611",
+      "titre": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné, après le rejet de son pourvoi en cassation",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2025-11-26"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Peine prononcée en appel le 14/02/2024 : à sourcer."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "definitive"
+  },
+  {
+   "id": "lr-bygmalion-lavrilleux",
+   "personne": "Jérôme Lavrilleux",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "directeur adjoint de la campagne présidentielle 2012 du candidat UMP, militant UMP (staff)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "abus de confiance"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2021-09-30",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "3 ans d'emprisonnement dont 1 avec sursis, 3 ans d'inéligibilité"
+    }
+   ],
+   "resume": "Seul responsable de l'UMP à avoir reconnu la fraude. Avait dit ne pas vouloir faire appel ; suite de la procédure à sourcer.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Jérôme Lavrilleux, seul à l'UMP à avoir reconnu la fraude mise en place, a été condamné à trois ans de prison dont un avec sursis .",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/bygmalion-nicolas-sarkozy-reconnu-coupable-de-financement-illegal-de-campagne-electorale-1632992149",
+      "titre": "Bygmalion : Nicolas Sarkozy condamné à un an de prison ferme pour financement illégal de sa campagne de 2012",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    },
+    {
+     "texte": "L'ancien directeur adjoint de la campagne présidentielle de 2012 a été reconnu coupable d'abus de confiance.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/bygmalion-nicolas-sarkozy-reconnu-coupable-de-financement-illegal-de-campagne-electorale-1632992149",
+      "titre": "Bygmalion : Nicolas Sarkozy condamné à un an de prison ferme pour financement illégal de sa campagne de 2012",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "non_definitive"
+  },
+  {
+   "id": "lr-bygmalion-briand",
+   "personne": "Philippe Briand",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "président de l'association de financement de la campagne 2012 du candidat UMP",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "qualification exacte à préciser"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2021-09-30",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "2 ans d'emprisonnement dont 1 avec sursis, 3 ans d'inéligibilité avec sursis"
+    }
+   ],
+   "resume": "Ex-président de l'association de financement de la campagne, maire de Saint-Cyr-sur-Loire en 2021.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Philippe Briand , ex-président de l'association de financement de la campagne, a écopé de deux ans de prison dont un an avec sursis .",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/bygmalion-nicolas-sarkozy-reconnu-coupable-de-financement-illegal-de-campagne-electorale-1632992149",
+      "titre": "Bygmalion : Nicolas Sarkozy condamné à un an de prison ferme pour financement illégal de sa campagne de 2012",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "non_definitive"
+  },
+  {
+   "id": "lr-bygmalion-liadze",
+   "personne": "Fabienne Liadzé",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "directrice des ressources de l'UMP (staff du parti)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "qualification exacte à préciser"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2021-09-30",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "3 ans d'emprisonnement dont 18 mois avec sursis, 5 ans d'inéligibilité"
+    }
+   ],
+   "resume": "Ancienne directrice des ressources de l'UMP.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "L'ancienne directrice des ressources de l'UMP Fabienne Liadzaé est condamnée à trois ans de prison, dont 18 mois avec sursis, et à une peine d'inéligibilité de cinq ans.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/bygmalion-nicolas-sarkozy-reconnu-coupable-de-financement-illegal-de-campagne-electorale-1632992149",
+      "titre": "Bygmalion : Nicolas Sarkozy condamné à un an de prison ferme pour financement illégal de sa campagne de 2012",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible.",
+    "La page ICI écrit « Liadzaé » : coquille de la source, nom usuel Fabienne Liadzé."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "non_definitive"
+  },
+  {
+   "id": "lr-bygmalion-millot",
+   "personne": "Bastien Millot",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "co-fondateur de Bygmalion, prestataire des meetings de la campagne du candidat UMP ; ancien premier adjoint (UMP) au maire de Beauvais",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "qualification exacte à préciser"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2021-09-30",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "3 ans d'emprisonnement dont 18 mois ferme, 100 000 € d'amende, 5 ans d'interdiction de gérer"
+    }
+   ],
+   "resume": "Prestataire : co-fondateur de l'agence qui organisait les meetings, ancien élu UMP.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Le co-fondateur de Bygmalion Bastien Millot a été condamné à trois ans de prison dont 18 mois ferme.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/bygmalion-nicolas-sarkozy-reconnu-coupable-de-financement-illegal-de-campagne-electorale-1632992149",
+      "titre": "Bygmalion : Nicolas Sarkozy condamné à un an de prison ferme pour financement illégal de sa campagne de 2012",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    },
+    {
+     "texte": "Originaire de Saint-Quentin, Bastien Millot a été premier adjoint (UMP) au maire de Beauvais entre 2001 et 2004 et conseiller régional de Picardie.",
+     "source": {
+      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/aisne/proces-bygmalion-prison-ferme-pour-les-picards-jerome-lavrilleux-et-bastien-millot-2273215.html",
+      "titre": "Procès Bygmalion : prison ferme pour les Picards Jérôme Lavrilleux et Bastien Millot",
+      "editeur": "france3-regions.franceinfo.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "non_definitive"
+  },
+  {
+   "id": "lr-bygmalion-alves",
+   "personne": "Guy Alvès",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "co-fondateur de Bygmalion, prestataire des meetings de la campagne du candidat UMP",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "qualification exacte à préciser"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2021-09-30",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "2 ans d'emprisonnement dont 1 avec sursis, 100 000 € d'amende, 5 ans d'interdiction de gérer"
+    }
+   ],
+   "resume": "Prestataire : co-fondateur de Bygmalion.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Guy Alvès , également co-fondateur de Bygmalion, a été condamné à deux ans de prison dont un avec sursis et une amende de 100.000 euros.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/bygmalion-nicolas-sarkozy-reconnu-coupable-de-financement-illegal-de-campagne-electorale-1632992149",
+      "titre": "Bygmalion : Nicolas Sarkozy condamné à un an de prison ferme pour financement illégal de sa campagne de 2012",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "non_definitive"
+  },
+  {
+   "id": "lr-bygmalion-borrivent",
+   "personne": "Sébastien Borrivent",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "directeur adjoint de Bygmalion, prestataire des meetings de la campagne du candidat UMP",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "qualification exacte à préciser"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2021-09-30",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "2 ans d'emprisonnement avec sursis, 100 000 € d'amende"
+    }
+   ],
+   "resume": "Prestataire : directeur adjoint de Bygmalion.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "L'ancien directeur adjoint de Bygmalion Sébastien Borrivent est condamné à deux ans de prison avec sursis et à 100.000 euros d'amende.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/bygmalion-nicolas-sarkozy-reconnu-coupable-de-financement-illegal-de-campagne-electorale-1632992149",
+      "titre": "Bygmalion : Nicolas Sarkozy condamné à un an de prison ferme pour financement illégal de sa campagne de 2012",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
+   ],
+   "verifie_le": "2026-12-21",
+   "groupe": "non_definitive"
+  },
+  {
+   "id": "lr-bygmalion-attal",
+   "personne": "Franck Attal",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "responsable d'Event & Cie, société chargée de l'organisation des meetings de la campagne du candidat UMP (prestataire)",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2012"
+   },
+   "affaire": "Bygmalion (campagne présidentielle 2012)",
+   "infractions": [
+    "complicité de faux",
+    "complicité d'usage de faux",
+    "complicité d'escroquerie",
+    "complicité de financement illégal de campagne électorale"
+   ],
+   "categorie": "financement_politique",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": null,
+   "etat": "condamnation_non_definitive",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2021-09-30",
+     "juridiction": "Tribunal correctionnel de Paris",
+     "issue": "condamnation",
+     "peine": "2 ans d'emprisonnement dont 1 avec sursis, 100 000 € d'amende, 5 ans d'interdiction de gérer"
+    }
+   ],
+   "resume": "Prestataire : organisait les meetings de la campagne.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Franck Attal , responsable de la société d'Event & Cie chargée de l'organisation des meetings, a été condamné à deux ans de prison, dont un an avec sursis, et à une amende de 100.000 euros pour complicité de faux, d’usage de faux, d’escroquerie et de financement illégal de campagne électorale.",
+     "source": {
+      "url": "https://www.ici.fr/infos/faits-divers-justice/bygmalion-nicolas-sarkozy-reconnu-coupable-de-financement-illegal-de-campagne-electorale-1632992149",
+      "titre": "Bygmalion : Nicolas Sarkozy condamné à un an de prison ferme pour financement illégal de sa campagne de 2012",
+      "editeur": "ici.fr",
+      "type": "presse",
+      "date": "2021-09-30"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
    ],
    "verifie_le": "2026-12-21",
    "groupe": "non_definitive"

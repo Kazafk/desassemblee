@@ -40,7 +40,7 @@ CATEGORIES = ["probite", "financement_politique", "fraude_fiscale", "violences",
               "violences_sexuelles", "haine_discrimination", "atteinte_autorite",
               "diffamation_injure", "routiere", "autre"]
 TYPES_PERSONNE = ["personne_physique", "personne_morale"]
-ROLES_ETABLIS = ["decision", "source_presse", "a_etablir"]
+ROLES_ETABLIS = ["decision", "source_presse", "source_officielle", "a_etablir"]
 COLLECTE = ["faite", "partielle", "a_faire"]
 DATE_PARTIELLE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
 PERIODE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?(-\d{4})?$")
@@ -106,6 +106,10 @@ def valider(reg: dict, medias: dict | None = None) -> list[str]:
             err.append(f"{ref}: rôle au moment des faits obligatoire")
         if r.get("role_etabli_par") not in ROLES_ETABLIS:
             err.append(f"{ref}: role_etabli_par doit valoir {ROLES_ETABLIS}")
+        elif r.get("role_etabli_par") == "source_officielle" and not any(
+            (c.get("source") or {}).get("type") == "texte_officiel" for c in e.get("citations") or []
+        ):
+            err.append(f"{ref}: rôle établi par source officielle : citer la fiche officielle (type « texte_officiel »)")
         pf = r.get("periode_des_faits")
         if pf is not None and not (isinstance(pf, str) and PERIODE.match(pf)):
             err.append(f"{ref}: periode_des_faits doit être AAAA[-MM[-JJ]] ou AAAA-AAAA")
