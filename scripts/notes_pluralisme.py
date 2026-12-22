@@ -7,10 +7,17 @@ Entrées (data/pluralisme/) :
   extraits/cle_{leg}.jsonl, extraits/volumes_{leg}.json  groupe, date, mots prononcés
   sanctions/sanctions.csv                            sanctions (C2a, C3b, C4b)
   votes/censures.json                                votes (C1a, C4a)
-Sortie : notes/notes_brouillon.json
+Sortie : notes/notes_<grille>_brouillon.json
 
-Usage : python scripts/notes_pluralisme.py
+Deux grilles sont calculées côte à côte :
+  v2 : étalonnage sur la 15e seule, tous les motifs de censure de la liste v2 ;
+  v3 : étalonnage sur la 15e et la 17e réunies, motifs de censure restreints au
+       pluralisme (champ criteres_v3 de votes/censures.json). L'échelle a changé
+       après avoir vu les résultats v2 : la v2 reste publiée pour comparaison.
+
+Usage : python scripts/notes_pluralisme.py [--grille v2|v3|toutes]
 """
+import argparse
 import csv
 import json
 import sys
@@ -90,12 +97,12 @@ def sanctions(mandats):
     return taux
 
 
-def votes(mandats):
+def votes(mandats, grille):
     cens = json.loads((D / "votes" / "censures.json").read_text(encoding="utf-8"))
     besoin = defaultdict(set)  # uid -> critères
     for d in cens["dispositions"]:
         for s in d["scrutins"]:
-            besoin[s["uid"]].update(d["criteres"])
+            besoin[s["uid"]].update(d["criteres"] if grille == "v2" else d.get("criteres_v3", []))
     organes = {}
     zf = zipfile.ZipFile(E.telecharger(E.URL_AMO, E.RAW / "amo30.zip"))
     for n in zf.namelist():
@@ -128,11 +135,9 @@ def votes(mandats):
     return taux, sorted(besoin)
 
 
-def main():
-    mandats, _, _ = E.charger_referentiel()
-    tp, rares = propos()
-    ts = sanctions(mandats)
-    tv, uids = votes(mandats)
+def calculer(grille, mandats, tp, rares, ts):
+    tv, uids = votes(mandats, grille)
+    etalonnage = ("15",) if grille == "v2" else ("15", "17")
 
     brut = defaultdict(dict)  # ind -> (leg, g, an) -> {taux, haut, raison}
     for crit, d in tp.items():
@@ -152,10 +157,10 @@ def main():
             brut[crit][k] = ({"taux": p / n, "scrutins": n} if n >= SCRUTINS_MIN else
                              {"taux": None, "scrutins": n, "raison": f"moins de {SCRUTINS_MIN} scrutins éligibles"})
 
-    # Étalonnage : 1 = une fois et demie le taux le plus élevé observé en 15e législature
+    # Étalonnage : 1 = une fois et demie le taux le plus élevé observé sur la période
     bornes = {}
     for ind, d in brut.items():
-        v = [x["taux"] for (leg, _, _), x in d.items() if leg == "15" and x.get("taux") is not None]
+        v = [x["taux"] for (leg, _, _), x in d.items() if leg in etalonnage and x.get("taux") is not None]
         bornes[ind] = 1.5 * max(v) if v and max(v) > 0 else None
 
     notes = defaultdict(dict)
@@ -182,12 +187,25 @@ def main():
                 ligne[c]["raison"] = "repose sur les seules sanctions"
         notes[f"{leg}|{g}|{an}"] = ligne
 
-    sortie = {"statut": "brouillon, non publié", "grille": "v2 (figée le 22/12/2026)",
-              "bornes_15e": bornes, "scrutins_eligibles": uids, "notes": notes}
+    sortie = {"statut": "brouillon, non publié", "grille": grille,
+              "periode_etalonnage": [f"{l}e législature" for l in etalonnage],
+              "bornes": bornes, "scrutins_eligibles": uids, "notes": notes}
     (D / "notes").mkdir(exist_ok=True)
-    (D / "notes" / "notes_brouillon.json").write_text(
+    (D / "notes" / f"notes_{grille}_brouillon.json").write_text(
         json.dumps(sortie, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{len(notes)} groupes-années, bornes : { {k: round(v, 4) if v else v for k, v in bornes.items()} }")
+    print(f"{grille} : {len(notes)} groupes-années, bornes : "
+          f"{ {k: round(v, 4) if v else v for k, v in bornes.items()} }")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--grille", choices=("v2", "v3", "toutes"), default="toutes")
+    grilles = ("v2", "v3") if ap.parse_args().grille == "toutes" else (ap.parse_args().grille,)
+    mandats, _, _ = E.charger_referentiel()
+    tp, rares = propos()
+    ts = sanctions(mandats)
+    for g in grilles:
+        calculer(g, mandats, tp, rares, ts)
 
 
 if __name__ == "__main__":

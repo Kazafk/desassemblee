@@ -1,15 +1,18 @@
 {
  "statut": "brouillon, non publié",
- "grille": "v2 (figée le 22/12/2026)",
- "bornes_15e": {
+ "grille": "v3",
+ "periode_etalonnage": [
+  "15e législature",
+  "17e législature"
+ ],
+ "bornes": {
   "C1b": null,
-  "C2b": 0.20296463679478244,
+  "C2b": 0.7996629568722516,
   "C3a": null,
-  "C4b": null,
-  "C2a": null,
+  "C4b": 0.2952407196000472,
   "C4b_s": null,
-  "C3b": null,
-  "C4a": null,
+  "C2a": 0.08823529411764705,
+  "C3b": 0.020833333333333332,
   "C1a": 1.5
  },
  "scrutins_eligibles": [
@@ -54,7 +57,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -78,10 +81,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -124,7 +128,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -148,21 +152,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -201,7 +199,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -225,10 +223,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -264,7 +263,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -288,10 +287,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -330,11 +330,11 @@
     }
    },
    "C2": {
-    "note": 0.0859152850144501,
+    "note": 0.010903196445589396,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -342,7 +342,7 @@
       "haut": 0.01743776461807808,
       "oui": 1,
       "mots": 573468,
-      "note": 0.0859152850144501,
+      "note": 0.02180639289117879,
       "plafonne": false
      }
     }
@@ -358,21 +358,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -411,7 +405,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -435,10 +429,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -474,7 +469,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -498,10 +493,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -524,13 +520,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -540,11 +529,11 @@
     }
    },
    "C2": {
-    "note": 0.18414574285450883,
+    "note": 0.02336926669828321,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -552,7 +541,7 @@
       "haut": 0.037375073815770786,
       "oui": 2,
       "mots": 535116,
-      "note": 0.18414574285450883,
+      "note": 0.04673853339656642,
       "plafonne": false
      }
     }
@@ -568,21 +557,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 2,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -617,11 +600,11 @@
     }
    },
    "C2": {
-    "note": 0.0872387717906586,
+    "note": 0.011071155340350834,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -629,7 +612,7 @@
       "haut": 0.03541277126182787,
       "oui": 2,
       "mots": 1129536,
-      "note": 0.0872387717906586,
+      "note": 0.022142310680701667,
       "plafonne": false
      }
     }
@@ -645,10 +628,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -687,11 +671,11 @@
     }
    },
    "C2": {
-    "note": 0.06241399069252087,
+    "note": 0.007920732630512578,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -699,7 +683,7 @@
       "haut": 0.01266783295182043,
       "oui": 1,
       "mots": 789401,
-      "note": 0.06241399069252087,
+      "note": 0.015841465261025155,
       "plafonne": false
      }
     }
@@ -715,10 +699,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -750,11 +735,11 @@
     }
    },
    "C2": {
-    "note": 0.10987552039951222,
+    "note": 0.013943902802344843,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -762,7 +747,7 @@
       "haut": 0.033451267635787055,
       "oui": 2,
       "mots": 896827,
-      "note": 0.10987552039951222,
+      "note": 0.027887805604689685,
       "plafonne": false
      }
     }
@@ -778,10 +763,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -820,11 +806,11 @@
     }
    },
    "C2": {
-    "note": 0.05978000840428239,
+    "note": 0.00758646351509223,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -832,7 +818,7 @@
       "haut": 0.03639968308009265,
       "oui": 1,
       "mots": 824183,
-      "note": 0.05978000840428239,
+      "note": 0.01517292703018446,
       "plafonne": false
      }
     }
@@ -848,21 +834,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -897,11 +877,11 @@
     }
    },
    "C2": {
-    "note": 0.2614274697908708,
+    "note": 0.033176809678555366,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -909,7 +889,7 @@
       "haut": 0.05306053145428304,
       "oui": 1,
       "mots": 188464,
-      "note": 0.2614274697908708,
+      "note": 0.06635361935711073,
       "plafonne": false
      }
     }
@@ -925,10 +905,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -951,13 +932,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -967,11 +941,11 @@
     }
    },
    "C2": {
-    "note": 0.4206492630548434,
+    "note": 0.05338306855419238,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -979,7 +953,7 @@
       "haut": 0.08537692489391918,
       "oui": 3,
       "mots": 351383,
-      "note": 0.4206492630548434,
+      "note": 0.10676613710838476,
       "plafonne": false
      }
     }
@@ -995,21 +969,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 2,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -1044,11 +1012,11 @@
     }
    },
    "C2": {
-    "note": 0.12570203458211296,
+    "note": 0.015952388174334003,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1056,7 +1024,7 @@
       "haut": 0.038269601689985604,
       "oui": 2,
       "mots": 783912,
-      "note": 0.12570203458211296,
+      "note": 0.03190477634866801,
       "plafonne": false
      }
     }
@@ -1072,10 +1040,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -1114,11 +1083,11 @@
     }
    },
    "C2": {
-    "note": 0.16742473283618692,
+    "note": 0.021247264112040625,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1126,7 +1095,7 @@
       "haut": 0.03398130009056016,
       "oui": 2,
       "mots": 588559,
-      "note": 0.16742473283618692,
+      "note": 0.04249452822408125,
       "plafonne": false
      }
     }
@@ -1142,10 +1111,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -1177,11 +1147,11 @@
     }
    },
    "C2": {
-    "note": 0.08382131608466005,
+    "note": 0.010637458462078992,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1189,7 +1159,7 @@
       "haut": 0.01701276297478368,
       "oui": 1,
       "mots": 587794,
-      "note": 0.08382131608466005,
+      "note": 0.021274916924157984,
       "plafonne": false
      }
     }
@@ -1205,10 +1175,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -1244,7 +1215,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1268,21 +1239,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -1321,7 +1286,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1345,10 +1310,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -1371,13 +1337,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -1391,7 +1350,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1415,21 +1374,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 2,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -1464,11 +1417,11 @@
     }
    },
    "C2": {
-    "note": 0.044569279072484744,
+    "note": 0.005656125159613518,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1476,7 +1429,7 @@
       "haut": 0.009045987539152164,
       "oui": 2,
       "mots": 2210925,
-      "note": 0.044569279072484744,
+      "note": 0.011312250319227037,
       "plafonne": false
      }
     }
@@ -1492,10 +1445,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -1537,7 +1491,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1561,10 +1515,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -1596,11 +1551,11 @@
     }
    },
    "C2": {
-    "note": 0.0662260527643437,
+    "note": 0.008404507567939302,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1608,7 +1563,7 @@
       "haut": 0.013441546745667117,
       "oui": 2,
       "mots": 1487924,
-      "note": 0.0662260527643437,
+      "note": 0.016809015135878604,
       "plafonne": false
      }
     }
@@ -1624,10 +1579,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -1666,11 +1622,11 @@
     }
    },
    "C2": {
-    "note": 0.028010823875518235,
+    "note": 0.003554751814723241,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1678,7 +1634,7 @@
       "haut": 0.0056852066942171785,
       "oui": 1,
       "mots": 1758951,
-      "note": 0.028010823875518235,
+      "note": 0.007109503629446482,
       "plafonne": false
      }
     }
@@ -1694,21 +1650,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -1747,7 +1697,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1771,10 +1721,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -1797,13 +1748,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -1813,11 +1757,11 @@
     }
    },
    "C2": {
-    "note": 0.23590708571939298,
+    "note": 0.029938110524482687,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1825,7 +1769,7 @@
       "haut": 0.047880795970352205,
       "oui": 1,
       "mots": 208852,
-      "note": 0.23590708571939298,
+      "note": 0.059876221048965374,
       "plafonne": false
      }
     }
@@ -1841,21 +1785,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 2,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -1874,13 +1812,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -1890,11 +1821,11 @@
     }
    },
    "C2": {
-    "note": 0.06484045306591565,
+    "note": 0.008228666148052613,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1902,7 +1833,7 @@
       "haut": 0.013160319006132707,
       "oui": 1,
       "mots": 759860,
-      "note": 0.06484045306591565,
+      "note": 0.016457332296105225,
       "plafonne": false
      }
     }
@@ -1918,21 +1849,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 2,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -1967,11 +1892,11 @@
     }
    },
    "C2": {
-    "note": 0.054730999446428535,
+    "note": 0.006945712145719921,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -1979,7 +1904,7 @@
       "haut": 0.016662686136089712,
       "oui": 2,
       "mots": 1800430,
-      "note": 0.054730999446428535,
+      "note": 0.013891424291439842,
       "plafonne": false
      }
     }
@@ -1995,10 +1920,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2036,11 +1962,11 @@
     }
    },
    "C2": {
-    "note": 0.09689610459422147,
+    "note": 0.012296732333780709,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2048,7 +1974,7 @@
       "haut": 0.026221976901060547,
       "oui": 3,
       "mots": 1525438,
-      "note": 0.09689610459422147,
+      "note": 0.024593464667561418,
       "plafonne": false
      }
     }
@@ -2064,10 +1990,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2099,11 +2026,11 @@
     }
    },
    "C2": {
-    "note": 0.03998641951261741,
+    "note": 0.0050745311154876465,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2111,7 +2038,7 @@
       "haut": 0.008115829113102194,
       "oui": 1,
       "mots": 1232160,
-      "note": 0.03998641951261741,
+      "note": 0.010149062230975293,
       "plafonne": false
      }
     }
@@ -2127,10 +2054,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2169,11 +2097,11 @@
     }
    },
    "C2": {
-    "note": 0.041628469661086596,
+    "note": 0.0052829177295721785,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2181,7 +2109,7 @@
       "haut": 0.0422455361254253,
       "oui": 1,
       "mots": 1183557,
-      "note": 0.041628469661086596,
+      "note": 0.010565835459144357,
       "plafonne": false
      }
     }
@@ -2197,21 +2125,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -2246,11 +2168,11 @@
     }
    },
    "C2": {
-    "note": 0.5470972852227953,
+    "note": 0.06943012730074186,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2258,7 +2180,7 @@
       "haut": 0.16656210267998425,
       "oui": 2,
       "mots": 180113,
-      "note": 0.5470972852227953,
+      "note": 0.1388602546014837,
       "plafonne": false
      }
     }
@@ -2274,10 +2196,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2313,7 +2236,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2337,10 +2260,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2383,7 +2307,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2407,10 +2331,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2446,7 +2371,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2470,10 +2395,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2512,11 +2438,11 @@
     }
    },
    "C2": {
-    "note": 0.1037291080682016,
+    "note": 0.013163883960847647,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2524,7 +2450,7 @@
       "haut": 0.021053340744109274,
       "oui": 1,
       "mots": 474984,
-      "note": 0.1037291080682016,
+      "note": 0.026327767921695295,
       "plafonne": false
      }
     }
@@ -2540,21 +2466,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -2593,7 +2513,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2617,10 +2537,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2643,13 +2564,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -2663,7 +2577,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2687,21 +2601,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 2,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -2740,7 +2648,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2764,10 +2672,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2809,7 +2718,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2833,10 +2742,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2872,7 +2782,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2896,10 +2806,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -2922,13 +2833,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -2942,7 +2846,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -2966,21 +2870,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 2,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -3012,7 +2910,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3036,10 +2934,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3062,13 +2961,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -3078,11 +2970,11 @@
     }
    },
    "C2": {
-    "note": 0.6666666666666667,
+    "note": 0.08460424276274461,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3090,7 +2982,7 @@
       "haut": 0.1353097578631883,
       "oui": 2,
       "mots": 147809,
-      "note": 0.6666666666666667,
+      "note": 0.16920848552548923,
       "plafonne": false
      }
     }
@@ -3106,21 +2998,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -3155,11 +3041,11 @@
     }
    },
    "C2": {
-    "note": 0.12191207194188827,
+    "note": 0.01547141779542105,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3167,7 +3053,7 @@
       "haut": 0.02474383940258474,
       "oui": 1,
       "mots": 404141,
-      "note": 0.12191207194188827,
+      "note": 0.0309428355908421,
       "plafonne": false
      }
     }
@@ -3183,10 +3069,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3225,11 +3112,11 @@
     }
    },
    "C2": {
-    "note": 0.22477652977119206,
+    "note": 0.028525572138193834,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3237,7 +3124,7 @@
       "haut": 0.045621686725001595,
       "oui": 1,
       "mots": 219194,
-      "note": 0.22477652977119206,
+      "note": 0.05705114427638767,
       "plafonne": false
      }
     }
@@ -3253,10 +3140,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3292,7 +3180,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3316,10 +3204,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3362,7 +3251,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3386,21 +3275,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -3439,7 +3322,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3463,10 +3346,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3509,7 +3393,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3533,10 +3417,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3574,11 +3459,11 @@
     }
    },
    "C2": {
-    "note": 0.07072827020573591,
+    "note": 0.008975867614012617,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3586,7 +3471,7 @@
       "haut": 0.014355337673430422,
       "oui": 1,
       "mots": 696605,
-      "note": 0.07072827020573591,
+      "note": 0.017951735228025234,
       "plafonne": false
      }
     }
@@ -3602,10 +3487,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3641,7 +3527,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3665,10 +3551,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3700,11 +3587,11 @@
     }
    },
    "C2": {
-    "note": 0.08157391647957686,
+    "note": 0.01035224914941896,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3712,7 +3599,7 @@
       "haut": 0.016556620330205236,
       "oui": 1,
       "mots": 603988,
-      "note": 0.08157391647957686,
+      "note": 0.02070449829883792,
       "plafonne": false
      }
     }
@@ -3728,21 +3615,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -3781,7 +3662,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3805,10 +3686,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3840,11 +3722,11 @@
     }
    },
    "C2": {
-    "note": 0.316681771338831,
+    "note": 0.04018893219132965,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3852,7 +3734,7 @@
       "haut": 0.12855040139862836,
       "oui": 1,
       "mots": 155581,
-      "note": 0.316681771338831,
+      "note": 0.0803778643826593,
       "plafonne": false
      }
     }
@@ -3868,10 +3750,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3903,11 +3786,11 @@
     }
    },
    "C2": {
-    "note": 0.40442985156303446,
+    "note": 0.051324722013209596,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3915,7 +3798,7 @@
       "haut": 0.08208495793145906,
       "oui": 1,
       "mots": 121825,
-      "note": 0.40442985156303446,
+      "note": 0.10264944402641919,
       "plafonne": false
      }
     }
@@ -3931,10 +3814,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -3970,7 +3854,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -3994,10 +3878,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -4029,11 +3914,11 @@
     }
    },
    "C2": {
-    "note": 0.1520417667658787,
+    "note": 0.019295067818305492,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4041,7 +3926,7 @@
       "haut": 0.030859101969273592,
       "oui": 2,
       "mots": 648107,
-      "note": 0.1520417667658787,
+      "note": 0.038590135636610984,
       "plafonne": false
      }
     }
@@ -4057,10 +3942,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -4103,7 +3989,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4127,10 +4013,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -4173,7 +4060,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4197,10 +4084,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -4232,11 +4120,11 @@
     }
    },
    "C2": {
-    "note": 0.40195362586052413,
+    "note": 0.05101047321250381,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4244,7 +4132,7 @@
       "haut": 0.08158237168112716,
       "oui": 2,
       "mots": 245151,
-      "note": 0.40195362586052413,
+      "note": 0.10202094642500761,
       "plafonne": false
      }
     }
@@ -4260,10 +4148,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -4299,7 +4188,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4323,21 +4212,15 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -4372,11 +4255,11 @@
     }
    },
    "C2": {
-    "note": 0.5968969708717476,
+    "note": 0.07575002434197035,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4384,7 +4267,7 @@
       "haut": 0.1211489768968901,
       "oui": 1,
       "mots": 82543,
-      "note": 0.5968969708717476,
+      "note": 0.1515000486839407,
       "plafonne": false
      }
     }
@@ -4400,10 +4283,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -4432,20 +4316,22 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C3": {
     "note": null,
     "indicateurs": {
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -4475,7 +4361,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4499,20 +4385,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 87338,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -4527,13 +4414,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 3,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -4543,11 +4423,11 @@
     }
    },
    "C2": {
-    "note": 0.2193819090703998,
+    "note": 0.027840960439119704,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4555,7 +4435,7 @@
       "haut": 0.04452676949381969,
       "oui": 2,
       "mots": 449168,
-      "note": 0.2193819090703998,
+      "note": 0.05568192087823941,
       "plafonne": false
      }
     }
@@ -4571,20 +4451,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 449168,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -4597,12 +4478,13 @@
   },
   "17|DEM|2026": {
    "C1": {
-    "note": 0.6666666666666666,
+    "note": null,
     "indicateurs": {
      "C1a": {
-      "taux": 1.0,
-      "scrutins": 5,
-      "note": 0.6666666666666666,
+      "taux": null,
+      "scrutins": 2,
+      "raison": "moins de 5 scrutins éligibles",
+      "note": null,
       "plafonne": false
      },
      "C1b": {
@@ -4614,11 +4496,11 @@
     }
    },
    "C2": {
-    "note": 0.10672561489850854,
+    "note": 0.013544159747814912,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4626,7 +4508,7 @@
       "haut": 0.043323051329151215,
       "oui": 1,
       "mots": 461648,
-      "note": 0.10672561489850854,
+      "note": 0.027088319495629825,
       "plafonne": false
      }
     }
@@ -4642,27 +4524,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 461648,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -4690,7 +4566,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4714,20 +4590,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 150730,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -4742,13 +4619,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 3,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -4758,11 +4628,11 @@
     }
    },
    "C2": {
-    "note": 0.18525983051888395,
+    "note": 0.11955584925321987,
     "indicateurs": {
      "C2a": {
       "taux": 0.01694915254237288,
-      "note": null,
+      "note": 0.192090395480226,
       "plafonne": false
      },
      "C2b": {
@@ -4770,7 +4640,7 @@
       "haut": 0.037601194213928234,
       "oui": 3,
       "mots": 797847,
-      "note": 0.18525983051888395,
+      "note": 0.04702130302621374,
       "plafonne": false
      }
     }
@@ -4786,20 +4656,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 797847,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -4816,7 +4687,7 @@
     "indicateurs": {
      "C1a": {
       "taux": null,
-      "scrutins": 4,
+      "scrutins": 2,
       "raison": "moins de 5 scrutins éligibles",
       "note": null,
       "plafonne": false
@@ -4830,11 +4701,11 @@
     }
    },
    "C2": {
-    "note": 0.1311905662152495,
+    "note": 0.016648917768385334,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4842,7 +4713,7 @@
       "haut": 0.02662704562277997,
       "oui": 2,
       "mots": 751116,
-      "note": 0.1311905662152495,
+      "note": 0.03329783553677067,
       "plafonne": false
      }
     }
@@ -4858,27 +4729,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 751116,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -4906,7 +4771,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4930,20 +4795,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 114499,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -4958,13 +4824,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 3,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -4974,11 +4833,11 @@
     }
    },
    "C2": {
-    "note": 1.0,
+    "note": 0.15342381752120673,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -4986,8 +4845,8 @@
       "haut": 0.3067183589340924,
       "oui": 16,
       "mots": 652064,
-      "note": 1.0,
-      "plafonne": true
+      "note": 0.30684763504241347,
+      "plafonne": false
      }
     }
    },
@@ -5002,20 +4861,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 652064,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5028,12 +4888,13 @@
   },
   "17|ECOS|2026": {
    "C1": {
-    "note": 0.13333333333333333,
+    "note": null,
     "indicateurs": {
      "C1a": {
-      "taux": 0.2,
-      "scrutins": 5,
-      "note": 0.13333333333333333,
+      "taux": null,
+      "scrutins": 2,
+      "raison": "moins de 5 scrutins éligibles",
+      "note": null,
       "plafonne": false
      },
      "C1b": {
@@ -5045,11 +4906,11 @@
     }
    },
    "C2": {
-    "note": 0.9200010724872081,
+    "note": 0.11675399111803973,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5057,7 +4918,7 @@
       "haut": 0.21545501945558826,
       "oui": 13,
       "mots": 696201,
-      "note": 0.9200010724872081,
+      "note": 0.23350798223607946,
       "plafonne": false
      }
     }
@@ -5073,27 +4934,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 696201,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5117,11 +4972,11 @@
     }
    },
    "C2": {
-    "note": 0.2773209203191811,
+    "note": 0.035193789698807626,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5129,7 +4984,7 @@
       "haut": 0.05628633986817739,
       "oui": 1,
       "mots": 177663,
-      "note": 0.2773209203191811,
+      "note": 0.07038757939761525,
       "plafonne": false
      }
     }
@@ -5145,20 +5000,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 177663,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5173,13 +5029,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 3,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -5189,11 +5038,11 @@
     }
    },
    "C2": {
-    "note": 0.5912099867605826,
+    "note": 0.07502830986547702,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5201,7 +5050,7 @@
       "haut": 0.11999472023230977,
       "oui": 10,
       "mots": 833370,
-      "note": 0.5912099867605826,
+      "note": 0.15005661973095405,
       "plafonne": false
      }
     }
@@ -5217,20 +5066,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 833370,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5243,12 +5093,13 @@
   },
   "17|EPR|2026": {
    "C1": {
-    "note": 0.6666666666666666,
+    "note": null,
     "indicateurs": {
      "C1a": {
-      "taux": 1.0,
-      "scrutins": 5,
-      "note": 0.6666666666666666,
+      "taux": null,
+      "scrutins": 2,
+      "raison": "moins de 5 scrutins éligibles",
+      "note": null,
       "plafonne": false
      },
      "C1b": {
@@ -5260,11 +5111,11 @@
     }
    },
    "C2": {
-    "note": 0.3640203326716678,
+    "note": 0.04619649689389325,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5272,7 +5123,7 @@
       "haut": 0.07388325460662093,
       "oui": 6,
       "mots": 812092,
-      "note": 0.3640203326716678,
+      "note": 0.0923929937877865,
       "plafonne": false
      }
     }
@@ -5288,27 +5139,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 812092,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5336,7 +5181,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5360,20 +5205,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 68224,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5388,13 +5234,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 3,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -5404,11 +5243,11 @@
     }
    },
    "C2": {
-    "note": 0.13735695952212354,
+    "note": 0.017431472322843335,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5416,7 +5255,7 @@
       "haut": 0.05575721080128687,
       "oui": 1,
       "mots": 358698,
-      "note": 0.13735695952212354,
+      "note": 0.03486294464568667,
       "plafonne": false
      }
     }
@@ -5432,20 +5271,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 358698,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5458,12 +5298,13 @@
   },
   "17|GDR|2026": {
    "C1": {
-    "note": 0.13333333333333333,
+    "note": null,
     "indicateurs": {
      "C1a": {
-      "taux": 0.2,
-      "scrutins": 5,
-      "note": 0.13333333333333333,
+      "taux": null,
+      "scrutins": 2,
+      "raison": "moins de 5 scrutins éligibles",
+      "note": null,
       "plafonne": false
      },
      "C1b": {
@@ -5475,11 +5316,11 @@
     }
    },
    "C2": {
-    "note": 0.5068061498793066,
+    "note": 0.06431692580706118,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5487,7 +5328,7 @@
       "haut": 0.10286372613561554,
       "oui": 4,
       "mots": 388864,
-      "note": 0.5068061498793066,
+      "note": 0.12863385161412236,
       "plafonne": false
      }
     }
@@ -5503,27 +5344,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 388864,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5551,7 +5386,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5575,20 +5410,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 65193,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5603,13 +5439,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 3,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -5623,7 +5452,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5647,20 +5476,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 310613,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5673,12 +5503,13 @@
   },
   "17|HOR|2026": {
    "C1": {
-    "note": 0.6666666666666666,
+    "note": null,
     "indicateurs": {
      "C1a": {
-      "taux": 1.0,
-      "scrutins": 5,
-      "note": 0.6666666666666666,
+      "taux": null,
+      "scrutins": 2,
+      "raison": "moins de 5 scrutins éligibles",
+      "note": null,
       "plafonne": false
      },
      "C1b": {
@@ -5694,7 +5525,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5718,27 +5549,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 334245,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5762,11 +5587,11 @@
     }
    },
    "C2": {
-    "note": 1.0,
+    "note": 0.15524852288663585,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5774,8 +5599,8 @@
       "haut": 0.3476101800124146,
       "oui": 5,
       "mots": 201375,
-      "note": 1.0,
-      "plafonne": true
+      "note": 0.3104970457732717,
+      "plafonne": false
      }
     }
    },
@@ -5790,20 +5615,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 201375,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5818,13 +5644,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 3,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -5834,11 +5653,11 @@
     }
    },
    "C2": {
-    "note": 1.0,
+    "note": 0.22932983462800374,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -5846,8 +5665,8 @@
       "haut": 0.43663469918489034,
       "oui": 42,
       "mots": 1145122,
-      "note": 1.0,
-      "plafonne": true
+      "note": 0.4586596692560075,
+      "plafonne": false
      }
     }
    },
@@ -5862,20 +5681,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 1145122,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5888,12 +5708,13 @@
   },
   "17|LFI-NFP|2026": {
    "C1": {
-    "note": 0.0,
+    "note": null,
     "indicateurs": {
      "C1a": {
-      "taux": 0.0,
-      "scrutins": 5,
-      "note": 0.0,
+      "taux": null,
+      "scrutins": 2,
+      "raison": "moins de 5 scrutins éligibles",
+      "note": null,
       "plafonne": false
      },
      "C1b": {
@@ -5905,11 +5726,11 @@
     }
    },
    "C2": {
-    "note": 1.0,
+    "note": 0.41203703703703703,
     "indicateurs": {
      "C2a": {
       "taux": 0.013888888888888888,
-      "note": null,
+      "note": 0.1574074074074074,
       "plafonne": false
      },
      "C2b": {
@@ -5917,8 +5738,8 @@
       "haut": 0.6145557909296008,
       "oui": 72,
       "mots": 1350569,
-      "note": 1.0,
-      "plafonne": true
+      "note": 0.6666666666666666,
+      "plafonne": false
      }
     }
    },
@@ -5933,27 +5754,21 @@
      },
      "C3b": {
       "taux": 0.013888888888888888,
-      "note": null,
+      "note": 0.6666666666666666,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 1350569,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -5981,7 +5796,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -6005,20 +5820,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 143246,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -6033,13 +5849,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 2,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -6053,7 +5862,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -6077,20 +5886,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 328778,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -6107,7 +5917,7 @@
     "indicateurs": {
      "C1a": {
       "taux": null,
-      "scrutins": 3,
+      "scrutins": 2,
       "raison": "moins de 5 scrutins éligibles",
       "note": null,
       "plafonne": false
@@ -6125,7 +5935,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -6149,20 +5959,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 303579,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -6190,7 +6001,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -6199,7 +6010,8 @@
       "note": null,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C3": {
     "note": null,
@@ -6212,10 +6024,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -6238,13 +6051,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 2,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -6258,7 +6064,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -6282,20 +6088,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 61593,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -6312,7 +6119,7 @@
     "indicateurs": {
      "C1a": {
       "taux": null,
-      "scrutins": 3,
+      "scrutins": 2,
       "raison": "moins de 5 scrutins éligibles",
       "note": null,
       "plafonne": false
@@ -6326,11 +6133,11 @@
     }
    },
    "C2": {
-    "note": 0.9697607894080752,
+    "note": 0.12306881587330747,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -6338,7 +6145,7 @@
       "haut": 0.1968271464000315,
       "oui": 1,
       "mots": 50806,
-      "note": 0.9697607894080752,
+      "note": 0.24613763174661493,
       "plafonne": false
      }
     }
@@ -6354,20 +6161,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.6666666666666667,
     "indicateurs": {
      "C4b": {
       "taux": 0.1968271464000315,
       "haut": 0.1968271464000315,
       "oui": 1,
       "mots": 50806,
-      "note": null,
+      "note": 0.6666666666666667,
       "plafonne": false
      },
      "C4b_s": {
@@ -6391,11 +6199,11 @@
     }
    },
    "C2": {
-    "note": 0.7094315533829137,
+    "note": 0.13500492402248354,
     "indicateurs": {
      "C2a": {
       "taux": 0.007936507936507936,
-      "note": null,
+      "note": 0.08994708994708996,
       "plafonne": false
      },
      "C2b": {
@@ -6403,7 +6211,7 @@
       "haut": 0.2159842763446821,
       "oui": 2,
       "mots": 138899,
-      "note": 0.7094315533829137,
+      "note": 0.1800627580978771,
       "plafonne": false
      }
     }
@@ -6419,20 +6227,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 138899,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -6447,13 +6256,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 3,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -6463,11 +6265,11 @@
     }
    },
    "C2": {
-    "note": 1.0,
+    "note": 0.2573014519243611,
     "indicateurs": {
      "C2a": {
       "taux": 0.008064516129032258,
-      "note": null,
+      "note": 0.0913978494623656,
       "plafonne": false
      },
      "C2b": {
@@ -6475,8 +6277,8 @@
       "haut": 0.394824972679522,
       "oui": 24,
       "mots": 709175,
-      "note": 1.0,
-      "plafonne": true
+      "note": 0.4232050543863566,
+      "plafonne": false
      }
     }
    },
@@ -6491,20 +6293,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.04776066086179952,
     "indicateurs": {
      "C4b": {
       "taux": 0.0141008918814115,
       "haut": 0.0141008918814115,
       "oui": 1,
       "mots": 709175,
-      "note": null,
+      "note": 0.04776066086179952,
       "plafonne": false
      },
      "C4b_s": {
@@ -6517,12 +6320,13 @@
   },
   "17|RN|2026": {
    "C1": {
-    "note": 0.6666666666666666,
+    "note": null,
     "indicateurs": {
      "C1a": {
-      "taux": 1.0,
-      "scrutins": 5,
-      "note": 0.6666666666666666,
+      "taux": null,
+      "scrutins": 2,
+      "raison": "moins de 5 scrutins éligibles",
+      "note": null,
       "plafonne": false
      },
      "C1b": {
@@ -6534,11 +6338,11 @@
     }
    },
    "C2": {
-    "note": 1.0,
+    "note": 0.19185941124260017,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -6546,8 +6350,8 @@
       "haut": 0.3196309668708896,
       "oui": 24,
       "mots": 782152,
-      "note": 1.0,
-      "plafonne": true
+      "note": 0.38371882248520034,
+      "plafonne": false
      }
     }
    },
@@ -6562,27 +6366,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": 0.0,
       "haut": 0.012785238674835582,
       "oui": 0,
       "mots": 782152,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -6606,11 +6404,11 @@
     }
    },
    "C2": {
-    "note": 1.0,
+    "note": 0.20180692016684043,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -6618,8 +6416,8 @@
       "haut": 0.3227550369957961,
       "oui": 4,
       "mots": 123933,
-      "note": 1.0,
-      "plafonne": true
+      "note": 0.40361384033368086,
+      "plafonne": false
      }
     }
    },
@@ -6634,20 +6432,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 123933,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -6662,9 +6461,75 @@
    "C1": {
     "note": null,
     "indicateurs": {
+     "C1b": {
+      "taux": null,
+      "raison": "trop rare pour être mesuré",
+      "note": null,
+      "plafonne": false
+     }
+    }
+   },
+   "C2": {
+    "note": 0.01991180163863765,
+    "indicateurs": {
+     "C2a": {
+      "taux": 0.0,
+      "note": 0.0,
+      "plafonne": false
+     },
+     "C2b": {
+      "taux": 0.031845460350013455,
+      "haut": 0.06369092070002691,
+      "oui": 2,
+      "mots": 628033,
+      "note": 0.0398236032772753,
+      "plafonne": false
+     }
+    }
+   },
+   "C3": {
+    "note": null,
+    "indicateurs": {
+     "C3a": {
+      "taux": null,
+      "raison": "trop rare pour être mesuré",
+      "note": null,
+      "plafonne": false
+     },
+     "C3b": {
+      "taux": 0.0,
+      "note": 0.0,
+      "plafonne": false
+     }
+    },
+    "raison": "repose sur les seules sanctions"
+   },
+   "C4": {
+    "note": 0.05393134861809279,
+    "indicateurs": {
+     "C4b": {
+      "taux": 0.015922730175006727,
+      "haut": 0.015922730175006727,
+      "oui": 1,
+      "mots": 628033,
+      "note": 0.05393134861809279,
+      "plafonne": false
+     },
+     "C4b_s": {
+      "taux": 0.0,
+      "note": null,
+      "plafonne": false
+     }
+    }
+   }
+  },
+  "17|SOC|2026": {
+   "C1": {
+    "note": null,
+    "indicateurs": {
      "C1a": {
       "taux": null,
-      "scrutins": 3,
+      "scrutins": 2,
       "raison": "moins de 5 scrutins éligibles",
       "note": null,
       "plafonne": false
@@ -6678,82 +6543,11 @@
     }
    },
    "C2": {
-    "note": 0.15690152162917131,
+    "note": 0.019350871534200276,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
-      "plafonne": false
-     },
-     "C2b": {
-      "taux": 0.031845460350013455,
-      "haut": 0.06369092070002691,
-      "oui": 2,
-      "mots": 628033,
-      "note": 0.15690152162917131,
-      "plafonne": false
-     }
-    }
-   },
-   "C3": {
-    "note": null,
-    "indicateurs": {
-     "C3a": {
-      "taux": null,
-      "raison": "trop rare pour être mesuré",
-      "note": null,
-      "plafonne": false
-     },
-     "C3b": {
-      "taux": 0.0,
-      "note": null,
-      "plafonne": false
-     }
-    }
-   },
-   "C4": {
-    "note": null,
-    "indicateurs": {
-     "C4b": {
-      "taux": 0.015922730175006727,
-      "haut": 0.015922730175006727,
-      "oui": 1,
-      "mots": 628033,
-      "note": null,
-      "plafonne": false
-     },
-     "C4b_s": {
-      "taux": 0.0,
-      "note": null,
-      "plafonne": false
-     }
-    }
-   }
-  },
-  "17|SOC|2026": {
-   "C1": {
-    "note": 0.0,
-    "indicateurs": {
-     "C1a": {
-      "taux": 0.0,
-      "scrutins": 5,
       "note": 0.0,
-      "plafonne": false
-     },
-     "C1b": {
-      "taux": null,
-      "raison": "trop rare pour être mesuré",
-      "note": null,
-      "plafonne": false
-     }
-    }
-   },
-   "C2": {
-    "note": 0.1524814903074925,
-    "indicateurs": {
-     "C2a": {
-      "taux": 0.0,
-      "note": null,
       "plafonne": false
      },
      "C2b": {
@@ -6761,7 +6555,7 @@
       "haut": 0.030948350298187356,
       "oui": 2,
       "mots": 646238,
-      "note": 0.1524814903074925,
+      "note": 0.03870174306840055,
       "plafonne": false
      }
     }
@@ -6777,20 +6571,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 646238,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
@@ -6818,7 +6613,7 @@
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -6827,7 +6622,8 @@
       "note": null,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C3": {
     "note": null,
@@ -6840,10 +6636,11 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
     "note": null,
@@ -6866,13 +6663,6 @@
    "C1": {
     "note": null,
     "indicateurs": {
-     "C1a": {
-      "taux": null,
-      "scrutins": 3,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C1b": {
       "taux": null,
       "raison": "trop rare pour être mesuré",
@@ -6882,11 +6672,11 @@
     }
    },
    "C2": {
-    "note": 1.0,
+    "note": 0.4610653247709132,
     "indicateurs": {
      "C2a": {
       "taux": 0.058823529411764705,
-      "note": null,
+      "note": 0.6666666666666667,
       "plafonne": false
      },
      "C2b": {
@@ -6894,8 +6684,8 @@
       "haut": 0.24514210070437498,
       "oui": 5,
       "mots": 244756,
-      "note": 1.0,
-      "plafonne": true
+      "note": 0.2554639828751597,
+      "plafonne": false
      }
     }
    },
@@ -6910,20 +6700,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.13838543964873862,
     "indicateurs": {
      "C4b": {
       "taux": 0.0408570167840625,
       "haut": 0.081714033568125,
       "oui": 1,
       "mots": 244756,
-      "note": null,
+      "note": 0.13838543964873862,
       "plafonne": false
      },
      "C4b_s": {
@@ -6954,11 +6745,11 @@
     }
    },
    "C2": {
-    "note": 0.40342811133173667,
+    "note": 0.05119759480263871,
     "indicateurs": {
      "C2a": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C2b": {
@@ -6966,7 +6757,7 @@
       "haut": 0.08188164008925099,
       "oui": 2,
       "mots": 244255,
-      "note": 0.40342811133173667,
+      "note": 0.10239518960527742,
       "plafonne": false
      }
     }
@@ -6982,27 +6773,21 @@
      },
      "C3b": {
       "taux": 0.0,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      }
-    }
+    },
+    "raison": "repose sur les seules sanctions"
    },
    "C4": {
-    "note": null,
+    "note": 0.0,
     "indicateurs": {
-     "C4a": {
-      "taux": null,
-      "scrutins": 1,
-      "raison": "moins de 5 scrutins éligibles",
-      "note": null,
-      "plafonne": false
-     },
      "C4b": {
       "taux": 0.0,
       "haut": 0.0,
       "oui": 0,
       "mots": 244255,
-      "note": null,
+      "note": 0.0,
       "plafonne": false
      },
      "C4b_s": {
