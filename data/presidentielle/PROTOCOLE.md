@@ -130,6 +130,30 @@ l'antisémitisme), `condamnation`, `procedure` (plainte, enquête, procès non j
 `propos_mis_en_cause`, `entourage` (champs supplémentaires `personne` et
 `decision_candidat`).
 
+**Engagements : type et contestation** (décision du 22/12/2026). Un engagement n'est
+compté ni à charge ni à décharge. Il porte un champ obligatoire `type_engagement` :
+
+- `acte` : décision prise ou texte déposé par le candidat ou sous son autorité
+  (décret, dissolution, télégramme, circulaire, signalement au procureur, exclusion ou
+  refus d'investiture, charte publiée, plan d'État présenté, projet ou proposition de
+  loi dont il est auteur ou premier signataire) ;
+- `promesse` : mesure de programme, proposition ou annonce dont la source lue ne
+  montre pas la mise en œuvre ;
+- `presence` : participation à une marche ou un rassemblement, discours ou
+  dénonciation sans mesure.
+
+Il porte un champ facultatif `contestation` quand la sincérité, la portée ou le cadre
+de l'engagement (cause défendue, partenaires) est mis en cause selon la règle du
+point 6 : institution, enquête de presse ou responsables de plusieurs bords, la mise
+en cause d'un seul camp ne suffisant pas. Comme toute entrée, elle repose sur une
+citation exacte d'une page lue :
+
+```json
+"contestation": {"par": "Qui conteste", "motif": "Pourquoi, en quelques mots",
+                 "citation": "Passage exact.", "source": {"url": "https://…", "titre": "…",
+                 "editeur": "…", "type": "presse", "date": "2023-11-12"}}
+```
+
 ```json
 "antisemitisme": {
   "verifie_le": "2026-12-18",

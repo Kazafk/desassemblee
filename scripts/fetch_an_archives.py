@@ -18,6 +18,7 @@ avec un seuil de majorité à ±0.3.
 import io
 import json
 import sys
+import time
 import zipfile
 from collections import defaultdict
 from pathlib import Path
@@ -53,16 +54,40 @@ AMO30_URL = (
 ORGANES_CACHE = RAW_DIR / "organes_gp.json"
 
 
-def download_zip(url: str, dest: Path, force: bool = False) -> zipfile.ZipFile:
-    """Télécharge un zip (avec cache disque) et le retourne ouvert."""
+def download_zip(url: str, dest: Path, force: bool = False, retries: int = 5) -> zipfile.ZipFile:
+    """Télécharge un zip (avec cache disque) et le retourne ouvert.
+
+    Le serveur de l'AN coupe parfois la connexion en cours de transfert :
+    on réessaie, et on ne remplace le cache que par un zip complet et valide.
+    """
     if dest.exists() and not force:
         print(f"  Cache : {dest.name}")
         return zipfile.ZipFile(dest)
     print(f"  Téléchargement {url.rsplit('/', 1)[-1]}...")
-    r = requests.get(url, timeout=300)
-    r.raise_for_status()
-    dest.write_bytes(r.content)
-    print(f"  {len(r.content) / 1024 / 1024:.1f} Mo enregistrés")
+    tmp = dest.with_name(dest.name + ".part")
+    for attempt in range(1, retries + 1):
+        try:
+            with requests.get(url, timeout=300, stream=True) as r:
+                r.raise_for_status()
+                with open(tmp, "wb") as f:
+                    for chunk in r.iter_content(chunk_size=1 << 20):
+                        f.write(chunk)
+            with zipfile.ZipFile(tmp) as zf:
+                if zf.testzip() is not None:
+                    raise zipfile.BadZipFile("archive corrompue")
+            break
+        except (requests.RequestException, zipfile.BadZipFile) as exc:
+            tmp.unlink(missing_ok=True)
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            if status is not None and status < 500 and status != 429:
+                raise  # erreur définitive (404...) : inutile de réessayer
+            if attempt == retries:
+                raise
+            wait = min(10 * 2 ** (attempt - 1), 120)
+            print(f"  Échec ({type(exc).__name__}), nouvel essai {attempt + 1}/{retries} dans {wait}s...")
+            time.sleep(wait)
+    tmp.replace(dest)
+    print(f"  {dest.stat().st_size / 1024 / 1024:.1f} Mo enregistrés")
     return zipfile.ZipFile(dest)
 
 

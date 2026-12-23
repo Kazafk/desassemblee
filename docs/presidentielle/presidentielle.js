@@ -4,7 +4,7 @@
    ============================================================ */
 
 const DATA_URL = "data/candidats.json";
-const PREMIER_TOUR = new Date("2027-04-18T00:00:00");
+const PREMIER_TOUR = new Date(window.DESASSEMBLEE.premierTour); // docs/config.js
 
 const AXES = {
   general:      { nom: "Général",      neg: "Gauche",             pos: "Droite",
@@ -580,6 +580,12 @@ const NATURES = {
   entourage:           { nom: "Entourage proche",    pluriel: "faits concernant l'entourage" },
 };
 const TYPES_REGISTRE = { ...SOURCE_TYPES, texte_officiel: "Texte officiel" };
+// Un engagement n'est ni à charge ni à décharge : on dit ce qu'il est, et s'il a été contesté
+const TYPES_ENGAGEMENT = {
+  acte:     { nom: "acte accompli",       pluriel: "actes accomplis" },
+  promesse: { nom: "promesse",            pluriel: "promesses" },
+  presence: { nom: "présence ou discours", pluriel: "présences ou discours" },
+};
 
 function fmtDateFait(d) {
   if (!d) return "";
@@ -598,7 +604,8 @@ function htmlEntree(x) {
     ? (x.definitif === true ? " · définitive" : x.definitif === false ? " · non définitive" : "") : "";
   return `<li class="pr-mesure">
       <div class="pr-mesure-head">
-        <span class="pr-theme pr-nature n-${esc(x.nature)}">${esc(nat.nom)}${etat}</span>
+        <span class="pr-theme pr-nature n-${esc(x.nature)}">${esc(nat.nom)}${etat}${x.type_engagement && TYPES_ENGAGEMENT[x.type_engagement] ? " · " + esc(TYPES_ENGAGEMENT[x.type_engagement].nom) : ""}</span>
+        ${x.contestation ? `<span class="pr-theme pr-conteste">contesté</span>` : ""}
         ${x.date_fait ? `<span class="pr-muted">${esc(fmtDateFait(x.date_fait))}</span>` : ""}
       </div>
       <p class="pr-mesure-text">${esc(x.resume)}</p>
@@ -607,6 +614,8 @@ function htmlEntree(x) {
       ${x.qualifie_par ? `<p class="pr-justif"><strong>${x.nature === "propos_mis_en_cause" || x.nature === "entourage" ? "Mis en cause par" : "Décidé par"} :</strong> ${esc(x.qualifie_par)}</p>` : ""}
       ${x.nature !== "engagement" ? `<p class="pr-justif"><strong>Réponse du candidat :</strong> ${x.reponse ? esc(x.reponse) : "non trouvée dans les sources lues"}${r && r.url ? ` (<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">source</a>)` : ""}</p>` : ""}
       <blockquote class="pr-quote">${esc(x.citation)}</blockquote>
+      ${x.contestation ? `<p class="pr-justif pr-contestation"><strong>Contesté par :</strong> ${esc(x.contestation.par)}, en raison de ${esc(x.contestation.motif)}.
+        « ${esc(x.contestation.citation)} »${x.contestation.source && x.contestation.source.url ? ` (<a href="${esc(safeUrl(x.contestation.source.url))}" target="_blank" rel="noopener noreferrer">source</a>)` : ""}</p>` : ""}
       ${(x.decisions || []).map((d) => `<p class="pr-justif"><strong>Décision lue à la source :</strong>
         <a href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener noreferrer">${esc(d.juridiction)}, ${esc(fmtDate(d.date))}, n° ${esc(d.numero)}</a>
         (${esc(d.solution.toLowerCase())}) — « ${esc(d.citation)} »</p>`).join("")}
@@ -621,7 +630,16 @@ function htmlEntree(x) {
 
 function bilanTexte(b) {
   return Object.keys(NATURES).filter((n) => b[n])
-    .map((n) => n === "entourage" ? `entourage : ${b[n]}` : `${b[n]} ${b[n] > 1 ? NATURES[n].pluriel : NATURES[n].nom.toLowerCase()}`).join(" · ");
+    .map((n) => {
+      if (n === "entourage") return `entourage : ${b[n]}`;
+      const txt = `${b[n]} ${b[n] > 1 ? NATURES[n].pluriel : NATURES[n].nom.toLowerCase()}`;
+      const e = n === "engagement" && b.engagements;
+      if (!e) return txt;
+      const det = Object.keys(TYPES_ENGAGEMENT).filter((t) => e[t])
+        .map((t) => `${e[t]} ${e[t] > 1 ? TYPES_ENGAGEMENT[t].pluriel : TYPES_ENGAGEMENT[t].nom}`);
+      if (e.contestes) det.push(`${e.contestes} contesté${e.contestes > 1 ? "s" : ""}`);
+      return det.length ? `${txt} (${det.join(", ")})` : txt;
+    }).join(" · ");
 }
 
 function ordreEntrees(reg) {

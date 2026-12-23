@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justice — condamnations et affaires en cours, parti par parti · La Désassemblée</title>
+  <meta name="description" content="Les condamnations et affaires judiciaires en cours des partis, de leurs élus, collaborateurs et prestataires, placées sur l'axe gauche-droite et sourcées." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="justice.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <header class="masthead">
+      <div class="masthead-rule top"></div>
+      <div class="masthead-inner">
+        <p class="section-label"><a href="../">La Désassemblée</a> · Justice</p>
+        <h1>Condamnations et affaires en cours, parti par parti</h1>
+        <p class="subtitle">Les décisions de justice visant les partis, leurs élus, leurs collaborateurs et leurs prestataires,<br>
+          rattachées au parti au moment des faits et placées sur l'axe gauche-droite</p>
+      </div>
+      <div class="masthead-rule bottom"></div>
+    </header>
+
+    <main>
+      <p class="ju-warn" id="avertissement"><strong>Collecte en cours.</strong> Le registre n'est pas encore complet : un parti marqué « à collecter » ou un petit total veut dire que la recherche n'est pas terminée, pas qu'il n'y a rien. Un total dépend aussi de la taille du parti, de son ancienneté et de ses années au pouvoir.</p>
+
+      <section class="ju-filters" aria-label="Filtres">
+        <div><h2>Stade de la procédure</h2><div class="ju-chips" id="fEtat"></div></div>
+        <div><h2>Typologie</h2><div class="ju-chips" id="fCat"></div></div>
+        <div><button class="ju-reset" id="reset" type="button">Tout afficher</button></div>
+      </section>
+      <p class="ju-legend">▲ condamnation antérieure à la fondation du parti, comptée pour son fondateur &ensp;·&ensp; ○ sur l'axe : position non mesurée par les votes</p>
+
+      <div class="ju-chart" id="chart" role="img" aria-label="Nombre d'entrées par parti, les partis étant placés de gauche à droite"></div>
+      <p class="ju-note" id="enVerif"></p>
+
+      <section class="ju-detail" id="detail" aria-live="polite"><p class="ju-meta">Cliquez sur un carré, ou parcourez-les au clavier, pour lire l'entrée et sa source.</p></section>
+
+      <section class="pr-section ju-method" id="methode">
+        <h2>Méthode</h2>
+        <p><strong>Ce qui entre.</strong> Toute décision pénale visant un parti (personne morale), ses dirigeants, ses élus et candidats, quelle que soit l'infraction : un élu se doit d'être exemplaire. Les collaborateurs et prestataires n'y figurent que pour des faits liés au parti ou à ses campagnes. Les affaires en cours entrent dès que la justice vise nommément la personne : enquête ouverte, garde à vue, mise en examen, renvoi, procès. Une plainte seule n'entre pas. Les relaxes, non-lieux et prescriptions sont inscrits au même titre que les condamnations.</p>
+        <p><strong>Présomption d'innocence.</strong> Une condamnation n'est dite définitive que si une source l'établit. Tant qu'un appel ou un pourvoi est possible ou en cours, et pour toute affaire en cours, la personne est présumée innocente.</p>
+        <p><strong>Rattachement.</strong> Chaque entrée compte pour le parti dont la personne relevait au moment des faits, et ce rôle doit être sourcé : une entrée dont le rôle n'est pas encore établi n'est pas affichée. Un changement de nom ne remet pas le compteur à zéro : le Front national compte au RN, l'UMP chez LR. Les condamnations antérieures à la fondation d'un parti comptent pour son fondateur. Il n'y a pas de limite dans le temps ; seules les condamnations amnistiées ne sont jamais rappelées, comme la loi l'impose.</p>
+        <p><strong>Sources.</strong> Chaque entrée cite mot pour mot une page lue (franceinfo, Public Sénat, ICI, LCP, sites de la justice). Les médias à ligne engagée, les réseaux sociaux et les blogs ne sont pas admis. Les victimes et les particuliers ne sont jamais nommés.</p>
+        <p><strong>Position des partis.</strong> Dernier score gauche-droite de la <a href="../gauche-droite/">Désassemblée</a>, issu des votes à l'Assemblée nationale. Un parti sans groupe à l'Assemblée n'a pas de score mesuré : sa position est indiquée à part et signalée par un repère creux.</p>
+        <p><strong>Mise à jour.</strong> Les affaires non définitives sont revues chaque semaine. Le <a href="https://github.com/Kazafk/desassemblee/blob/main/data/condamnations/PROTOCOLE.md">protocole complet</a> et les <a href="https://github.com/Kazafk/desassemblee/blob/main/data/condamnations/registre.json">données</a> sont publics. Une erreur, une décision manquante : <a href="https://github.com/Kazafk/desassemblee/issues">signalez-la</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-rule"></div>
+      <p class="footer-text">
+        <span id="updateDate"></span>
+        &ensp;·&ensp;
+        <a href="../">La Désassemblée</a>
+        &ensp;·&ensp;
+        Code et données : <a href="https://github.com/Kazafk/desassemblee" target="_blank" rel="noopener">github.com/Kazafk/desassemblee</a>
+      </p>
+    </footer>
+  </div>
+  <script src="justice.js"></script>
+</body>
+</html>

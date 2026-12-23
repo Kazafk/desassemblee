@@ -2,7 +2,12 @@
    DÉSASSEMBLÉE — Visualisation D3.js v7
    ============================================================ */
 
-const DATA_URL = "../data/scores.json";
+// Une source de données par chambre ; le Sénat est chargé à la demande
+const DATA_URLS = {
+  an:    "../data/scores.json",
+  senat: "../data/scores_senat.json",
+};
+const dataByChamber = {};
 
 const MARGIN = { top: 30, right: 60, bottom: 56, left: 55 };
 const ASPECT  = 0.48; // hauteur / largeur
@@ -13,15 +18,24 @@ let cachedData = null;           // données chargées une seule fois
 let displayMode = "hybride";     // "hybride" | "votes" | "ches"
 let displayScope = "tous";       // "tous" | "solennels"
 let displayAxis = "lrgen";       // "lrgen" | "lrecon" | "galtan"
+let displayChamber = new URLSearchParams(location.search).get("chambre") === "senat" ? "senat" : "an";
 let firstRender = true;          // n'animer le tracé qu'au premier chargement
 
 const MODE_DESCRIPTIONS = {
   hybride: "La courbe suit le comportement de vote ; les losanges ◆ marquent l'évaluation des experts (CHES). L'écart entre les deux mesure la distance entre discours et pratique parlementaire.",
-  votes:   "Positionnement mesuré uniquement par les votes à l'Assemblée nationale (ACP calibrée). Reflète la pratique, pas la communication.",
+  votes:   "Positionnement mesuré uniquement par les votes (ACP calibrée). Reflète la pratique, pas la communication.",
   ches:    "Positionnement évalué par les chercheurs du Chapel Hill Expert Survey (vagues 2014, 2019, 2024). Reflète le programme et le discours.",
 };
 
 const SCOPE_NOTE = " Périmètre restreint aux scrutins solennels (textes majeurs, motions de censure) : ~2 % des votes, forte salience médiatique — l'incertitude est plus large.";
+const SCOPE_NOTE_SENAT = " Périmètre restreint aux votes sur l'ensemble d'un texte et aux motions (repérés par leur intitulé) : 40 à 100 scrutins par an, l'incertitude est plus large.";
+
+const CHAMBER_NOTE_SENAT = " Sénat : 110 à 490 scrutins publics par an, et l'étalonnage ne repose que sur 4 à 7 partis de référence (aucun groupe LFI, et aucun groupe RN avant octobre 2026). Le RDSE et l'Union centriste sont placés par leurs seuls votes. Comparez les deux chambres avec prudence.";
+
+const CHAMBER_LABELS = {
+  an:    { label: "Votes à l'Assemblée", subtitle: "à l'Assemblée nationale" },
+  senat: { label: "Votes au Sénat",      subtitle: "au Sénat" },
+};
 
 const AXIS_NOTES = {
   lrecon: " Axe économique (CHES lrecon) : redistribution, fiscalité, rôle de l'État — le RN y apparaît bien plus central que sur l'axe général.",
@@ -37,41 +51,94 @@ const AXIS_Y_LABELS = {
 
 // Blocs politiques pour le filtre rapide (champ family de scores.json)
 const FAMILY_BLOCS = {
-  gauche: ["gauche_radicale", "gauche", "centre_gauche"],
-  centre: ["centre", "centre_droit"],
+  gauche: ["gauche_radicale", "gauche", "centre_gauche", "divers_gauche"],
+  centre: ["centre", "centre_droit", "divers_centre"],
   droite: ["droite", "droite_radicale"],
 };
 
 async function main() {
-  let data;
-  try {
-    data = await d3.json(DATA_URL);
-    cachedData = data;
-  } catch (e) {
+  if (typeof d3 === "undefined") {
     document.getElementById("chart").innerHTML =
       `<p style="padding:2rem;font-family:monospace;color:#888">
-        Données non disponibles. Lance <code>python scripts/build_data.py</code> pour générer scores.json.
+        Le graphique n'a pas pu se charger (bibliothèque d3 manquante). Rechargez la page.
       </p>`;
     return;
   }
+  const data = await loadChamber(displayChamber);
+  if (!data) return;
 
-  // Mettre à jour la date en footer
+  showChamber(data);
+  setupChamberSelector();
+  setupModeSelector();
+  setupAxisSelector();
+  setupScopeSelector();
+  setupFamilyFilter();
+}
+
+// ── Chambres (Assemblée / Sénat) ─────────────────────────────────
+
+async function loadChamber(chamber) {
+  if (dataByChamber[chamber]) return dataByChamber[chamber];
+  try {
+    dataByChamber[chamber] = await d3.json(DATA_URLS[chamber]);
+    return dataByChamber[chamber];
+  } catch (e) {
+    document.getElementById("chart").innerHTML =
+      `<p style="padding:2rem;font-family:monospace;color:#888">
+        Données non disponibles. Lance <code>python scripts/build_data.py</code> pour générer ${DATA_URLS[chamber].split("/").pop()}.
+      </p>`;
+    return null;
+  }
+}
+
+// Affiche les données d'une chambre : tous ses partis visibles
+function showChamber(data) {
+  cachedData = data;
+  activeParties = new Set(data.parties.map(p => p.slug));
+  clearFamilyButtons();
+
   if (data.meta?.updated) {
     const d = new Date(data.meta.updated);
     document.getElementById("updateDate").textContent =
       `Mise à jour : ${d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}`;
   }
+  const labels = CHAMBER_LABELS[displayChamber];
+  const label = document.getElementById("chamberLabel");
+  const subtitle = document.getElementById("chamberSubtitle");
+  if (label) label.textContent = labels.label;
+  if (subtitle) subtitle.textContent = labels.subtitle;
 
-  // Initialiser tous les partis visibles
-  data.parties.forEach(p => activeParties.add(p.slug));
-
+  updateDescription();
   renderChart(data);
   renderLegend(data);
   setupToggleAll(data);
-  setupModeSelector(data);
-  setupAxisSelector(data);
-  setupScopeSelector(data);
-  setupFamilyFilter(data);
+}
+
+function setupChamberSelector() {
+  const container = document.getElementById("chamberSelector");
+  if (!container) return;
+
+  const sync = () => container.querySelectorAll(".mode-btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.chamber === displayChamber);
+    b.setAttribute("aria-selected", String(b.dataset.chamber === displayChamber));
+  });
+  sync();
+
+  container.querySelectorAll(".mode-btn").forEach(btn => {
+    btn.addEventListener("click", async () => {
+      if (btn.dataset.chamber === displayChamber) return;
+      const data = await loadChamber(btn.dataset.chamber);
+      if (!data) return;
+      displayChamber = btn.dataset.chamber;
+      sync();
+      // Lien partageable : ?chambre=senat
+      const url = new URL(location.href);
+      if (displayChamber === "senat") url.searchParams.set("chambre", "senat");
+      else url.searchParams.delete("chambre");
+      history.replaceState(null, "", url);
+      showChamber(data);
+    });
+  });
 }
 
 // ── Rendu du graphique ──────────────────────────────────────────
@@ -308,7 +375,10 @@ function updateDescription() {
   const description = document.getElementById("modeDescription");
   let text = MODE_DESCRIPTIONS[displayMode];
   if (displayAxis !== "lrgen") text += AXIS_NOTES[displayAxis] || "";
-  if (displayScope === "solennels" && displayMode !== "ches") text += SCOPE_NOTE;
+  if (displayScope === "solennels" && displayMode !== "ches") {
+    text += displayChamber === "senat" ? SCOPE_NOTE_SENAT : SCOPE_NOTE;
+  }
+  if (displayChamber === "senat" && displayMode !== "ches") text += CHAMBER_NOTE_SENAT;
   description.textContent = text;
 
   // Le périmètre n'a pas de sens en mode Experts (données CHES, pas votes)
@@ -317,11 +387,9 @@ function updateDescription() {
   if (scopeSel) scopeSel.classList.toggle("disabled", displayMode === "ches" || displayAxis !== "lrgen");
 }
 
-function setupModeSelector(data) {
+function setupModeSelector() {
   const container = document.getElementById("modeSelector");
   if (!container) return;
-
-  updateDescription();
 
   container.querySelectorAll(".mode-btn").forEach(btn => {
     btn.classList.toggle("active", btn.dataset.mode === displayMode);
@@ -334,12 +402,12 @@ function setupModeSelector(data) {
         b.setAttribute("aria-selected", String(b === btn));
       });
       updateDescription();
-      renderChart(data);
+      renderChart(cachedData);
     });
   });
 }
 
-function setupAxisSelector(data) {
+function setupAxisSelector() {
   const container = document.getElementById("axisSelector");
   if (!container) return;
 
@@ -362,12 +430,12 @@ function setupAxisSelector(data) {
         b.setAttribute("aria-selected", String(b === btn));
       });
       updateDescription();
-      renderChart(data);
+      renderChart(cachedData);
     });
   });
 }
 
-function setupScopeSelector(data) {
+function setupScopeSelector() {
   const container = document.getElementById("scopeSelector");
   if (!container) return;
 
@@ -382,7 +450,7 @@ function setupScopeSelector(data) {
         b.setAttribute("aria-selected", String(b === btn));
       });
       updateDescription();
-      renderChart(data);
+      renderChart(cachedData);
     });
   });
 }
@@ -393,7 +461,7 @@ function clearFamilyButtons() {
   document.querySelectorAll(".family-btn").forEach(b => b.classList.remove("active"));
 }
 
-function setupFamilyFilter(data) {
+function setupFamilyFilter() {
   const container = document.getElementById("familyFilter");
   if (!container) return;
 
@@ -403,15 +471,15 @@ function setupFamilyFilter(data) {
       clearFamilyButtons();
       if (wasActive) {
         // Re-clic sur le bloc actif : retour à l'affichage complet
-        activeParties = new Set(data.parties.map(p => p.slug));
+        activeParties = new Set(cachedData.parties.map(p => p.slug));
       } else {
         btn.classList.add("active");
         const families = FAMILY_BLOCS[btn.dataset.bloc] || [];
         activeParties = new Set(
-          data.parties.filter(p => families.includes(p.family)).map(p => p.slug)
+          cachedData.parties.filter(p => families.includes(p.family)).map(p => p.slug)
         );
       }
-      applyVisibility(data);
+      applyVisibility(cachedData);
     });
   });
 }

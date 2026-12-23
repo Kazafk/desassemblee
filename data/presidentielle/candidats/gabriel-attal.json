@@ -349,6 +349,7 @@
       {
         "id": "gabriel-attal-as-01",
         "nature": "engagement",
+        "type_engagement": "presence",
         "date_fait": "2024-05-06",
         "resume": "Premier ministre, Gabriel Attal consacre son discours au dîner annuel du Crif à l'antisémitisme : il annonce 366 faits antisémites recensés au premier trimestre 2024 (+300 % en un an) et dénonce une « déferlante antisémite », le jour où le gouvernement lance des « assises de lutte contre l'antisémitisme ».",
         "qualifie_par": null,
@@ -370,6 +371,7 @@
       {
         "id": "gabriel-attal-ra-01",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2026-10",
         "resume": "Son programme présidentiel prévoit d'expérimenter un audit anti-discrimination des algorithmes de recrutement, de renforcer les sanctions pour les délits de discrimination et de mener des campagnes de testing dans les entreprises et pour l'accès au logement, avec publication des résultats ; la page cite le prénom, l'adresse et la couleur de peau parmi les motifs d'éviction visés.",
         "qualifie_par": null,

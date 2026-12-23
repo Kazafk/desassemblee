@@ -10,6 +10,8 @@ data/raw/an_archives/*
 # Référentiel organes extrait de l'AMO30 : committé (léger, évite 13 Mo de re-téléchargement en CI)
 !data/raw/an_archives/organes_gp.json
 data/raw/ches/
+# Dumps du Sénat (~25 Mo, retéléchargés à chaque run) ; les matrices annuelles sont committées
+data/raw/senat/*.zip
 __pycache__/
 *.pyc
 .env

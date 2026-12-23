@@ -195,13 +195,14 @@ Le fichier CHES étant publié tous les 2–3 ans, il est mis à jour manuelleme
 |---|---|---|
 | [Open data Assemblée nationale](https://data.assemblee-nationale.fr/) | Scrutins et votes par groupe (législatures 14–17) | Licence ouverte Etalab |
 | [Chapel Hill Expert Survey](https://chesdata.eu/) | Calibration gauche-droite (lrgen, vagues 2014/2019/2024) | Libre pour usage académique |
+| [Open data du Sénat](https://data.senat.fr/) | Votes individuels (base DOSLEG) et groupes des sénateurs (base Sénateurs), depuis 2012 | Licence ouverte (reprise d'Etalab) |
 | [API CLAIR](https://api.clair.vote/) | Alternative legacy (17e législature uniquement) | Ouverte, sans authentification |
 
 ---
 
 ## Limites méthodologiques
 
-- **Sénat exclu** : seule l'Assemblée nationale est couverte
+- **Sénat, étalonné à part** : `fetch_senat.py` puis `compute_scores.py --chambre senat` produisent `data/processed/scores_senat_computed.json`, que `build_data.py` transforme en `docs/data/scores_senat.json`, affiché par la bascule Assemblée / Sénat de la page gauche-droite (lien direct : `?chambre=senat`). Une « session » par année civile ; les groupes sont reconstitués à partir des votes individuels ; les scrutins solennels sont repérés par leur intitulé. Limites propres au Sénat : 110 à 490 scrutins publics par an, aucun groupe LFI et aucun groupe RN avant octobre 2026, donc 4 à 7 ancres CHES ; le RDSE et l'Union centriste sont placés par leurs seuls votes. Chaque chambre est étalonnée séparément : comparer leurs scores demande prudence
 - **Groupes parlementaires ≠ partis** : un groupe peut regrouper plusieurs partis ; le mapping `groups_mapping.json` est maintenu manuellement à chaque législature
 - **Absences non comptées** : le score d'un groupe sur un scrutin est la majorité de ses exprimés (pour/contre/abstention)
 - **CHES bisannuel** : chaque législature est calibrée sur une seule vague (la plus proche de son milieu) ; les variations intra-législature reposent sur les votes seuls

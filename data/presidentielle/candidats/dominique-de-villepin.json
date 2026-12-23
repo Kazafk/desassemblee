@@ -615,6 +615,7 @@
       {
         "id": "dominique-de-villepin-ra-01",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2006-01-11",
         "resume": "Premier ministre, il dépose le 11 janvier 2006, après les violences urbaines de l'automne 2005, le projet de loi pour l'égalité des chances : pouvoir de sanction pécuniaire pour la Haute autorité de lutte contre les discriminations (HALDE), légalisation du testing comme preuve de discrimination, création de l'Agence nationale pour la cohésion sociale et l'égalité des chances ; 2006 est déclarée année de l'égalité des chances, grande cause nationale.",
         "qualifie_par": null,
@@ -631,6 +632,7 @@
       {
         "id": "dominique-de-villepin-ra-02",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2026-11-20",
         "resume": "Son programme présidentiel (258 propositions) prévoit de convoquer une commission des sages, sur le modèle de la commission Stasi, consacrée à la lutte contre l'antisémitisme, le racisme et l'islamophobie (proposition 35), de donner au Défenseur des droits un pouvoir de sanction financière contre les auteurs de discriminations à l'emploi (36) et de rendre obligatoire le CV anonyme dans les entreprises de plus de 50 salariés (37). (Seul le volet racisme et discriminations est retenu ici.)",
         "qualifie_par": null,

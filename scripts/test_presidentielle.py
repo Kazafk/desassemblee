@@ -152,7 +152,8 @@ class TestPrudence(unittest.TestCase):
 REGISTRE = {
     "verifie_le": "2026-12-18",
     "entrees": [
-        {"id": "jeanne-test-as-01", "nature": "engagement", "date_fait": "2026-03",
+        {"id": "jeanne-test-as-01", "nature": "engagement", "type_engagement": "promesse",
+         "date_fait": "2026-03",
          "resume": "Propose un plan.", "citation": "un plan contre l'antisémitisme",
          "qualifie_par": None,
          "source": {"url": "https://exemple.fr/plan", "type": "programme", "date": None}},
@@ -223,9 +224,29 @@ class TestRegistre(unittest.TestCase):
         errs = bp.valider(c, "jeanne-test.json", self.DOMAINES)
         self.assertTrue(errs and "racisme/" in errs[0])
 
+    CONTESTATION = {"par": "des responsables de plusieurs bords", "motif": "le passé du parti",
+                    "citation": "sa présence est contestée",
+                    "source": {"url": "https://exemple.fr/marche", "type": "presse", "date": "2023-11-12"}}
+
+    def test_type_engagement_obligatoire(self):
+        self.assertTrue(self._erreurs(lambda r: r["entrees"][0].pop("type_engagement")))
+        self.assertTrue(self._erreurs(lambda r: r["entrees"][0].update(type_engagement="geste")))
+
+    def test_type_engagement_reserve_aux_engagements(self):
+        self.assertTrue(self._erreurs(lambda r: r["entrees"][1].update(type_engagement="acte")))
+
+    def test_contestation(self):
+        self.assertEqual(self._erreurs(
+            lambda r: r["entrees"][0].update(contestation=dict(self.CONTESTATION))), [])
+        sans = dict(self.CONTESTATION, citation="")
+        self.assertTrue(self._erreurs(lambda r: r["entrees"][0].update(contestation=sans)))
+        engage = dict(self.CONTESTATION, source={"url": "https://www.cnews.fr/x"})
+        self.assertTrue(self._erreurs(lambda r: r["entrees"][0].update(contestation=engage)))
+
     def test_bilan(self):
         b = bp.bilan_registre(REGISTRE)
         self.assertEqual((b["engagement"], b["condamnation"], b["procedure"]), (1, 1, 0))
+        self.assertEqual(b["engagements"], {"acte": 0, "promesse": 1, "presence": 0, "contestes": 0})
         self.assertIsNone(bp.bilan_registre(None))
 
 

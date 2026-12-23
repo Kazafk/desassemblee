@@ -292,6 +292,7 @@
       {
         "id": "fabien-roussel-as-01",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2021-12-02",
         "resume": "Premier signataire de la proposition de résolution n° 4660 « visant à lutter contre la banalisation des discours de haine dans le débat public », déposée le 9 novembre 2021 avec des députés du groupe de la Gauche démocrate et républicaine, il la défend en séance le 2 décembre 2021. Le texte invite le garde des Sceaux à préciser aux juridictions les conditions d'application de la peine complémentaire d'inéligibilité pour les délits de provocation à la haine ou à la discrimination (article 24 de la loi de 1881) ; son exposé des motifs cite notamment les injures à caractère raciste ou antisémite et le négationnisme. L'Assemblée nationale l'a rejetée par 32 voix contre 22.",
         "qualifie_par": null,
@@ -308,6 +309,7 @@
       {
         "id": "fabien-roussel-as-02",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2022-12-19",
         "resume": "Premier signataire, avec dix-sept députés du groupe de la Gauche démocrate et républicaine, de la proposition de résolution n° 665 « visant à lutter contre la banalisation des discours de haine dans le débat public », enregistrée à l'Assemblée nationale le 19 décembre 2022, qui reprend le texte rejeté en décembre 2021. Elle invite le garde des Sceaux à préciser au ministère public et aux juridictions les conditions d'application de la loi contre les responsables politiques coupables des délits de l'article 24 de la loi de 1881, et à faire requérir et retenir la peine complémentaire d'inéligibilité. Aucune trace d'un examen en séance n'a été trouvée.",
         "qualifie_par": null,
@@ -324,6 +326,7 @@
       {
         "id": "fabien-roussel-as-03",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2026-10-01",
         "resume": "Dans une déclaration intitulée « Antisémitisme : tolérance zéro ! », publiée après la révélation d'écrits attribués à Jordan Bardella, il demande au garde des Sceaux de faire respecter la loi et s'engage à durcir la loi Gayssot, avec des peines pouvant aller jusqu'à la prison ou l'inéligibilité pour les élus.",
         "qualifie_par": null,
@@ -340,6 +343,7 @@
       {
         "id": "fabien-roussel-as-04",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2026-11-12",
         "resume": "Sur franceinfo, il propose d'inscrire dans la loi un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, les responsables politiques devant être rendus inéligibles lorsqu'ils ont tenu de tels propos.",
         "qualifie_par": null,
@@ -361,6 +365,7 @@
       {
         "id": "fabien-roussel-ra-01",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2021-11-09",
         "resume": "Premier signataire de la proposition de résolution n° 4660 « visant à lutter contre la banalisation des discours de haine dans le débat public », déposée le 9 novembre 2021 : elle invite le garde des Sceaux à faire examiner par les juridictions la peine complémentaire d'inéligibilité contre les responsables politiques condamnés pour provocation à la haine ou à la discrimination. Défendue par lui dans l'hémicycle le 2 décembre 2021, elle est rejetée par 32 voix contre 22.",
         "qualifie_par": null,
@@ -377,6 +382,7 @@
       {
         "id": "fabien-roussel-ra-02",
         "nature": "engagement",
+        "type_engagement": "acte",
         "date_fait": "2022-12-19",
         "resume": "Premier signataire, avec dix-sept députés du groupe de la Gauche démocrate et républicaine, de la proposition de résolution n° 665 qui redépose sous la XVIe législature le texte rejeté en décembre 2021 sur la peine d'inéligibilité des responsables politiques condamnés pour provocation à la haine ou à la discrimination à raison de l'origine, de l'ethnie, de la nation, de la race ou de la religion.",
         "qualifie_par": null,
@@ -393,6 +399,7 @@
       {
         "id": "fabien-roussel-ra-03",
         "nature": "engagement",
+        "type_engagement": "promesse",
         "date_fait": "2026-11-12",
         "resume": "Sur franceinfo, après l'attentat raciste de Trappes et La Verrière, il propose d'inscrire dans la loi un durcissement de la chaîne pénale contre les auteurs de propos racistes et antisémites, notamment les responsables politiques, qui devraient être rendus inéligibles.",
         "qualifie_par": null,
