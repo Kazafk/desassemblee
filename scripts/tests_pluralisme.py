@@ -87,6 +87,11 @@ def bornes(t, etalonnage=("15", "17")):
     return b
 
 
+def propos_de(crit):
+    """Indicateur de propos du critère (C3a pour C3, le second indicateur ailleurs)."""
+    return next(i for i in N.CRITERES[crit] if i in PROPOS)
+
+
 def note_critere(crit, k, notes, propos_note):
     """Moyenne des indicateurs disponibles ; les indicateurs hors propos viennent de notes_v3."""
     ind = notes.get("|".join(k), {}).get(crit, {}).get("indicateurs", {})
@@ -100,7 +105,8 @@ def note_critere(crit, k, notes, propos_note):
 
 def notes_recalculees(t, b, notes):
     out = {}
-    for crit, (_, p) in N.CRITERES.items():
+    for crit in N.CRITERES:
+        p = propos_de(crit)
         for k in {k for d in t.values() for k in d} | {tuple(x.split("|")) for x in notes}:
             x = t.get(p, {}).get(k)
             pn = None if x is None or not b.get(p) else min(1.0, x / b[p])
@@ -177,6 +183,34 @@ def positions_votes():
     return pos
 
 
+def publier_resume(res):
+    """Résultats des tests pour le site (docs/pluralisme/data/tests.json), sans aucune note
+    de groupe : la règle 5 publie les tests, réussis ou non, pas les notes qui échouent."""
+    r = {"grille": res["grille"], "conclusion": "Aucun critère ne passe les cinq tests : "
+         "aucune note n'est publiée.", "criteres": {}}
+    for c in N.CRITERES:
+        t1 = {leg: res["test1_accord"][f"{leg}|{propos_de(c)}"] for leg in N.LEGS}
+        t2 = res["test2_validite"].get(c, {})
+        t4 = res["test4_robustesse"].get(c, {})
+        t5 = res["test5_precision"]["par_critere"].get(c)
+        r["criteres"][c] = {
+            "test1_accord": {f"{leg}e": {"alpha": x["alpha"], "oui_A_plus_B": x["oui_A_plus_B"],
+                                         "resultat": x["resultat"]} for leg, x in t1.items()},
+            "test2_validite": {k: v for k, v in t2.items() if k != "partis" or isinstance(v, int)}
+            | ({"nombre_de_partis": len(t2["partis"])} if isinstance(t2.get("partis"), list) else {}),
+            "test3_statut": {"resultat": res["test3_statut"]["resultat"]},
+            "test4_robustesse": {k: (None if v == 99 else v) for k, v in t4.items() if k != "cas"}
+            | ({"note": "retirer cette décision fait disparaître la note"}
+               if t4.get("deplacement_max") == 99 else {})
+            | ({"cause": t4["cas"].split(" : ")[0]} if "cas" in t4 else {}),
+            "test5_precision": t5 or {"resultat": "sans objet (aucune note)"},
+        }
+    r["test3_raison"] = res["test3_statut"]["raison"]
+    out = Path(__file__).resolve().parent.parent / "docs" / "pluralisme" / "data" / "tests.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--vparty", required=True, help="vparty.RData du paquet R vdemdata")
@@ -220,7 +254,7 @@ def main():
         if v is None:
             continue
         leg, g, an = k
-        p = N.CRITERES[crit][1]
+        p = propos_de(crit)
         seances = [u for u, s in mots[leg].items() if s["date"][:4] == an]
         pv = [x[6] for x in pos if x[0] == N.CRITERES[crit][0] and (x[3], x[4], x[5]) == k]
         ind = notes["|".join(k)][crit]["indicateurs"]
@@ -333,6 +367,7 @@ def main():
                   "17e. Aucun changement de statut n'est donc observable dans les données "
                   "officielles. Il faut une règle pour fixer le statut des groupes en 17e."}
 
+    publier_resume(res)
     (D / "notes" / "tests_v3_brouillon.json").write_text(
         json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps({k: v for k, v in res.items() if k != "test5_precision"}, ensure_ascii=False, indent=1)[:4000])

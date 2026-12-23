@@ -1286,7 +1286,7 @@
  "test4_robustesse": {
   "C1": {
    "deplacement_max": 99,
-   "cas": "décision 2019-778 : 15|LAREM|2019 (note disparaît)",
+   "cas": "décision 2019-778 : 15|LR|2019 (note disparaît)",
    "resultat": "échoué"
   },
   "C2": {

@@ -1,0 +1,133 @@
+{
+ "grille": "v3 (figée le 23/12/2026)",
+ "conclusion": "Aucun critère ne passe les cinq tests : aucune note n'est publiée.",
+ "criteres": {
+  "C1": {
+   "test1_accord": {
+    "15e": {
+     "alpha": 1.0,
+     "oui_A_plus_B": 2,
+     "resultat": "trop rare"
+    },
+    "17e": {
+     "alpha": -0.0,
+     "oui_A_plus_B": 2,
+     "resultat": "trop rare"
+    }
+   },
+   "test2_validite": {
+    "partis": 0,
+    "resultat": "sans objet (moins de 4 partis notés)"
+   },
+   "test3_statut": {
+    "resultat": "non réalisé"
+   },
+   "test4_robustesse": {
+    "deplacement_max": null,
+    "resultat": "échoué",
+    "note": "retirer cette décision fait disparaître la note",
+    "cause": "décision 2019-778"
+   },
+   "test5_precision": {
+    "cases": 4,
+    "reussies": 3,
+    "part": 0.75,
+    "resultat": "réussi"
+   }
+  },
+  "C2": {
+   "test1_accord": {
+    "15e": {
+     "alpha": 0.84,
+     "oui_A_plus_B": 111,
+     "resultat": "réussi"
+    },
+    "17e": {
+     "alpha": 0.88,
+     "oui_A_plus_B": 529,
+     "resultat": "réussi"
+    }
+   },
+   "test2_validite": {
+    "variable": "v2paopresp",
+    "rho": 0.841,
+    "resultat": "réussi",
+    "nombre_de_partis": 6
+   },
+   "test3_statut": {
+    "resultat": "non réalisé"
+   },
+   "test4_robustesse": {
+    "deplacement_max": 6,
+    "resultat": "échoué",
+    "cause": "entrée c2-etranger"
+   },
+   "test5_precision": {
+    "cases": 97,
+    "reussies": 97,
+    "part": 1.0,
+    "resultat": "réussi"
+   }
+  },
+  "C3": {
+   "test1_accord": {
+    "15e": {
+     "alpha": 0.67,
+     "oui_A_plus_B": 2,
+     "resultat": "trop rare"
+    },
+    "17e": {
+     "alpha": 0.0,
+     "oui_A_plus_B": 1,
+     "resultat": "trop rare"
+    }
+   },
+   "test2_validite": {
+    "partis": 0,
+    "resultat": "sans objet (moins de 4 partis notés)"
+   },
+   "test3_statut": {
+    "resultat": "non réalisé"
+   },
+   "test4_robustesse": {
+    "resultat": "sans objet (aucune note)"
+   },
+   "test5_precision": {
+    "resultat": "sans objet (aucune note)"
+   }
+  },
+  "C4": {
+   "test1_accord": {
+    "15e": {
+     "alpha": 1.0,
+     "oui_A_plus_B": 8,
+     "resultat": "trop rare"
+    },
+    "17e": {
+     "alpha": 0.8,
+     "oui_A_plus_B": 10,
+     "resultat": "réussi"
+    }
+   },
+   "test2_validite": {
+    "partis": 0,
+    "resultat": "sans objet (moins de 4 partis notés)"
+   },
+   "test3_statut": {
+    "resultat": "non réalisé"
+   },
+   "test4_robustesse": {
+    "deplacement_max": 2,
+    "resultat": "échoué",
+    "cause": "entrée c4-ensauvagement"
+   },
+   "test5_precision": {
+    "cases": 34,
+    "reussies": 32,
+    "part": 0.941,
+    "resultat": "réussi"
+   }
+  }
+ },
+ "test3_raison": "Le référentiel AN (AMO) donne la position politique déclarée des groupes de la 15e législature, qui ne change pour aucun groupe ; il ne la donne pas pour la 17e. Aucun changement de statut n'est donc observable dans les données officielles. Il faut une règle pour fixer le statut des groupes en 17e."
+}
