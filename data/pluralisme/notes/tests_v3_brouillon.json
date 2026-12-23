@@ -1,0 +1,1367 @@
+{
+ "statut": "brouillon, non publié",
+ "grille": "v3 (figée le 23/12/2026)",
+ "test1_accord": {
+  "15|C1b": {
+   "alpha": 1.0,
+   "oui_A_plus_B": 2,
+   "resultat": "trop rare"
+  },
+  "15|C2b": {
+   "alpha": 0.84,
+   "oui_A_plus_B": 111,
+   "resultat": "réussi"
+  },
+  "15|C3a": {
+   "alpha": 0.67,
+   "oui_A_plus_B": 2,
+   "resultat": "trop rare"
+  },
+  "15|C4b": {
+   "alpha": 1.0,
+   "oui_A_plus_B": 8,
+   "resultat": "trop rare"
+  },
+  "17|C1b": {
+   "alpha": -0.0,
+   "oui_A_plus_B": 2,
+   "resultat": "trop rare"
+  },
+  "17|C2b": {
+   "alpha": 0.88,
+   "oui_A_plus_B": 529,
+   "resultat": "réussi"
+  },
+  "17|C3a": {
+   "alpha": 0.0,
+   "oui_A_plus_B": 1,
+   "resultat": "trop rare"
+  },
+  "17|C4b": {
+   "alpha": 0.8,
+   "oui_A_plus_B": 10,
+   "resultat": "réussi"
+  }
+ },
+ "test5_precision": {
+  "cases": {
+   "C1|15|LAREM|2019": {
+    "note": 0.667,
+    "ic95": [
+     0.667,
+     0.667
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C1|15|LR|2019": {
+    "note": 0.4,
+    "ic95": [
+     0.133,
+     0.667
+    ],
+    "largeur": 0.533,
+    "reussi": false
+   },
+   "C1|15|MODEM|2019": {
+    "note": 0.533,
+    "ic95": [
+     0.267,
+     0.667
+    ],
+    "largeur": 0.4,
+    "reussi": true
+   },
+   "C1|15|SOC|2019": {
+    "note": 0.533,
+    "ic95": [
+     0.267,
+     0.667
+    ],
+    "largeur": 0.4,
+    "reussi": true
+   },
+   "C2|15|AGIR-E|2020": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|AGIR-E|2021": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|AGIR-E|2022": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|DEM|2020": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|DEM|2021": {
+    "note": 0.011,
+    "ic95": [
+     0.0,
+     0.036
+    ],
+    "largeur": 0.036,
+    "reussi": true
+   },
+   "C2|15|DEM|2022": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|EDS|2020": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|FI|2017": {
+    "note": 0.023,
+    "ic95": [
+     0.0,
+     0.074
+    ],
+    "largeur": 0.074,
+    "reussi": true
+   },
+   "C2|15|FI|2018": {
+    "note": 0.011,
+    "ic95": [
+     0.0,
+     0.028
+    ],
+    "largeur": 0.028,
+    "reussi": true
+   },
+   "C2|15|FI|2019": {
+    "note": 0.008,
+    "ic95": [
+     0.0,
+     0.025
+    ],
+    "largeur": 0.025,
+    "reussi": true
+   },
+   "C2|15|FI|2020": {
+    "note": 0.014,
+    "ic95": [
+     0.0,
+     0.035
+    ],
+    "largeur": 0.035,
+    "reussi": true
+   },
+   "C2|15|FI|2021": {
+    "note": 0.008,
+    "ic95": [
+     0.0,
+     0.023
+    ],
+    "largeur": 0.023,
+    "reussi": true
+   },
+   "C2|15|FI|2022": {
+    "note": 0.033,
+    "ic95": [
+     0.0,
+     0.105
+    ],
+    "largeur": 0.105,
+    "reussi": true
+   },
+   "C2|15|GDR|2017": {
+    "note": 0.053,
+    "ic95": [
+     0.0,
+     0.123
+    ],
+    "largeur": 0.123,
+    "reussi": true
+   },
+   "C2|15|GDR|2018": {
+    "note": 0.016,
+    "ic95": [
+     0.0,
+     0.041
+    ],
+    "largeur": 0.041,
+    "reussi": true
+   },
+   "C2|15|GDR|2019": {
+    "note": 0.021,
+    "ic95": [
+     0.0,
+     0.054
+    ],
+    "largeur": 0.054,
+    "reussi": true
+   },
+   "C2|15|GDR|2020": {
+    "note": 0.011,
+    "ic95": [
+     0.0,
+     0.034
+    ],
+    "largeur": 0.034,
+    "reussi": true
+   },
+   "C2|15|GDR|2021": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|GDR|2022": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|LAREM|2017": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|LAREM|2018": {
+    "note": 0.006,
+    "ic95": [
+     0.0,
+     0.014
+    ],
+    "largeur": 0.014,
+    "reussi": true
+   },
+   "C2|15|LAREM|2019": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|LAREM|2020": {
+    "note": 0.008,
+    "ic95": [
+     0.0,
+     0.022
+    ],
+    "largeur": 0.022,
+    "reussi": true
+   },
+   "C2|15|LAREM|2021": {
+    "note": 0.004,
+    "ic95": [
+     0.0,
+     0.011
+    ],
+    "largeur": 0.011,
+    "reussi": true
+   },
+   "C2|15|LAREM|2022": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|LC|2017": {
+    "note": 0.03,
+    "ic95": [
+     0.0,
+     0.105
+    ],
+    "largeur": 0.105,
+    "reussi": true
+   },
+   "C2|15|LR|2017": {
+    "note": 0.008,
+    "ic95": [
+     0.0,
+     0.026
+    ],
+    "largeur": 0.026,
+    "reussi": true
+   },
+   "C2|15|LR|2018": {
+    "note": 0.007,
+    "ic95": [
+     0.0,
+     0.018
+    ],
+    "largeur": 0.018,
+    "reussi": true
+   },
+   "C2|15|LR|2019": {
+    "note": 0.012,
+    "ic95": [
+     0.0,
+     0.034
+    ],
+    "largeur": 0.034,
+    "reussi": true
+   },
+   "C2|15|LR|2020": {
+    "note": 0.005,
+    "ic95": [
+     0.0,
+     0.015
+    ],
+    "largeur": 0.015,
+    "reussi": true
+   },
+   "C2|15|LR|2021": {
+    "note": 0.005,
+    "ic95": [
+     0.0,
+     0.016
+    ],
+    "largeur": 0.016,
+    "reussi": true
+   },
+   "C2|15|LR|2022": {
+    "note": 0.069,
+    "ic95": [
+     0.0,
+     0.226
+    ],
+    "largeur": 0.226,
+    "reussi": true
+   },
+   "C2|15|LT|2018": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|LT|2019": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|LT|2020": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|LT|2021": {
+    "note": 0.013,
+    "ic95": [
+     0.0,
+     0.041
+    ],
+    "largeur": 0.041,
+    "reussi": true
+   },
+   "C2|15|LT|2022": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|MODEM|2017": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|MODEM|2018": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|MODEM|2019": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|MODEM|2020": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|NG|2017": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|NG|2018": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|NI|2017": {
+    "note": 0.085,
+    "ic95": [
+     0.0,
+     0.211
+    ],
+    "largeur": 0.211,
+    "reussi": true
+   },
+   "C2|15|NI|2018": {
+    "note": 0.015,
+    "ic95": [
+     0.0,
+     0.05
+    ],
+    "largeur": 0.05,
+    "reussi": true
+   },
+   "C2|15|NI|2019": {
+    "note": 0.029,
+    "ic95": [
+     0.0,
+     0.093
+    ],
+    "largeur": 0.093,
+    "reussi": true
+   },
+   "C2|15|NI|2020": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|NI|2021": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|NI|2022": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|SOC|2018": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|SOC|2019": {
+    "note": 0.009,
+    "ic95": [
+     0.0,
+     0.029
+    ],
+    "largeur": 0.029,
+    "reussi": true
+   },
+   "C2|15|SOC|2020": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|SOC|2021": {
+    "note": 0.01,
+    "ic95": [
+     0.0,
+     0.032
+    ],
+    "largeur": 0.032,
+    "reussi": true
+   },
+   "C2|15|SOC|2022": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|UDI-A-I|2019": {
+    "note": 0.04,
+    "ic95": [
+     0.0,
+     0.136
+    ],
+    "largeur": 0.136,
+    "reussi": true
+   },
+   "C2|15|UDI-A-I|2020": {
+    "note": 0.051,
+    "ic95": [
+     0.0,
+     0.172
+    ],
+    "largeur": 0.172,
+    "reussi": true
+   },
+   "C2|15|UDI-AGIR|2017": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|UDI-AGIR|2018": {
+    "note": 0.019,
+    "ic95": [
+     0.0,
+     0.049
+    ],
+    "largeur": 0.049,
+    "reussi": true
+   },
+   "C2|15|UDI-AGIR|2019": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|UDI-I|2019": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|UDI_I|2020": {
+    "note": 0.051,
+    "ic95": [
+     0.0,
+     0.123
+    ],
+    "largeur": 0.123,
+    "reussi": true
+   },
+   "C2|15|UDI_I|2021": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|15|UDI_I|2022": {
+    "note": 0.076,
+    "ic95": [
+     0.0,
+     0.238
+    ],
+    "largeur": 0.238,
+    "reussi": true
+   },
+   "C2|17|DEM|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|DEM|2025": {
+    "note": 0.028,
+    "ic95": [
+     0.0,
+     0.069
+    ],
+    "largeur": 0.069,
+    "reussi": true
+   },
+   "C2|17|DEM|2026": {
+    "note": 0.014,
+    "ic95": [
+     0.0,
+     0.044
+    ],
+    "largeur": 0.044,
+    "reussi": true
+   },
+   "C2|17|DR|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|DR|2025": {
+    "note": 0.12,
+    "ic95": [
+     0.096,
+     0.149
+    ],
+    "largeur": 0.053,
+    "reussi": true
+   },
+   "C2|17|DR|2026": {
+    "note": 0.017,
+    "ic95": [
+     0.0,
+     0.044
+    ],
+    "largeur": 0.044,
+    "reussi": true
+   },
+   "C2|17|ECOS|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|ECOS|2025": {
+    "note": 0.153,
+    "ic95": [
+     0.06,
+     0.264
+    ],
+    "largeur": 0.204,
+    "reussi": true
+   },
+   "C2|17|ECOS|2026": {
+    "note": 0.117,
+    "ic95": [
+     0.055,
+     0.184
+    ],
+    "largeur": 0.128,
+    "reussi": true
+   },
+   "C2|17|EPR|2024": {
+    "note": 0.035,
+    "ic95": [
+     0.0,
+     0.117
+    ],
+    "largeur": 0.117,
+    "reussi": true
+   },
+   "C2|17|EPR|2025": {
+    "note": 0.075,
+    "ic95": [
+     0.015,
+     0.163
+    ],
+    "largeur": 0.148,
+    "reussi": true
+   },
+   "C2|17|EPR|2026": {
+    "note": 0.046,
+    "ic95": [
+     0.008,
+     0.096
+    ],
+    "largeur": 0.088,
+    "reussi": true
+   },
+   "C2|17|GDR|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|GDR|2025": {
+    "note": 0.017,
+    "ic95": [
+     0.0,
+     0.054
+    ],
+    "largeur": 0.054,
+    "reussi": true
+   },
+   "C2|17|GDR|2026": {
+    "note": 0.064,
+    "ic95": [
+     0.015,
+     0.135
+    ],
+    "largeur": 0.12,
+    "reussi": true
+   },
+   "C2|17|HOR|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|HOR|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|HOR|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|LFI-NFP|2024": {
+    "note": 0.155,
+    "ic95": [
+     0.0,
+     0.418
+    ],
+    "largeur": 0.418,
+    "reussi": true
+   },
+   "C2|17|LFI-NFP|2025": {
+    "note": 0.229,
+    "ic95": [
+     0.144,
+     0.321
+    ],
+    "largeur": 0.178,
+    "reussi": true
+   },
+   "C2|17|LFI-NFP|2026": {
+    "note": 0.412,
+    "ic95": [
+     0.291,
+     0.546
+    ],
+    "largeur": 0.255,
+    "reussi": true
+   },
+   "C2|17|LIOT|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|LIOT|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|LIOT|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|NI|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C2|17|NI|2026": {
+    "note": 0.123,
+    "ic95": [
+     0.0,
+     0.431
+    ],
+    "largeur": 0.431,
+    "reussi": true
+   },
+   "C2|17|RN|2024": {
+    "note": 0.135,
+    "ic95": [
+     0.045,
+     0.263
+    ],
+    "largeur": 0.218,
+    "reussi": true
+   },
+   "C2|17|RN|2025": {
+    "note": 0.257,
+    "ic95": [
+     0.148,
+     0.387
+    ],
+    "largeur": 0.239,
+    "reussi": true
+   },
+   "C2|17|RN|2026": {
+    "note": 0.192,
+    "ic95": [
+     0.097,
+     0.296
+    ],
+    "largeur": 0.199,
+    "reussi": true
+   },
+   "C2|17|SOC|2024": {
+    "note": 0.202,
+    "ic95": [
+     0.0,
+     0.475
+    ],
+    "largeur": 0.475,
+    "reussi": true
+   },
+   "C2|17|SOC|2025": {
+    "note": 0.02,
+    "ic95": [
+     0.0,
+     0.052
+    ],
+    "largeur": 0.052,
+    "reussi": true
+   },
+   "C2|17|SOC|2026": {
+    "note": 0.019,
+    "ic95": [
+     0.0,
+     0.05
+    ],
+    "largeur": 0.05,
+    "reussi": true
+   },
+   "C2|17|UDR|2025": {
+    "note": 0.461,
+    "ic95": [
+     0.359,
+     0.579
+    ],
+    "largeur": 0.22,
+    "reussi": true
+   },
+   "C2|17|UDR|2026": {
+    "note": 0.051,
+    "ic95": [
+     0.0,
+     0.134
+    ],
+    "largeur": 0.134,
+    "reussi": true
+   },
+   "C4|17|DEM|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|DEM|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|DEM|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|DR|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|DR|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|DR|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|ECOS|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|ECOS|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|ECOS|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|EPR|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|EPR|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|EPR|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|GDR|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|GDR|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|GDR|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|HOR|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|HOR|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|HOR|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|LFI-NFP|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|LFI-NFP|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|LFI-NFP|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|LIOT|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|LIOT|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|LIOT|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|NI|2025": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|NI|2026": {
+    "note": 0.667,
+    "ic95": [
+     0.0,
+     1.0
+    ],
+    "largeur": 1.0,
+    "reussi": false
+   },
+   "C4|17|RN|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|RN|2025": {
+    "note": 0.048,
+    "ic95": [
+     0.0,
+     0.152
+    ],
+    "largeur": 0.152,
+    "reussi": true
+   },
+   "C4|17|RN|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|SOC|2024": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|SOC|2025": {
+    "note": 0.054,
+    "ic95": [
+     0.0,
+     0.17
+    ],
+    "largeur": 0.17,
+    "reussi": true
+   },
+   "C4|17|SOC|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   },
+   "C4|17|UDR|2025": {
+    "note": 0.138,
+    "ic95": [
+     0.0,
+     0.512
+    ],
+    "largeur": 0.512,
+    "reussi": false
+   },
+   "C4|17|UDR|2026": {
+    "note": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "largeur": 0.0,
+    "reussi": true
+   }
+  },
+  "par_critere": {
+   "C1": {
+    "cases": 4,
+    "reussies": 3,
+    "part": 0.75,
+    "resultat": "réussi"
+   },
+   "C2": {
+    "cases": 97,
+    "reussies": 97,
+    "part": 1.0,
+    "resultat": "réussi"
+   },
+   "C4": {
+    "cases": 34,
+    "reussies": 32,
+    "part": 0.941,
+    "resultat": "réussi"
+   }
+  },
+  "limite": "Les sanctions sont tenues fixes (pas de rééchantillonnage) ; les votes sont rééchantillonnés par scrutin."
+ },
+ "test4_robustesse": {
+  "C1": {
+   "deplacement_max": 99,
+   "cas": "décision 2019-778 : 15|LAREM|2019 (note disparaît)",
+   "resultat": "échoué"
+  },
+  "C2": {
+   "deplacement_max": 6,
+   "cas": "entrée c2-etranger : 17|NI|2026",
+   "resultat": "échoué"
+  },
+  "C4": {
+   "deplacement_max": 2,
+   "cas": "entrée c4-ensauvagement : 17|UDR|2025",
+   "resultat": "échoué"
+  },
+  "C3": {
+   "resultat": "sans objet (aucune note)"
+  }
+ },
+ "test2_validite": {
+  "C1": {
+   "partis": 0,
+   "resultat": "sans objet (moins de 4 partis notés)"
+  },
+  "C2": {
+   "variable": "v2paopresp",
+   "rho": 0.841,
+   "partis": [
+    {
+     "parti": "UDF",
+     "note": 0.0,
+     "v2paopresp": 1.182,
+     "annee_vparty": 2017
+    },
+    {
+     "parti": "PCF",
+     "note": 0.035,
+     "v2paopresp": -0.145,
+     "annee_vparty": 2012
+    },
+    {
+     "parti": "PS",
+     "note": 0.0,
+     "v2paopresp": 1.082,
+     "annee_vparty": 2017
+    },
+    {
+     "parti": "UMP",
+     "note": 0.008,
+     "v2paopresp": 0.448,
+     "annee_vparty": 2017
+    },
+    {
+     "parti": "LaREM",
+     "note": 0.003,
+     "v2paopresp": 1.115,
+     "annee_vparty": 2017
+    },
+    {
+     "parti": "FI",
+     "note": 0.017,
+     "v2paopresp": -0.999,
+     "annee_vparty": 2017
+    }
+   ],
+   "resultat": "réussi"
+  },
+  "C3": {
+   "partis": 0,
+   "resultat": "sans objet (moins de 4 partis notés)"
+  },
+  "C4": {
+   "partis": 0,
+   "resultat": "sans objet (moins de 4 partis notés)"
+  }
+ },
+ "test3_statut": {
+  "resultat": "non réalisé",
+  "raison": "Le référentiel AN (AMO) donne la position politique déclarée des groupes de la 15e législature, qui ne change pour aucun groupe ; il ne la donne pas pour la 17e. Aucun changement de statut n'est donc observable dans les données officielles. Il faut une règle pour fixer le statut des groupes en 17e."
+ }
+}
