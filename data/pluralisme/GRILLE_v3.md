@@ -1,7 +1,8 @@
 # Grille de l'indicateur anti-pluralisme, v3 (chapitre III)
 
-> **Statut : v3, brouillon du 22/12/2026, validée sur le principe par Florent le
-> 22/12/2026, pas encore figée.** La v3 reprend la v2 (`GRILLE.md`, figée le 22/12/2026)
+> **Statut : v3, figée le 23/12/2026** (commit `Grille figée : v3`), validée par Florent
+> le 22/12/2026 (principe) et le 23/12/2026 (sanctions gardées dans la note). Toute
+> modification ultérieure sera publiée comme une v4, à côté. La v3 reprend la v2 (`GRILLE.md`, figée le 22/12/2026)
 > mot pour mot, sauf les trois points ci-dessous. La v2 n'est pas réécrite et ses notes
 > restent calculées et publiées à côté (`notes/notes_v2_brouillon.json`).
 
@@ -59,6 +60,18 @@ organisation des pouvoirs publics. La v3 la resserre :
 - Avec les données du 18/12/2026, cela laisse **C2** (diabolisation de l'adversaire) en
   15e et en 17e. C4 se calcule en 17e, mais sur 4 propos retenus seulement ; il reste
   soumis aux tests 2 à 5 avant toute publication.
+
+### Effet des sanctions sur la note C2 (explication, pas un changement de règle)
+
+La note C2 est la moyenne de deux indicateurs : les propos (C2b) et les sanctions
+disciplinaires (C2a). Les sanctions pour un motif de la grille sont très rares : la
+plupart des groupes-années n'en ont aucune et reçoivent 0 sur C2a. Ce 0 entre dans la
+moyenne, si bien qu'**un groupe sans sanction voit sa note C2 divisée à peu près par deux
+par rapport à sa seule note de propos**. Un 0 sur C2a veut dire « aucune sanction
+prononcée », pas « aucune diabolisation ». Les deux indicateurs sont publiés à côté de la
+note, pour que chacun voie d'où elle vient. Florent a choisi le 23/12/2026 de garder les
+sanctions dans la note pour l'instant ; les afficher à part reste possible dans une
+version suivante.
 
 ## Ce qui ne change pas
 
