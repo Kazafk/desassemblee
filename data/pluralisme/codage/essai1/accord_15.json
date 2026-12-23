@@ -1,0 +1,47 @@
+{
+  "C1b": {
+    "n": 453,
+    "accord": 0.976,
+    "alpha": 0.38,
+    "alpha_oui": 0.66,
+    "a_arbitrer": 12,
+    "oui_A": 3,
+    "oui_B": 3
+  },
+  "C2b": {
+    "n": 651,
+    "accord": 0.886,
+    "alpha": 0.6,
+    "alpha_oui": 0.64,
+    "a_arbitrer": 95,
+    "oui_A": 59,
+    "oui_B": 51
+  },
+  "C3a": {
+    "n": 256,
+    "accord": 0.996,
+    "alpha": 0.0,
+    "alpha_oui": NaN,
+    "a_arbitrer": 1,
+    "oui_A": 0,
+    "oui_B": 0
+  },
+  "C4b": {
+    "n": 203,
+    "accord": 0.921,
+    "alpha": 0.58,
+    "alpha_oui": 0.48,
+    "a_arbitrer": 22,
+    "oui_A": 11,
+    "oui_B": 5
+  },
+  "tous": {
+    "n": 1563,
+    "accord": 0.935,
+    "alpha": 0.6,
+    "alpha_oui": 0.64,
+    "a_arbitrer": 130,
+    "oui_A": 73,
+    "oui_B": 59
+  }
+}

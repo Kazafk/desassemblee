@@ -587,3 +587,18 @@ body.accueil { overflow-x: hidden; }
   .tranche, .une-coupe, .chapitre-bandeau img { transform: none !important; }
   .bandeau-assemblee img { transform: translate(-50%, -38%) !important; }
 }
+
+/* Chapitre III · bilan des tests (aucune note publiée) */
+.bilan-tests { margin: 2.5rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+.bilan-tests h3 {
+  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 400;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-light); margin: 0 0 1rem;
+}
+.bilan-tests p { font-family: var(--font-body); font-weight: 400; line-height: 1.5; margin: 0 0 1rem; }
+.bilan-tests table { width: 100%; border-collapse: collapse; margin: 0 0 1rem; font-size: 0.95rem; }
+.bilan-tests th, .bilan-tests td { text-align: left; vertical-align: top; padding: 0.6rem 0.75rem 0.6rem 0; border-bottom: 1px solid var(--rule); }
+.bilan-tests thead th { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-light); }
+.bilan-tests tbody th { font-family: var(--font-serif); font-weight: 700; width: 34%; }
+.bilan-tests td { font-family: var(--font-body); font-weight: 400; }
+.bilan-note { font-size: 0.9rem; color: var(--ink-light); }
+.bilan-note a { color: var(--accent); }

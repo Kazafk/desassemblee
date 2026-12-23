@@ -25,3 +25,6 @@ venv/
 *_Partylist_*.pdf
 handbooks.htm
 release_notes_*.pdf
+
+# Chapitre III : brouillons des notes par groupe, non publiés (décision du 23/12/2026)
+data/pluralisme/notes/

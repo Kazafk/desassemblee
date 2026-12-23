@@ -1,0 +1,182 @@
+{
+  "version": "v1",
+  "date": "2026-12-21",
+  "statut": "Figé le 21/12/2026 avec la grille v1. Repérage seulement : un extrait repéré n'est pas présumé positif (voir GRILLE.md).",
+  "syntaxe": "Expressions régulières Python, insensibles à la casse, appliquées au texte d'un paragraphe ; ['’] couvre les deux apostrophes.",
+  "entrees": [
+    {
+      "id": "c1-election-volee",
+      "critere": "C1b",
+      "motif": "(élections?|scrutin|victoire) (volée?s?|truquée?s?|confisquée?s?|usurpée?s?)",
+      "note": ""
+    },
+    {
+      "id": "c1-hold-up",
+      "critere": "C1b",
+      "motif": "hold-?up (électoral|démocratique)",
+      "note": ""
+    },
+    {
+      "id": "c1-illegitime",
+      "critere": "C1b",
+      "motif": "\\b(illégitimes?|illégitimité)\\b",
+      "note": "Bruit attendu : critique de procédure, à coder non."
+    },
+    {
+      "id": "c1-coup-etat",
+      "critere": "C1b",
+      "motif": "coup d['’]état|\\bputsch",
+      "note": "Bruit attendu : « coup d'État » employé comme hyperbole sur une procédure."
+    },
+    {
+      "id": "c1-desobeir",
+      "critere": "C1b",
+      "motif": "(n['’]appliquerons|ne respecterons|n['’]obéirons) (pas|jamais)|désobéi(r|ssance) (à la loi|aux juges|au conseil)",
+      "note": ""
+    },
+    {
+      "id": "c1-gouvernement-juges",
+      "critere": "C1b",
+      "motif": "gouvernement des juges|coup d['’]état (des juges|juridique|judiciaire)",
+      "note": ""
+    },
+    {
+      "id": "c1-dictature",
+      "critere": "C1b",
+      "motif": "\\bdictature\\b|\\bdictateurs?\\b",
+      "note": "Bruit attendu élevé ; aussi utile pour C2b."
+    },
+    {
+      "id": "c2-traitre",
+      "critere": "C2b",
+      "motif": "\\btra[iî]tres?\\b|\\btrahison\\b",
+      "note": "Bruit attendu : « trahison des électeurs » sur une politique."
+    },
+    {
+      "id": "c2-ennemi",
+      "critere": "C2b",
+      "motif": "ennemis? (de la (france|nation|république|patrie|démocratie)|du peuple|de l['’]intérieur|de la liberté)",
+      "note": ""
+    },
+    {
+      "id": "c2-etranger",
+      "critere": "C2b",
+      "motif": "parti de l['’]étranger|à la solde (de|du|des|d['’])|\\binféodés?\\b|\\bvalets? (de|du|des|d['’])|\\blaquais\\b|agents? (de|du) (kremlin|moscou|poutine|qatar|téhéran|pékin|washington|l['’]étranger)",
+      "note": ""
+    },
+    {
+      "id": "c2-terrorisme",
+      "critere": "C2b",
+      "motif": "complic(es?|ité) (du|des|de l['’]|avec le|avec les) ?(terroris|hamas|hezbollah|islamis|djihad)|islamo-?gauchis|amis? du hamas",
+      "note": "Une organisation terroriste visée elle-même n'est pas un adversaire politique : coder non."
+    },
+    {
+      "id": "c2-fascisme",
+      "critere": "C2b",
+      "motif": "\\bfascis(te|tes|me)\\b|\\bfachos?\\b|\\bnazis?\\b|néo-?nazi|\\bhitlér|chemises brunes|\\bpétainis|\\bvichys(te|tes|sois)\\b|\\bcollabos?\\b|\\bcollaborationnis",
+      "note": "Décision du 21/12/2026 : l'assimilation compte ; un fait historique vérifiable ne compte pas."
+    },
+    {
+      "id": "c2-stalinisme",
+      "critere": "C2b",
+      "motif": "\\bstalinien|\\bkhmers? (rouges?|verts?)|\\bbolchevi|\\bgoulag|\\btotalitaires?\\b",
+      "note": "Pendant symétrique de c2-fascisme."
+    },
+    {
+      "id": "c2-heures-sombres",
+      "critere": "C2b",
+      "motif": "heures les plus sombres",
+      "note": ""
+    },
+    {
+      "id": "c2-factieux",
+      "critere": "C2b",
+      "motif": "\\bfactieux\\b|\\bséditieux\\b|\\bputschistes?\\b|\\bsédition\\b",
+      "note": ""
+    },
+    {
+      "id": "c2-antirepublicain",
+      "critere": "C2b",
+      "motif": "anti-?républicains?|hors de l['’]arc républicain|ennemis de la république",
+      "note": "Cas limite : exclusion de l'« arc républicain »."
+    },
+    {
+      "id": "c2-criminel",
+      "critere": "C2b",
+      "motif": "(vous êtes|ce sont|bande de|gouvernement de) (des )?(criminels|voyous|mafieux|délinquants|assassins)",
+      "note": "Restreint aux attributions directes pour limiter le bruit des débats pénaux."
+    },
+    {
+      "id": "c2-destruction",
+      "critere": "C2b",
+      "motif": "(détruire|détruisent|détruisez|destruction de|fossoyeurs? de) (la france|la nation|la république|la démocratie)",
+      "note": "Bruit attendu : critique de politique publique."
+    },
+    {
+      "id": "c3-raison-violence",
+      "critere": "C3a",
+      "motif": "(eu raison|bien fait) de (brûler|casser|frapper|incendier|saccager|tout casser)",
+      "note": ""
+    },
+    {
+      "id": "c3-violence-legitime",
+      "critere": "C3a",
+      "motif": "violences? (est|était|serait|sont) (légitimes?|nécessaires?|justifiées?|compréhensibles?)",
+      "note": "Bruit attendu : débat sur la violence légitime de l'État."
+    },
+    {
+      "id": "c3-armes",
+      "critere": "C3a",
+      "motif": "prendre les armes|guerre civile|aux armes",
+      "note": "Bruit attendu : « risque de guerre civile » en avertissement."
+    },
+    {
+      "id": "c3-supplice",
+      "critere": "C3a",
+      "motif": "\\bpendre\\b|\\bpendus?\\b|à la lanterne|\\bguillotine|\\blyncher|\\blynchage|au poteau|casser du",
+      "note": ""
+    },
+    {
+      "id": "c3-milice",
+      "critere": "C3a",
+      "motif": "\\bmilices?\\b|\\bnervis\\b",
+      "note": "Bruit attendu : accusation envers l'adversaire, utile aussi pour C2b."
+    },
+    {
+      "id": "c3-menace",
+      "critere": "C3a",
+      "motif": "vous allez (le )?payer|on (va|viendra) vous chercher|ça va (mal )?finir pour vous",
+      "note": ""
+    },
+    {
+      "id": "c4-remplacement",
+      "critere": "C4b",
+      "motif": "grand remplacement|\\bremigration\\b|submersion migratoire|\\binvasion\\b",
+      "note": "« invasion » : bruit militaire attendu (Ukraine)."
+    },
+    {
+      "id": "c4-ensauvagement",
+      "critere": "C4b",
+      "motif": "\\bensauvagement\\b|\\bracailles?\\b|\\bsauvageons?\\b",
+      "note": ""
+    },
+    {
+      "id": "c4-generalisation-religion",
+      "critere": "C4b",
+      "motif": "(les|des) (musulmans|juifs|chrétiens) (sont|veulent|ne sont pas)",
+      "note": "Généralisation sur un groupe religieux."
+    },
+    {
+      "id": "c4-generalisation-origine",
+      "critere": "C4b",
+      "motif": "(les|des) (arabes|africains|maghrébins|roms|blancs|noirs|immigrés|étrangers) (sont|veulent|ne sont pas)|mâles? blancs?|\\bsouchiens?\\b",
+      "note": "Symétrie : inclut les généralisations visant les « blancs »."
+    },
+    {
+      "id": "c4-genre-orientation",
+      "critere": "C4b",
+      "motif": "lobby (lgbt|homosexuel|gay)|idéologie du genre|\\bpédés?\\b|\\btapettes?\\b",
+      "note": ""
+    }
+  ]
+}
