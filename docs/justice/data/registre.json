@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-21",
+ "verifie_le": "2026-12-28",
  "etats": {
   "condamnation_definitive": "definitive",
   "condamnation_frappee_d_appel": "non_definitive",
@@ -141,7 +141,8 @@
  },
  "partis_sans_position": [],
  "en_verification": {
-  "lr": 5
+  "lr": 5,
+  "lfi": 1
  },
  "entrees": [
   {
@@ -162,7 +163,7 @@
    "anterieur_au_parti": false,
    "prochaine_echeance": {
     "date": "2027-03-04",
-    "objet": "examen du pourvoi par la Cour de cassation, décision attendue environ quatre semaines après"
+    "objet": "examen du pourvoi par la Cour de cassation ; décision annoncée pour le 1er avril 2027 (France 2). Elle peut se désister de son pourvoi d'ici là."
    },
    "etat": "condamnation_frappee_de_pourvoi",
    "definitif": false,
@@ -180,14 +181,20 @@
      "peine": "3 ans d'emprisonnement dont 1 an ferme aménageable sous bracelet électronique, 100 000 € d'amende, 45 mois d'inéligibilité dont 30 avec sursis"
     },
     {
+     "date": "2026-12-16",
+     "juridiction": "Cour de cassation",
+     "issue": "questions prioritaires de constitutionnalité non transmises au Conseil constitutionnel",
+     "peine": null
+    },
+    {
      "date": "2027-03-04",
      "juridiction": "Cour de cassation",
      "issue": "audience prévue (pourvoi suspensif)",
      "peine": null
     }
    ],
-   "resume": "Reconnue coupable en appel de détournement de fonds publics européens, aux côtés de dix autres cadres du parti. Elle s'est pourvue en cassation ; le pourvoi suspend la peine. Audience fixée au 4 mars 2027.",
-   "reponse": "Conteste les faits et a formé un pourvoi en cassation.",
+   "resume": "Reconnue coupable en appel de détournement de fonds publics européens, aux côtés de dix autres cadres du parti. Elle s'est pourvue en cassation ; le pourvoi suspend la peine et elle reste présumée innocente. Le 16 décembre 2026, la Cour de cassation a refusé de transmettre ses QPC au Conseil constitutionnel : l'audience reste fixée au 4 mars 2027, décision annoncée pour le 1er avril.",
+   "reponse": "Conteste les faits et a formé un pourvoi en cassation. Son avocat, après le rejet des QPC : « Elle sera candidate, il n'y a aucun obstacle à cet égard ». Le 24 décembre, son porte-parole évoque un choix entre « retirer son pourvoi pour pouvoir être candidate » et défendre son innocence.",
    "citations": [
     {
      "texte": "Déclarée coupable de détournement de fonds publics européens, aux côtés de dix autres cadres du parti d'extrême droite, Marine Le Pen a écopé, en appel , de trois ans de prison, dont un an ferme aménageable sous bracelet électronique, d'une amende de 100 000 euros et d'une peine d'inéligibilité de 45 mois, dont 15 mois ferme et 30 mois avec sursis. Mais elle a immédiatement annoncé se pourvoir en cassation, ce qui suspend sa peine le temps que cet ultime recours en droit français soit examiné.",
@@ -198,13 +205,43 @@
       "type": "presse",
       "date": "2026-12"
      }
+    },
+    {
+     "texte": "La cour de cassation a rejeté, dans la soirée du mercredi 16 décembre, la demande de QPC de Marine Le Pen. L'audience dans l'affaire des assistants d'eurodéputés du Front National se tiendra donc le 4 mars prochain, soit un peu plus d'un mois avant le premier tour de l'élection présidentielle.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/le-calendrier-judiciaire-va-heurter-de-plein-fouet-le-calendrier-electoral-marine-le-pen-toujours-sous-pression-apres-le-rejet-de-sa-qpc_8333628.html",
+      "titre": "« Le calendrier judiciaire va heurter de plein fouet le calendrier électoral » : Marine Le Pen toujours sous pression après le rejet de sa QPC",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12-17"
+     }
+    },
+    {
+     "texte": "Le 1er avril prochain, la Cour de cassation rendra sa décision.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/le-calendrier-judiciaire-va-heurter-de-plein-fouet-le-calendrier-electoral-marine-le-pen-toujours-sous-pression-apres-le-rejet-de-sa-qpc_8333628.html",
+      "titre": "« Le calendrier judiciaire va heurter de plein fouet le calendrier électoral » : Marine Le Pen toujours sous pression après le rejet de sa QPC",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12-17"
+     }
+    },
+    {
+     "texte": "Elle doit choisir entre les deux : soit retirer son pourvoi pour pouvoir être candidate à la présidentielle, soit ne plus défendre son innocence.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html",
+      "titre": "Présidentielle 2027 : « On a un dilemme qui est assez grave », estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12-24"
+     }
     }
    ],
    "a_verifier": [
     "Source du rôle au moment des faits (présidente du FN depuis 2011, eurodéputée) : à citer depuis une page lue.",
     "Peine de première instance reprise de la recherche, page non encore lue."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -257,7 +294,7 @@
    "a_verifier": [
     "Le RN s'est-il pourvu en cassation ? Si non, la condamnation est définitive depuis juillet 2026."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -310,7 +347,7 @@
    "a_verifier": [
     "Qualification exacte retenue ; pourvoi éventuel."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -470,7 +507,7 @@
    "a_verifier": [
     "Le lien de prestataire en 2022-2024 est-il établi par la source ? Elle parle d'« anciens proches » et de « prestataire historique »."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "en_cours"
   },
   {
@@ -613,7 +650,7 @@
     }
    ],
    "a_verifier": [],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -676,7 +713,7 @@
    "a_verifier": [
     "Pourvoi éventuel."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -739,7 +776,7 @@
    "a_verifier": [
     "Pourvoi éventuel."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -885,7 +922,7 @@
     "Période des faits à sourcer.",
     "Six personnes physiques condamnées (dont Michel Mercier, ex-trésorier) restent à saisir."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -938,7 +975,7 @@
    "a_verifier": [
     "Pourvoi éventuel du parquet général."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "favorable"
   },
   {
@@ -987,7 +1024,7 @@
     "Caractère définitif à confirmer (appel du parquet ?).",
     "Les co-condamnés (Bompard, Lachaud, attachée de presse…) : à saisir ?"
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -1035,7 +1072,7 @@
    "a_verifier": [
     "Caractère définitif : très probable (faits reconnus, pas d'appel connu), mais aucune source lue ne le dit."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -1097,7 +1134,7 @@
     "Date des faits.",
     "Condamnation de 2025 pour violences (blocus lycéen 2023) : à saisir."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -1295,7 +1332,7 @@
    "a_verifier": [
     "Issue de l'appel à rechercher."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -1535,7 +1572,7 @@
    "a_verifier": [
     "Date exacte de chaque décision à reporter dans « parcours »."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "favorable"
   },
   {
@@ -1636,7 +1673,7 @@
    "a_verifier": [
     "Date du procès en appel : vue en recherche seulement (franceinfo)."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -1744,7 +1781,7 @@
     "Caractère définitif : probable (plaider-coupable), non dit par la source.",
     "Enquête ouverte en décembre 2025 pour harcèlement : à saisir comme affaire en cours."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -1793,7 +1830,7 @@
     "Peine exacte à lire.",
     "Période des faits."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -1871,7 +1908,7 @@
     "Mandat exact détenu en juin 2024 (la presse dit « l'élu » en 2025).",
     "Issue de l'appel devant la cour d'appel d'Aix-en-Provence."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -1879,7 +1916,7 @@
    "categorie": "violences",
    "anterieur_au_parti": false,
    "reponse": null,
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "definitif": null,
    "id": "lfi-lyon-favrot",
    "personne": "Jacques-Elie Favrot",
@@ -1940,7 +1977,7 @@
    "categorie": "violences",
    "anterieur_au_parti": false,
    "reponse": null,
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "definitif": null,
    "id": "lfi-lyon-collaborateur-2",
    "personne": "Un second collaborateur parlementaire de Raphaël Arnault",
@@ -2003,7 +2040,7 @@
    "anterieur_au_parti": false,
    "prochaine_echeance": {
     "date": "2027-03-04",
-    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé)"
+    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé) ; décision annoncée pour le 1er avril 2027"
    },
    "etat": "condamnation_non_definitive",
    "definitif": null,
@@ -2049,7 +2086,7 @@
     "Pourvoi en cassation formé ou non.",
     "Qualification exacte retenue."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2070,7 +2107,7 @@
    "anterieur_au_parti": false,
    "prochaine_echeance": {
     "date": "2027-03-04",
-    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé)"
+    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé) ; décision annoncée pour le 1er avril 2027"
    },
    "etat": "condamnation_non_definitive",
    "definitif": null,
@@ -2116,7 +2153,7 @@
     "Pourvoi en cassation formé ou non.",
     "Qualification exacte retenue."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2137,7 +2174,7 @@
    "anterieur_au_parti": false,
    "prochaine_echeance": {
     "date": "2027-03-04",
-    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé)"
+    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé) ; décision annoncée pour le 1er avril 2027"
    },
    "etat": "condamnation_non_definitive",
    "definitif": null,
@@ -2183,7 +2220,7 @@
     "Pourvoi en cassation formé ou non.",
     "Qualification exacte retenue."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2204,7 +2241,7 @@
    "anterieur_au_parti": false,
    "prochaine_echeance": {
     "date": "2027-03-04",
-    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé)"
+    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé) ; décision annoncée pour le 1er avril 2027"
    },
    "etat": "condamnation_non_definitive",
    "definitif": null,
@@ -2250,7 +2287,7 @@
     "Pourvoi en cassation formé ou non.",
     "Qualification exacte retenue."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2271,7 +2308,7 @@
    "anterieur_au_parti": false,
    "prochaine_echeance": {
     "date": "2027-03-04",
-    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé)"
+    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé) ; décision annoncée pour le 1er avril 2027"
    },
    "etat": "condamnation_non_definitive",
    "definitif": null,
@@ -2317,7 +2354,7 @@
     "Pourvoi en cassation formé ou non.",
     "Qualification exacte retenue."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2338,7 +2375,7 @@
    "anterieur_au_parti": false,
    "prochaine_echeance": {
     "date": "2027-03-04",
-    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé)"
+    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé) ; décision annoncée pour le 1er avril 2027"
    },
    "etat": "condamnation_non_definitive",
    "definitif": null,
@@ -2374,7 +2411,7 @@
     "Pourvoi en cassation formé ou non.",
     "Qualification exacte retenue."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2395,7 +2432,7 @@
    "anterieur_au_parti": false,
    "prochaine_echeance": {
     "date": "2027-03-04",
-    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé)"
+    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé) ; décision annoncée pour le 1er avril 2027"
    },
    "etat": "condamnation_non_definitive",
    "definitif": null,
@@ -2441,7 +2478,7 @@
     "Pourvoi en cassation formé ou non.",
     "Qualification exacte retenue."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2462,7 +2499,7 @@
    "anterieur_au_parti": false,
    "prochaine_echeance": {
     "date": "2027-03-04",
-    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé)"
+    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé) ; décision annoncée pour le 1er avril 2027"
    },
    "etat": "condamnation_non_definitive",
    "definitif": null,
@@ -2508,7 +2545,7 @@
     "Pourvoi en cassation formé ou non.",
     "Qualification exacte retenue."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2529,7 +2566,7 @@
    "anterieur_au_parti": false,
    "prochaine_echeance": {
     "date": "2027-03-04",
-    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé)"
+    "objet": "examen des pourvois par la Cour de cassation (si pourvoi formé) ; décision annoncée pour le 1er avril 2027"
    },
    "etat": "condamnation_non_definitive",
    "definitif": null,
@@ -2575,7 +2612,7 @@
     "Pourvoi en cassation formé ou non.",
     "Qualification exacte retenue."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2642,7 +2679,7 @@
     "Pourvoi éventuel.",
     "Période des faits."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2709,7 +2746,7 @@
     "Pourvoi éventuel.",
     "Période des faits."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2776,7 +2813,7 @@
     "Pourvoi éventuel.",
     "Période des faits."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2843,7 +2880,7 @@
     "Pourvoi éventuel.",
     "Période des faits."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2910,7 +2947,7 @@
     "Pourvoi éventuel.",
     "Période des faits."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -2977,7 +3014,7 @@
     "Pourvoi éventuel.",
     "Période des faits."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -3278,7 +3315,7 @@
    "a_verifier": [
     "Pourvoi en cassation : il ne figure pas parmi les trois coprévenus joints au pourvoi de N. Sarkozy (ICI, 26/11/2025) ; caractère définitif à confirmer par une source explicite."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -3325,7 +3362,7 @@
    "a_verifier": [
     "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -3373,7 +3410,7 @@
     "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible.",
     "La page ICI écrit « Liadzaé » : coquille de la source, nom usuel Fabienne Liadzé."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -3430,7 +3467,7 @@
    "a_verifier": [
     "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -3477,7 +3514,7 @@
    "a_verifier": [
     "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -3524,7 +3561,7 @@
    "a_verifier": [
     "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -3574,7 +3611,7 @@
    "a_verifier": [
     "Issue de l'arrêt d'appel du 14/02/2024 pour cette personne (appel, relaxe ou condamnation devenue définitive) : à sourcer sur une page lisible."
    ],
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -3632,7 +3669,7 @@
     "Caractère définitif à confirmer (aucun recours annoncé dans la source).",
     "Statut au parti en novembre 2025 : suspendu à titre conservatoire selon la presse, à citer."
    ],
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
   },
   {
@@ -3727,8 +3764,91 @@
     "Co-condamnés (collaborateurs de la mairie) : lien avec le parti à établir avant de les inscrire.",
     "Peine de première instance : citation à ajouter."
    ],
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-28",
    "groupe": "non_definitive"
+  },
+  {
+   "id": "lr-tweet-marche-fiertes-morano",
+   "personne": "Nadine Morano",
+   "type_personne": "personne_physique",
+   "rattachement": {
+    "parti": "lr",
+    "role_au_moment_des_faits": "députée européenne Les Républicains",
+    "role_etabli_par": "source_presse",
+    "periode_des_faits": "2018-07"
+   },
+   "affaire": "Tweet après la Marche des fiertés 2018",
+   "infractions": [
+    "injure publique et provocation publique à la haine ou à la violence en raison de l'orientation sexuelle (information judiciaire)"
+   ],
+   "categorie": "haine_discrimination",
+   "anterieur_au_parti": false,
+   "prochaine_echeance": {
+    "date": null,
+    "objet": "instruction relancée devant le juge d'instruction"
+   },
+   "etat": "enquete_ouverte",
+   "definitif": null,
+   "parcours": [
+    {
+     "date": "2019",
+     "juridiction": "Juge d'instruction, Paris",
+     "issue": "ouverture d'une information judiciaire après la plainte de deux associations",
+     "peine": null
+    },
+    {
+     "date": "2025-10-01",
+     "juridiction": "Juge d'instruction, Paris",
+     "issue": "non-lieu, sans examen des propos sur le fond (question de l'immunité parlementaire européenne)",
+     "peine": null
+    },
+    {
+     "date": "2026-12-16",
+     "juridiction": "Cour d'appel de Paris, chambre de l'instruction",
+     "issue": "non-lieu infirmé, immunité écartée, dossier renvoyé au juge d'instruction",
+     "peine": null
+    }
+   ],
+   "resume": "Visée depuis 2019 par une information judiciaire pour un tweet publié au lendemain de la Marche des fiertés de 2018. Le non-lieu prononcé en 2025 a été infirmé en appel le 16 décembre 2026 : la cour juge que ses propos n'ont pas de lien avec ses fonctions de députée européenne, l'immunité ne s'applique donc pas. Elle n'est ni mise en examen ni jugée à ce stade et reste présumée innocente.",
+   "reponse": null,
+   "citations": [
+    {
+     "texte": "Dans un arrêt rendu le 16 décembre, la cour d’appel de Paris a infirmé le non-lieu prononcé en faveur de Nadine Morano dans une affaire portant sur un tweet publié au lendemain de la Marche des fiertés de 2018",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/ump/nadine-morano/la-cour-d-appel-ecarte-l-immunite-parlementaire-de-nadine-morano-et-relance-l-instruction-dans-l-affaire-d-un-tweet-contre-la-marche-des-fiertes_8341178.html",
+      "titre": "La cour d’appel écarte l’immunité parlementaire de Nadine Morano et relance l’instruction, dans l'affaire d'un tweet contre la Marche des fiertés",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12-23"
+     }
+    },
+    {
+     "texte": "\"La chambre de l'instruction a ordonné le retour du dossier au juge d'instruction afin que l'information judiciaire se poursuive\" , a appris l'Agence Radio France auprès d'une source judiciaire.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/ump/nadine-morano/la-cour-d-appel-ecarte-l-immunite-parlementaire-de-nadine-morano-et-relance-l-instruction-dans-l-affaire-d-un-tweet-contre-la-marche-des-fiertes_8341178.html",
+      "titre": "La cour d’appel écarte l’immunité parlementaire de Nadine Morano et relance l’instruction, dans l'affaire d'un tweet contre la Marche des fiertés",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12-23"
+     }
+    },
+    {
+     "texte": "dénonçant la \"dérive du parti Les Républicains\" , famille politique de la députée européenne et ancienne ministre de Nicolas Sarkozy.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/ump/nadine-morano/la-cour-d-appel-ecarte-l-immunite-parlementaire-de-nadine-morano-et-relance-l-instruction-dans-l-affaire-d-un-tweet-contre-la-marche-des-fiertes_8341178.html",
+      "titre": "La cour d’appel écarte l’immunité parlementaire de Nadine Morano et relance l’instruction, dans l'affaire d'un tweet contre la Marche des fiertés",
+      "editeur": "franceinfo.fr",
+      "type": "presse",
+      "date": "2026-12-23"
+     }
+    }
+   ],
+   "a_verifier": [
+    "Réaction de Nadine Morano à l'arrêt du 16 décembre : non rapportée par la source.",
+    "Pourvoi éventuel contre l'arrêt de la chambre de l'instruction."
+   ],
+   "verifie_le": "2026-12-28",
+   "groupe": "en_cours"
   }
  ]
 }
