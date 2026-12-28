@@ -5,12 +5,12 @@
 
 window.DESASSEMBLEE = {
   // Ouverture des bureaux de vote, heure de Paris.
-  premierTour: "2027-04-18T08:00:00+02:00",
-  secondTour:  "2027-05-02T08:00:00+02:00",
+  premierTour: "2027-04-11T08:00:00+02:00",
+  secondTour:  "2027-04-25T08:00:00+02:00",
 };
 
 // Remplit les éléments <span data-date="premierTour"> avec la date en clair.
-// data-format="court" omet l'année (« 18 avril »). Le texte écrit dans le HTML
+// data-format="court" omet l'année (« 11 avril »). Le texte écrit dans le HTML
 // reste affiché si ce script ne se charge pas.
 document.addEventListener("DOMContentLoaded", () => {
   const formats = {
