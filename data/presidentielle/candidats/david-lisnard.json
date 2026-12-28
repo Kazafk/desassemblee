@@ -17,7 +17,7 @@
     "titre": "Le programme pour 2027",
     "date": null
   },
-  "maj": "2026-12-18",
+  "maj": "2026-12-28",
   "mesures": [
     {
       "id": "david-lisnard-economie-01",
@@ -214,6 +214,42 @@
       "note_verification": "Peines planchers et suppression des réductions de peine automatiques figurent au paragraphe précédent de la même page ; page non datée."
     },
     {
+      "id": "david-lisnard-societe-05",
+      "axe": "societe",
+      "theme": "Justice",
+      "resume": "Interdire le Syndicat de la magistrature, tout en maintenant le droit des magistrats à se syndiquer.",
+      "citation": "En revanche, le Syndicat de la magistrature doit être interdit.",
+      "direction": 2,
+      "justification": "Interdiction d'une organisation syndicale au nom de l'impartialité : mesure forte du pôle autoritaire.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-28"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). URL déduite du modèle des cinq autres entretiens de la série (non encore ouverte) : à confirmer."
+    },
+    {
+      "id": "david-lisnard-societe-06",
+      "axe": "societe",
+      "theme": "Voile",
+      "resume": "Interdire le port du voile aux petites filles dans l'espace public ; permettre à la loi d'interdire des tenues « manifestement politiques » comme l'abaya en cas de nouveaux attentats.",
+      "citation": "Faire porter le voile à de petites filles dans l’espace public est une atteinte grave à l’égalité entre les filles et les garçons, et c’est leur inculquer une soumission patriarcale inacceptable. Dans ce cas, l’interdiction s’impose.",
+      "direction": 2,
+      "justification": "Interdiction à motif religieux dans l'espace public : marqueur du pôle autoritaire.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-28"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). URL déduite du modèle des cinq autres entretiens de la série (non encore ouverte) : à confirmer."
+    },
+    {
       "id": "david-lisnard-europe-01",
       "axe": "europe",
       "theme": "Institutions européennes",
@@ -284,6 +320,24 @@
       "note_verification": "Seul écart : la page vise l'asile et l'immigration, pas seulement l'asile."
     },
     {
+      "id": "david-lisnard-europe-05",
+      "axe": "europe",
+      "theme": "CEDH",
+      "resume": "Revoir la Convention européenne des droits de l'homme par un accord entre États ; d'ici là, permettre à la France de s'en écarter sur un point précis par un vote exprès du Parlement.",
+      "citation": "D’ici là, la France doit pouvoir s’en écarter sur un point précis, par un vote exprès du Parlement.",
+      "direction": -1,
+      "justification": "Dérogations ciblées à la Convention, sans sortie : -1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-28"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). URL déduite du modèle des cinq autres entretiens de la série (non encore ouverte) : à confirmer."
+    },
+    {
       "id": "david-lisnard-ecologie-01",
       "axe": "ecologie",
       "theme": "Transports",
@@ -338,6 +392,24 @@
       "note_verification": "La page ne dit rien d'un éolien ou d'un solaire laissés au choix local pour l'autoconsommation ; « Mis à jour le 27 novembre 2026 », date rendue = page_date_detectee."
     },
     {
+      "id": "david-lisnard-ecologie-04",
+      "axe": "ecologie",
+      "theme": "Principe de précaution",
+      "resume": "Réviser la Charte de l'environnement pour remplacer le principe de précaution, « devenu un principe de paralysie », par un principe de responsabilité.",
+      "citation": "Je remplacerai le principe de précaution par un principe de responsabilité, y compris environnementale, et nous libérerons la capacité d’agir et de produire en France.",
+      "direction": -2,
+      "justification": "Recul d'un principe constitutionnel environnemental : marqueur fort du pôle production.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-28"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). URL déduite du modèle des cinq autres entretiens de la série (non encore ouverte) : à confirmer."
+    },
+    {
       "id": "david-lisnard-institutions-01",
       "axe": "institutions",
       "theme": "Organisation territoriale",
@@ -372,6 +444,96 @@
       },
       "verification": "source_lue",
       "note_verification": "La page LCP ne mentionne pas de référendum permettant de passer outre des décisions du Conseil constitutionnel ; cette idée figure sur la page Nouvelle Énergie consacrée aux ZFE (meeting de Saint-Raphaël, 3 juillet 2026)."
+    },
+    {
+      "id": "david-lisnard-institutions-03",
+      "axe": "institutions",
+      "theme": "Mandat présidentiel",
+      "resume": "Rétablir le septennat, renouvelable une fois.",
+      "citation": "Parce que le quinquennat a dénaturé la présidence, je rétablirai le septennat, renouvelable une fois.",
+      "direction": -1,
+      "justification": "Allongement du mandat présidentiel : renforcement de l'exécutif.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-28"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). URL déduite du modèle des cinq autres entretiens de la série (non encore ouverte) : à confirmer."
+    },
+    {
+      "id": "david-lisnard-institutions-04",
+      "axe": "institutions",
+      "theme": "Ordonnances",
+      "resume": "Gouverner « largement » par ordonnances dès l'été 2027, sur des lois d'habilitation déjà en préparation ; référendum si le Parlement bloque les grandes réformes.",
+      "citation": "Je gouvernerai largement par ordonnances, comme l’a fait le Général, dès l’été 2027, et les lois d’habilitation sont en préparation.",
+      "direction": -1,
+      "justification": "Usage intensif des ordonnances : renforcement de l'exécutif.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-28"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). URL déduite du modèle des cinq autres entretiens de la série (non encore ouverte) : à confirmer."
+    },
+    {
+      "id": "david-lisnard-institutions-05",
+      "axe": "institutions",
+      "theme": "Référendum d'initiative populaire",
+      "resume": "Favoriser le référendum d'initiative populaire, avec une représentativité démographique et géographique des signataires et un quorum de la moitié du corps électoral.",
+      "citation": "Je favoriserai aussi le référendum d’initiative populaire. La demande devra réunir une représentativité démographique et géographique suffisante, pour qu’elle vienne du pays tout entier et non d’un seul territoire, et le résultat sera valide si un quorum au moins égal à la moitié du corps électoral est atteint.",
+      "direction": 1,
+      "justification": "Démocratie directe d'initiative citoyenne, fortement encadrée (quorum élevé) : +1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-28"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). URL déduite du modèle des cinq autres entretiens de la série (non encore ouverte) : à confirmer."
+    },
+    {
+      "id": "david-lisnard-institutions-06",
+      "axe": "institutions",
+      "theme": "Conseil constitutionnel",
+      "resume": "Lorsqu'une loi est censurée au nom du Préambule de 1946, permettre au président de soumettre la question au référendum pour que « le dernier mot » revienne au peuple.",
+      "citation": "Lorsqu’une loi sera censurée au nom du Préambule, c’est-à-dire de normes extérieures au texte même de la Constitution de 1958, le dernier mot reviendra au peuple.",
+      "direction": -1,
+      "justification": "Contournement d'une décision du juge constitutionnel à l'initiative du président : codé comme la mesure équivalente de Bruno Retailleau (-1).",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-28"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). URL déduite du modèle des cinq autres entretiens de la série (non encore ouverte) : à confirmer."
+    },
+    {
+      "id": "david-lisnard-institutions-07",
+      "axe": "institutions",
+      "theme": "Décentralisation",
+      "resume": "Inscrire la subsidiarité dans la Constitution (révision de l'article 72) et transférer aux collectivités le pouvoir réglementaire d'application des lois, hors domaine régalien.",
+      "citation": "Je transférerai aux collectivités le pouvoir réglementaire d’application de la loi, c’est-à-dire le décret d’application, sauf dans le domaine régalien, qui reste le monopole de l’État.",
+      "direction": 1,
+      "justification": "Décentralisation du pouvoir réglementaire : codé comme sa réforme territoriale (+1).",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-28"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). URL déduite du modèle des cinq autres entretiens de la série (non encore ouverte) : à confirmer."
     }
   ],
   "famille": "droite",

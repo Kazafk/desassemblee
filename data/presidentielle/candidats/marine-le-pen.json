@@ -13,7 +13,7 @@
   },
   "statut_note": "Candidature annoncée le 7 juillet 2026 au 20 heures de TF1, le soir de l'arrêt de la cour d'appel de Paris qui a ramené sa peine d'inéligibilité à 45 mois dont 30 avec sursis, ce qui la laisse éligible selon Toute l'Europe ; elle s'est pourvue en cassation, la Cour de cassation a écarté sa QPC le 16 décembre 2026 et doit examiner le pourvoi le 4 mars 2027, avec une décision attendue environ un mois plus tard, peu avant le dépôt des candidatures (LCP, franceinfo, Public Sénat) ; une source secondaire évoque une décision dès janvier 2027. Investiture formelle par le RN non confirmée par les sources consultées ; Jordan Bardella a déclaré le 17 décembre 2026 qu'elle « sera candidate, quoi qu'il arrive ».",
   "programme_officiel": null,
-  "maj": "2026-12-18",
+  "maj": "2026-12-28",
   "mesures": [
     {
       "id": "marine-le-pen-economie-01",
@@ -226,6 +226,42 @@
       "note_verification": "La source est la page thématique « Marine Le Pen » de franceinfo (liste d'articles) : la position n'y figure que dans le texte de présentation, non daté, sans déclaration ni mesure précise."
     },
     {
+      "id": "marine-le-pen-societe-06",
+      "axe": "societe",
+      "theme": "Immigration et Constitution",
+      "resume": "Inscrire le droit des étrangers et l'interdiction du communautarisme dans la Constitution, pour que le Conseil constitutionnel ne puisse plus censurer les lois limitant l'immigration.",
+      "citation": "C’est l’une des raisons pour lesquelles je souhaite un projet de loi constitutionnelle inscrivant le droit des étrangers dans la Constitution.",
+      "direction": 2,
+      "justification": "Constitutionnalisation de la restriction de l'immigration : marqueur fort du pôle national.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-09"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
+      "id": "marine-le-pen-europe-01",
+      "axe": "europe",
+      "theme": "Primauté du droit",
+      "resume": "Inscrire dans la Constitution qu'elle est supérieure aux traités et aux jurisprudences européennes : le droit européen continuerait de s'appliquer directement, sauf s'il est contraire à la Constitution.",
+      "citation": "Je ne fais que sanctuariser la hiérarchie des normes. La Constitution est supérieure aux traités et aux jurisprudences européennes.",
+      "direction": -2,
+      "justification": "Primauté du droit national sur le droit de l'Union inscrite dans la Constitution : marqueur fort du pôle souverainiste.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-09"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). Mesure écartée le 18/12/2026 faute de source (Toute l'Europe ne la portait pas) ; elle revient avec cet entretien."
+    },
+    {
       "id": "marine-le-pen-europe-02",
       "axe": "europe",
       "theme": "Budget de l'UE",
@@ -277,6 +313,24 @@
         "date": "2026-12-13"
       },
       "verification": "extrait_recherche"
+    },
+    {
+      "id": "marine-le-pen-europe-05",
+      "axe": "europe",
+      "theme": "Défense",
+      "resume": "Faire du président le « gardien » du patrimoine de la France : il ne pourrait ni transférer tout ou partie de la dissuasion nucléaire à l'Allemagne ou à l'Union européenne, ni créer une armée européenne.",
+      "citation": "Il ne peut pas transférer, en tout ou partie, la propriété de notre dissuasion nucléaire à l’Allemagne ou à l’Union européenne. Il ne peut pas créer une armée européenne.",
+      "direction": -1,
+      "justification": "Interdiction constitutionnelle d'une défense européenne intégrée, sans rupture avec la situation actuelle : -1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-09"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
     },
     {
       "id": "marine-le-pen-ecologie-01",
@@ -335,18 +389,73 @@
       "id": "marine-le-pen-institutions-01",
       "axe": "institutions",
       "theme": "Référendum d'initiative populaire",
-      "resume": "Maintient sa proposition de référendum d'initiative populaire, avec un seuil relevé à 2 millions de signatures et sans possibilité de modifier la Constitution par cette voie.",
-      "citation": "référendum d'initiative populaire",
+      "resume": "Référendum d'initiative populaire déclenché à partir de deux millions de signatures (environ 5 % du corps électoral), limité au domaine législatif : la Constitution ne pourrait pas être modifiée par cette voie.",
+      "citation": "Deux millions de signatures me paraissent un seuil acceptable pour déclencher un référendum.",
       "direction": 1,
       "justification": "Outil de démocratie directe, mais encadré (seuil élevé, Constitution exclue) : +1.",
       "source": {
-        "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-toujours-pour-le-referendum-dinitiative-populaire-mais-a-partir-de-2-millions-de-signatures-e1ceaef2-f47a-11f1-af69-3079f260c458",
-        "titre": "Présidentielle 2027. Marine Le Pen toujours pour le « référendum d'initiative populaire », mais à partir de 2 millions de signatures",
-        "editeur": "Ouest-France",
+        "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
         "type": "declaration",
-        "date": null
+        "date": "2026-12-09"
       },
-      "verification": "extrait_recherche"
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). Remplace la source Ouest-France (vue en recherche seulement)."
+    },
+    {
+      "id": "marine-le-pen-institutions-02",
+      "axe": "institutions",
+      "theme": "Mode de scrutin",
+      "resume": "Proportionnelle aux législatives avec une prime majoritaire à la liste arrivée en tête ; les partis obtenant au moins 5 % auraient des élus.",
+      "citation": "Deuxièmement, il faut faire naître une majorité. C’est la difficulté du scrutin proportionnel. Il peut ne dégager aucune majorité. C’est pourquoi nous proposons une prime à la liste arrivée en tête.",
+      "direction": 1,
+      "justification": "Proportionnelle corrigée par une prime majoritaire : inflexion vers une meilleure représentation, sans proportionnelle intégrale.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-09"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
+      "id": "marine-le-pen-institutions-03",
+      "axe": "institutions",
+      "theme": "Révision de la Constitution",
+      "resume": "Ne réviser la Constitution que par référendum, à l'initiative du président (article 11), et supprimer la révision par le Parlement réuni en Congrès.",
+      "citation": "C’est pourquoi je pense qu’en réalité, la Constitution ne devrait être modifiée que par l’article 11.",
+      "direction": -1,
+      "justification": "Donne au peuple le dernier mot mais réserve l'initiative au président et écarte le Parlement de la révision : renforcement de l'exécutif, -1 (codage à confirmer).",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-09"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
+      "id": "marine-le-pen-institutions-04",
+      "axe": "institutions",
+      "theme": "Droits de l'opposition",
+      "resume": "Supprimer la motion de rejet lors des journées réservées aux groupes minoritaires (« niches »), et envisager un droit de tirage des groupes auprès de la Cour des comptes pour chiffrer une réforme.",
+      "citation": "Les niches, par exemple, sont une très bonne idée : chaque groupe dispose une fois par an d’une journée entière pour défendre ses propositions de loi. Mais il faut supprimer la possibilité de la motion de rejet.",
+      "direction": 1,
+      "justification": "Renforce les droits des groupes d'opposition au Parlement : +1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-09"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
     }
   ],
   "antisemitisme": {

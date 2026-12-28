@@ -17,7 +17,7 @@
     "titre": "L'Avenir en commun, édition 2026 — dossier de presse de la convention programme",
     "date": "2026-11-07"
   },
-  "maj": "2026-12-18",
+  "maj": "2026-12-28",
   "mesures": [
     {
       "id": "jean-luc-melenchon-economie-01",
@@ -250,6 +250,24 @@
       "note_verification": "La page distingue un retrait immédiat du commandement intégré et un retrait par étapes de l'organisation."
     },
     {
+      "id": "jean-luc-melenchon-europe-04",
+      "axe": "europe",
+      "theme": "Primauté du droit",
+      "resume": "Ni sortie de l'euro ni sortie de l'Union européenne, mais ce que le peuple français décide s'appliquera, même contre une règle européenne.",
+      "citation": "J’ai déjà posé deux faits : un, on ne sortira pas de l’euro ; deux, on ne sortira pas de l’Union européenne. Pour le reste la règle sera simple : ce que le peuple français décide s’appliquera. Point final.",
+      "direction": -2,
+      "justification": "Primauté assumée de la décision nationale sur le droit de l'Union (désobéissance) : marqueur fort du pôle souverainiste.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-21"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
       "id": "jean-luc-melenchon-ecologie-01",
       "axe": "ecologie",
       "theme": "Climat et énergie",
@@ -388,6 +406,24 @@
         "date": "2026-11-06"
       },
       "verification": "source_lue"
+    },
+    {
+      "id": "jean-luc-melenchon-institutions-05",
+      "axe": "institutions",
+      "theme": "Haute fonction publique",
+      "resume": "Interdire aux hauts fonctionnaires partis dans le privé de revenir dans l'État (« séparation de l'État et de l'argent ») et annuler la fusion des grands corps.",
+      "citation": "Le pantouflage d’abord : il ne sera plus possible de faire des allers et retours entre l’État et le secteur privé pour les hauts fonctionnaires.",
+      "direction": 1,
+      "justification": "Encadrement de la haute fonction publique au nom de l'impartialité de l'État : +1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-21"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
     }
   ],
   "antisemitisme": {

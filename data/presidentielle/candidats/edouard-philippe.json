@@ -17,7 +17,7 @@
     "titre": "Le programme — Avec Édouard 2027",
     "date": null
   },
-  "maj": "2026-12-18",
+  "maj": "2026-12-28",
   "mesures": [
     {
       "id": "edouard-philippe-economie-01",
@@ -125,6 +125,42 @@
       },
       "verification": "source_lue",
       "note_verification": "date de dernière mise à jour affichée sur la page du programme (pas de date de publication initiale) ; la citation_actuelle (trois intitulés reliés par « · ») n'est pas une sous-chaîne continue de la page ; déficit sous 2,5 % visé « à la fin du quinquennat »"
+    },
+    {
+      "id": "edouard-philippe-economie-07",
+      "axe": "economie",
+      "theme": "Commande publique",
+      "resume": "Supprimer entièrement le code français de la commande publique et ne garder que les règles et seuils européens, chaque collectivité décidant ensuite de ses achats.",
+      "citation": "je suis partisan, puisque l’Union européenne a adopté ses directives en matière de marchés publics, de supprimer la totalité du code de la commande publique français.",
+      "direction": 2,
+      "justification": "Suppression d'un pan entier de réglementation : dérégulation forte.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-11"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
+      "id": "edouard-philippe-economie-08",
+      "axe": "economie",
+      "theme": "Simplification",
+      "resume": "Une loi « omnibus » à intervalles réguliers pour supprimer les règles obsolètes, et un moratoire sur les normes pendant toute la législature.",
+      "citation": "Il faut une loi « omnibus » à intervalles réguliers. Et puis enfin un moratoire, c’est-à-dire une majorité suffisamment solide pour décider qu’on ne changera pas les normes pendant toute la durée de la législature.",
+      "direction": 1,
+      "justification": "Allègement de la réglementation sans rupture : +1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-11"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
     },
     {
       "id": "edouard-philippe-societe-01",
@@ -252,6 +288,24 @@
       "verification": "source_lue"
     },
     {
+      "id": "edouard-philippe-societe-08",
+      "axe": "societe",
+      "theme": "Regroupement familial",
+      "resume": "Moratoire de cinq ans sur le regroupement familial et négociation, avec d'autres pays, d'un protocole additionnel à la Convention européenne des droits de l'homme sur l'article 8 (vie familiale) ; pas de sortie de la Convention.",
+      "citation": "Je crois donc que la France doit, avec d’autres pays européens, prendre l’initiative de négocier un protocole additionnel à la convention européenne de sauvegarde des droits de l’Homme sur ce sujet précis, pour dire explicitement comment cet article doit s’appliquer en droit des étrangers.",
+      "direction": 1,
+      "justification": "Restriction de l'immigration familiale par la voie conventionnelle, sans sortie de la CEDH : +1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-11"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
       "id": "edouard-philippe-europe-01",
       "axe": "europe",
       "theme": "Défense",
@@ -285,6 +339,42 @@
       },
       "verification": "source_lue",
       "note_verification": "date de dernière mise à jour affichée sur la page du programme (pas de date de publication initiale) ; le prix du carbone aux frontières et la « préférence européenne massive dans l'industrie » figurent dans une autre réponse de la même page"
+    },
+    {
+      "id": "edouard-philippe-europe-03",
+      "axe": "europe",
+      "theme": "Primauté du droit",
+      "resume": "Respecter totalement le droit européen, sans aucune désobéissance aux traités, à une exception près : toute règle européenne entravant la défense française serait inacceptable.",
+      "citation": "Je pense qu’il faut le respecter totalement : pas de désobéissance à quelque disposition des traités que ce soit, ou c’en serait fini de notre influence en Europe. Tous ceux qui parlent de s’en affranchir, partiellement ou totalement, préparent une sorte de Frexit larvé qui nous affaiblirait considérablement. Cependant, moi qui suis l’un des plus pro-européens, je pose tout de même une exception : la souveraineté de la défense française.",
+      "direction": 0,
+      "justification": "Primauté du droit européen acceptée, avec une réserve souverainiste sur la défense : position ambivalente, 0.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-11"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
+      "id": "edouard-philippe-europe-04",
+      "axe": "europe",
+      "theme": "Électricité",
+      "resume": "Rester dans le marché européen de l'électricité et multiplier les interconnexions entre États.",
+      "citation": "Je ne pense pas qu’il faille sortir du marché européen de l’électricité.",
+      "direction": 1,
+      "justification": "Approfondissement du marché commun de l'énergie : +1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-11"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
     },
     {
       "id": "edouard-philippe-ecologie-01",
@@ -340,6 +430,24 @@
       "verification": "source_lue"
     },
     {
+      "id": "edouard-philippe-ecologie-04",
+      "axe": "ecologie",
+      "theme": "Normes agricoles",
+      "resume": "S'interdire de surtransposer les règles européennes, en particulier en matière agricole.",
+      "citation": "Il faut s’interdire de surtransposer, en matière agricole notamment…",
+      "direction": -1,
+      "justification": "Refus des normes nationales plus exigeantes que le droit européen : inflexion vers le pôle production.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-11"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
       "id": "edouard-philippe-institutions-01",
       "axe": "institutions",
       "theme": "Référendum",
@@ -374,6 +482,24 @@
       },
       "verification": "source_lue",
       "note_verification": "Cette page ne précise pas le destinataire des instructions ; la précision « aux procureurs » figure sur la page programme/justice du candidat (source de edouard-philippe-societe-05)."
+    },
+    {
+      "id": "edouard-philippe-institutions-03",
+      "axe": "institutions",
+      "theme": "Fabrique de la loi",
+      "resume": "Limiter le droit d'amendement individuel des députés et l'organiser par groupes, rendre obligatoire l'avis du Conseil d'État sur les propositions de loi et mieux encadrer les « niches » parlementaires.",
+      "citation": "je suis convaincu qu’on devrait mieux organiser le dépôt des amendements entre la commission et la séance, limiter le droit d’amendement individuel et l’organiser en fonction des groupes, de façon à créer une forme de responsabilité collective et de partage des amendements.",
+      "direction": -1,
+      "justification": "Rationalisation accrue de la procédure parlementaire au détriment de l'initiative individuelle des députés : -1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-11"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
     }
   ],
   "antisemitisme": {
