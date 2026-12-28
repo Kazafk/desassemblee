@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere_le": "2026-12-22",
-  "donnees_au": "2026-12-18",
+  "genere_le": "2026-12-28",
+  "donnees_au": "2026-12-28",
   "scores_partis_au": "2026-12-21",
   "axes": [
    "economie",
@@ -11,8 +11,8 @@
    "institutions"
   ],
   "min_mesures": 3,
-  "n_candidats": 26,
-  "n_mesures": 303,
+  "n_candidats": 28,
+  "n_mesures": 331,
   "n_non_comptees": 22,
   "medias_prudence": [
    "BFMTV",
@@ -34,7 +34,7 @@
   ],
   "n_registre": {
    "antisemitisme": 41,
-   "racisme": 34
+   "racisme": 35
   }
  },
  "candidats": [
@@ -4620,6 +4620,761 @@
    "verification_bilan": {
     "source_lue": 8,
     "extrait_recherche": 1,
+    "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
+   },
+   "racisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
+   }
+  },
+  {
+   "slug": "natacha-polony",
+   "nom": "Natacha Polony",
+   "parti": "Nous sommes la France",
+   "parti_court": "NSLF",
+   "groupe_an": null,
+   "famille": "divers",
+   "statut": "declare",
+   "statut_date": "2026-10-14",
+   "statut_source": {
+    "url": "https://www.franceinfo.fr/politique/natacha-polony/",
+    "titre": "Natacha Polony (NSLF) - Candidate à l'élection présidentielle 2027",
+    "editeur": "franceinfo"
+   },
+   "statut_note": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne, candidate depuis le 14 octobre 2026 (annonce sur France Inter) avec son mouvement Nous sommes la France ; se dit de la « gauche républicaine » et du « gaullisme social », classée « divers » par franceinfo. Soutenue par Jean-Pierre Chevènement et République souveraine. Elle revendiquait 320 promesses de parrainage le 17 décembre 2026 (franceinfo). Ses « 15 mesures » (décembre 2026) sont en ligne sur son site ; le programme complet et chiffré est annoncé pour janvier 2027.",
+   "programme_officiel": null,
+   "maj": "2026-12-28",
+   "mesures": [
+    {
+     "id": "natacha-polony-economie-01",
+     "axe": "economie",
+     "theme": "Salaires et protection sociale",
+     "resume": "Hausse de 250 euros du salaire net mensuel jusqu'à 4 500 euros brut, financée par le basculement d'une partie des cotisations salariales et patronales vers une CSG à assiette élargie (« moins taxer le travail et mieux taxer la richesse »).",
+     "citation": "J’augmenterai de 250 € le salaire net mensuel des Français jusqu’à 4 500 € brut, grâce à une refonte du financement de notre protection sociale, par un basculement d’une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie : moins taxer le travail et mieux taxer la richesse.",
+     "direction": -1,
+     "justification": "Transfert des prélèvements du travail vers le capital : redistribution sans hausse globale annoncée, inflexion interventionniste.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-02",
+     "axe": "economie",
+     "theme": "Industrie",
+     "resume": "Fonds souverain d'au moins 400 milliards d'euros alimenté par l'épargne des Français et loi de programmation industrielle sur sept filières, pour un million d'emplois industriels directs d'ici 2040.",
+     "citation": "Un fonds souverain doté d’au moins 400 milliards d’euros, alimenté notamment par l’épargne des Français grâce à des incitations fiscales",
+     "direction": -1,
+     "justification": "Investissement piloté par l'État dans l'industrie, sans nationalisation : sens du pôle interventionniste sans rupture.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027. Au meeting du 12 décembre (franceinfo), l'objectif était fixé à 2037, contre 2040 dans ce texte.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-03",
+     "axe": "economie",
+     "theme": "Logement",
+     "resume": "Encadrement national des loyers par un système de points (modèle néerlandais), gel des loyers plafonnés pendant cinq ans, contrôle strict des locations touristiques et taxation importante des multipropriétaires en zone tendue.",
+     "citation": "Les loyers nouvellement plafonnés seront gelés pendant cinq ans, sauf amélioration du logement.",
+     "direction": -2,
+     "justification": "Blocage des loyers : marqueur du pôle interventionniste selon le barème (blocage des prix).",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-04",
+     "axe": "economie",
+     "theme": "Intelligence artificielle",
+     "resume": "Contribution sociale sur les gains de l'automatisation lorsqu'ils alimentent les dividendes, pour financer les retraites, la baisse des prélèvements sur le travail et la reconversion.",
+     "citation": "Une contribution sociale sur les gains issus de l’automatisation lorsqu’ils alimentent les dividendes permettra de faire bénéficier l’ensemble de la société de ces transformations.",
+     "direction": -1,
+     "justification": "Nouvel impôt sur des revenus du capital : sens du pôle interventionniste, sans rupture.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-05",
+     "axe": "economie",
+     "theme": "Enseignants",
+     "resume": "Recréer des écoles normales, avec 100 heures de formation annuelle intégrées au service, et augmenter la rémunération des professeurs d'au moins 20 %.",
+     "citation": "Cet effort de formation demandé à chaque professeur doit s’accompagner d’une augmentation de leur rémunération de 20 % au moins, avec un effort particulier sur les milieux de carrière.",
+     "direction": -1,
+     "justification": "Hausse de la dépense publique de personnel : sens du pôle interventionniste.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027. Le portrait franceinfo des candidats parle d'une hausse « de 20 à 30% ».",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-06",
+     "axe": "economie",
+     "theme": "Santé",
+     "resume": "Service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension (10 000 généralistes et 10 000 spécialistes dans les déserts médicaux), 4 000 places de plus par an en médecine et revalorisation des internes.",
+     "citation": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension permettra de déployer 10 000 généralistes et 10 000 spécialistes supplémentaires dans les territoires sous-dotés.",
+     "direction": -1,
+     "justification": "Contrainte d'installation et dépense publique nouvelle : sens du pôle interventionniste, sans rupture.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-07",
+     "axe": "economie",
+     "theme": "Petite enfance",
+     "resume": "Droit national et opposable à une solution de garde dès six mois, avec 200 000 places d'accueil supplémentaires d'ici 2032.",
+     "citation": "Je souhaite instaurer un nouveau droit national et opposable à une solution de garde dès l’âge de six mois.",
+     "direction": -1,
+     "justification": "Droit social nouveau financé sur fonds publics : sens du pôle interventionniste.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-08",
+     "axe": "economie",
+     "theme": "Finances publiques",
+     "resume": "Ramener le déficit public sous 3 % du PIB d'ici 2032, notamment par 30 milliards d'euros d'économies sur les niches fiscales et une réforme de l'État.",
+     "citation": "ramener le déficit public sous les 3 % du PIB d’ici 2032",
+     "direction": 1,
+     "justification": "Objectif de réduction du déficit : inflexion vers le pôle libéral, en partie atteint par des recettes.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-09",
+     "axe": "economie",
+     "theme": "Patrimoine et héritages",
+     "resume": "Réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, pour 5 milliards d'euros de recettes, en préservant les actifs productifs.",
+     "citation": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs.",
+     "direction": -1,
+     "justification": "Hausse de l'impôt sur le capital et les gros héritages : sens du pôle interventionniste, sans rupture.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-10",
+     "axe": "economie",
+     "theme": "Pensions",
+     "resume": "Désindexation des pensions de retraite supérieures à 2 500 euros par mois.",
+     "citation": "Une désindexation des pensions de retraite supérieures à 2 500 euros par mois",
+     "direction": 1,
+     "justification": "Maîtrise de la dépense de pensions, ciblée sur les plus élevées : inflexion vers le pôle libéral.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-europe-01",
+     "axe": "europe",
+     "theme": "Commande publique",
+     "resume": "Priorité à la production française, puis européenne, dans les achats de l'État, des collectivités et des établissements publics.",
+     "citation": "Je souhaite instaurer une priorité à la production française, puis européenne, dans les achats publics.",
+     "direction": 0,
+     "justification": "Préférence nationale (qui heurte le marché intérieur) suivie d'une préférence européenne : mesure ambivalente sur l'axe.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027. Le 31 août 2026 sur RTL (franceinfo), elle parlait seulement d'une « priorité nationale dans la commande publique ».",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-europe-02",
+     "axe": "europe",
+     "theme": "Schengen",
+     "resume": "Renégociation des accords de Schengen, dans le cadre de son plan immigration.",
+     "citation": "Cette politique s’accompagnera d’une renégociation des accords de Schengen",
+     "direction": -1,
+     "justification": "Retour de maîtrise nationale sur un acquis européen, sans sortie : inflexion souverainiste.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-europe-03",
+     "axe": "europe",
+     "theme": "Ukraine",
+     "resume": "Refus de « l'escalade militaire avec la Russie » et appel à des discussions avec Vladimir Poutine pour mettre fin à la guerre en Ukraine.",
+     "citation": "Natacha Polony a également dit \"refuser l'escalade militaire avec la Russie\" et plaidé pour que des discussions soient menées avec Vladimir Poutine pour mettre fin au conflit en Ukraine.",
+     "direction": 0,
+     "justification": "Position de politique étrangère sans proposition sur l'intégration européenne : direction 0.",
+     "source": {
+      "url": "https://www.franceinfo.fr/elections/presidentielle/jean-pierre-chevenement-apporte-son-soutien-a-natacha-polony-pour-l-election-presidentielle_8262794.html",
+      "titre": "Jean-Pierre Chevènement apporte son soutien à Natacha Polony pour l'élection présidentielle",
+      "editeur": "franceinfo",
+      "type": "declaration",
+      "date": "2026-11-01"
+     },
+     "verification": "source_lue",
+     "note_verification": "Propos tenus au Grand Jury (RTL, Public Sénat, Ouest-France, M6) le 1er novembre 2026.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-societe-01",
+     "axe": "societe",
+     "theme": "Immigration",
+     "resume": "« Grand plan immigration » inspiré du Danemark : regroupement familial après cinq ans de résidence et avec des revenus de 2 SMIC, externalisation des demandes d'asile, rétablissement du délit de séjour irrégulier, visas et aide au développement conditionnés à l'exécution des OQTF.",
+     "citation": "Le délit de séjour irrégulier sera rétabli.",
+     "direction": 2,
+     "justification": "Restriction forte de l'immigration familiale et de l'asile, pénalisation du séjour irrégulier : marqueur du pôle national.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-societe-02",
+     "axe": "societe",
+     "theme": "Justice pénale",
+     "resume": "Peines planchers de prison ferme, courtes, immédiates et incompressibles dès la première condamnation pour violence volontaire, infraction avec arme ou narcotrafic.",
+     "citation": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive.",
+     "direction": 2,
+     "justification": "Durcissement pénal de rupture (peines planchers dès la première infraction) : marqueur du pôle de l'ordre.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-societe-03",
+     "axe": "societe",
+     "theme": "Protection de l'enfance",
+     "resume": "Imprescriptibilité des viols et agressions sexuelles sur mineurs, ordonnance de sûreté de l'enfant sous 24 heures, interdiction de travailler au contact d'enfants pour les condamnés.",
+     "citation": "Les viols et agressions sexuelles commis sur des mineurs seront rendus imprescriptibles.",
+     "direction": 1,
+     "justification": "Durcissement pénal ciblé : inflexion vers le pôle de l'ordre.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-societe-04",
+     "axe": "societe",
+     "theme": "École",
+     "resume": "Certifications nationales anonymes par compétence, de la sixième à la terminale, présentées au rythme de chaque élève et servant de repère pour l'accès au supérieur (en remplacement du baccalauréat, selon franceinfo).",
+     "citation": "Le niveau atteint dans chaque compétence fondamentale (lecture, écriture, calcul, etc.) doit être attesté par des certifications nationales",
+     "direction": 0,
+     "justification": "Réforme scolaire sans orientation sur l'axe libertaire-autoritaire : direction 0.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027. Le 17 décembre sur franceinfo, elle a présenté ces certifications comme une suppression du baccalauréat.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-ecologie-01",
+     "axe": "ecologie",
+     "theme": "Eau",
+     "resume": "Grand plan de rénovation des canalisations, réutilisation des eaux usées traitées multipliée par dix d'ici 2030, protection renforcée des nappes et écosystèmes aquatiques, plan d'urgence pour l'eau potable outre-mer.",
+     "citation": "Nous multiplierons par dix la réutilisation des eaux usées traitées d’ici 2030 et renforcerons la protection des nappes phréatiques et des écosystèmes aquatiques.",
+     "direction": 1,
+     "justification": "Protection de la ressource et sobriété par la réutilisation, sans interdiction : sens du pôle écologique sans rupture.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-institutions-01",
+     "axe": "institutions",
+     "theme": "Référendum",
+     "resume": "Référendum d'initiative citoyenne sur le modèle suisse : révision constitutionnelle (1 million de signatures en 18 mois), proposition de loi (500 000 signatures en un an) ou abrogation d'une loi récente (500 000 signatures en 100 jours), lois budgétaires exclues.",
+     "citation": "Inspiré du modèle suisse, le référendum d’initiative citoyenne leur permettra de proposer une modification de la Constitution avec un million de signatures en dix-huit mois",
+     "direction": 2,
+     "justification": "Le RIC est un marqueur du pôle de transformation démocratique selon le barème.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    }
+   ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-28",
+    "entrees": []
+   },
+   "racisme": {
+    "verifie_le": "2026-12-28",
+    "entrees": [
+     {
+      "id": "natacha-polony-rac-01",
+      "nature": "decision_favorable",
+      "date_fait": "2018-03",
+      "resume": "Poursuivie pour contestation de l'existence du génocide des Tutsi au Rwanda après des propos tenus en mars 2018 sur France Inter (« on avait des salauds face à d'autres salauds »), sur plainte de l'association Ibuka France, rejointe comme parties civiles par le MRAP et la Communauté rwandaise de France. Relaxée en 2022, les juges estimant que ses propos ne constituaient pas une « contestation de l'existence du génocide », décision confirmée en appel.",
+      "qualifie_par": "Tribunal judiciaire de Paris (relaxe, 2022), puis cour d'appel de Paris (confirmation)",
+      "reponse": null,
+      "citation": "Ce procès fait suite à un précédent en 2022, où la journaliste française Natacha Polony avait été relaxée des accusations similaires, les juges ayant conclu que ses propos ne constituaient pas une « contestation de l'existence du génocide ». Une décision confirmée en appel.",
+      "source": {
+       "url": "https://actualitte.com/article/119674/droit-justice/genocide-rwandais-un-auteur-accuse-de-revisionnisme",
+       "titre": "Génocide rwandais : un auteur accusé de révisionnisme",
+       "editeur": "ActuaLitté",
+       "type": "presse",
+       "date": "2024-10-07"
+      },
+      "source_reponse": null
+     }
+    ]
+   },
+   "scores": {
+    "economie": {
+     "score": -3.5,
+     "ci": [
+      -6.0,
+      -0.5
+     ],
+     "n": 10
+    },
+    "societe": {
+     "score": 6.25,
+     "ci": [
+      2.5,
+      10.0
+     ],
+     "n": 4
+    },
+    "europe": {
+     "score": -1.67,
+     "ci": [
+      -5.0,
+      0.0
+     ],
+     "n": 3
+    },
+    "ecologie": null,
+    "institutions": null,
+    "general": {
+     "score": 1.38,
+     "ci": [
+      -1.75,
+      4.75
+     ],
+     "n": 14
+    }
+   },
+   "parti_couches": null,
+   "verification_bilan": {
+    "source_lue": 19,
+    "extrait_recherche": 0,
+    "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
+   },
+   "racisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 1,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
+   }
+  },
+  {
+   "slug": "teddy-riner",
+   "nom": "Teddy Riner",
+   "parti": "Sans étiquette (slogan « La France qu'on veut »)",
+   "parti_court": "SE",
+   "groupe_an": null,
+   "famille": "divers",
+   "statut": "declare",
+   "statut_date": "2026-11-09",
+   "statut_source": {
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats",
+    "titre": "Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l’Élysée, au milieu d’une multitude de candidats",
+    "editeur": "Public Sénat"
+   },
+   "statut_note": "Judoka, candidat depuis le 9 novembre 2026 (vidéo et entretien au Parisien), se dit « ni de droite, ni de gauche » ; classé « divers » par franceinfo. Il a démenti le 2 décembre 2026 toute intention de retrait (franceinfo) et revendiquait « la centaine » de promesses de parrainage le 25 novembre (LCP). Aucun programme détaillé : son site de campagne (riner2027.fr) ne donne que dix orientations générales ; les autres positions viennent de la presse. Premier meeting le 26 décembre 2026 en Guadeloupe.",
+   "programme_officiel": null,
+   "maj": "2026-12-28",
+   "mesures": [
+    {
+     "id": "teddy-riner-economie-01",
+     "axe": "economie",
+     "theme": "Salaires et cotisations",
+     "resume": "Réduire l'écart entre salaire brut et salaire net et alléger les « charges » sur le travail.",
+     "citation": "Sur la question des salaires, Teddy Riner propose de réduire l'écart entre le salaire net et le salaire brut.",
+     "direction": 1,
+     "justification": "Baisse des prélèvements sur le travail : sens du pôle libéral, sans chiffrage ni rupture annoncée.",
+     "source": {
+      "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+      "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+      "editeur": "LCP",
+      "type": "declaration",
+      "date": "2026-11-10"
+     },
+     "verification": "source_lue",
+     "note_verification": "Propos tenus au Parisien le 9 novembre 2026, rapportés par LCP ; aucun chiffrage.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-economie-02",
+     "axe": "economie",
+     "theme": "Temps de travail",
+     "resume": "Assouplir les 35 heures sans les supprimer, pour permettre à ceux qui le veulent de travailler plus pour gagner plus.",
+     "citation": "Le médaillé olympique propose de \"sortir du carcan figé des 35 heures, mais sans le remettre en question\".",
+     "direction": 1,
+     "justification": "Assouplissement de la durée légale sans la supprimer : inflexion libérale.",
+     "source": {
+      "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+      "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+      "editeur": "LCP",
+      "type": "declaration",
+      "date": "2026-11-10"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-economie-03",
+     "axe": "economie",
+     "theme": "Retraites",
+     "resume": "Réformer les retraites en gardant le système par répartition, sans exclure « une part de capitalisation ».",
+     "citation": "Le judoka promet de garder le \"système solidaire par répartition\", même s'il n'écarte pas la possibilité de recourir à \"une part de capitalisation\"",
+     "direction": 1,
+     "justification": "Capitalisation envisagée en complément de la répartition : sens du pôle libéral, sans rupture.",
+     "source": {
+      "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+      "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+      "editeur": "LCP",
+      "type": "declaration",
+      "date": "2026-11-10"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-economie-04",
+     "axe": "economie",
+     "theme": "Finances publiques",
+     "resume": "Réduire la dette en dépensant moins et en réorientant la dépense publique.",
+     "citation": "Le champion olympique estime que l'on doit \"savoir dépenser moins et réinjecter mieux\"",
+     "direction": 1,
+     "justification": "Baisse de la dépense publique sans montant ni périmètre précisés : inflexion libérale.",
+     "source": {
+      "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+      "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+      "editeur": "LCP",
+      "type": "declaration",
+      "date": "2026-11-10"
+     },
+     "verification": "source_lue",
+     "note_verification": "Le site de campagne dit aussi : « Stabiliser puis réduire la dette en dépensant moins et en investissant mieux ».",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-economie-05",
+     "axe": "economie",
+     "theme": "Eau en Guadeloupe",
+     "resume": "Grand plan de l'eau sur cinq ans dès le début du quinquennat, en partenariat public-privé avec maîtrise publique conservée.",
+     "citation": "En cas d’élection, Teddy Riner s’engage à lancer, dès le début de son quinquennat, un grand plan de l’eau sur cinq ans, reposant sur un partenariat public-privé.",
+     "direction": 0,
+     "justification": "Investissement public confié en partie au privé, maîtrise publique conservée : mesure ambivalente sur l'axe.",
+     "source": {
+      "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
+      "titre": "Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l’eau sa priorité pour le territoire",
+      "editeur": "Outre-mer La 1ère (franceinfo)",
+      "type": "declaration",
+      "date": "2026-12-26"
+     },
+     "verification": "source_lue",
+     "note_verification": "Annoncé à son meeting des Abymes (Guadeloupe) ; la page relève que le financement n'est pas détaillé.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-europe-01",
+     "axe": "europe",
+     "theme": "Ukraine",
+     "resume": "A suggéré de couper l'aide financière à l'Ukraine (« pas notre guerre »), avant de nuancer au JT de France 2 en réclamant de la « transparence financière » sur cette aide.",
+     "citation": "Teddy Riner ne cesse d'être renvoyé à ses propos de la semaine dernière, quand il a suggéré de couper l'aide financière à Kiev car ce ne serait \"pas notre guerre\".",
+     "direction": 0,
+     "justification": "Position de politique étrangère nationale, rectifiée par le candidat, sans portée sur l'intégration européenne : direction 0.",
+     "source": {
+      "url": "https://la1ere.franceinfo.fr/guadeloupe/departs-couacs-et-polemiques-la-campagne-de-teddy-riner-prend-l-eau-1763438.html",
+      "titre": "Départs, couacs et polémiques : la campagne de Teddy Riner prend l'eau",
+      "editeur": "Outre-mer La 1ère (AFP)",
+      "type": "presse",
+      "date": "2026-12-01"
+     },
+     "verification": "source_lue",
+     "note_verification": "Sur la même page : « Je ne dis pas que mon pays, la France que j'aime, n'est pas un pays qui va aider l'Ukraine » (France 2, 29 novembre 2026).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-economie-06",
+     "axe": "economie",
+     "theme": "Santé",
+     "resume": "En finir avec les déserts médicaux et réinvestir dans les hôpitaux.",
+     "citation": "En finir avec les déserts médicaux, simplifier l’accès aux soins, réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants.",
+     "direction": -1,
+     "justification": "Hausse de la dépense publique de santé, sans montant : inflexion interventionniste.",
+     "source": {
+      "url": "https://www.riner2027.fr/",
+      "titre": "Accueil | La France Qu’on Veut",
+      "editeur": "Site de campagne de Teddy Riner",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-societe-01",
+     "axe": "societe",
+     "theme": "Sécurité et justice",
+     "resume": "Affirmer l'autorité et donner à la justice les moyens de son efficacité.",
+     "citation": "Garantir la sécurité de tous, protéger contre toutes les formes de violence, affirmer l’autorité et donner à la justice les moyens de son efficacité.",
+     "direction": 1,
+     "justification": "Priorité à l'ordre et à l'autorité, sans mesure pénale précise : inflexion vers le pôle de l'ordre.",
+     "source": {
+      "url": "https://www.riner2027.fr/",
+      "titre": "Accueil | La France Qu’on Veut",
+      "editeur": "Site de campagne de Teddy Riner",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-europe-02",
+     "axe": "europe",
+     "theme": "Union européenne",
+     "resume": "Renforcer la voix de la France dans les institutions européennes et réduire les normes jugées entravantes.",
+     "citation": "Renforcer la voix de la France dans les institutions européennes, réduire les normes qui entravent l’État et la compétitivité des entreprises.",
+     "direction": 0,
+     "justification": "Ni transfert ni retour de compétences : position ambivalente sur l'axe.",
+     "source": {
+      "url": "https://www.riner2027.fr/",
+      "titre": "Accueil | La France Qu’on Veut",
+      "editeur": "Site de campagne de Teddy Riner",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026.",
+     "prudence": null,
+     "comptee": true
+    }
+   ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-28",
+    "entrees": []
+   },
+   "racisme": {
+    "verifie_le": "2026-12-28",
+    "entrees": []
+   },
+   "scores": {
+    "economie": {
+     "score": 2.5,
+     "ci": [
+      -0.83,
+      5.0
+     ],
+     "n": 6
+    },
+    "societe": null,
+    "europe": null,
+    "ecologie": null,
+    "institutions": null,
+    "general": null
+   },
+   "parti_couches": null,
+   "verification_bilan": {
+    "source_lue": 9,
+    "extrait_recherche": 0,
     "non_verifiee": 0
    },
    "antisemitisme_bilan": {

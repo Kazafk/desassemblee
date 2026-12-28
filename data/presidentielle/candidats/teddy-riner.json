@@ -1,0 +1,188 @@
+{
+  "slug": "teddy-riner",
+  "nom": "Teddy Riner",
+  "parti": "Sans étiquette (slogan « La France qu'on veut »)",
+  "parti_court": "SE",
+  "groupe_an": null,
+  "famille": "divers",
+  "statut": "declare",
+  "statut_date": "2026-11-09",
+  "statut_source": {
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats",
+    "titre": "Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l’Élysée, au milieu d’une multitude de candidats",
+    "editeur": "Public Sénat"
+  },
+  "statut_note": "Judoka, candidat depuis le 9 novembre 2026 (vidéo et entretien au Parisien), se dit « ni de droite, ni de gauche » ; classé « divers » par franceinfo. Il a démenti le 2 décembre 2026 toute intention de retrait (franceinfo) et revendiquait « la centaine » de promesses de parrainage le 25 novembre (LCP). Aucun programme détaillé : son site de campagne (riner2027.fr) ne donne que dix orientations générales ; les autres positions viennent de la presse. Premier meeting le 26 décembre 2026 en Guadeloupe.",
+  "programme_officiel": null,
+  "maj": "2026-12-28",
+  "mesures": [
+    {
+      "id": "teddy-riner-economie-01",
+      "axe": "economie",
+      "theme": "Salaires et cotisations",
+      "resume": "Réduire l'écart entre salaire brut et salaire net et alléger les « charges » sur le travail.",
+      "citation": "Sur la question des salaires, Teddy Riner propose de réduire l'écart entre le salaire net et le salaire brut.",
+      "direction": 1,
+      "justification": "Baisse des prélèvements sur le travail : sens du pôle libéral, sans chiffrage ni rupture annoncée.",
+      "source": {
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": "2026-11-10"
+      },
+      "verification": "source_lue",
+      "note_verification": "Propos tenus au Parisien le 9 novembre 2026, rapportés par LCP ; aucun chiffrage."
+    },
+    {
+      "id": "teddy-riner-economie-02",
+      "axe": "economie",
+      "theme": "Temps de travail",
+      "resume": "Assouplir les 35 heures sans les supprimer, pour permettre à ceux qui le veulent de travailler plus pour gagner plus.",
+      "citation": "Le médaillé olympique propose de \"sortir du carcan figé des 35 heures, mais sans le remettre en question\".",
+      "direction": 1,
+      "justification": "Assouplissement de la durée légale sans la supprimer : inflexion libérale.",
+      "source": {
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": "2026-11-10"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "teddy-riner-economie-03",
+      "axe": "economie",
+      "theme": "Retraites",
+      "resume": "Réformer les retraites en gardant le système par répartition, sans exclure « une part de capitalisation ».",
+      "citation": "Le judoka promet de garder le \"système solidaire par répartition\", même s'il n'écarte pas la possibilité de recourir à \"une part de capitalisation\"",
+      "direction": 1,
+      "justification": "Capitalisation envisagée en complément de la répartition : sens du pôle libéral, sans rupture.",
+      "source": {
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": "2026-11-10"
+      },
+      "verification": "source_lue"
+    },
+    {
+      "id": "teddy-riner-economie-04",
+      "axe": "economie",
+      "theme": "Finances publiques",
+      "resume": "Réduire la dette en dépensant moins et en réorientant la dépense publique.",
+      "citation": "Le champion olympique estime que l'on doit \"savoir dépenser moins et réinjecter mieux\"",
+      "direction": 1,
+      "justification": "Baisse de la dépense publique sans montant ni périmètre précisés : inflexion libérale.",
+      "source": {
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+        "editeur": "LCP",
+        "type": "declaration",
+        "date": "2026-11-10"
+      },
+      "verification": "source_lue",
+      "note_verification": "Le site de campagne dit aussi : « Stabiliser puis réduire la dette en dépensant moins et en investissant mieux »."
+    },
+    {
+      "id": "teddy-riner-economie-05",
+      "axe": "economie",
+      "theme": "Eau en Guadeloupe",
+      "resume": "Grand plan de l'eau sur cinq ans dès le début du quinquennat, en partenariat public-privé avec maîtrise publique conservée.",
+      "citation": "En cas d’élection, Teddy Riner s’engage à lancer, dès le début de son quinquennat, un grand plan de l’eau sur cinq ans, reposant sur un partenariat public-privé.",
+      "direction": 0,
+      "justification": "Investissement public confié en partie au privé, maîtrise publique conservée : mesure ambivalente sur l'axe.",
+      "source": {
+        "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
+        "titre": "Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l’eau sa priorité pour le territoire",
+        "editeur": "Outre-mer La 1ère (franceinfo)",
+        "type": "declaration",
+        "date": "2026-12-26"
+      },
+      "verification": "source_lue",
+      "note_verification": "Annoncé à son meeting des Abymes (Guadeloupe) ; la page relève que le financement n'est pas détaillé."
+    },
+    {
+      "id": "teddy-riner-europe-01",
+      "axe": "europe",
+      "theme": "Ukraine",
+      "resume": "A suggéré de couper l'aide financière à l'Ukraine (« pas notre guerre »), avant de nuancer au JT de France 2 en réclamant de la « transparence financière » sur cette aide.",
+      "citation": "Teddy Riner ne cesse d'être renvoyé à ses propos de la semaine dernière, quand il a suggéré de couper l'aide financière à Kiev car ce ne serait \"pas notre guerre\".",
+      "direction": 0,
+      "justification": "Position de politique étrangère nationale, rectifiée par le candidat, sans portée sur l'intégration européenne : direction 0.",
+      "source": {
+        "url": "https://la1ere.franceinfo.fr/guadeloupe/departs-couacs-et-polemiques-la-campagne-de-teddy-riner-prend-l-eau-1763438.html",
+        "titre": "Départs, couacs et polémiques : la campagne de Teddy Riner prend l'eau",
+        "editeur": "Outre-mer La 1ère (AFP)",
+        "type": "presse",
+        "date": "2026-12-01"
+      },
+      "verification": "source_lue",
+      "note_verification": "Sur la même page : « Je ne dis pas que mon pays, la France que j'aime, n'est pas un pays qui va aider l'Ukraine » (France 2, 29 novembre 2026)."
+    },
+    {
+      "id": "teddy-riner-economie-06",
+      "axe": "economie",
+      "theme": "Santé",
+      "resume": "En finir avec les déserts médicaux et réinvestir dans les hôpitaux.",
+      "citation": "En finir avec les déserts médicaux, simplifier l’accès aux soins, réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants.",
+      "direction": -1,
+      "justification": "Hausse de la dépense publique de santé, sans montant : inflexion interventionniste.",
+      "source": {
+        "url": "https://www.riner2027.fr/",
+        "titre": "Accueil | La France Qu’on Veut",
+        "editeur": "Site de campagne de Teddy Riner",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "source_lue",
+      "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026."
+    },
+    {
+      "id": "teddy-riner-societe-01",
+      "axe": "societe",
+      "theme": "Sécurité et justice",
+      "resume": "Affirmer l'autorité et donner à la justice les moyens de son efficacité.",
+      "citation": "Garantir la sécurité de tous, protéger contre toutes les formes de violence, affirmer l’autorité et donner à la justice les moyens de son efficacité.",
+      "direction": 1,
+      "justification": "Priorité à l'ordre et à l'autorité, sans mesure pénale précise : inflexion vers le pôle de l'ordre.",
+      "source": {
+        "url": "https://www.riner2027.fr/",
+        "titre": "Accueil | La France Qu’on Veut",
+        "editeur": "Site de campagne de Teddy Riner",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "source_lue",
+      "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026."
+    },
+    {
+      "id": "teddy-riner-europe-02",
+      "axe": "europe",
+      "theme": "Union européenne",
+      "resume": "Renforcer la voix de la France dans les institutions européennes et réduire les normes jugées entravantes.",
+      "citation": "Renforcer la voix de la France dans les institutions européennes, réduire les normes qui entravent l’État et la compétitivité des entreprises.",
+      "direction": 0,
+      "justification": "Ni transfert ni retour de compétences : position ambivalente sur l'axe.",
+      "source": {
+        "url": "https://www.riner2027.fr/",
+        "titre": "Accueil | La France Qu’on Veut",
+        "editeur": "Site de campagne de Teddy Riner",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "source_lue",
+      "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026."
+    }
+  ],
+  "antisemitisme": {
+    "verifie_le": "2026-12-28",
+    "entrees": []
+  },
+  "racisme": {
+    "verifie_le": "2026-12-28",
+    "entrees": []
+  }
+}
