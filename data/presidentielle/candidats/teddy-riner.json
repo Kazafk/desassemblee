@@ -12,7 +12,7 @@
     "titre": "Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l’Élysée, au milieu d’une multitude de candidats",
     "editeur": "Public Sénat"
   },
-  "statut_note": "Judoka, candidat depuis le 9 novembre 2026 (vidéo et entretien au Parisien), se dit « ni de droite, ni de gauche » ; classé « divers » par franceinfo. Il a démenti le 2 décembre 2026 toute intention de retrait (franceinfo) et revendiquait « la centaine » de promesses de parrainage le 25 novembre (LCP). Aucun programme publié : positions tirées de la presse, premier meeting le 26 décembre 2026 en Guadeloupe.",
+  "statut_note": "Judoka, candidat depuis le 9 novembre 2026 (vidéo et entretien au Parisien), se dit « ni de droite, ni de gauche » ; classé « divers » par franceinfo. Il a démenti le 2 décembre 2026 toute intention de retrait (franceinfo) et revendiquait « la centaine » de promesses de parrainage le 25 novembre (LCP). Aucun programme détaillé : son site de campagne (riner2027.fr) ne donne que dix orientations générales ; les autres positions viennent de la presse. Premier meeting le 26 décembre 2026 en Guadeloupe.",
   "programme_officiel": null,
   "maj": "2026-12-28",
   "mesures": [
@@ -83,7 +83,8 @@
         "type": "declaration",
         "date": "2026-11-10"
       },
-      "verification": "source_lue"
+      "verification": "source_lue",
+      "note_verification": "Le site de campagne dit aussi : « Stabiliser puis réduire la dette en dépensant moins et en investissant mieux »."
     },
     {
       "id": "teddy-riner-economie-05",
@@ -120,6 +121,60 @@
       },
       "verification": "source_lue",
       "note_verification": "Sur la même page : « Je ne dis pas que mon pays, la France que j'aime, n'est pas un pays qui va aider l'Ukraine » (France 2, 29 novembre 2026)."
+    },
+    {
+      "id": "teddy-riner-economie-06",
+      "axe": "economie",
+      "theme": "Santé",
+      "resume": "En finir avec les déserts médicaux et réinvestir dans les hôpitaux.",
+      "citation": "En finir avec les déserts médicaux, simplifier l’accès aux soins, réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants.",
+      "direction": -1,
+      "justification": "Hausse de la dépense publique de santé, sans montant : inflexion interventionniste.",
+      "source": {
+        "url": "https://www.riner2027.fr/",
+        "titre": "Accueil | La France Qu’on Veut",
+        "editeur": "Site de campagne de Teddy Riner",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "source_lue",
+      "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026."
+    },
+    {
+      "id": "teddy-riner-societe-01",
+      "axe": "societe",
+      "theme": "Sécurité et justice",
+      "resume": "Affirmer l'autorité et donner à la justice les moyens de son efficacité.",
+      "citation": "Garantir la sécurité de tous, protéger contre toutes les formes de violence, affirmer l’autorité et donner à la justice les moyens de son efficacité.",
+      "direction": 1,
+      "justification": "Priorité à l'ordre et à l'autorité, sans mesure pénale précise : inflexion vers le pôle de l'ordre.",
+      "source": {
+        "url": "https://www.riner2027.fr/",
+        "titre": "Accueil | La France Qu’on Veut",
+        "editeur": "Site de campagne de Teddy Riner",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "source_lue",
+      "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026."
+    },
+    {
+      "id": "teddy-riner-europe-02",
+      "axe": "europe",
+      "theme": "Union européenne",
+      "resume": "Renforcer la voix de la France dans les institutions européennes et réduire les normes jugées entravantes.",
+      "citation": "Renforcer la voix de la France dans les institutions européennes, réduire les normes qui entravent l’État et la compétitivité des entreprises.",
+      "direction": 0,
+      "justification": "Ni transfert ni retour de compétences : position ambivalente sur l'axe.",
+      "source": {
+        "url": "https://www.riner2027.fr/",
+        "titre": "Accueil | La France Qu’on Veut",
+        "editeur": "Site de campagne de Teddy Riner",
+        "type": "programme",
+        "date": null
+      },
+      "verification": "source_lue",
+      "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026."
     }
   ],
   "antisemitisme": {

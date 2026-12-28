@@ -12,7 +12,7 @@
   ],
   "min_mesures": 3,
   "n_candidats": 28,
-  "n_mesures": 316,
+  "n_mesures": 331,
   "n_non_comptees": 22,
   "medias_prudence": [
    "BFMTV",
@@ -34,7 +34,7 @@
   ],
   "n_registre": {
    "antisemitisme": 41,
-   "racisme": 34
+   "racisme": 35
   }
  },
  "candidats": [
@@ -4667,65 +4667,207 @@
     "titre": "Natacha Polony (NSLF) - Candidate à l'élection présidentielle 2027",
     "editeur": "franceinfo"
    },
-   "statut_note": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne, candidate depuis le 14 octobre 2026 (annonce sur France Inter) avec son mouvement Nous sommes la France ; se dit de la « gauche républicaine » et du « gaullisme social », classée « divers » par franceinfo. Soutenue par Jean-Pierre Chevènement et République souveraine. Elle revendiquait 320 promesses de parrainage le 17 décembre 2026 (franceinfo). Positions tirées de la presse, son site de campagne n'ayant pas pu être lu.",
+   "statut_note": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne, candidate depuis le 14 octobre 2026 (annonce sur France Inter) avec son mouvement Nous sommes la France ; se dit de la « gauche républicaine » et du « gaullisme social », classée « divers » par franceinfo. Soutenue par Jean-Pierre Chevènement et République souveraine. Elle revendiquait 320 promesses de parrainage le 17 décembre 2026 (franceinfo). Ses « 15 mesures » (décembre 2026) sont en ligne sur son site ; le programme complet et chiffré est annoncé pour janvier 2027.",
    "programme_officiel": null,
    "maj": "2026-12-28",
    "mesures": [
     {
      "id": "natacha-polony-economie-01",
      "axe": "economie",
-     "theme": "Industrie",
-     "resume": "« New Deal productif » : fonds souverain de 400 milliards d'euros financé par l'épargne des Français, avec l'objectif d'un million d'emplois industriels d'ici 2037.",
-     "citation": "Je propose un véritable New Deal productif français, un fonds souverain de 400 milliards d'euros financé par l'épargne des Français, avec un objectif : créer un million d'emplois industriels d'ici 2037.",
+     "theme": "Salaires et protection sociale",
+     "resume": "Hausse de 250 euros du salaire net mensuel jusqu'à 4 500 euros brut, financée par le basculement d'une partie des cotisations salariales et patronales vers une CSG à assiette élargie (« moins taxer le travail et mieux taxer la richesse »).",
+     "citation": "J’augmenterai de 250 € le salaire net mensuel des Français jusqu’à 4 500 € brut, grâce à une refonte du financement de notre protection sociale, par un basculement d’une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie : moins taxer le travail et mieux taxer la richesse.",
      "direction": -1,
-     "justification": "Investissement public piloté par l'État dans l'industrie, sans nationalisation ni hausse d'impôt annoncée : sens du pôle interventionniste sans rupture.",
+     "justification": "Transfert des prélèvements du travail vers le capital : redistribution sans hausse globale annoncée, inflexion interventionniste.",
      "source": {
-      "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html",
-      "titre": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-      "editeur": "franceinfo",
-      "type": "declaration",
-      "date": "2026-12-12"
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
      "prudence": null,
      "comptee": true
     },
     {
      "id": "natacha-polony-economie-02",
      "axe": "economie",
-     "theme": "Fiscalité",
-     "resume": "Élargir l'assiette de la CSG en y basculant une part des cotisations, pour que le capital et les retraités les plus aisés contribuent autant que les travailleurs.",
-     "citation": "Une mesure : l'élargissement de l'assiette de la CSG, la bascule d'une part des cotisations vers la CSG pour que le capital participe, pour que les retraités les plus favorisés participent autant que les travailleurs.",
+     "theme": "Industrie",
+     "resume": "Fonds souverain d'au moins 400 milliards d'euros alimenté par l'épargne des Français et loi de programmation industrielle sur sept filières, pour un million d'emplois industriels directs d'ici 2040.",
+     "citation": "Un fonds souverain doté d’au moins 400 milliards d’euros, alimenté notamment par l’épargne des Français grâce à des incitations fiscales",
      "direction": -1,
-     "justification": "Transfert de prélèvements du travail vers le capital et les hauts revenus de remplacement : redistribution sans hausse globale annoncée.",
+     "justification": "Investissement piloté par l'État dans l'industrie, sans nationalisation : sens du pôle interventionniste sans rupture.",
      "source": {
-      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-samedi-12-decembre-2026_8299308.html",
-      "titre": "\"Nous avons dépassé les 300 promesses de parrainage\", annonce Natacha Polony",
-      "editeur": "franceinfo",
-      "type": "declaration",
-      "date": "2026-12-12"
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027. Au meeting du 12 décembre (franceinfo), l'objectif était fixé à 2037, contre 2040 dans ce texte.",
      "prudence": null,
      "comptee": true
     },
     {
      "id": "natacha-polony-economie-03",
      "axe": "economie",
-     "theme": "Éducation",
-     "resume": "Hausse de 20 à 30 % de la rémunération des enseignants.",
-     "citation": "propose notamment une hausse de 20 à 30% de la rémunération des enseignants",
-     "direction": -1,
-     "justification": "Hausse de dépense publique de personnel : sens du pôle interventionniste.",
+     "theme": "Logement",
+     "resume": "Encadrement national des loyers par un système de points (modèle néerlandais), gel des loyers plafonnés pendant cinq ans, contrôle strict des locations touristiques et taxation importante des multipropriétaires en zone tendue.",
+     "citation": "Les loyers nouvellement plafonnés seront gelés pendant cinq ans, sauf amélioration du logement.",
+     "direction": -2,
+     "justification": "Blocage des loyers : marqueur du pôle interventionniste selon le barème (blocage des prix).",
      "source": {
-      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
-      "titre": "PORTRAITS. Présidentielle 2027 : qui sont les 37 candidats déjà déclarés ? Découvrez la liste actualisée",
-      "editeur": "franceinfo",
-      "type": "presse",
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
       "date": null
      },
      "verification": "source_lue",
-     "note_verification": "Portrait franceinfo des candidats déclarés, mis à jour en continu (date de la page non indiquée).",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-04",
+     "axe": "economie",
+     "theme": "Intelligence artificielle",
+     "resume": "Contribution sociale sur les gains de l'automatisation lorsqu'ils alimentent les dividendes, pour financer les retraites, la baisse des prélèvements sur le travail et la reconversion.",
+     "citation": "Une contribution sociale sur les gains issus de l’automatisation lorsqu’ils alimentent les dividendes permettra de faire bénéficier l’ensemble de la société de ces transformations.",
+     "direction": -1,
+     "justification": "Nouvel impôt sur des revenus du capital : sens du pôle interventionniste, sans rupture.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-05",
+     "axe": "economie",
+     "theme": "Enseignants",
+     "resume": "Recréer des écoles normales, avec 100 heures de formation annuelle intégrées au service, et augmenter la rémunération des professeurs d'au moins 20 %.",
+     "citation": "Cet effort de formation demandé à chaque professeur doit s’accompagner d’une augmentation de leur rémunération de 20 % au moins, avec un effort particulier sur les milieux de carrière.",
+     "direction": -1,
+     "justification": "Hausse de la dépense publique de personnel : sens du pôle interventionniste.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027. Le portrait franceinfo des candidats parle d'une hausse « de 20 à 30% ».",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-06",
+     "axe": "economie",
+     "theme": "Santé",
+     "resume": "Service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension (10 000 généralistes et 10 000 spécialistes dans les déserts médicaux), 4 000 places de plus par an en médecine et revalorisation des internes.",
+     "citation": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension permettra de déployer 10 000 généralistes et 10 000 spécialistes supplémentaires dans les territoires sous-dotés.",
+     "direction": -1,
+     "justification": "Contrainte d'installation et dépense publique nouvelle : sens du pôle interventionniste, sans rupture.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-07",
+     "axe": "economie",
+     "theme": "Petite enfance",
+     "resume": "Droit national et opposable à une solution de garde dès six mois, avec 200 000 places d'accueil supplémentaires d'ici 2032.",
+     "citation": "Je souhaite instaurer un nouveau droit national et opposable à une solution de garde dès l’âge de six mois.",
+     "direction": -1,
+     "justification": "Droit social nouveau financé sur fonds publics : sens du pôle interventionniste.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-08",
+     "axe": "economie",
+     "theme": "Finances publiques",
+     "resume": "Ramener le déficit public sous 3 % du PIB d'ici 2032, notamment par 30 milliards d'euros d'économies sur les niches fiscales et une réforme de l'État.",
+     "citation": "ramener le déficit public sous les 3 % du PIB d’ici 2032",
+     "direction": 1,
+     "justification": "Objectif de réduction du déficit : inflexion vers le pôle libéral, en partie atteint par des recettes.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-09",
+     "axe": "economie",
+     "theme": "Patrimoine et héritages",
+     "resume": "Réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, pour 5 milliards d'euros de recettes, en préservant les actifs productifs.",
+     "citation": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs.",
+     "direction": -1,
+     "justification": "Hausse de l'impôt sur le capital et les gros héritages : sens du pôle interventionniste, sans rupture.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-10",
+     "axe": "economie",
+     "theme": "Pensions",
+     "resume": "Désindexation des pensions de retraite supérieures à 2 500 euros par mois.",
+     "citation": "Une désindexation des pensions de retraite supérieures à 2 500 euros par mois",
+     "direction": 1,
+     "justification": "Maîtrise de la dépense de pensions, ciblée sur les plus élevées : inflexion vers le pôle libéral.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
      "prudence": null,
      "comptee": true
     },
@@ -4733,24 +4875,44 @@
      "id": "natacha-polony-europe-01",
      "axe": "europe",
      "theme": "Commande publique",
-     "resume": "Décréter un « état d'urgence de la production » avec une priorité nationale dans la commande publique.",
-     "citation": "a évoqué lundi sur RTL l'idée de \"décréter un état d'urgence de la production\" pour redresser le déficit commercial français, en mettant notamment en place une priorité nationale dans la commande publique.",
-     "direction": -1,
-     "justification": "Préférence nationale dans les marchés publics, contraire au principe de non-discrimination du marché intérieur : inflexion souverainiste.",
+     "resume": "Priorité à la production française, puis européenne, dans les achats de l'État, des collectivités et des établissements publics.",
+     "citation": "Je souhaite instaurer une priorité à la production française, puis européenne, dans les achats publics.",
+     "direction": 0,
+     "justification": "Préférence nationale (qui heurte le marché intérieur) suivie d'une préférence européenne : mesure ambivalente sur l'axe.",
      "source": {
-      "url": "https://www.franceinfo.fr/politique/la-journaliste-natacha-polony-se-lance-en-politique-pour-perturber-l-entre-soi_8170427.html",
-      "titre": "La journaliste Natacha Polony se lance en politique pour \"perturber l'entre-soi\"",
-      "editeur": "franceinfo",
-      "type": "declaration",
-      "date": "2026-08-31"
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
-     "note_verification": "Propos tenus le 31 août 2026, avant sa déclaration de candidature.",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027. Le 31 août 2026 sur RTL (franceinfo), elle parlait seulement d'une « priorité nationale dans la commande publique ».",
      "prudence": null,
      "comptee": true
     },
     {
      "id": "natacha-polony-europe-02",
+     "axe": "europe",
+     "theme": "Schengen",
+     "resume": "Renégociation des accords de Schengen, dans le cadre de son plan immigration.",
+     "citation": "Cette politique s’accompagnera d’une renégociation des accords de Schengen",
+     "direction": -1,
+     "justification": "Retour de maîtrise nationale sur un acquis européen, sans sortie : inflexion souverainiste.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-europe-03",
      "axe": "europe",
      "theme": "Ukraine",
      "resume": "Refus de « l'escalade militaire avec la Russie » et appel à des discussions avec Vladimir Poutine pour mettre fin à la guerre en Ukraine.",
@@ -4773,39 +4935,119 @@
      "id": "natacha-polony-societe-01",
      "axe": "societe",
      "theme": "Immigration",
-     "resume": "Contrôle des flux migratoires (« choisir qui a vocation à venir sur le territoire »), présenté comme compatible avec l'universalisme et distinct de « l'identitarisme ».",
-     "citation": "Il y a une demande majoritaire à la fois d’universalisme français et de contrôle des flux migratoires, c’est-à-dire l’idée qu’il faut choisir qui a vocation à venir sur le territoire, mais certainement pas une demande majoritaire d’identitarisme.",
-     "direction": 1,
-     "justification": "Restriction choisie de l'immigration sans mesure chiffrée ni préférence nationale : inflexion vers le pôle de l'ordre.",
+     "resume": "« Grand plan immigration » inspiré du Danemark : regroupement familial après cinq ans de résidence et avec des revenus de 2 SMIC, externalisation des demandes d'asile, rétablissement du délit de séjour irrégulier, visas et aide au développement conditionnés à l'exécution des OQTF.",
+     "citation": "Le délit de séjour irrégulier sera rétabli.",
+     "direction": 2,
+     "justification": "Restriction forte de l'immigration familiale et de l'asile, pénalisation du séjour irrégulier : marqueur du pôle national.",
      "source": {
-      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/la-montee-du-rassemblement-national-est-un-symptome-de-la-destruction-progressive-de-notre-democratie-estime-natacha-polony-candidate-a-l-election-presidentielle_8253430.html",
-      "titre": "\"La montée du Rassemblement national est un symptôme de la destruction progressive de notre démocratie\" : estime Natacha Polony, candidate à l'élection présidentielle",
-      "editeur": "franceinfo",
-      "type": "declaration",
-      "date": "2026-10-25"
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
-     "note_verification": "La candidate décrit une « demande majoritaire » des Français qu'elle entend satisfaire ; aucune mesure précise sur la page.",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
      "prudence": null,
      "comptee": true
     },
     {
      "id": "natacha-polony-societe-02",
      "axe": "societe",
+     "theme": "Justice pénale",
+     "resume": "Peines planchers de prison ferme, courtes, immédiates et incompressibles dès la première condamnation pour violence volontaire, infraction avec arme ou narcotrafic.",
+     "citation": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive.",
+     "direction": 2,
+     "justification": "Durcissement pénal de rupture (peines planchers dès la première infraction) : marqueur du pôle de l'ordre.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-societe-03",
+     "axe": "societe",
+     "theme": "Protection de l'enfance",
+     "resume": "Imprescriptibilité des viols et agressions sexuelles sur mineurs, ordonnance de sûreté de l'enfant sous 24 heures, interdiction de travailler au contact d'enfants pour les condamnés.",
+     "citation": "Les viols et agressions sexuelles commis sur des mineurs seront rendus imprescriptibles.",
+     "direction": 1,
+     "justification": "Durcissement pénal ciblé : inflexion vers le pôle de l'ordre.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-societe-04",
+     "axe": "societe",
      "theme": "École",
-     "resume": "Supprimer le baccalauréat et le remplacer par des certifications par matière tout au long de la scolarité.",
-     "citation": "Natacha Polony aimerait le remplacer par des certifications sur toute la scolarité.",
+     "resume": "Certifications nationales anonymes par compétence, de la sixième à la terminale, présentées au rythme de chaque élève et servant de repère pour l'accès au supérieur (en remplacement du baccalauréat, selon franceinfo).",
+     "citation": "Le niveau atteint dans chaque compétence fondamentale (lecture, écriture, calcul, etc.) doit être attesté par des certifications nationales",
      "direction": 0,
      "justification": "Réforme scolaire sans orientation sur l'axe libertaire-autoritaire : direction 0.",
      "source": {
-      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/elle-supprime-le-bac-si-elle-est-presidente_8335476.html",
-      "titre": "Elle supprime le bac si elle est présidente",
-      "editeur": "franceinfo",
-      "type": "presse",
-      "date": "2026-12-17"
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
      },
      "verification": "source_lue",
-     "note_verification": "Expliqué sur le plateau de franceinfo le 17 décembre 2026.",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027. Le 17 décembre sur franceinfo, elle a présenté ces certifications comme une suppression du baccalauréat.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-ecologie-01",
+     "axe": "ecologie",
+     "theme": "Eau",
+     "resume": "Grand plan de rénovation des canalisations, réutilisation des eaux usées traitées multipliée par dix d'ici 2030, protection renforcée des nappes et écosystèmes aquatiques, plan d'urgence pour l'eau potable outre-mer.",
+     "citation": "Nous multiplierons par dix la réutilisation des eaux usées traitées d’ici 2030 et renforcerons la protection des nappes phréatiques et des écosystèmes aquatiques.",
+     "direction": 1,
+     "justification": "Protection de la ressource et sobriété par la réutilisation, sans interdiction : sens du pôle écologique sans rupture.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-institutions-01",
+     "axe": "institutions",
+     "theme": "Référendum",
+     "resume": "Référendum d'initiative citoyenne sur le modèle suisse : révision constitutionnelle (1 million de signatures en 18 mois), proposition de loi (500 000 signatures en un an) ou abrogation d'une loi récente (500 000 signatures en 100 jours), lois budgétaires exclues.",
+     "citation": "Inspiré du modèle suisse, le référendum d’initiative citoyenne leur permettra de proposer une modification de la Constitution avec un million de signatures en dix-huit mois",
+     "direction": 2,
+     "justification": "Le RIC est un marqueur du pôle de transformation démocratique selon le barème.",
+     "source": {
+      "url": "https://www.npolony.fr/projet/mesures",
+      "titre": "15 mesures pour changer la France — Natacha Polony",
+      "editeur": "Site de campagne de Natacha Polony",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Texte daté de « décembre 2026 » sur la page (jour non précisé) ; premiers engagements, programme chiffré annoncé pour janvier 2027.",
      "prudence": null,
      "comptee": true
     }
@@ -4814,24 +5056,67 @@
     "verifie_le": "2026-12-28",
     "entrees": []
    },
+   "racisme": {
+    "verifie_le": "2026-12-28",
+    "entrees": [
+     {
+      "id": "natacha-polony-rac-01",
+      "nature": "decision_favorable",
+      "date_fait": "2018-03",
+      "resume": "Poursuivie pour contestation de l'existence du génocide des Tutsi au Rwanda après des propos tenus en mars 2018 sur France Inter (« on avait des salauds face à d'autres salauds »), sur plainte de l'association Ibuka France, rejointe comme parties civiles par le MRAP et la Communauté rwandaise de France. Relaxée en 2022, les juges estimant que ses propos ne constituaient pas une « contestation de l'existence du génocide », décision confirmée en appel.",
+      "qualifie_par": "Tribunal judiciaire de Paris (relaxe, 2022), puis cour d'appel de Paris (confirmation)",
+      "reponse": null,
+      "citation": "Ce procès fait suite à un précédent en 2022, où la journaliste française Natacha Polony avait été relaxée des accusations similaires, les juges ayant conclu que ses propos ne constituaient pas une « contestation de l'existence du génocide ». Une décision confirmée en appel.",
+      "source": {
+       "url": "https://actualitte.com/article/119674/droit-justice/genocide-rwandais-un-auteur-accuse-de-revisionnisme",
+       "titre": "Génocide rwandais : un auteur accusé de révisionnisme",
+       "editeur": "ActuaLitté",
+       "type": "presse",
+       "date": "2024-10-07"
+      },
+      "source_reponse": null
+     }
+    ]
+   },
    "scores": {
     "economie": {
-     "score": -5.0,
+     "score": -3.5,
+     "ci": [
+      -6.0,
+      -0.5
+     ],
+     "n": 10
+    },
+    "societe": {
+     "score": 6.25,
+     "ci": [
+      2.5,
+      10.0
+     ],
+     "n": 4
+    },
+    "europe": {
+     "score": -1.67,
      "ci": [
       -5.0,
-      -5.0
+      0.0
      ],
      "n": 3
     },
-    "societe": null,
-    "europe": null,
     "ecologie": null,
     "institutions": null,
-    "general": null
+    "general": {
+     "score": 1.38,
+     "ci": [
+      -1.75,
+      4.75
+     ],
+     "n": 14
+    }
    },
    "parti_couches": null,
    "verification_bilan": {
-    "source_lue": 7,
+    "source_lue": 19,
     "extrait_recherche": 0,
     "non_verifiee": 0
    },
@@ -4850,7 +5135,21 @@
      "contestes": 0
     }
    },
-   "racisme_bilan": null
+   "racisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 1,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
+   }
   },
   {
    "slug": "teddy-riner",
@@ -4866,7 +5165,7 @@
     "titre": "Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l’Élysée, au milieu d’une multitude de candidats",
     "editeur": "Public Sénat"
    },
-   "statut_note": "Judoka, candidat depuis le 9 novembre 2026 (vidéo et entretien au Parisien), se dit « ni de droite, ni de gauche » ; classé « divers » par franceinfo. Il a démenti le 2 décembre 2026 toute intention de retrait (franceinfo) et revendiquait « la centaine » de promesses de parrainage le 25 novembre (LCP). Aucun programme publié : positions tirées de la presse, premier meeting le 26 décembre 2026 en Guadeloupe.",
+   "statut_note": "Judoka, candidat depuis le 9 novembre 2026 (vidéo et entretien au Parisien), se dit « ni de droite, ni de gauche » ; classé « divers » par franceinfo. Il a démenti le 2 décembre 2026 toute intention de retrait (franceinfo) et revendiquait « la centaine » de promesses de parrainage le 25 novembre (LCP). Aucun programme détaillé : son site de campagne (riner2027.fr) ne donne que dix orientations générales ; les autres positions viennent de la presse. Premier meeting le 26 décembre 2026 en Guadeloupe.",
    "programme_officiel": null,
    "maj": "2026-12-28",
    "mesures": [
@@ -4944,6 +5243,7 @@
       "date": "2026-11-10"
      },
      "verification": "source_lue",
+     "note_verification": "Le site de campagne dit aussi : « Stabiliser puis réduire la dette en dépensant moins et en investissant mieux ».",
      "prudence": null,
      "comptee": true
     },
@@ -4986,6 +5286,66 @@
      "note_verification": "Sur la même page : « Je ne dis pas que mon pays, la France que j'aime, n'est pas un pays qui va aider l'Ukraine » (France 2, 29 novembre 2026).",
      "prudence": null,
      "comptee": true
+    },
+    {
+     "id": "teddy-riner-economie-06",
+     "axe": "economie",
+     "theme": "Santé",
+     "resume": "En finir avec les déserts médicaux et réinvestir dans les hôpitaux.",
+     "citation": "En finir avec les déserts médicaux, simplifier l’accès aux soins, réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants.",
+     "direction": -1,
+     "justification": "Hausse de la dépense publique de santé, sans montant : inflexion interventionniste.",
+     "source": {
+      "url": "https://www.riner2027.fr/",
+      "titre": "Accueil | La France Qu’on Veut",
+      "editeur": "Site de campagne de Teddy Riner",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-societe-01",
+     "axe": "societe",
+     "theme": "Sécurité et justice",
+     "resume": "Affirmer l'autorité et donner à la justice les moyens de son efficacité.",
+     "citation": "Garantir la sécurité de tous, protéger contre toutes les formes de violence, affirmer l’autorité et donner à la justice les moyens de son efficacité.",
+     "direction": 1,
+     "justification": "Priorité à l'ordre et à l'autorité, sans mesure pénale précise : inflexion vers le pôle de l'ordre.",
+     "source": {
+      "url": "https://www.riner2027.fr/",
+      "titre": "Accueil | La France Qu’on Veut",
+      "editeur": "Site de campagne de Teddy Riner",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-europe-02",
+     "axe": "europe",
+     "theme": "Union européenne",
+     "resume": "Renforcer la voix de la France dans les institutions européennes et réduire les normes jugées entravantes.",
+     "citation": "Renforcer la voix de la France dans les institutions européennes, réduire les normes qui entravent l’État et la compétitivité des entreprises.",
+     "direction": 0,
+     "justification": "Ni transfert ni retour de compétences : position ambivalente sur l'axe.",
+     "source": {
+      "url": "https://www.riner2027.fr/",
+      "titre": "Accueil | La France Qu’on Veut",
+      "editeur": "Site de campagne de Teddy Riner",
+      "type": "programme",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Orientation générale du site de campagne, sans mesure détaillée ; page lue le 28/12/2026.",
+     "prudence": null,
+     "comptee": true
     }
    ],
    "antisemitisme": {
@@ -4998,12 +5358,12 @@
    },
    "scores": {
     "economie": {
-     "score": 4.0,
+     "score": 2.5,
      "ci": [
-      2.0,
+      -0.83,
       5.0
      ],
-     "n": 5
+     "n": 6
     },
     "societe": null,
     "europe": null,
@@ -5013,7 +5373,7 @@
    },
    "parti_couches": null,
    "verification_bilan": {
-    "source_lue": 6,
+    "source_lue": 9,
     "extrait_recherche": 0,
     "non_verifiee": 0
    },
