@@ -20,7 +20,7 @@
  },
  "partis": {
   "lfi": {
-   "x": -6.54,
+   "x": -6.55,
    "annee": 2026,
    "mesure": true,
    "couleur": "#BE0000",
@@ -30,7 +30,7 @@
    "anciens_noms": []
   },
   "gdr": {
-   "x": -5.02,
+   "x": -5.03,
    "annee": 2026,
    "mesure": true,
    "couleur": "#8B0000",
@@ -40,7 +40,7 @@
    "anciens_noms": []
   },
   "ps": {
-   "x": -5.43,
+   "x": -5.42,
    "annee": 2026,
    "mesure": true,
    "couleur": "#E91E8C",
@@ -50,7 +50,7 @@
    "anciens_noms": []
   },
   "eelv": {
-   "x": -6.58,
+   "x": -6.59,
    "annee": 2026,
    "mesure": true,
    "couleur": "#00A550",
@@ -62,7 +62,7 @@
    ]
   },
   "liot": {
-   "x": 0.93,
+   "x": 0.94,
    "annee": 2026,
    "mesure": true,
    "couleur": "#78909C",
@@ -72,7 +72,7 @@
    "anciens_noms": []
   },
   "modem": {
-   "x": 1.8,
+   "x": 1.81,
    "annee": 2026,
    "mesure": true,
    "couleur": "#FF8C00",
@@ -82,7 +82,7 @@
    "anciens_noms": []
   },
   "renaissance": {
-   "x": 2.07,
+   "x": 2.08,
    "annee": 2026,
    "mesure": true,
    "couleur": "#FF6D00",
@@ -94,7 +94,7 @@
    ]
   },
   "horizons": {
-   "x": 2.85,
+   "x": 2.86,
    "annee": 2026,
    "mesure": true,
    "couleur": "#0288D1",
@@ -104,7 +104,7 @@
    "anciens_noms": []
   },
   "lr": {
-   "x": 5.64,
+   "x": 5.62,
    "annee": 2026,
    "mesure": true,
    "couleur": "#1565C0",

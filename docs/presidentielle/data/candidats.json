@@ -2,7 +2,7 @@
  "meta": {
   "genere_le": "2026-12-28",
   "donnees_au": "2026-12-28",
-  "scores_partis_au": "2026-12-21",
+  "scores_partis_au": "2026-12-28",
   "axes": [
    "economie",
    "societe",
@@ -927,31 +927,31 @@
     "famille": "centre",
     "votes": {
      "general": {
-      "score": 2.07,
+      "score": 2.08,
       "ci": [
-       2.01,
-       2.14
+       2.0,
+       2.16
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
       "score": -0.78,
       "ci": [
-       -0.85,
-       -0.71
+       -0.86,
+       -0.7
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
       "score": 2.89,
       "ci": [
-       2.84,
-       2.94
+       2.83,
+       2.95
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -2949,31 +2949,31 @@
     "famille": "gauche_radicale",
     "votes": {
      "general": {
-      "score": -6.54,
+      "score": -6.55,
       "ci": [
-       -6.61,
-       -6.49
+       -6.62,
+       -6.48
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
-      "score": -5.42,
+      "score": -5.41,
       "ci": [
        -5.47,
-       -5.36
+       -5.34
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
-      "score": -7.07,
+      "score": -7.08,
       "ci": [
-       -7.13,
-       -7.0
+       -7.15,
+       -7.01
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -3694,29 +3694,29 @@
      "general": {
       "score": 7.38,
       "ci": [
-       7.31,
-       7.44
+       7.32,
+       7.45
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
-      "score": 7.06,
+      "score": 7.07,
       "ci": [
-       6.99,
-       7.11
+       7.01,
+       7.12
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
-      "score": 2.89,
+      "score": 2.88,
       "ci": [
-       2.83,
-       2.95
+       2.82,
+       2.94
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -4306,31 +4306,31 @@
     "famille": "centre_droit",
     "votes": {
      "general": {
-      "score": 2.85,
+      "score": 2.86,
       "ci": [
-       2.78,
-       2.93
+       2.77,
+       2.94
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
-      "score": 0.19,
+      "score": 0.2,
       "ci": [
        0.11,
-       0.26
+       0.29
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
       "score": 3.11,
       "ci": [
        3.05,
-       3.16
+       3.15
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -7719,31 +7719,31 @@
     "famille": "gauche",
     "votes": {
      "general": {
-      "score": -5.43,
+      "score": -5.42,
       "ci": [
-       -5.5,
+       -5.48,
        -5.34
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
-      "score": -5.16,
+      "score": -5.15,
       "ci": [
        -5.22,
-       -5.09
+       -5.1
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
-      "score": -5.36,
+      "score": -5.33,
       "ci": [
-       -5.44,
-       -5.27
+       -5.42,
+       -5.24
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -8434,31 +8434,31 @@
     "famille": "droite",
     "votes": {
      "general": {
-      "score": 5.64,
+      "score": 5.62,
       "ci": [
-       5.54,
-       5.76
+       5.52,
+       5.72
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
-      "score": 3.81,
+      "score": 3.78,
       "ci": [
-       3.68,
-       3.96
+       3.64,
+       3.91
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
-      "score": 3.74,
+      "score": 3.73,
       "ci": [
-       3.67,
-       3.8
+       3.66,
+       3.78
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -9003,13 +9003,13 @@
     "famille": "gauche_radicale",
     "votes": {
      "general": {
-      "score": -5.02,
+      "score": -5.03,
       "ci": [
-       -5.13,
-       -4.91
+       -5.14,
+       -4.93
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
       "score": -4.64,
@@ -9018,16 +9018,16 @@
        -4.57
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
-      "score": -5.25,
+      "score": -5.26,
       "ci": [
        -5.37,
-       -5.13
+       -5.15
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -9369,29 +9369,29 @@
      "general": {
       "score": 7.38,
       "ci": [
-       7.31,
-       7.44
+       7.32,
+       7.45
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
-      "score": 7.06,
+      "score": 7.07,
       "ci": [
-       6.99,
-       7.11
+       7.01,
+       7.12
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
-      "score": 2.89,
+      "score": 2.88,
       "ci": [
-       2.83,
-       2.95
+       2.82,
+       2.94
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -9779,31 +9779,31 @@
     "famille": "droite",
     "votes": {
      "general": {
-      "score": 5.64,
+      "score": 5.62,
       "ci": [
-       5.54,
-       5.76
+       5.52,
+       5.72
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
-      "score": 3.81,
+      "score": 3.78,
       "ci": [
-       3.68,
-       3.96
+       3.64,
+       3.91
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
-      "score": 3.74,
+      "score": 3.73,
       "ci": [
-       3.67,
-       3.8
+       3.66,
+       3.78
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -10148,31 +10148,31 @@
     "famille": "gauche",
     "votes": {
      "general": {
-      "score": -5.43,
+      "score": -5.42,
       "ci": [
-       -5.5,
+       -5.48,
        -5.34
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
-      "score": -5.16,
+      "score": -5.15,
       "ci": [
        -5.22,
-       -5.09
+       -5.1
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
-      "score": -5.36,
+      "score": -5.33,
       "ci": [
-       -5.44,
-       -5.27
+       -5.42,
+       -5.24
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -10841,31 +10841,31 @@
     "famille": "gauche",
     "votes": {
      "general": {
-      "score": -6.58,
+      "score": -6.59,
       "ci": [
-       -6.63,
+       -6.64,
        -6.53
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
       "score": -5.67,
       "ci": [
-       -5.71,
-       -5.62
+       -5.72,
+       -5.61
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
-      "score": -6.83,
+      "score": -6.84,
       "ci": [
        -6.89,
-       -6.77
+       -6.78
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
@@ -10978,31 +10978,31 @@
     "famille": "droite",
     "votes": {
      "general": {
-      "score": 5.64,
+      "score": 5.62,
       "ci": [
-       5.54,
-       5.76
+       5.52,
+       5.72
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "societe": {
-      "score": 3.81,
+      "score": 3.78,
       "ci": [
-       3.68,
-       3.96
+       3.64,
+       3.91
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      },
      "economie": {
-      "score": 3.74,
+      "score": 3.73,
       "ci": [
-       3.67,
-       3.8
+       3.66,
+       3.78
       ],
       "annee": 2026,
-      "n_scrutins": 5478
+      "n_scrutins": 5559
      }
     },
     "experts": {
