@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere_le": "2026-12-22",
-  "donnees_au": "2026-12-18",
+  "genere_le": "2026-12-28",
+  "donnees_au": "2026-12-28",
   "scores_partis_au": "2026-12-21",
   "axes": [
    "economie",
@@ -11,8 +11,8 @@
    "institutions"
   ],
   "min_mesures": 3,
-  "n_candidats": 26,
-  "n_mesures": 303,
+  "n_candidats": 28,
+  "n_mesures": 316,
   "n_non_comptees": 22,
   "medias_prudence": [
    "BFMTV",
@@ -4620,6 +4620,401 @@
    "verification_bilan": {
     "source_lue": 8,
     "extrait_recherche": 1,
+    "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
+   },
+   "racisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
+   }
+  },
+  {
+   "slug": "natacha-polony",
+   "nom": "Natacha Polony",
+   "parti": "Nous sommes la France",
+   "parti_court": "NSLF",
+   "groupe_an": null,
+   "famille": "divers",
+   "statut": "declare",
+   "statut_date": "2026-10-14",
+   "statut_source": {
+    "url": "https://www.franceinfo.fr/politique/natacha-polony/",
+    "titre": "Natacha Polony (NSLF) - Candidate à l'élection présidentielle 2027",
+    "editeur": "franceinfo"
+   },
+   "statut_note": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne, candidate depuis le 14 octobre 2026 (annonce sur France Inter) avec son mouvement Nous sommes la France ; se dit de la « gauche républicaine » et du « gaullisme social », classée « divers » par franceinfo. Soutenue par Jean-Pierre Chevènement et République souveraine. Elle revendiquait 320 promesses de parrainage le 17 décembre 2026 (franceinfo). Positions tirées de la presse, son site de campagne n'ayant pas pu être lu.",
+   "programme_officiel": null,
+   "maj": "2026-12-28",
+   "mesures": [
+    {
+     "id": "natacha-polony-economie-01",
+     "axe": "economie",
+     "theme": "Industrie",
+     "resume": "« New Deal productif » : fonds souverain de 400 milliards d'euros financé par l'épargne des Français, avec l'objectif d'un million d'emplois industriels d'ici 2037.",
+     "citation": "Je propose un véritable New Deal productif français, un fonds souverain de 400 milliards d'euros financé par l'épargne des Français, avec un objectif : créer un million d'emplois industriels d'ici 2037.",
+     "direction": -1,
+     "justification": "Investissement public piloté par l'État dans l'industrie, sans nationalisation ni hausse d'impôt annoncée : sens du pôle interventionniste sans rupture.",
+     "source": {
+      "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html",
+      "titre": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+      "editeur": "franceinfo",
+      "type": "declaration",
+      "date": "2026-12-12"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-02",
+     "axe": "economie",
+     "theme": "Fiscalité",
+     "resume": "Élargir l'assiette de la CSG en y basculant une part des cotisations, pour que le capital et les retraités les plus aisés contribuent autant que les travailleurs.",
+     "citation": "Une mesure : l'élargissement de l'assiette de la CSG, la bascule d'une part des cotisations vers la CSG pour que le capital participe, pour que les retraités les plus favorisés participent autant que les travailleurs.",
+     "direction": -1,
+     "justification": "Transfert de prélèvements du travail vers le capital et les hauts revenus de remplacement : redistribution sans hausse globale annoncée.",
+     "source": {
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-samedi-12-decembre-2026_8299308.html",
+      "titre": "\"Nous avons dépassé les 300 promesses de parrainage\", annonce Natacha Polony",
+      "editeur": "franceinfo",
+      "type": "declaration",
+      "date": "2026-12-12"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-economie-03",
+     "axe": "economie",
+     "theme": "Éducation",
+     "resume": "Hausse de 20 à 30 % de la rémunération des enseignants.",
+     "citation": "propose notamment une hausse de 20 à 30% de la rémunération des enseignants",
+     "direction": -1,
+     "justification": "Hausse de dépense publique de personnel : sens du pôle interventionniste.",
+     "source": {
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "titre": "PORTRAITS. Présidentielle 2027 : qui sont les 37 candidats déjà déclarés ? Découvrez la liste actualisée",
+      "editeur": "franceinfo",
+      "type": "presse",
+      "date": null
+     },
+     "verification": "source_lue",
+     "note_verification": "Portrait franceinfo des candidats déclarés, mis à jour en continu (date de la page non indiquée).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-europe-01",
+     "axe": "europe",
+     "theme": "Commande publique",
+     "resume": "Décréter un « état d'urgence de la production » avec une priorité nationale dans la commande publique.",
+     "citation": "a évoqué lundi sur RTL l'idée de \"décréter un état d'urgence de la production\" pour redresser le déficit commercial français, en mettant notamment en place une priorité nationale dans la commande publique.",
+     "direction": -1,
+     "justification": "Préférence nationale dans les marchés publics, contraire au principe de non-discrimination du marché intérieur : inflexion souverainiste.",
+     "source": {
+      "url": "https://www.franceinfo.fr/politique/la-journaliste-natacha-polony-se-lance-en-politique-pour-perturber-l-entre-soi_8170427.html",
+      "titre": "La journaliste Natacha Polony se lance en politique pour \"perturber l'entre-soi\"",
+      "editeur": "franceinfo",
+      "type": "declaration",
+      "date": "2026-08-31"
+     },
+     "verification": "source_lue",
+     "note_verification": "Propos tenus le 31 août 2026, avant sa déclaration de candidature.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-europe-02",
+     "axe": "europe",
+     "theme": "Ukraine",
+     "resume": "Refus de « l'escalade militaire avec la Russie » et appel à des discussions avec Vladimir Poutine pour mettre fin à la guerre en Ukraine.",
+     "citation": "Natacha Polony a également dit \"refuser l'escalade militaire avec la Russie\" et plaidé pour que des discussions soient menées avec Vladimir Poutine pour mettre fin au conflit en Ukraine.",
+     "direction": 0,
+     "justification": "Position de politique étrangère sans proposition sur l'intégration européenne : direction 0.",
+     "source": {
+      "url": "https://www.franceinfo.fr/elections/presidentielle/jean-pierre-chevenement-apporte-son-soutien-a-natacha-polony-pour-l-election-presidentielle_8262794.html",
+      "titre": "Jean-Pierre Chevènement apporte son soutien à Natacha Polony pour l'élection présidentielle",
+      "editeur": "franceinfo",
+      "type": "declaration",
+      "date": "2026-11-01"
+     },
+     "verification": "source_lue",
+     "note_verification": "Propos tenus au Grand Jury (RTL, Public Sénat, Ouest-France, M6) le 1er novembre 2026.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-societe-01",
+     "axe": "societe",
+     "theme": "Immigration",
+     "resume": "Contrôle des flux migratoires (« choisir qui a vocation à venir sur le territoire »), présenté comme compatible avec l'universalisme et distinct de « l'identitarisme ».",
+     "citation": "Il y a une demande majoritaire à la fois d’universalisme français et de contrôle des flux migratoires, c’est-à-dire l’idée qu’il faut choisir qui a vocation à venir sur le territoire, mais certainement pas une demande majoritaire d’identitarisme.",
+     "direction": 1,
+     "justification": "Restriction choisie de l'immigration sans mesure chiffrée ni préférence nationale : inflexion vers le pôle de l'ordre.",
+     "source": {
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/la-montee-du-rassemblement-national-est-un-symptome-de-la-destruction-progressive-de-notre-democratie-estime-natacha-polony-candidate-a-l-election-presidentielle_8253430.html",
+      "titre": "\"La montée du Rassemblement national est un symptôme de la destruction progressive de notre démocratie\" : estime Natacha Polony, candidate à l'élection présidentielle",
+      "editeur": "franceinfo",
+      "type": "declaration",
+      "date": "2026-10-25"
+     },
+     "verification": "source_lue",
+     "note_verification": "La candidate décrit une « demande majoritaire » des Français qu'elle entend satisfaire ; aucune mesure précise sur la page.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "natacha-polony-societe-02",
+     "axe": "societe",
+     "theme": "École",
+     "resume": "Supprimer le baccalauréat et le remplacer par des certifications par matière tout au long de la scolarité.",
+     "citation": "Natacha Polony aimerait le remplacer par des certifications sur toute la scolarité.",
+     "direction": 0,
+     "justification": "Réforme scolaire sans orientation sur l'axe libertaire-autoritaire : direction 0.",
+     "source": {
+      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/elle-supprime-le-bac-si-elle-est-presidente_8335476.html",
+      "titre": "Elle supprime le bac si elle est présidente",
+      "editeur": "franceinfo",
+      "type": "presse",
+      "date": "2026-12-17"
+     },
+     "verification": "source_lue",
+     "note_verification": "Expliqué sur le plateau de franceinfo le 17 décembre 2026.",
+     "prudence": null,
+     "comptee": true
+    }
+   ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-28",
+    "entrees": []
+   },
+   "scores": {
+    "economie": {
+     "score": -5.0,
+     "ci": [
+      -5.0,
+      -5.0
+     ],
+     "n": 3
+    },
+    "societe": null,
+    "europe": null,
+    "ecologie": null,
+    "institutions": null,
+    "general": null
+   },
+   "parti_couches": null,
+   "verification_bilan": {
+    "source_lue": 7,
+    "extrait_recherche": 0,
+    "non_verifiee": 0
+   },
+   "antisemitisme_bilan": {
+    "engagement": 0,
+    "condamnation": 0,
+    "procedure": 0,
+    "decision_favorable": 0,
+    "sanction": 0,
+    "propos_mis_en_cause": 0,
+    "entourage": 0,
+    "engagements": {
+     "acte": 0,
+     "promesse": 0,
+     "presence": 0,
+     "contestes": 0
+    }
+   },
+   "racisme_bilan": null
+  },
+  {
+   "slug": "teddy-riner",
+   "nom": "Teddy Riner",
+   "parti": "Sans étiquette (slogan « La France qu'on veut »)",
+   "parti_court": "SE",
+   "groupe_an": null,
+   "famille": "divers",
+   "statut": "declare",
+   "statut_date": "2026-11-09",
+   "statut_source": {
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats",
+    "titre": "Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l’Élysée, au milieu d’une multitude de candidats",
+    "editeur": "Public Sénat"
+   },
+   "statut_note": "Judoka, candidat depuis le 9 novembre 2026 (vidéo et entretien au Parisien), se dit « ni de droite, ni de gauche » ; classé « divers » par franceinfo. Il a démenti le 2 décembre 2026 toute intention de retrait (franceinfo) et revendiquait « la centaine » de promesses de parrainage le 25 novembre (LCP). Aucun programme publié : positions tirées de la presse, premier meeting le 26 décembre 2026 en Guadeloupe.",
+   "programme_officiel": null,
+   "maj": "2026-12-28",
+   "mesures": [
+    {
+     "id": "teddy-riner-economie-01",
+     "axe": "economie",
+     "theme": "Salaires et cotisations",
+     "resume": "Réduire l'écart entre salaire brut et salaire net et alléger les « charges » sur le travail.",
+     "citation": "Sur la question des salaires, Teddy Riner propose de réduire l'écart entre le salaire net et le salaire brut.",
+     "direction": 1,
+     "justification": "Baisse des prélèvements sur le travail : sens du pôle libéral, sans chiffrage ni rupture annoncée.",
+     "source": {
+      "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+      "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+      "editeur": "LCP",
+      "type": "declaration",
+      "date": "2026-11-10"
+     },
+     "verification": "source_lue",
+     "note_verification": "Propos tenus au Parisien le 9 novembre 2026, rapportés par LCP ; aucun chiffrage.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-economie-02",
+     "axe": "economie",
+     "theme": "Temps de travail",
+     "resume": "Assouplir les 35 heures sans les supprimer, pour permettre à ceux qui le veulent de travailler plus pour gagner plus.",
+     "citation": "Le médaillé olympique propose de \"sortir du carcan figé des 35 heures, mais sans le remettre en question\".",
+     "direction": 1,
+     "justification": "Assouplissement de la durée légale sans la supprimer : inflexion libérale.",
+     "source": {
+      "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+      "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+      "editeur": "LCP",
+      "type": "declaration",
+      "date": "2026-11-10"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-economie-03",
+     "axe": "economie",
+     "theme": "Retraites",
+     "resume": "Réformer les retraites en gardant le système par répartition, sans exclure « une part de capitalisation ».",
+     "citation": "Le judoka promet de garder le \"système solidaire par répartition\", même s'il n'écarte pas la possibilité de recourir à \"une part de capitalisation\"",
+     "direction": 1,
+     "justification": "Capitalisation envisagée en complément de la répartition : sens du pôle libéral, sans rupture.",
+     "source": {
+      "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+      "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+      "editeur": "LCP",
+      "type": "declaration",
+      "date": "2026-11-10"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-economie-04",
+     "axe": "economie",
+     "theme": "Finances publiques",
+     "resume": "Réduire la dette en dépensant moins et en réorientant la dépense publique.",
+     "citation": "Le champion olympique estime que l'on doit \"savoir dépenser moins et réinjecter mieux\"",
+     "direction": 1,
+     "justification": "Baisse de la dépense publique sans montant ni périmètre précisés : inflexion libérale.",
+     "source": {
+      "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+      "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?",
+      "editeur": "LCP",
+      "type": "declaration",
+      "date": "2026-11-10"
+     },
+     "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-economie-05",
+     "axe": "economie",
+     "theme": "Eau en Guadeloupe",
+     "resume": "Grand plan de l'eau sur cinq ans dès le début du quinquennat, en partenariat public-privé avec maîtrise publique conservée.",
+     "citation": "En cas d’élection, Teddy Riner s’engage à lancer, dès le début de son quinquennat, un grand plan de l’eau sur cinq ans, reposant sur un partenariat public-privé.",
+     "direction": 0,
+     "justification": "Investissement public confié en partie au privé, maîtrise publique conservée : mesure ambivalente sur l'axe.",
+     "source": {
+      "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
+      "titre": "Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l’eau sa priorité pour le territoire",
+      "editeur": "Outre-mer La 1ère (franceinfo)",
+      "type": "declaration",
+      "date": "2026-12-26"
+     },
+     "verification": "source_lue",
+     "note_verification": "Annoncé à son meeting des Abymes (Guadeloupe) ; la page relève que le financement n'est pas détaillé.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "teddy-riner-europe-01",
+     "axe": "europe",
+     "theme": "Ukraine",
+     "resume": "A suggéré de couper l'aide financière à l'Ukraine (« pas notre guerre »), avant de nuancer au JT de France 2 en réclamant de la « transparence financière » sur cette aide.",
+     "citation": "Teddy Riner ne cesse d'être renvoyé à ses propos de la semaine dernière, quand il a suggéré de couper l'aide financière à Kiev car ce ne serait \"pas notre guerre\".",
+     "direction": 0,
+     "justification": "Position de politique étrangère nationale, rectifiée par le candidat, sans portée sur l'intégration européenne : direction 0.",
+     "source": {
+      "url": "https://la1ere.franceinfo.fr/guadeloupe/departs-couacs-et-polemiques-la-campagne-de-teddy-riner-prend-l-eau-1763438.html",
+      "titre": "Départs, couacs et polémiques : la campagne de Teddy Riner prend l'eau",
+      "editeur": "Outre-mer La 1ère (AFP)",
+      "type": "presse",
+      "date": "2026-12-01"
+     },
+     "verification": "source_lue",
+     "note_verification": "Sur la même page : « Je ne dis pas que mon pays, la France que j'aime, n'est pas un pays qui va aider l'Ukraine » (France 2, 29 novembre 2026).",
+     "prudence": null,
+     "comptee": true
+    }
+   ],
+   "antisemitisme": {
+    "verifie_le": "2026-12-28",
+    "entrees": []
+   },
+   "racisme": {
+    "verifie_le": "2026-12-28",
+    "entrees": []
+   },
+   "scores": {
+    "economie": {
+     "score": 4.0,
+     "ci": [
+      2.0,
+      5.0
+     ],
+     "n": 5
+    },
+    "societe": null,
+    "europe": null,
+    "ecologie": null,
+    "institutions": null,
+    "general": null
+   },
+   "parti_couches": null,
+   "verification_bilan": {
+    "source_lue": 6,
+    "extrait_recherche": 0,
     "non_verifiee": 0
    },
    "antisemitisme_bilan": {
