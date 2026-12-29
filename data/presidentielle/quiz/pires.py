@@ -208,4 +208,13 @@ C3 = [
   preuve_reaction=["Ibuka France", "avait été relaxée", "Une décision confirmée en appel"],
   source=dict(url="https://actualitte.com/article/119674/droit-justice/genocide-rwandais-un-auteur-accuse-de-revisionnisme",
    titre="Génocide rwandais : un auteur accusé de révisionnisme", editeur="ActuaLitté", type="presse", date="2024-10-07")),
+ dict(slug="francis-lalanne", verifie_le="2026-12-29", fichier="l_armee.html",
+  texte="J'appelle les plus hauts dignitaires de l'armée française à venir au secours du peuple et à faire cesser le trouble social et politique dont souffrent depuis trop longtemps la Nation.",
+  preuve=["J'appelle les plus hauts dignitaires de l'armée française à venir au secours du peuple et à faire cesser le trouble social et politique dont souffrent depuis trop longtemps la Nation"],
+  date="2021-01-22", annee="2021", accord=None, cadre="Tribune",
+  contexte="Tribune intitulée « J'appelle », publiée sur le site France Soir pendant la crise du Covid. Il y demande à l'armée de « mettre l'Etat hors d'état de nuire » et réclame la « destitution » d'Emmanuel Macron.",
+  reaction="Le parquet de Paris ouvre une enquête pour « provocation à la commission d'atteintes aux intérêts fondamentaux de la Nation » ; il est entendu par la police. La source ne dit pas la suite donnée à l'enquête.",
+  preuve_reaction=["provocation à la commission d'atteintes aux intérêts fondamentaux de la Nation", "a été entendu le 5 février"],
+  source=dict(url="https://www.franceinfo.fr/sante/maladie/coronavirus/francis-lalanne-vise-par-une-enquete-pour-provocation-a-la-commission-d-atteintes-aux-interets-fondamentaux-de-la-nation_4307217.html",
+   titre="Francis Lalanne visé par une enquête pour « provocation à la commission d'atteintes aux intérêts fondamentaux de la Nation »", editeur="franceinfo", type="presse", date="2021-02-22")),
 ]

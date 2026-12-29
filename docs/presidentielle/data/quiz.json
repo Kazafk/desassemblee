@@ -1,8 +1,9 @@
 {
  "meta": {
   "genere_le": "2026-12-29",
-  "n_citations": 65,
-  "n_candidats": 23,
+  "n_citations": 69,
+  "n_candidats": 25,
+  "principaux": "Candidats soutenus par un parti qui a un groupe à l'Assemblée nationale (champ groupe_an des fiches).",
   "regle": "Par candidat en lice : une citation sérieuse, une petite phrase et, quand elle existe, « la pire » (réaction documentée la plus forte) ; chaque texte lu mot pour mot dans la page source le 2026-12-21."
  },
  "candidats": [
@@ -12,7 +13,9 @@
    "parti_court": "LO",
    "famille": "gauche_radicale",
    "statut": "declare",
-   "genre": "f"
+   "genre": "f",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "francois-asselineau",
@@ -20,7 +23,9 @@
    "parti_court": "UPR",
    "famille": "divers",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "gabriel-attal",
@@ -28,7 +33,9 @@
    "parti_court": "RE",
    "famille": "centre",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": true,
+   "fiche": true
   },
   {
    "slug": "olivier-becht",
@@ -36,7 +43,9 @@
    "parti_court": "SE",
    "famille": "centre",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "nicolas-dupont-aignan",
@@ -44,7 +53,9 @@
    "parti_court": "DLF",
    "famille": "divers",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "anasse-kazib",
@@ -52,7 +63,9 @@
    "parti_court": "RP",
    "famille": "gauche_radicale",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "david-lisnard",
@@ -60,7 +73,9 @@
    "parti_court": "NE",
    "famille": "droite",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "jean-luc-melenchon",
@@ -68,7 +83,9 @@
    "parti_court": "LFI",
    "famille": "gauche_radicale",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": true,
+   "fiche": true
   },
   {
    "slug": "marine-le-pen",
@@ -76,7 +93,9 @@
    "parti_court": "RN",
    "famille": "droite_radicale",
    "statut": "declare",
-   "genre": "f"
+   "genre": "f",
+   "principal": true,
+   "fiche": true
   },
   {
    "slug": "edouard-philippe",
@@ -84,7 +103,9 @@
    "parti_court": "HOR",
    "famille": "centre",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": true,
+   "fiche": true
   },
   {
    "slug": "florian-philippot",
@@ -92,7 +113,9 @@
    "parti_court": "LP",
    "famille": "divers",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "natacha-polony",
@@ -100,7 +123,9 @@
    "parti_court": "NSLF",
    "famille": "divers",
    "statut": "declare",
-   "genre": "f"
+   "genre": "f",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "teddy-riner",
@@ -108,7 +133,9 @@
    "parti_court": "SE",
    "famille": "divers",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "dominique-de-villepin",
@@ -116,7 +143,9 @@
    "parti_court": "LFH",
    "famille": "divers",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "eric-zemmour",
@@ -124,7 +153,9 @@
    "parti_court": "REC",
    "famille": "droite_radicale",
    "statut": "declare",
-   "genre": "m"
+   "genre": "m",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "delphine-batho",
@@ -132,7 +163,9 @@
    "parti_court": "GE",
    "famille": "gauche",
    "statut": "investi",
-   "genre": "f"
+   "genre": "f",
+   "principal": false,
+   "fiche": true
   },
   {
    "slug": "raphael-glucksmann",
@@ -140,7 +173,9 @@
    "parti_court": "PP-PS",
    "famille": "gauche",
    "statut": "investi",
-   "genre": "m"
+   "genre": "m",
+   "principal": true,
+   "fiche": true
   },
   {
    "slug": "bruno-retailleau",
@@ -148,7 +183,9 @@
    "parti_court": "LR",
    "famille": "droite",
    "statut": "investi",
-   "genre": "m"
+   "genre": "m",
+   "principal": true,
+   "fiche": true
   },
   {
    "slug": "fabien-roussel",
@@ -156,7 +193,9 @@
    "parti_court": "PCF",
    "famille": "gauche_radicale",
    "statut": "investi",
-   "genre": "m"
+   "genre": "m",
+   "principal": true,
+   "fiche": true
   },
   {
    "slug": "jordan-bardella",
@@ -164,7 +203,9 @@
    "parti_court": "RN",
    "famille": "droite_radicale",
    "statut": "pressenti",
-   "genre": "m"
+   "genre": "m",
+   "principal": true,
+   "fiche": true
   },
   {
    "slug": "xavier-bertrand",
@@ -172,7 +213,9 @@
    "parti_court": "NF",
    "famille": "droite",
    "statut": "pressenti",
-   "genre": "m"
+   "genre": "m",
+   "principal": true,
+   "fiche": true
   },
   {
    "slug": "francois-hollande",
@@ -180,7 +223,9 @@
    "parti_court": "PS",
    "famille": "gauche",
    "statut": "pressenti",
-   "genre": "m"
+   "genre": "m",
+   "principal": true,
+   "fiche": true
   },
   {
    "slug": "jean-lassalle",
@@ -188,7 +233,29 @@
    "parti_court": "RES",
    "famille": "divers",
    "statut": "pressenti",
-   "genre": "m"
+   "genre": "m",
+   "principal": false,
+   "fiche": true
+  },
+  {
+   "slug": "francis-lalanne",
+   "nom": "Francis Lalanne",
+   "parti_court": "France Libre",
+   "famille": "divers",
+   "statut": "declare",
+   "genre": "m",
+   "principal": false,
+   "fiche": false
+  },
+  {
+   "slug": "sylvain-durif",
+   "nom": "Sylvain Durif",
+   "parti_court": "SE",
+   "famille": "divers",
+   "statut": "declare",
+   "genre": "m",
+   "principal": false,
+   "fiche": false
   }
  ],
  "citations": [
@@ -650,6 +717,26 @@
    },
    "ton": "serieux",
    "id": "natacha-polony-q01",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "francis-lalanne",
+   "texte": "Je pense qu'il n'y a pas plus intelligent que le peuple, parce qu'un individu est moins intelligent que cent personnes.",
+   "date": "2026-10-28",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Meeting",
+   "contexte": "Au Coteau (Loire), devant une centaine de personnes, pour défendre une démocratie plus directe. Il propose « de sortir de la République pour créer la première démocratie de l'Histoire du monde ».",
+   "source": {
+    "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/loire/presidentielle-2027-on-propose-de-creer-la-premiere-democratie-au-monde-francis-lalanne-tente-de-se-frayer-une-place-dans-le-debat-public-3440997.html",
+    "titre": "Présidentielle 2027 : « On propose de créer la première démocratie au monde », Francis Lalanne tente de se frayer une place dans le débat public",
+    "editeur": "France 3 Auvergne-Rhône-Alpes",
+    "type": "presse",
+    "date": "2026-10-29"
+   },
+   "ton": "serieux",
+   "id": "francis-lalanne-q01",
    "verification": "source_lue",
    "verifie_le": "2026-12-29"
   },
@@ -1126,6 +1213,47 @@
    "verifie_le": "2026-12-29"
   },
   {
+   "slug": "francis-lalanne",
+   "texte": "Désolé d'être le chien dans le jeu de quilles.",
+   "date": "2026-10-28",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Meeting",
+   "contexte": "Au Coteau (Loire), où il se dépeint en bouc émissaire des politiques « classiques ». Le même soir, il traite le gouvernement de « centre mou » « corrompu, globaliste, sataniste ».",
+   "source": {
+    "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/loire/presidentielle-2027-on-propose-de-creer-la-premiere-democratie-au-monde-francis-lalanne-tente-de-se-frayer-une-place-dans-le-debat-public-3440997.html",
+    "titre": "Présidentielle 2027 : « On propose de créer la première démocratie au monde », Francis Lalanne tente de se frayer une place dans le débat public",
+    "editeur": "France 3 Auvergne-Rhône-Alpes",
+    "type": "presse",
+    "date": "2026-10-29"
+   },
+   "ton": "croustillant",
+   "id": "francis-lalanne-q02",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "sylvain-durif",
+   "texte": "[…] le Grand monarque, le Christ cosmique, le roi et le pape Pierre.",
+   "date": null,
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Vidéo d'annonce de candidature",
+   "contexte": "C'est ainsi qu'il se présente dans la vidéo, publiée fin août 2026, où il annonce sa candidature. Il veut instaurer une monarchie absolue de droit divin. Connu depuis la « fin du monde » annoncée à Bugarach (Aude) en 2012, il avait obtenu sept voix aux municipales de 2014.",
+   "note": "Seule phrase de lui que rapportent les sources lisibles : il n'a ni phrase sérieuse ni « pire » dans le jeu.",
+   "source": {
+    "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+    "titre": "PORTRAITS. Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+    "editeur": "franceinfo",
+    "type": "presse",
+    "date": "2026-12-18"
+   },
+   "ton": "croustillant",
+   "id": "sylvain-durif-q02",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
    "slug": "nathalie-arthaud",
    "texte": "Il ne faut pas compter sur moi pour condamner, y compris ceux qui ont profité de la journée du 17 pour aller récupérer des pulls.",
    "date": null,
@@ -1546,6 +1674,27 @@
    },
    "ton": "pire",
    "id": "natacha-polony-q03",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "francis-lalanne",
+   "texte": "J'appelle les plus hauts dignitaires de l'armée française à venir au secours du peuple et à faire cesser le trouble social et politique dont souffrent depuis trop longtemps la Nation.",
+   "date": "2021-01-22",
+   "annee": "2021",
+   "accord": null,
+   "cadre": "Tribune",
+   "contexte": "Tribune intitulée « J'appelle », publiée sur le site France Soir pendant la crise du Covid. Il y demande à l'armée de « mettre l'Etat hors d'état de nuire » et réclame la « destitution » d'Emmanuel Macron.",
+   "reaction": "Le parquet de Paris ouvre une enquête pour « provocation à la commission d'atteintes aux intérêts fondamentaux de la Nation » ; il est entendu par la police. La source ne dit pas la suite donnée à l'enquête.",
+   "source": {
+    "url": "https://www.franceinfo.fr/sante/maladie/coronavirus/francis-lalanne-vise-par-une-enquete-pour-provocation-a-la-commission-d-atteintes-aux-interets-fondamentaux-de-la-nation_4307217.html",
+    "titre": "Francis Lalanne visé par une enquête pour « provocation à la commission d'atteintes aux intérêts fondamentaux de la Nation »",
+    "editeur": "franceinfo",
+    "type": "presse",
+    "date": "2021-02-22"
+   },
+   "ton": "pire",
+   "id": "francis-lalanne-q03",
    "verification": "source_lue",
    "verifie_le": "2026-12-29"
   }

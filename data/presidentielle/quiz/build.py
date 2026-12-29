@@ -228,6 +228,13 @@ C = [
   contexte="Lors de son premier meeting de campagne, à Paris, où elle s'indigne de « la disparition du bien commun ». Elle se réclame de la « gauche républicaine » et du « gaullisme social ».",
   source=dict(url="https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html",
    titre="Présidentielle 2027 : « Je suis la candidate de cette civilisation à la française », lance Natacha Polony lors de son premier meeting de campagne", editeur="franceinfo", type="presse", date="2026-12-12")),
+ dict(slug="francis-lalanne", verifie_le="2026-12-29", fichier="l_loire.html",
+  texte="Je pense qu'il n'y a pas plus intelligent que le peuple, parce qu'un individu est moins intelligent que cent personnes.",
+  preuve=["je pense qu'il n'y a pas plus intelligent que le peuple, parce qu'un individu est moins intelligent que cent personnes"],
+  date="2026-10-28", annee="2026", accord=None, cadre="Meeting",
+  contexte="Au Coteau (Loire), devant une centaine de personnes, pour défendre une démocratie plus directe. Il propose « de sortir de la République pour créer la première démocratie de l'Histoire du monde ».",
+  source=dict(url="https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/loire/presidentielle-2027-on-propose-de-creer-la-premiere-democratie-au-monde-francis-lalanne-tente-de-se-frayer-une-place-dans-le-debat-public-3440997.html",
+   titre="Présidentielle 2027 : « On propose de créer la première démocratie au monde », Francis Lalanne tente de se frayer une place dans le débat public", editeur="France 3 Auvergne-Rhône-Alpes", type="presse", date="2026-10-29")),
 ]
 
 sys.path.insert(0, str(ICI))
@@ -240,6 +247,14 @@ C = C + C2 + C3
 
 ok = True
 cand = json.load(open(REPO / "docs/presidentielle/data/candidats.json"))["candidats"]
+# Candidats déclarés présents dans le jeu mais sans fiche sur le site (pas de programme relevé).
+HORS_FICHES = [
+ dict(slug="francis-lalanne", nom="Francis Lalanne", parti_court="France Libre", famille="divers", statut="declare", groupe_an=None, fiche=False,
+      statut_source="https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-chanteur-francis-lalanne-officiellement-candidat-premier-meeting-vendredi-a-paris_8153588.html"),
+ dict(slug="sylvain-durif", nom="Sylvain Durif", parti_court="SE", famille="divers", statut="declare", groupe_an=None, fiche=False,
+      statut_source="https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"),
+]
+cand = cand + HORS_FICHES
 info = {c["slug"]: c for c in cand}
 for e in C:
     t = norm(page_text(e["fichier"]))
@@ -256,9 +271,12 @@ actifs = [c for c in cand if c["statut"] != "retire"]
 genre_f = {"nathalie-arthaud", "marine-le-pen", "delphine-batho", "natacha-polony"}
 out = {
   "meta": {"genere_le": AUJOURDHUI, "n_citations": len(C), "n_candidats": len(actifs),
+           "principaux": "Candidats soutenus par un parti qui a un groupe à l'Assemblée nationale (champ groupe_an des fiches).",
            "regle": "Par candidat en lice : une citation sérieuse, une petite phrase et, quand elle existe, « la pire » (réaction documentée la plus forte) ; chaque texte lu mot pour mot dans la page source le 2026-12-21."},
   "candidats": [{"slug": c["slug"], "nom": c["nom"], "parti_court": c["parti_court"], "famille": c.get("famille") or "divers",
-                  "statut": c["statut"], "genre": "f" if c["slug"] in genre_f else "m"} for c in actifs],
+                  "statut": c["statut"], "genre": "f" if c["slug"] in genre_f else "m",
+                  # « Candidats principaux » : soutenus par un parti qui a un groupe à l'Assemblée nationale.
+                  "principal": bool(c.get("groupe_an")), "fiche": c.get("fiche", True)} for c in actifs],
   "citations": [],
 }
 for i, e in enumerate(C, 1):

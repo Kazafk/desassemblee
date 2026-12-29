@@ -52,7 +52,7 @@ blockquote{font:italic 400 clamp(1.45rem,3.3vw,2.15rem)/1.3 var(--serif);positio
 .reponse a{color:var(--acc)}
 .btn{display:inline-flex;align-items:center;min-height:44px;margin-top:1.2rem;font:600 1rem/1 var(--body);background:var(--ink);color:var(--bg);border:0;padding:.75rem 1.3rem;cursor:pointer}
 .btn.sec{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:.6rem}
-aside{border-top:3px solid var(--ink);padding-top:1rem}
+aside{border-top:3px solid var(--ink);padding-top:1rem;margin-top:1.6rem;max-width:70ch}
 aside h3{font:700 1.15rem/1.2 var(--serif);margin-bottom:.5rem}
 aside p,aside li{font-size:.95rem;color:var(--ink2)}
 aside ul{list-style:none;margin-top:.4rem}aside li{padding:.45rem 0;border-top:1px solid var(--rule2)}
@@ -74,6 +74,82 @@ td a{color:var(--acc)}
 footer{padding:2rem 0 3rem;color:var(--ink2);font-size:.9rem}footer a{color:inherit}
 @media(prefers-reduced-motion:reduce){.barre i{transition:none}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;font-weight:600}}
+
+/* ── Plateau façon jeu télé ── */
+#jouer{padding-top:1.6rem}
+.plateau{--p-bg:#0d0f16;--p-ink:#f5f1e8;--p-dim:#a9a49a;--or:#f2b544;--vert:#3ecf8e;--rouge:#ff5a4e;
+  position:relative;isolation:isolate;overflow:hidden;color:var(--p-ink);background:var(--p-bg);
+  border-radius:6px;padding:clamp(1.1rem,3vw,2.2rem);min-height:520px;
+  background-image:radial-gradient(ellipse 70% 55% at 50% -10%,rgba(242,181,68,.28),transparent 70%),radial-gradient(ellipse 60% 50% at 50% 115%,rgba(139,11,0,.55),transparent 70%)}
+.plateau::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.35;
+  background:repeating-conic-gradient(from 0deg at 50% -20%,rgba(255,255,255,.06) 0 6deg,transparent 6deg 18deg);animation:rayons 40s linear infinite}
+@keyframes rayons{to{transform:rotate(360deg)}}
+.plateau a{color:var(--or)}
+.hud{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem 1rem;font:500 13px/1.2 var(--mono);color:var(--p-dim);text-transform:uppercase;letter-spacing:.08em}
+.hud b{color:var(--p-ink);font-weight:500}
+.compteur{font:700 1.5rem/1 var(--mono);color:var(--or);letter-spacing:0;text-transform:none}
+.serie{color:var(--or)}
+.pastilles{display:flex;gap:5px;margin:.9rem 0 1.2rem}
+.pastilles i{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.14)}
+.pastilles i.ok{background:var(--vert)}.pastilles i.ko{background:var(--rouge)}.pastilles i.cour{background:var(--or);animation:pouls 1s ease-in-out infinite}
+@keyframes pouls{50%{opacity:.45}}
+.chrono{height:8px;border-radius:4px;background:rgba(255,255,255,.12);overflow:hidden;margin-bottom:1.3rem}
+.chrono i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--rouge),var(--or) 40%,var(--vert));transform-origin:left;transition:transform .2s linear}
+.chrono.urgent i{animation:pouls .45s ease-in-out infinite}
+.badge{display:inline-flex;align-items:center;gap:.4rem;font:700 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.12em;padding:.45rem .75rem;border-radius:999px;border:1px solid currentColor;margin-bottom:1rem}
+.badge.serieux{color:#9cc3ff}.badge.croustillant{color:var(--or)}.badge.pire{color:var(--rouge);box-shadow:0 0 18px rgba(255,90,78,.45)}
+.plateau blockquote{border:0;padding:0;font:italic 400 clamp(1.5rem,3.6vw,2.35rem)/1.28 var(--serif);color:var(--p-ink);text-wrap:balance;max-width:36ch}
+.plateau blockquote::before{content:"«\00a0";color:var(--or)}.plateau blockquote::after{content:"\00a0»";color:var(--or)}
+.entre{animation:entre .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes entre{from{opacity:0;transform:translateY(14px) scale(.98)}}
+.plateau .indice{color:var(--p-dim)}.plateau .indice button{color:var(--or)}
+.plateau .choix{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+@media(max-width:600px){.plateau .choix{grid-template-columns:minmax(0,1fr)}}
+.plateau .choix button{position:relative;min-height:60px;border-radius:999px;padding:.7rem 1.1rem .7rem 3.2rem;color:var(--p-ink);
+  background:linear-gradient(180deg,#1f2433,#141824);border:2px solid #3a4157;box-shadow:inset 0 1px 0 rgba(255,255,255,.08);
+  transition:transform .12s,border-color .15s,background .2s;animation:entre .45s both}
+.plateau .choix button:nth-child(2){animation-delay:.08s}.plateau .choix button:nth-child(3){animation-delay:.16s}.plateau .choix button:nth-child(4){animation-delay:.24s}
+.plateau .choix button::before{content:attr(data-l);position:absolute;left:.55rem;top:50%;translate:0 -50%;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;font:700 .95rem/1 var(--mono);color:#141824;background:var(--or)}
+.plateau .choix button small{color:var(--p-dim)}
+.plateau .choix button:hover:not(:disabled){border-color:var(--or);transform:translateY(-2px)}
+.plateau .choix button.verrou{background:linear-gradient(180deg,#f2b544,#c98a1a);color:#141824;border-color:#ffd58a;animation:verrou .35s steps(2) 3}
+.plateau .choix button.verrou small{color:#3b2a08}
+@keyframes verrou{50%{filter:brightness(1.35)}}
+.plateau .choix button.bon{background:linear-gradient(180deg,#2fb877,#1d8452);border-color:#8df0bf;color:#fff;text-decoration:none;animation:gagne .6s}
+.plateau .choix button.bon small{color:#e2fff0}
+.plateau .choix button.faux{background:linear-gradient(180deg,#d9443a,#9e231b);border-color:#ff9a92;color:#fff;text-decoration:none;animation:secoue .45s}
+.plateau .choix button.faux small{color:#ffe1de}
+.plateau .choix button.eteint{opacity:.38}
+@keyframes gagne{40%{transform:scale(1.05)}}
+@keyframes secoue{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.plateau .reponse{border-top:1px solid rgba(255,255,255,.14)}
+.plateau .verdict{font:900 clamp(1.6rem,4vw,2.4rem)/1.05 var(--serif);text-transform:uppercase;letter-spacing:.02em}
+.plateau .verdict.ok{color:var(--vert)}.plateau .verdict.ko{color:var(--rouge)}
+.gain{display:inline-block;margin-left:.6rem;font:700 1.1rem/1 var(--mono);color:var(--or);animation:monte .9s both}
+@keyframes monte{from{opacity:0;transform:translateY(10px)}}
+.plateau .meta{color:var(--p-dim)}.plateau .depuis{border-color:var(--or)}
+.plateau .btn{background:var(--or);color:#141824;border-radius:999px;font-weight:700}
+.plateau .btn.sec{background:transparent;color:var(--p-ink);border:1px solid rgba(255,255,255,.4)}
+.accueil{text-align:center;max-width:46rem;margin:0 auto;padding:1.5rem 0}
+.accueil h3{font:900 clamp(2.6rem,8vw,4.6rem)/.95 var(--serif);color:var(--p-ink);text-shadow:0 0 30px rgba(242,181,68,.35);margin:.4rem 0 .8rem}
+.accueil p{color:var(--p-dim);margin:.4rem auto;max-width:40rem}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.9rem;margin:1.6rem 0 1rem}
+.modes button{font:inherit;text-align:left;color:var(--p-ink);background:linear-gradient(180deg,#1f2433,#141824);border:2px solid #3a4157;border-radius:12px;padding:1rem 1.1rem;cursor:pointer;transition:transform .12s,border-color .15s}
+.modes button:hover{border-color:var(--or);transform:translateY(-2px)}
+.modes button b{display:block;font:700 1.25rem/1.15 var(--serif);margin-bottom:.25rem}
+.modes button span{display:block;font-size:.92rem;color:var(--p-dim)}
+.modes button:focus-visible,.plateau .choix button:focus-visible,.plateau .btn:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.option{display:inline-flex;align-items:center;gap:.5rem;color:var(--p-dim);font-size:.95rem;cursor:pointer;min-height:44px}
+.final{text-align:center}
+.final .score{font:900 clamp(3.4rem,11vw,6rem)/1 var(--mono);color:var(--or);text-shadow:0 0 34px rgba(242,181,68,.45)}
+.final .titre{font:700 1.6rem/1.2 var(--serif);margin:.5rem 0}
+.plateau .recap{text-align:left}.plateau .recap li{border-color:rgba(255,255,255,.12)}
+.plateau .recap .m.ok{color:var(--vert)}.plateau .recap .m.ko{color:var(--rouge)}
+.confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:2}
+.confetti i{position:absolute;top:-12px;width:8px;height:14px;animation:tombe 1.6s ease-in forwards}
+@keyframes tombe{to{transform:translateY(620px) rotate(540deg);opacity:0}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(prefers-reduced-motion:reduce){.plateau *,.plateau::before{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -84,23 +160,21 @@ footer{padding:2rem 0 3rem;color:var(--ink2);font-size:.9rem}footer a{color:inhe
 </div></header>
 <main class="w">
   <section id="jouer">
-    <div class="jeu">
-      <div id="scene" aria-live="polite"></div>
-      <aside>
-        <h3>Règle du jeu</h3>
-        <p>Dix citations par partie, chacune d'un candidat différent : trois phrases sérieuses, trois « petites phrases », piques qui ont fait parler, et quatre « pires », les propos qui ont valu à leur auteur le plus de reproches. Pour chacune, plusieurs noms ; un seul est le bon. L'indice donne l'année et le cadre, et ne coûte rien.</p>
-        <ul>
-          <li>Chaque candidat a une phrase sérieuse et une petite phrase ; « la pire » seulement quand une réaction documentée existe.</li>
-          <li>Les citations sont complètes ; une coupe faite par la source est montrée « (...) » ou « […] ».</li>
-          <li>Quand une phrase dit « elle » ou « il », les autres noms proposés ont le même genre, pour que la grammaire ne trahisse pas la réponse.</li>
-        </ul>
-      </aside>
-    </div>
+    <div class="plateau" id="plateau"><div id="scene" aria-live="polite"></div></div>
+    <aside class="regles-jeu">
+      <h3>Règle du jeu</h3>
+      <p>Dix citations par partie, chacune d'un candidat différent : trois phrases sérieuses, trois « petites phrases », piques qui ont fait parler, et quatre « pires », les propos qui ont valu à leur auteur le plus de reproches. Quatre noms, un seul est le bon. Une bonne réponse rapporte jusqu'à 1 000 points selon la vitesse, la moitié si vous avez pris l'indice, et chaque bonne réponse d'affilée ajoute un bonus de série. Le chrono peut être coupé.</p>
+      <ul>
+        <li>« Candidats principaux » : ceux que soutient un parti doté d'un groupe à l'Assemblée nationale.</li>
+        <li>Les citations sont complètes ; une coupe faite par la source est montrée « (...) » ou « […] ».</li>
+        <li>Quand une phrase dit « elle » ou « il », les autres noms proposés ont le même genre, pour que la grammaire ne trahisse pas la réponse.</li>
+      </ul>
+    </aside>
   </section>
   <section id="methode">
     <h2>Comment les citations sont choisies</h2>
     <div class="regles">
-      <div><b>Trois niveaux, pour tous</b><p>Chaque candidat déclaré, investi ou pressenti a une phrase sérieuse et une petite phrase. « La pire » est la phrase qui a suscité la réaction la plus documentée : condamnation en justice, excuses de l'auteur, critiques de plusieurs bords. Quand aucune réaction de ce type n'a été retrouvée, le candidat n'en a pas : le jeu n'en invente pas. Les candidats qui se sont retirés ne figurent pas dans le jeu.</p></div>
+      <div><b>Trois niveaux, pour tous</b><p>Chaque candidat déclaré, investi ou pressenti a une phrase sérieuse et une petite phrase, sauf quand les sources ne rapportent qu'une phrase de lui. « La pire » est la phrase qui a suscité la réaction la plus documentée : condamnation en justice, excuses de l'auteur, critiques de plusieurs bords. Quand aucune réaction de ce type n'a été retrouvée, le candidat n'en a pas : le jeu n'en invente pas. Les candidats qui se sont retirés ne figurent pas dans le jeu.</p></div>
       <div><b>Lue dans la source</b><p>Chaque phrase a été retrouvée mot pour mot dans la page citée, avec sa date. Même règle que pour les fiches des programmes : pas d'agrégateur de citations. Un message posté sur un réseau social n'entre que s'il est rapporté par un média identifié.</p></div>
       <div><b>Ni tronquée, ni sortie de son contexte</b><p>La phrase est donnée entière. La réponse dit à qui elle s'adressait et ce qui l'entourait, quand le sens en dépend.</p></div>
       <div><b>Le jeu ne juge pas</b><p>Pour chaque « pire », la réponse dit qui a réagi, quelle décision de justice a suivi, et ce que l'auteur a répondu. Les propos des registres racisme et antisémitisme n'entrent que s'ils figurent déjà sur la fiche du candidat, avec leur issue judiciaire ; une attribution contestée (comme les écrits de 2013 prêtés à Jordan Bardella) n'entre pas.</p></div>
@@ -128,90 +202,180 @@ const melange = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { c
 const vus = () => { try { return JSON.parse(localStorage.getItem('qld-vus') || '[]'); } catch { return []; } };
 const noter = ids => { try { localStorage.setItem('qld-vus', JSON.stringify([...new Set([...vus(), ...ids])].slice(-60))); } catch {} };
 
-const NB = { pire: 4, croustillant: 3, serieux: 3 }; // citations par partie et par niveau
-function tirer() {
+const NB = { pire: 4, croustillant: 3, serieux: 3 };
+const DUREE = 20;            // secondes par question
+const MOTION = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+const LETTRES = ['A', 'B', 'C', 'D'];
+const NOM_TON = { serieux: 'Phrase sérieuse', croustillant: 'Petite phrase', pire: 'La pire' };
+const lire = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const ecrire = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const pool = mode => D.candidats.filter(c => mode === 'tous' || c.principal);
+
+function tirer(mode) {
+  const ok = new Set(pool(mode).map(c => c.slug));
   const deja = new Set(vus());
   const ordre = l => { const n = melange(l.filter(q => !deja.has(q.id))), v = melange(l.filter(q => deja.has(q.id))); return n.concat(v); };
-  const pris = new Set(), out = [];
-  for (const [ton, k] of Object.entries(NB)) {
-    for (const q of ordre(D.citations.filter(q => q.ton === ton))) {
-      if (out.filter(x => x.ton === ton).length >= k) break;
-      if (!pris.has(q.slug)) { pris.add(q.slug); out.push(q); }
-    }
-  }
-  return melange(out).map(q => ({ id: q.id, choix: options(q), rep: null, indice: false }));
+  const n = Math.min(N, ok.size), pris = new Set(), out = [];
+  const prendre = (ton, k) => { for (const q of ordre(D.citations.filter(q => q.ton === ton && ok.has(q.slug)))) {
+      if (out.filter(x => x.ton === ton).length >= k || out.length >= n) break;
+      if (!pris.has(q.slug)) { pris.add(q.slug); out.push(q); } } };
+  for (const [ton, k] of Object.entries(NB)) prendre(ton, k);
+  for (const ton of ['croustillant', 'serieux', 'pire']) prendre(ton, n);   // complète si un niveau manque
+  return melange(out).map(q => ({ id: q.id, choix: options(q, mode), rep: null, indice: false, pts: 0, reste: DUREE }));
 }
-function options(q) {
+function options(q, mode) {
   const bon = C[q.slug];
-  let pool = D.candidats.filter(c => c.slug !== q.slug && (!q.accord || c.genre === q.accord));
-  const meme = melange(pool.filter(c => c.famille === bon.famille)).slice(0, 1);
-  const autres = melange(pool.filter(c => !meme.includes(c))).slice(0, 3 - meme.length);
+  let p = pool(mode).filter(c => c.slug !== q.slug && (!q.accord || c.genre === q.accord));
+  if (p.length < 3) p = D.candidats.filter(c => c.slug !== q.slug && (!q.accord || c.genre === q.accord));
+  const meme = melange(p.filter(c => c.famille === bon.famille)).slice(0, 1);
+  const autres = melange(p.filter(c => !meme.includes(c))).slice(0, 3 - meme.length);
   return melange([bon, ...meme, ...autres]).map(c => c.slug);
 }
 
-let S = { parties: tirer(), i: 0 };
-const scene = document.getElementById('scene');
+let S = { ecran: 'accueil', mode: lire('qld-mode', 'tous'), chrono: lire('qld-chrono', true) };
+const scene = document.getElementById('scene'), plateau = document.getElementById('plateau');
 const Q = id => D.citations.find(q => q.id === id);
+let tic = null, verrou = null;
 
 function source(q) {
   const s = q.source;
-  let h = `<a href="${esc(s.url)}" rel="noopener">${esc(s.editeur)}, ${esc(dateFr(s.date))}</a>`;
+  let h = `<a href="${esc(s.url)}" rel="noopener">${esc(s.editeur)}${s.date ? ', ' + esc(dateFr(s.date)) : ''}</a>`;
   if (q.source2) h += ` · <a href="${esc(q.source2.url)}" rel="noopener">${esc(q.source2.editeur)}</a>`;
   return h;
 }
-function rendre() {
+const total = () => S.parties.reduce((a, x) => a + x.pts, 0);
+const serie = () => { let n = 0; for (let k = S.i - (S.parties[S.i]?.rep ? 0 : 1); k >= 0; k--) { const x = S.parties[k]; if (x.rep && x.rep === Q(x.id).slug) n++; else break; } return n; };
+function compter(el, de, a, ms = 700) {
+  if (!MOTION || de === a) { el.textContent = a.toLocaleString('fr-FR'); return; }
+  const t0 = performance.now(); const pas = t => { const k = Math.min(1, (t - t0) / ms); el.textContent = Math.round(de + (a - de) * (1 - (1 - k) ** 3)).toLocaleString('fr-FR'); if (k < 1) requestAnimationFrame(pas); }; requestAnimationFrame(pas);
+}
+function confettis(n = 40) {
+  if (!MOTION) return;
+  const box = document.createElement('div'); box.className = 'confetti';
+  const cols = ['#f2b544', '#3ecf8e', '#ff5a4e', '#9cc3ff', '#f5f1e8'];
+  for (let k = 0; k < n; k++) { const i = document.createElement('i'); i.style.left = Math.random() * 100 + '%'; i.style.background = cols[k % cols.length]; i.style.animationDelay = Math.random() * .4 + 's'; i.style.animationDuration = 1.1 + Math.random() * .9 + 's'; box.appendChild(i); }
+  plateau.appendChild(box); setTimeout(() => box.remove(), 2400);
+}
+
+function accueil() {
+  const nt = pool('tous').length, np = pool('principaux').length;
+  scene.innerHTML = `<div class="accueil entre">
+    <p class="hud"><span>La Désassemblée présente</span></p>
+    <h3>Qui l'a dit ?</h3>
+    <p>Dix phrases, prononcées par des candidats à la présidentielle. Des sérieuses, des piquantes, et les pires. Retrouvez qui a parlé, le plus vite possible.</p>
+    <div class="modes" role="group" aria-label="Choisir les candidats">
+      <button type="button" data-mode="tous"><b>Tous les candidats</b><span>${nt} candidats en lice, petits et grands</span></button>
+      <button type="button" data-mode="principaux"><b>Les candidats principaux</b><span>${np} candidats soutenus par un parti qui a un groupe à l'Assemblée nationale</span></button>
+    </div>
+    <label class="option"><input type="checkbox" id="chrono" ${S.chrono ? 'checked' : ''}> Avec chrono (${DUREE} secondes par question)</label>
+  </div>`;
+}
+function lancer(mode) {
+  S = { ecran: 'jeu', mode, chrono: S.chrono, parties: tirer(mode), i: 0, affiche: 0 };
+  ecrire('qld-mode', mode); question(); plateau.scrollIntoView({ block: 'start', behavior: MOTION ? 'smooth' : 'auto' });
+}
+function question() {
+  clearInterval(tic); clearTimeout(verrou);
   if (S.i >= S.parties.length) return fin();
-  const p = S.parties[S.i], q = Q(p.id), bon = C[q.slug];
-  const points = S.parties.filter(x => x.rep && x.rep === Q(x.id).slug).length;
-  let h = `<div class="avance"><span>Citation ${S.i + 1} sur ${S.parties.length}</span><span>${points} bonne${points > 1 ? 's' : ''} réponse${points > 1 ? 's' : ''}</span></div>
-  <div class="barre"><i style="width:${(S.i / S.parties.length) * 100}%"></i></div>
-  ${q.ton === 'croustillant' ? '<p class="tag">Petite phrase</p>' : q.ton === 'pire' ? '<p class="tag pire">La pire</p>' : ''}<blockquote>${esc(q.texte)}</blockquote>
-  <p class="indice">${p.indice || p.rep ? `Indice : ${esc(q.annee)}, ${esc(q.cadre.charAt(0).toLowerCase() + q.cadre.slice(1))}.` : `<button type="button" id="ind">Afficher un indice</button>`}</p>
-  <div class="choix" role="group" aria-label="Qui l'a dit ?">` +
-  p.choix.map((s, k) => {
-    const c = C[s], cl = p.rep ? (s === q.slug ? 'bon' : s === p.rep ? 'faux' : '') : '';
-    return `<button type="button" data-s="${esc(s)}" class="${cl}" ${p.rep ? 'disabled' : ''}><span>${esc(c.nom)}</span><small>${esc(c.parti_court)}</small></button>`;
-  }).join('') + `</div>`;
-  if (p.rep) {
-    const ok = p.rep === q.slug;
-    h += `<div class="reponse"><p class="verdict ${ok ? 'ok' : 'ko'}">${ok ? 'Bien vu.' : 'Non.'} C'est ${esc(bon.nom)}, ${esc(quand(q))}.</p>
-    <p>${esc(q.contexte)}</p>
+  const p = S.parties[S.i], q = Q(p.id);
+  const pas = S.parties.map((x, k) => `<i class="${k < S.i ? (x.rep === Q(x.id).slug ? 'ok' : 'ko') : k === S.i ? 'cour' : ''}"></i>`).join('');
+  const sr = serie();
+  scene.innerHTML = `<div class="hud"><span>Question <b>${S.i + 1}</b> sur ${S.parties.length}</span>
+      <span class="serie">${sr >= 2 ? `Série ×${sr}` : ''}</span>
+      <span>Score <span class="compteur" id="pts">${total().toLocaleString('fr-FR')}</span></span></div>
+    <div class="pastilles" aria-hidden="true">${pas}</div>
+    ${S.chrono && !p.rep ? `<div class="chrono" id="chrono-barre" aria-hidden="true"><i></i></div>` : ''}
+    <div class="entre"><p class="badge ${q.ton}">${NOM_TON[q.ton]}</p>
+    <blockquote>${esc(q.texte.replace(/^«\s*|\s*»$/g, ''))}</blockquote></div>
+    <p class="indice">${p.indice || p.rep ? `Indice : ${esc(q.annee)}, ${esc(q.cadre.charAt(0).toLowerCase() + q.cadre.slice(1))}.` : `<button type="button" id="ind">Afficher un indice (moitié des points)</button>`}</p>
+    <div class="choix" role="group" aria-label="Qui l'a dit ?">` +
+    p.choix.map((s, k) => { const c = C[s];
+      return `<button type="button" data-s="${esc(s)}" data-l="${LETTRES[k]}"><span>${esc(c.nom)}</span><small>${esc(c.parti_court)}</small></button>`; }).join('') +
+    `</div><p class="sr" id="sr-chrono"></p>`;
+  if (S.chrono && !p.rep) demarrer(p);
+}
+function demarrer(p) {
+  const barre = document.querySelector('#chrono-barre'), i = barre.firstElementChild, t0 = Date.now() - (DUREE - p.reste) * 1000;
+  const maj = () => { p.reste = Math.max(0, DUREE - (Date.now() - t0) / 1000); i.style.transform = `scaleX(${p.reste / DUREE})`;
+    barre.classList.toggle('urgent', p.reste <= 5);
+    if (Math.ceil(p.reste) === 5 && !p.annonce) { p.annonce = 1; document.getElementById('sr-chrono').textContent = 'Plus que cinq secondes.'; }
+    if (p.reste <= 0) { clearInterval(tic); repondre(null); } };
+  maj(); tic = setInterval(maj, 100);
+}
+function repondre(slug) {
+  const p = S.parties[S.i]; if (p.rep !== null) return;
+  clearInterval(tic);
+  p.rep = slug || '__temps__';
+  const q = Q(p.id), ok = slug === q.slug, avant = total();
+  if (ok) { const vitesse = S.chrono ? 500 + Math.round(500 * p.reste / DUREE) : 1000; p.pts = Math.round(vitesse * (p.indice ? .5 : 1)) + 100 * Math.max(0, serie() - 1); }
+  const boutons = [...scene.querySelectorAll('.choix button')]; boutons.forEach(b => b.disabled = true);
+  const choisi = boutons.find(b => b.dataset.s === slug);
+  if (choisi) choisi.classList.add('verrou');
+  verrou = setTimeout(() => devoiler(avant), choisi && MOTION ? 1100 : 0);
+}
+function devoiler(avant) {
+  const p = S.parties[S.i], q = Q(p.id), bon = C[q.slug], ok = p.rep === q.slug;
+  scene.querySelectorAll('.choix button').forEach(b => { b.classList.remove('verrou');
+    b.classList.add(b.dataset.s === q.slug ? 'bon' : b.dataset.s === p.rep ? 'faux' : 'eteint'); });
+  scene.querySelector('#chrono-barre')?.remove();
+  const ind = scene.querySelector('.indice'); ind.textContent = `Indice : ${q.annee}, ${q.cadre.charAt(0).toLowerCase() + q.cadre.slice(1)}.`;
+  const d = document.createElement('div'); d.className = 'reponse entre';
+  const fiche = bon.fiche !== false ? ` · <a href="${FICHE}${esc(q.slug)}" rel="noopener">sa fiche dans « Les programmes sur la carte »</a>` : '';
+  d.innerHTML = `<p class="verdict ${ok ? 'ok' : 'ko'}">${ok ? 'Bonne réponse !' : p.rep === '__temps__' ? 'Temps écoulé !' : 'Raté !'}${ok ? `<span class="gain">+${p.pts.toLocaleString('fr-FR')}</span>` : ''}</p>
+    <p><b>C'est ${esc(bon.nom)}</b>, ${esc(quand(q))}. ${esc(q.contexte)}</p>
     ${q.reaction ? `<p class="depuis"><b>La réaction :</b> ${esc(q.reaction)}</p>` : ''}
     ${q.depuis ? `<p class="depuis"><b>Et depuis ?</b> ${esc(q.depuis)}</p>` : ''}
     ${q.note ? `<p class="meta">${esc(q.note)}</p>` : ''}
-    <p class="meta">Source : ${source(q)} · <a href="${FICHE}${esc(q.slug)}" rel="noopener">sa fiche dans « Les programmes sur la carte »</a></p>
-    <button type="button" class="btn" id="suite">${S.i + 1 < S.parties.length ? 'Citation suivante' : 'Voir mon score'}</button></div>`;
-  }
-  scene.innerHTML = h;
+    <p class="meta">Source : ${source(q)}${fiche}</p>
+    <button type="button" class="btn" id="suite">${S.i + 1 < S.parties.length ? 'Question suivante' : 'Voir mon score'}</button>`;
+  scene.appendChild(d);
+  compter(document.getElementById('pts'), avant, total());
+  if (ok && serie() >= 3) confettis(24);
+  document.getElementById('suite').focus({ preventScroll: true });
+}
+function titre(nb, n) {
+  const r = nb / n;
+  return r === 1 ? 'Sans faute : vous écrivez les discours ?' : r >= .8 ? 'Pilier de l\'hémicycle' : r >= .6 ? 'Habitué des matinales' : r >= .4 ? 'Électeur attentif' : r >= .2 ? 'Zappeur distrait' : 'Abstentionniste convaincu';
 }
 function fin() {
-  const ok = S.parties.filter(x => x.rep === Q(x.id).slug).length;
+  const nb = S.parties.filter(x => x.rep === Q(x.id).slug).length, pts = total();
   noter(S.parties.map(x => x.id));
-  scene.innerHTML = `<p class="avance"><span>Partie terminée</span></p>
-  <p class="score">${ok} sur ${S.parties.length}</p>
-  <p class="meta">${ok >= 8 ? 'Vous suivez la campagne de près.' : ok >= 5 ? 'Un bon tour de piste.' : 'Les phrases voyagent, leurs auteurs moins : la prochaine partie vous en montre d\'autres.'}</p>
-  <ol class="recap">` + S.parties.map(x => { const q = Q(x.id), b = x.rep === q.slug;
-    return `<li><span class="m ${b ? 'ok' : 'ko'}">${b ? '✓' : '✗'}</span><div><q>${esc(q.texte)}</q><br><span class="meta">${esc(C[q.slug].nom)}, ${esc(quand(q))} · ${source(q)}</span></div></li>`; }).join('') +
-  `</ol><button type="button" class="btn" id="rejouer">Nouvelle partie</button>`;
+  const cle = 'qld-record-' + S.mode, rec = lire(cle, 0), nouveau = pts > rec; if (nouveau) ecrire(cle, pts);
+  scene.innerHTML = `<div class="final entre"><p class="hud" style="justify-content:center"><span>Partie terminée · ${S.mode === 'tous' ? 'tous les candidats' : 'candidats principaux'}</span></p>
+    <p class="score" id="final">0</p><p class="meta">points · ${nb} bonne${nb > 1 ? 's' : ''} réponse${nb > 1 ? 's' : ''} sur ${S.parties.length}</p>
+    <p class="titre">${esc(titre(nb, S.parties.length))}</p>
+    <p class="meta">${nouveau ? 'Nouveau record sur cet appareil !' : `Record sur cet appareil : ${rec.toLocaleString('fr-FR')} points`}</p>
+    <button type="button" class="btn" id="rejouer">Rejouer</button><button type="button" class="btn sec" id="menu">Changer de mode</button>
+    <ol class="recap">` + S.parties.map(x => { const q = Q(x.id), b = x.rep === q.slug;
+      return `<li><span class="m ${b ? 'ok' : 'ko'}">${b ? '✓' : '✗'}</span><div><q>${esc(q.texte)}</q><br><span class="meta">${esc(C[q.slug].nom)}, ${esc(quand(q))} · ${source(q)}${b ? ` · +${x.pts.toLocaleString('fr-FR')}` : ''}</span></div></li>`; }).join('') +
+    `</ol></div>`;
+  compter(document.getElementById('final'), 0, pts, 1400);
+  if (nouveau || nb >= 8) confettis(70);
 }
+
 scene.addEventListener('click', e => {
-  const p = S.parties[S.i];
   const b = e.target.closest('button'); if (!b) return;
-  if (b.id === 'ind') { p.indice = true; rendre(); return; }
-  if (b.id === 'suite') { S.i++; rendre(); scene.scrollIntoView({ block: 'nearest' }); return; }
-  if (b.id === 'rejouer') { S = { parties: tirer(), i: 0 }; rendre(); return; }
-  if (b.dataset.s && !p.rep) { p.rep = b.dataset.s; rendre(); document.getElementById('suite')?.focus(); }
+  if (b.dataset.mode) return lancer(b.dataset.mode);
+  if (b.id === 'rejouer') return lancer(S.mode);
+  if (b.id === 'menu') { S = { ecran: 'accueil', mode: S.mode, chrono: S.chrono }; return accueil(); }
+  const p = S.parties?.[S.i]; if (!p) return;
+  if (b.id === 'ind') { p.indice = true; const ind = scene.querySelector('.indice'); const q = Q(p.id); ind.textContent = `Indice : ${q.annee}, ${q.cadre.charAt(0).toLowerCase() + q.cadre.slice(1)}.`; return; }
+  if (b.id === 'suite') { S.i++; question(); plateau.scrollIntoView({ block: 'nearest', behavior: MOTION ? 'smooth' : 'auto' }); return; }
+  if (b.dataset.s) repondre(b.dataset.s);
 });
+scene.addEventListener('change', e => { if (e.target.id === 'chrono') { S.chrono = e.target.checked; ecrire('qld-chrono', S.chrono); } });
 document.addEventListener('keydown', e => {
-  const p = S.parties[S.i]; if (!p || e.target.closest('input,textarea,summary')) return;
-  const k = Number(e.key);
-  if (!p.rep && k >= 1 && k <= p.choix.length) { p.rep = p.choix[k - 1]; rendre(); document.getElementById('suite')?.focus(); }
+  if (e.target.closest('input,textarea,summary,a') || e.metaKey || e.ctrlKey || e.altKey) return;
+  const p = S.parties?.[S.i]; if (S.ecran !== 'jeu' || !p || p.rep !== null) return;
+  const k = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 }[e.key.toLowerCase()];
+  if (k !== undefined && k < p.choix.length) repondre(p.choix[k]);
 });
+document.addEventListener('visibilitychange', () => { const p = S.parties?.[S.i]; if (document.hidden && p && p.rep === null && S.chrono) clearInterval(tic); else if (!document.hidden && p && p.rep === null && S.chrono && document.querySelector('#chrono-barre')) demarrer(p); });
 
 document.getElementById('toutes').innerHTML = D.citations.slice().sort((a, b) => C[a.slug].nom.localeCompare(C[b.slug].nom, 'fr')).map(q =>
-  `<tr><td>${esc(C[q.slug].nom)} <span class="meta">(${esc(C[q.slug].parti_court)})</span></td><td><q>${esc(q.texte)}</q></td><td>${esc(quand(q))}<br><span class="meta">${esc(q.cadre)}${q.ton === 'croustillant' ? ' · petite phrase' : q.ton === 'pire' ? ' · la pire' : ''}</span></td><td>${source(q)}${q.reaction ? `<br><span class="meta">${esc(q.reaction)}</span>` : ''}${q.note ? `<br><span class="meta">${esc(q.note)}</span>` : ''}</td></tr>`).join('');
+  `<tr><td data-l="Candidat">${esc(C[q.slug].nom)} <span class="meta">(${esc(C[q.slug].parti_court)})</span></td><td><q>${esc(q.texte)}</q></td><td>${esc(quand(q))}<br><span class="meta">${esc(q.cadre)}${' · ' + NOM_TON[q.ton].toLowerCase()}</span></td><td>${source(q)}${q.reaction ? `<br><span class="meta">${esc(q.reaction)}</span>` : ''}${q.note ? `<br><span class="meta">${esc(q.note)}</span>` : ''}</td></tr>`).join('');
 document.getElementById('pied').textContent = `${D.citations.length} citations, ${D.candidats.length} candidats en lice, mises à jour le ${dateFr(D.meta.genere_le)}`;
-rendre();
+accueil();
 }
 </script>
 </body>
