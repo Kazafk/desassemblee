@@ -5,7 +5,12 @@ Page : `docs/presidentielle/quiz/` · données : `docs/presidentielle/data/quiz.
 - `build.py` : citations sérieuses (liste `C`) ; vérifie chaque texte mot pour mot contre la page source, puis écrit le JSON et la page.
 - `croustillantes.py` : petites phrases (`C2`).
 - `pires.py` : « la pire » de chaque candidat (`C3`), avec le champ `reaction` (qui a réagi, issue judiciaire).
-- `page.html` : gabarit de la page ; `__DONNEES__` est remplacé par le JSON.
+- `page.html` : gabarit de la page (plateau façon jeu télé : chrono de 20 s, points selon la vitesse, séries) ; `__DONNEES__` est remplacé par le JSON.
+- Deux modes : « tous les candidats » et « candidats principaux » (soutenus par un parti qui a un groupe à l'Assemblée nationale, champ `groupe_an` des fiches ; drapeau `principal` dans le JSON).
+- `HORS_FICHES` (dans `build.py`) : candidats déclarés présents dans le jeu sans fiche sur le site (Francis Lalanne, Sylvain Durif) ; pas de lien « fiche » pour eux.
+
+## Mise à jour hebdomadaire
+Chaque lundi, la tâche planifiée « Contrôle hebdomadaire du site » cherche les nouvelles citations, relance `build.py` et ouvre une PR à valider.
 
 Règles : même protocole que `data/presidentielle/PROTOCOLE.md`. Texte lu mot pour mot dans la source, daté ; coupes faites par la source seulement, et montrées ; un message de réseau social seulement s'il est rapporté par un média identifié ; aucune attribution contestée ; propos des registres racisme et antisémitisme seulement s'ils figurent sur la fiche du candidat, avec leur issue judiciaire. « La pire » = la phrase qui a suscité la réaction la plus documentée, jamais un jugement du site.
 
