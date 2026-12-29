@@ -240,10 +240,11 @@ C = [
 sys.path.insert(0, str(ICI))
 from croustillantes import C2
 from pires import C3
+from grandcontinent import C4
 for e in C: e['ton']='serieux'
 for e in C2: e['ton']='croustillant'
 for e in C3: e['ton']='pire'
-C = C + C2 + C3
+C = C + C2 + C3 + C4  # C4 : entretiens du Grand Continent, ton fixé dans le fichier
 
 ok = True
 cand = json.load(open(REPO / "docs/presidentielle/data/candidats.json"))["candidats"]
@@ -272,16 +273,19 @@ genre_f = {"nathalie-arthaud", "marine-le-pen", "delphine-batho", "natacha-polon
 out = {
   "meta": {"genere_le": AUJOURDHUI, "n_citations": len(C), "n_candidats": len(actifs),
            "principaux": "Candidats soutenus par un parti qui a un groupe à l'Assemblée nationale (champ groupe_an des fiches).",
-           "regle": "Par candidat en lice : une citation sérieuse, une petite phrase et, quand elle existe, « la pire » (réaction documentée la plus forte) ; chaque texte lu mot pour mot dans la page source le 2026-12-21."},
+           "regle": "Par candidat en lice : au moins une citation sérieuse et une petite phrase et, quand elle existe, « la pire » (réaction documentée la plus forte) ; chaque texte lu mot pour mot dans la page source (date dans verifie_le)."},
   "candidats": [{"slug": c["slug"], "nom": c["nom"], "parti_court": c["parti_court"], "famille": c.get("famille") or "divers",
                   "statut": c["statut"], "genre": "f" if c["slug"] in genre_f else "m",
                   # « Candidats principaux » : soutenus par un parti qui a un groupe à l'Assemblée nationale.
                   "principal": bool(c.get("groupe_an")), "fiche": c.get("fiche", True)} for c in actifs],
   "citations": [],
 }
+vu_id = {}
 for i, e in enumerate(C, 1):
     d = {k: v for k, v in e.items() if k not in ("fichier", "fichier_depuis", "preuve", "preuve_depuis", "preuve_reaction", "verifie_le")}
-    d["id"] = f"{e['slug']}-{ {'serieux':'q01','croustillant':'q02','pire':'q03'}[e['ton']] }"
+    base = f"{e['slug']}-{ {'serieux':'q01','croustillant':'q02','pire':'q03'}[e['ton']] }"
+    n = vu_id[base] = vu_id.get(base, 0) + 1
+    d["id"] = base if n == 1 else f"{base}-{n}"   # plusieurs citations d'un même niveau : -2, -3…
     d["verification"] = "source_lue"
     d["verifie_le"] = e.get("verifie_le", "2026-12-21")
     out["citations"].append(d)

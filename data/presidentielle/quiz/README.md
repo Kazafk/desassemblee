@@ -5,6 +5,7 @@ Page : `docs/presidentielle/quiz/` · données : `docs/presidentielle/data/quiz.
 - `build.py` : citations sérieuses (liste `C`) ; vérifie chaque texte mot pour mot contre la page source, puis écrit le JSON et la page.
 - `croustillantes.py` : petites phrases (`C2`).
 - `pires.py` : « la pire » de chaque candidat (`C3`), avec le champ `reaction` (qui a réagi, issue judiciaire).
+- `grandcontinent.py` : citations des six entretiens présidentiels de Benjamin Morel au Grand Continent (`C4`, décembre 2026), avec leur `ton`. Articles réservés aux abonnés : vérifiées sur le texte des copies PDF (`gc_<slug>.txt` dans les sources). Un candidat peut avoir plusieurs citations d'un même niveau : leurs ids prennent `-2`, `-3`…
 - `page.html` : gabarit de la page (plateau façon jeu télé : chrono de 20 s, points selon la vitesse, séries) ; `__DONNEES__` est remplacé par le JSON.
 - Deux modes : « tous les candidats » et « candidats principaux » (soutenus par un parti qui a un groupe à l'Assemblée nationale, champ `groupe_an` des fiches ; drapeau `principal` dans le JSON).
 - `HORS_FICHES` (dans `build.py`) : candidats déclarés présents dans le jeu sans fiche sur le site (Francis Lalanne, Sylvain Durif) ; pas de lien « fiche » pour eux.
