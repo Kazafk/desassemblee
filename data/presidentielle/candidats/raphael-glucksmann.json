@@ -13,7 +13,7 @@
   },
   "statut_note": "Désigné dès le premier tour de la primaire organisée par le PS, Place publique et la GRS (environ 66 % des voix, devant Olivier Faure à 14,46 %) ; les sources donnent le dimanche 11 ou le « 12 » octobre 2026 pour le résultat, le 11 étant le dimanche. Programme complet annoncé pour janvier 2027.",
   "programme_officiel": null,
-  "maj": "2026-12-18",
+  "maj": "2026-12-28",
   "mesures": [
     {
       "id": "raphael-glucksmann-economie-01",
@@ -317,28 +317,64 @@
       "id": "raphael-glucksmann-institutions-01",
       "axe": "institutions",
       "theme": "Mode de scrutin",
-      "resume": "Adoption de la proportionnelle aux élections législatives dès le début du mandat, avant toute dissolution de l'Assemblée nationale ; modalités (intégrale ou partielle) non précisées.",
-      "citation": "Raphaël Glucksmann, s'il est élu président, fera voter la proportionnelle avant de dissoudre l'Assemblée nationale",
+      "resume": "Proportionnelle aux législatives à l'échelle régionale (avec des circonscriptions infrarégionales), adoptée dès l'élection et avant toute dissolution ; à défaut d'accord du Parlement, référendum.",
+      "citation": "J’expliquerai très nettement aux parlementaires, si je suis élu, que s’ils ne se mettent pas d’accord sur le passage à la proportionnelle, il y aura de toute façon un référendum.",
       "direction": 1,
-      "justification": "Changement de mode de scrutin allant vers la transformation démocratique, sans proportionnelle intégrale annoncée ni changement de République.",
+      "justification": "Changement du mode de scrutin vers la proportionnelle : +1 (intégrale ou non, non précisé).",
       "source": {
-        "url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
-        "titre": "Présidentielle 2027: Raphaël Glucksmann promet la proportionnelle avant de dissoudre l'Assemblée",
-        "editeur": "LCP",
+        "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
         "type": "declaration",
-        "date": "2026-12-07"
+        "date": "2026-12-18"
       },
       "verification": "source_lue",
-      "note_verification": "La page indique « sitôt élu président » et « avant toute élection législative » ; elle relève que les modalités (intégrale ou partielle) font débat entre forces politiques."
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). Remplace la source LCP : l'entretien précise l'échelle régionale."
     },
     {
       "id": "raphael-glucksmann-institutions-02",
       "axe": "institutions",
-      "theme": "Parlement et partis",
-      "resume": "Investiture du Premier ministre par un vote de confiance de l'Assemblée nationale et financement des partis par un fléchage de fonds publics choisi par les citoyens lors de leur déclaration d'impôt (propositions de juin 2025).",
+      "theme": "Parlement et gouvernement",
+      "resume": "Vote de confiance obligatoire pour tout nouveau gouvernement, motion de censure constructive (pas de renversement sans majorité de rechange) et suppression de l'article 49.3.",
+      "citation": "le vote de confiance obligatoire pour tout nouveau gouvernement, la motion de censure constructive, c’est-à-dire l’impossibilité de renverser un gouvernement si l’on n’a pas une majorité alternative à proposer et, cela va de pair, la suppression du 49.3.",
+      "direction": 2,
+      "justification": "Transfert de pouvoir de l'exécutif vers l'Assemblée (investiture obligatoire, fin du 49.3), présenté comme une « rupture dans l'organisation du pouvoir » : +2.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-18"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). Remplace l'ancienne mesure (vote de confiance et financement des partis, France 24, vue en recherche) ; le financement des partis devient institutions-05."
+    },
+    {
+      "id": "raphael-glucksmann-institutions-04",
+      "axe": "institutions",
+      "theme": "Conseil constitutionnel",
+      "resume": "Faire élire le président du Conseil constitutionnel par ses pairs et non plus nommer par le président de la République, exiger l'approbation des nominations par les commissions des lois, et y nommer des juristes.",
+      "citation": "Il ne faut plus que son président soit nommé par le président de la République. Il doit être élu par ses pairs.",
+      "direction": 1,
+      "justification": "Réduction du pouvoir de nomination présidentiel et renforcement d'un contre-pouvoir : +1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-18"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
+      "id": "raphael-glucksmann-institutions-05",
+      "axe": "institutions",
+      "theme": "Financement des partis",
+      "resume": "Financement des partis par un fléchage de fonds publics choisi par les citoyens lors de leur déclaration d'impôt (proposition de juin 2025).",
       "citation": null,
       "direction": 1,
-      "justification": "Renforcement du Parlement face à l'exécutif : sens du pôle de transformation, sans rupture institutionnelle.",
+      "justification": "Démocratisation du financement politique : +1.",
       "source": {
         "url": "https://www.france24.com/fr/info-en-continu/20250623-a-deux-ans-de-la-pr%C3%A9sidentielle-rapha%C3%ABl-glucksmann-pr%C3%A9sente-sa-vision-pour-la-france",
         "titre": "A deux ans de la présidentielle, Raphaël Glucksmann présente sa \"vision pour la France\"",

@@ -12,7 +12,7 @@
   ],
   "min_mesures": 3,
   "n_candidats": 28,
-  "n_mesures": 331,
+  "n_mesures": 361,
   "n_non_comptees": 22,
   "medias_prudence": [
    "BFMTV",
@@ -1836,7 +1836,7 @@
     "titre": "Le programme pour 2027",
     "date": null
    },
-   "maj": "2026-12-18",
+   "maj": "2026-12-28",
    "mesures": [
     {
      "id": "david-lisnard-economie-01",
@@ -2055,6 +2055,46 @@
      "comptee": true
     },
     {
+     "id": "david-lisnard-societe-05",
+     "axe": "societe",
+     "theme": "Justice",
+     "resume": "Interdire le Syndicat de la magistrature, tout en maintenant le droit des magistrats à se syndiquer.",
+     "citation": "En revanche, le Syndicat de la magistrature doit être interdit.",
+     "direction": 2,
+     "justification": "Interdiction d'une organisation syndicale au nom de l'impartialité : mesure forte du pôle autoritaire.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-28"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "david-lisnard-societe-06",
+     "axe": "societe",
+     "theme": "Voile",
+     "resume": "Interdire le port du voile aux petites filles dans l'espace public ; permettre à la loi d'interdire des tenues « manifestement politiques » comme l'abaya en cas de nouveaux attentats.",
+     "citation": "Faire porter le voile à de petites filles dans l’espace public est une atteinte grave à l’égalité entre les filles et les garçons, et c’est leur inculquer une soumission patriarcale inacceptable. Dans ce cas, l’interdiction s’impose.",
+     "direction": 2,
+     "justification": "Interdiction à motif religieux dans l'espace public : marqueur du pôle autoritaire.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-28"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "david-lisnard-europe-01",
      "axe": "europe",
      "theme": "Institutions européennes",
@@ -2133,6 +2173,26 @@
      "comptee": true
     },
     {
+     "id": "david-lisnard-europe-05",
+     "axe": "europe",
+     "theme": "CEDH",
+     "resume": "Revoir la Convention européenne des droits de l'homme par un accord entre États ; d'ici là, permettre à la France de s'en écarter sur un point précis par un vote exprès du Parlement.",
+     "citation": "D’ici là, la France doit pouvoir s’en écarter sur un point précis, par un vote exprès du Parlement.",
+     "direction": -1,
+     "justification": "Dérogations ciblées à la Convention, sans sortie : -1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-28"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "david-lisnard-ecologie-01",
      "axe": "ecologie",
      "theme": "Transports",
@@ -2193,6 +2253,26 @@
      "comptee": true
     },
     {
+     "id": "david-lisnard-ecologie-04",
+     "axe": "ecologie",
+     "theme": "Principe de précaution",
+     "resume": "Réviser la Charte de l'environnement pour remplacer le principe de précaution, « devenu un principe de paralysie », par un principe de responsabilité.",
+     "citation": "Je remplacerai le principe de précaution par un principe de responsabilité, y compris environnementale, et nous libérerons la capacité d’agir et de produire en France.",
+     "direction": -2,
+     "justification": "Recul d'un principe constitutionnel environnemental : marqueur fort du pôle production.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-28"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "david-lisnard-institutions-01",
      "axe": "institutions",
      "theme": "Organisation territoriale",
@@ -2229,6 +2309,106 @@
      },
      "verification": "source_lue",
      "note_verification": "La page LCP ne mentionne pas de référendum permettant de passer outre des décisions du Conseil constitutionnel ; cette idée figure sur la page Nouvelle Énergie consacrée aux ZFE (meeting de Saint-Raphaël, 3 juillet 2026).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "david-lisnard-institutions-03",
+     "axe": "institutions",
+     "theme": "Mandat présidentiel",
+     "resume": "Rétablir le septennat, renouvelable une fois.",
+     "citation": "Parce que le quinquennat a dénaturé la présidence, je rétablirai le septennat, renouvelable une fois.",
+     "direction": -1,
+     "justification": "Allongement du mandat présidentiel : renforcement de l'exécutif.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-28"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "david-lisnard-institutions-04",
+     "axe": "institutions",
+     "theme": "Ordonnances",
+     "resume": "Gouverner « largement » par ordonnances dès l'été 2027, sur des lois d'habilitation déjà en préparation ; référendum si le Parlement bloque les grandes réformes.",
+     "citation": "Je gouvernerai largement par ordonnances, comme l’a fait le Général, dès l’été 2027, et les lois d’habilitation sont en préparation.",
+     "direction": -1,
+     "justification": "Usage intensif des ordonnances : renforcement de l'exécutif.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-28"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "david-lisnard-institutions-05",
+     "axe": "institutions",
+     "theme": "Référendum d'initiative populaire",
+     "resume": "Favoriser le référendum d'initiative populaire, avec une représentativité démographique et géographique des signataires et un quorum de la moitié du corps électoral.",
+     "citation": "Je favoriserai aussi le référendum d’initiative populaire. La demande devra réunir une représentativité démographique et géographique suffisante, pour qu’elle vienne du pays tout entier et non d’un seul territoire, et le résultat sera valide si un quorum au moins égal à la moitié du corps électoral est atteint.",
+     "direction": 1,
+     "justification": "Démocratie directe d'initiative citoyenne, fortement encadrée (quorum élevé) : +1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-28"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "david-lisnard-institutions-06",
+     "axe": "institutions",
+     "theme": "Conseil constitutionnel",
+     "resume": "Lorsqu'une loi est censurée au nom du Préambule de 1946, permettre au président de soumettre la question au référendum pour que « le dernier mot » revienne au peuple.",
+     "citation": "Lorsqu’une loi sera censurée au nom du Préambule, c’est-à-dire de normes extérieures au texte même de la Constitution de 1958, le dernier mot reviendra au peuple.",
+     "direction": -1,
+     "justification": "Contournement d'une décision du juge constitutionnel à l'initiative du président : codé comme la mesure équivalente de Bruno Retailleau (-1).",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-28"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "david-lisnard-institutions-07",
+     "axe": "institutions",
+     "theme": "Décentralisation",
+     "resume": "Inscrire la subsidiarité dans la Constitution (révision de l'article 72) et transférer aux collectivités le pouvoir réglementaire d'application des lois, hors domaine régalien.",
+     "citation": "Je transférerai aux collectivités le pouvoir réglementaire d’application de la loi, c’est-à-dire le décret d’application, sauf dans le domaine régalien, qui reste le monopole de l’État.",
+     "direction": 1,
+     "justification": "Décentralisation du pouvoir réglementaire : codé comme sa réforme territoriale (+1).",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-28"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
      "prudence": null,
      "comptee": true
     }
@@ -2312,37 +2492,44 @@
       10.0,
       10.0
      ],
-     "n": 4
+     "n": 6
     },
     "europe": {
+     "score": -6.0,
+     "ci": [
+      -8.0,
+      -5.0
+     ],
+     "n": 5
+    },
+    "ecologie": {
      "score": -6.25,
      "ci": [
-      -8.75,
-      -5.0
+      -10.0,
+      -2.5
      ],
      "n": 4
     },
-    "ecologie": {
-     "score": -5.0,
+    "institutions": {
+     "score": 0.0,
      "ci": [
-      -10.0,
-      0.0
+      -3.57,
+      3.57
      ],
-     "n": 3
+     "n": 7
     },
-    "institutions": null,
     "general": {
      "score": 10.0,
      "ci": [
       10.0,
       10.0
      ],
-     "n": 11
+     "n": 13
     }
    },
    "parti_couches": null,
    "verification_bilan": {
-    "source_lue": 19,
+    "source_lue": 28,
     "extrait_recherche": 1,
     "non_verifiee": 0
    },
@@ -2396,7 +2583,7 @@
     "titre": "L'Avenir en commun, édition 2026 — dossier de presse de la convention programme",
     "date": "2026-11-07"
    },
-   "maj": "2026-12-18",
+   "maj": "2026-12-28",
    "mesures": [
     {
      "id": "jean-luc-melenchon-economie-01",
@@ -2655,6 +2842,26 @@
      "comptee": true
     },
     {
+     "id": "jean-luc-melenchon-europe-04",
+     "axe": "europe",
+     "theme": "Primauté du droit",
+     "resume": "Ni sortie de l'euro ni sortie de l'Union européenne, mais ce que le peuple français décide s'appliquera, même contre une règle européenne.",
+     "citation": "J’ai déjà posé deux faits : un, on ne sortira pas de l’euro ; deux, on ne sortira pas de l’Union européenne. Pour le reste la règle sera simple : ce que le peuple français décide s’appliquera. Point final.",
+     "direction": -2,
+     "justification": "Primauté assumée de la décision nationale sur le droit de l'Union (désobéissance) : marqueur fort du pôle souverainiste.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-21"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "jean-luc-melenchon-ecologie-01",
      "axe": "ecologie",
      "theme": "Climat et énergie",
@@ -2809,6 +3016,26 @@
      "verification": "source_lue",
      "prudence": null,
      "comptee": true
+    },
+    {
+     "id": "jean-luc-melenchon-institutions-05",
+     "axe": "institutions",
+     "theme": "Haute fonction publique",
+     "resume": "Interdire aux hauts fonctionnaires partis dans le privé de revenir dans l'État (« séparation de l'État et de l'argent ») et annuler la fusion des grands corps.",
+     "citation": "Le pantouflage d’abord : il ne sera plus possible de faire des allers et retours entre l’État et le secteur privé pour les hauts fonctionnaires.",
+     "direction": 1,
+     "justification": "Encadrement de la haute fonction publique au nom de l'impartialité de l'État : +1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-21"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
     }
    ],
    "antisemitisme": {
@@ -2910,12 +3137,12 @@
      "n": 4
     },
     "europe": {
-     "score": -6.67,
+     "score": -7.5,
      "ci": [
       -10.0,
       -5.0
      ],
-     "n": 3
+     "n": 4
     },
     "ecologie": {
      "score": 6.25,
@@ -2926,12 +3153,12 @@
      "n": 4
     },
     "institutions": {
-     "score": 8.75,
+     "score": 8.0,
      "ci": [
-      6.25,
+      6.0,
       10.0
      ],
-     "n": 4
+     "n": 5
     },
     "general": {
      "score": -9.59,
@@ -2992,7 +3219,7 @@
     }
    },
    "verification_bilan": {
-    "source_lue": 19,
+    "source_lue": 21,
     "extrait_recherche": 2,
     "non_verifiee": 0
    },
@@ -3042,7 +3269,7 @@
    },
    "statut_note": "Candidature annoncée le 7 juillet 2026 au 20 heures de TF1, le soir de l'arrêt de la cour d'appel de Paris qui a ramené sa peine d'inéligibilité à 45 mois dont 30 avec sursis, ce qui la laisse éligible selon Toute l'Europe ; elle s'est pourvue en cassation, la Cour de cassation a écarté sa QPC le 16 décembre 2026 et doit examiner le pourvoi le 4 mars 2027, avec une décision attendue environ un mois plus tard, peu avant le dépôt des candidatures (LCP, franceinfo, Public Sénat) ; une source secondaire évoque une décision dès janvier 2027. Investiture formelle par le RN non confirmée par les sources consultées ; Jordan Bardella a déclaré le 17 décembre 2026 qu'elle « sera candidate, quoi qu'il arrive ».",
    "programme_officiel": null,
-   "maj": "2026-12-18",
+   "maj": "2026-12-28",
    "mesures": [
     {
      "id": "marine-le-pen-economie-01",
@@ -3279,6 +3506,46 @@
      "comptee": true
     },
     {
+     "id": "marine-le-pen-societe-06",
+     "axe": "societe",
+     "theme": "Immigration et Constitution",
+     "resume": "Inscrire le droit des étrangers et l'interdiction du communautarisme dans la Constitution, pour que le Conseil constitutionnel ne puisse plus censurer les lois limitant l'immigration.",
+     "citation": "C’est l’une des raisons pour lesquelles je souhaite un projet de loi constitutionnelle inscrivant le droit des étrangers dans la Constitution.",
+     "direction": 2,
+     "justification": "Constitutionnalisation de la restriction de l'immigration : marqueur fort du pôle national.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-09"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "marine-le-pen-europe-01",
+     "axe": "europe",
+     "theme": "Primauté du droit",
+     "resume": "Inscrire dans la Constitution qu'elle est supérieure aux traités et aux jurisprudences européennes : le droit européen continuerait de s'appliquer directement, sauf s'il est contraire à la Constitution.",
+     "citation": "Je ne fais que sanctuariser la hiérarchie des normes. La Constitution est supérieure aux traités et aux jurisprudences européennes.",
+     "direction": -2,
+     "justification": "Primauté du droit national sur le droit de l'Union inscrite dans la Constitution : marqueur fort du pôle souverainiste.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-09"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). Mesure écartée le 18/12/2026 faute de source (Toute l'Europe ne la portait pas) ; elle revient avec cet entretien.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "marine-le-pen-europe-02",
      "axe": "europe",
      "theme": "Budget de l'UE",
@@ -3334,6 +3601,26 @@
       "date": "2026-12-13"
      },
      "verification": "extrait_recherche",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "marine-le-pen-europe-05",
+     "axe": "europe",
+     "theme": "Défense",
+     "resume": "Faire du président le « gardien » du patrimoine de la France : il ne pourrait ni transférer tout ou partie de la dissuasion nucléaire à l'Allemagne ou à l'Union européenne, ni créer une armée européenne.",
+     "citation": "Il ne peut pas transférer, en tout ou partie, la propriété de notre dissuasion nucléaire à l’Allemagne ou à l’Union européenne. Il ne peut pas créer une armée européenne.",
+     "direction": -1,
+     "justification": "Interdiction constitutionnelle d'une défense européenne intégrée, sans rupture avec la situation actuelle : -1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-09"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
      "prudence": null,
      "comptee": true
     },
@@ -3400,18 +3687,79 @@
      "id": "marine-le-pen-institutions-01",
      "axe": "institutions",
      "theme": "Référendum d'initiative populaire",
-     "resume": "Maintient sa proposition de référendum d'initiative populaire, avec un seuil relevé à 2 millions de signatures et sans possibilité de modifier la Constitution par cette voie.",
-     "citation": "référendum d'initiative populaire",
+     "resume": "Référendum d'initiative populaire déclenché à partir de deux millions de signatures (environ 5 % du corps électoral), limité au domaine législatif : la Constitution ne pourrait pas être modifiée par cette voie.",
+     "citation": "Deux millions de signatures me paraissent un seuil acceptable pour déclencher un référendum.",
      "direction": 1,
      "justification": "Outil de démocratie directe, mais encadré (seuil élevé, Constitution exclue) : +1.",
      "source": {
-      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-toujours-pour-le-referendum-dinitiative-populaire-mais-a-partir-de-2-millions-de-signatures-e1ceaef2-f47a-11f1-af69-3079f260c458",
-      "titre": "Présidentielle 2027. Marine Le Pen toujours pour le « référendum d'initiative populaire », mais à partir de 2 millions de signatures",
-      "editeur": "Ouest-France",
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
       "type": "declaration",
-      "date": null
+      "date": "2026-12-09"
      },
-     "verification": "extrait_recherche",
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). Remplace la source Ouest-France (vue en recherche seulement).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "marine-le-pen-institutions-02",
+     "axe": "institutions",
+     "theme": "Mode de scrutin",
+     "resume": "Proportionnelle aux législatives avec une prime majoritaire à la liste arrivée en tête ; les partis obtenant au moins 5 % auraient des élus.",
+     "citation": "Deuxièmement, il faut faire naître une majorité. C’est la difficulté du scrutin proportionnel. Il peut ne dégager aucune majorité. C’est pourquoi nous proposons une prime à la liste arrivée en tête.",
+     "direction": 1,
+     "justification": "Proportionnelle corrigée par une prime majoritaire : inflexion vers une meilleure représentation, sans proportionnelle intégrale.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-09"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "marine-le-pen-institutions-03",
+     "axe": "institutions",
+     "theme": "Révision de la Constitution",
+     "resume": "Ne réviser la Constitution que par référendum, à l'initiative du président (article 11), et supprimer la révision par le Parlement réuni en Congrès.",
+     "citation": "C’est pourquoi je pense qu’en réalité, la Constitution ne devrait être modifiée que par l’article 11.",
+     "direction": -1,
+     "justification": "Donne au peuple le dernier mot mais réserve l'initiative au président et écarte le Parlement de la révision : renforcement de l'exécutif, -1 (codage à confirmer).",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-09"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "marine-le-pen-institutions-04",
+     "axe": "institutions",
+     "theme": "Droits de l'opposition",
+     "resume": "Supprimer la motion de rejet lors des journées réservées aux groupes minoritaires (« niches »), et envisager un droit de tirage des groupes auprès de la Cour des comptes pour chiffrer une réforme.",
+     "citation": "Les niches, par exemple, sont une très bonne idée : chaque groupe dispose une fois par an d’une journée entière pour défendre ses propositions de loi. Mais il faut supprimer la possibilité de la motion de rejet.",
+     "direction": 1,
+     "justification": "Renforce les droits des groupes d'opposition au Parlement : +1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-09"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
      "prudence": null,
      "comptee": true
     }
@@ -3652,20 +4000,20 @@
      "n": 5
     },
     "societe": {
-     "score": 9.0,
+     "score": 9.17,
      "ci": [
-      7.0,
+      7.5,
       10.0
      ],
-     "n": 5
+     "n": 6
     },
     "europe": {
-     "score": -5.0,
+     "score": -6.0,
      "ci": [
-      -5.0,
+      -8.0,
       -5.0
      ],
-     "n": 3
+     "n": 5
     },
     "ecologie": {
      "score": -6.67,
@@ -3675,14 +4023,21 @@
      ],
      "n": 3
     },
-    "institutions": null,
-    "general": {
-     "score": 6.5,
+    "institutions": {
+     "score": 2.5,
      "ci": [
-      3.0,
+      -2.5,
+      5.0
+     ],
+     "n": 4
+    },
+    "general": {
+     "score": 6.58,
+     "ci": [
+      3.25,
       9.0
      ],
-     "n": 10
+     "n": 11
     }
    },
    "parti_couches": {
@@ -3735,8 +4090,8 @@
     }
    },
    "verification_bilan": {
-    "source_lue": 12,
-    "extrait_recherche": 6,
+    "source_lue": 19,
+    "extrait_recherche": 5,
     "non_verifiee": 1
    },
    "antisemitisme_bilan": {
@@ -3789,7 +4144,7 @@
     "titre": "Le programme — Avec Édouard 2027",
     "date": null
    },
-   "maj": "2026-12-18",
+   "maj": "2026-12-28",
    "mesures": [
     {
      "id": "edouard-philippe-economie-01",
@@ -3907,6 +4262,46 @@
      },
      "verification": "source_lue",
      "note_verification": "date de dernière mise à jour affichée sur la page du programme (pas de date de publication initiale) ; la citation_actuelle (trois intitulés reliés par « · ») n'est pas une sous-chaîne continue de la page ; déficit sous 2,5 % visé « à la fin du quinquennat »",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "edouard-philippe-economie-07",
+     "axe": "economie",
+     "theme": "Commande publique",
+     "resume": "Supprimer entièrement le code français de la commande publique et ne garder que les règles et seuils européens, chaque collectivité décidant ensuite de ses achats.",
+     "citation": "je suis partisan, puisque l’Union européenne a adopté ses directives en matière de marchés publics, de supprimer la totalité du code de la commande publique français.",
+     "direction": 2,
+     "justification": "Suppression d'un pan entier de réglementation : dérégulation forte.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-11"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "edouard-philippe-economie-08",
+     "axe": "economie",
+     "theme": "Simplification",
+     "resume": "Une loi « omnibus » à intervalles réguliers pour supprimer les règles obsolètes, et un moratoire sur les normes pendant toute la législature.",
+     "citation": "Il faut une loi « omnibus » à intervalles réguliers. Et puis enfin un moratoire, c’est-à-dire une majorité suffisamment solide pour décider qu’on ne changera pas les normes pendant toute la durée de la législature.",
+     "direction": 1,
+     "justification": "Allègement de la réglementation sans rupture : +1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-11"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
      "prudence": null,
      "comptee": true
     },
@@ -4050,6 +4445,26 @@
      "comptee": true
     },
     {
+     "id": "edouard-philippe-societe-08",
+     "axe": "societe",
+     "theme": "Regroupement familial",
+     "resume": "Moratoire de cinq ans sur le regroupement familial et négociation, avec d'autres pays, d'un protocole additionnel à la Convention européenne des droits de l'homme sur l'article 8 (vie familiale) ; pas de sortie de la Convention.",
+     "citation": "Je crois donc que la France doit, avec d’autres pays européens, prendre l’initiative de négocier un protocole additionnel à la convention européenne de sauvegarde des droits de l’Homme sur ce sujet précis, pour dire explicitement comment cet article doit s’appliquer en droit des étrangers.",
+     "direction": 1,
+     "justification": "Restriction de l'immigration familiale par la voie conventionnelle, sans sortie de la CEDH : +1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-11"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "edouard-philippe-europe-01",
      "axe": "europe",
      "theme": "Défense",
@@ -4085,6 +4500,46 @@
      },
      "verification": "source_lue",
      "note_verification": "date de dernière mise à jour affichée sur la page du programme (pas de date de publication initiale) ; le prix du carbone aux frontières et la « préférence européenne massive dans l'industrie » figurent dans une autre réponse de la même page",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "edouard-philippe-europe-03",
+     "axe": "europe",
+     "theme": "Primauté du droit",
+     "resume": "Respecter totalement le droit européen, sans aucune désobéissance aux traités, à une exception près : toute règle européenne entravant la défense française serait inacceptable.",
+     "citation": "Je pense qu’il faut le respecter totalement : pas de désobéissance à quelque disposition des traités que ce soit, ou c’en serait fini de notre influence en Europe. Tous ceux qui parlent de s’en affranchir, partiellement ou totalement, préparent une sorte de Frexit larvé qui nous affaiblirait considérablement. Cependant, moi qui suis l’un des plus pro-européens, je pose tout de même une exception : la souveraineté de la défense française.",
+     "direction": 0,
+     "justification": "Primauté du droit européen acceptée, avec une réserve souverainiste sur la défense : position ambivalente, 0.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-11"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "edouard-philippe-europe-04",
+     "axe": "europe",
+     "theme": "Électricité",
+     "resume": "Rester dans le marché européen de l'électricité et multiplier les interconnexions entre États.",
+     "citation": "Je ne pense pas qu’il faille sortir du marché européen de l’électricité.",
+     "direction": 1,
+     "justification": "Approfondissement du marché commun de l'énergie : +1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-11"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
      "prudence": null,
      "comptee": true
     },
@@ -4148,6 +4603,26 @@
      "comptee": false
     },
     {
+     "id": "edouard-philippe-ecologie-04",
+     "axe": "ecologie",
+     "theme": "Normes agricoles",
+     "resume": "S'interdire de surtransposer les règles européennes, en particulier en matière agricole.",
+     "citation": "Il faut s’interdire de surtransposer, en matière agricole notamment…",
+     "direction": -1,
+     "justification": "Refus des normes nationales plus exigeantes que le droit européen : inflexion vers le pôle production.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-11"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "edouard-philippe-institutions-01",
      "axe": "institutions",
      "theme": "Référendum",
@@ -4186,6 +4661,26 @@
      "note_verification": "Cette page ne précise pas le destinataire des instructions ; la précision « aux procureurs » figure sur la page programme/justice du candidat (source de edouard-philippe-societe-05).",
      "prudence": "CNews",
      "comptee": false
+    },
+    {
+     "id": "edouard-philippe-institutions-03",
+     "axe": "institutions",
+     "theme": "Fabrique de la loi",
+     "resume": "Limiter le droit d'amendement individuel des députés et l'organiser par groupes, rendre obligatoire l'avis du Conseil d'État sur les propositions de loi et mieux encadrer les « niches » parlementaires.",
+     "citation": "je suis convaincu qu’on devrait mieux organiser le dépôt des amendements entre la commission et la séance, limiter le droit d’amendement individuel et l’organiser en fonction des groupes, de façon à créer une forme de responsabilité collective et de partage des amendements.",
+     "direction": -1,
+     "justification": "Rationalisation accrue de la procédure parlementaire au détriment de l'initiative individuelle des députés : -1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-11"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
     }
    ],
    "antisemitisme": {
@@ -4272,31 +4767,45 @@
    "famille": "centre",
    "scores": {
     "economie": {
-     "score": 7.0,
+     "score": 7.14,
      "ci": [
-      5.0,
-      9.0
+      5.71,
+      9.29
      ],
-     "n": 5
+     "n": 7
     },
     "societe": {
-     "score": 7.5,
+     "score": 7.14,
      "ci": [
-      5.83,
-      9.17
+      5.71,
+      9.29
      ],
-     "n": 6
+     "n": 7
     },
-    "europe": null,
-    "ecologie": null,
+    "europe": {
+     "score": 3.75,
+     "ci": [
+      1.25,
+      5.0
+     ],
+     "n": 4
+    },
+    "ecologie": {
+     "score": 0.0,
+     "ci": [
+      -5.0,
+      5.0
+     ],
+     "n": 3
+    },
     "institutions": null,
     "general": {
-     "score": 7.25,
+     "score": 7.14,
      "ci": [
-      5.42,
-      9.09
+      5.71,
+      9.29
      ],
-     "n": 11
+     "n": 14
     }
    },
    "parti_couches": {
@@ -4349,7 +4858,7 @@
     }
    },
    "verification_bilan": {
-    "source_lue": 20,
+    "source_lue": 27,
     "extrait_recherche": 0,
     "non_verifiee": 0
    },
@@ -7251,7 +7760,7 @@
    },
    "statut_note": "Désigné dès le premier tour de la primaire organisée par le PS, Place publique et la GRS (environ 66 % des voix, devant Olivier Faure à 14,46 %) ; les sources donnent le dimanche 11 ou le « 12 » octobre 2026 pour le résultat, le 11 étant le dimanche. Programme complet annoncé pour janvier 2027.",
    "programme_officiel": null,
-   "maj": "2026-12-18",
+   "maj": "2026-12-28",
    "mesures": [
     {
      "id": "raphael-glucksmann-economie-01",
@@ -7589,30 +8098,70 @@
      "id": "raphael-glucksmann-institutions-01",
      "axe": "institutions",
      "theme": "Mode de scrutin",
-     "resume": "Adoption de la proportionnelle aux élections législatives dès le début du mandat, avant toute dissolution de l'Assemblée nationale ; modalités (intégrale ou partielle) non précisées.",
-     "citation": "Raphaël Glucksmann, s'il est élu président, fera voter la proportionnelle avant de dissoudre l'Assemblée nationale",
+     "resume": "Proportionnelle aux législatives à l'échelle régionale (avec des circonscriptions infrarégionales), adoptée dès l'élection et avant toute dissolution ; à défaut d'accord du Parlement, référendum.",
+     "citation": "J’expliquerai très nettement aux parlementaires, si je suis élu, que s’ils ne se mettent pas d’accord sur le passage à la proportionnelle, il y aura de toute façon un référendum.",
      "direction": 1,
-     "justification": "Changement de mode de scrutin allant vers la transformation démocratique, sans proportionnelle intégrale annoncée ni changement de République.",
+     "justification": "Changement du mode de scrutin vers la proportionnelle : +1 (intégrale ou non, non précisé).",
      "source": {
-      "url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
-      "titre": "Présidentielle 2027: Raphaël Glucksmann promet la proportionnelle avant de dissoudre l'Assemblée",
-      "editeur": "LCP",
+      "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
       "type": "declaration",
-      "date": "2026-12-07"
+      "date": "2026-12-18"
      },
      "verification": "source_lue",
-     "note_verification": "La page indique « sitôt élu président » et « avant toute élection législative » ; elle relève que les modalités (intégrale ou partielle) font débat entre forces politiques.",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). Remplace la source LCP : l'entretien précise l'échelle régionale.",
      "prudence": null,
      "comptee": true
     },
     {
      "id": "raphael-glucksmann-institutions-02",
      "axe": "institutions",
-     "theme": "Parlement et partis",
-     "resume": "Investiture du Premier ministre par un vote de confiance de l'Assemblée nationale et financement des partis par un fléchage de fonds publics choisi par les citoyens lors de leur déclaration d'impôt (propositions de juin 2025).",
+     "theme": "Parlement et gouvernement",
+     "resume": "Vote de confiance obligatoire pour tout nouveau gouvernement, motion de censure constructive (pas de renversement sans majorité de rechange) et suppression de l'article 49.3.",
+     "citation": "le vote de confiance obligatoire pour tout nouveau gouvernement, la motion de censure constructive, c’est-à-dire l’impossibilité de renverser un gouvernement si l’on n’a pas une majorité alternative à proposer et, cela va de pair, la suppression du 49.3.",
+     "direction": 2,
+     "justification": "Transfert de pouvoir de l'exécutif vers l'Assemblée (investiture obligatoire, fin du 49.3), présenté comme une « rupture dans l'organisation du pouvoir » : +2.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-18"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte). Remplace l'ancienne mesure (vote de confiance et financement des partis, France 24, vue en recherche) ; le financement des partis devient institutions-05.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "raphael-glucksmann-institutions-04",
+     "axe": "institutions",
+     "theme": "Conseil constitutionnel",
+     "resume": "Faire élire le président du Conseil constitutionnel par ses pairs et non plus nommer par le président de la République, exiger l'approbation des nominations par les commissions des lois, et y nommer des juristes.",
+     "citation": "Il ne faut plus que son président soit nommé par le président de la République. Il doit être élu par ses pairs.",
+     "direction": 1,
+     "justification": "Réduction du pouvoir de nomination présidentiel et renforcement d'un contre-pouvoir : +1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-18"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "raphael-glucksmann-institutions-05",
+     "axe": "institutions",
+     "theme": "Financement des partis",
+     "resume": "Financement des partis par un fléchage de fonds publics choisi par les citoyens lors de leur déclaration d'impôt (proposition de juin 2025).",
      "citation": null,
      "direction": 1,
-     "justification": "Renforcement du Parlement face à l'exécutif : sens du pôle de transformation, sans rupture institutionnelle.",
+     "justification": "Démocratisation du financement politique : +1.",
      "source": {
       "url": "https://www.france24.com/fr/info-en-continu/20250623-a-deux-ans-de-la-pr%C3%A9sidentielle-rapha%C3%ABl-glucksmann-pr%C3%A9sente-sa-vision-pour-la-france",
       "titre": "A deux ans de la présidentielle, Raphaël Glucksmann présente sa \"vision pour la France\"",
@@ -7702,7 +8251,14 @@
      ],
      "n": 4
     },
-    "institutions": null,
+    "institutions": {
+     "score": 6.25,
+     "ci": [
+      5.0,
+      8.75
+     ],
+     "n": 4
+    },
     "general": {
      "score": -1.88,
      "ci": [
@@ -7762,7 +8318,7 @@
     }
    },
    "verification_bilan": {
-    "source_lue": 12,
+    "source_lue": 14,
     "extrait_recherche": 7,
     "non_verifiee": 0
    },
@@ -7812,7 +8368,7 @@
    },
    "statut_note": "Candidature annoncée le 12 février 2026 ; désigné le 19 avril 2026 par un vote des adhérents LR, sans primaire (score rapporté entre 73,4 % et 74 % selon les sources). En décembre 2026, il plaide pour un candidat unique à droite tout en maintenant sa candidature.",
    "programme_officiel": null,
-   "maj": "2026-12-18",
+   "maj": "2026-12-28",
    "mesures": [
     {
      "id": "bruno-retailleau-economie-01",
@@ -8068,6 +8624,26 @@
      "comptee": true
     },
     {
+     "id": "bruno-retailleau-societe-08",
+     "axe": "societe",
+     "theme": "Identité et laïcité",
+     "resume": "Adosser à la Constitution une « charte de l'ordre républicain » dont l'article premier dirait que « la France, pays de tradition judéo-chrétienne et république laïque, fait face à la montée du communautarisme religieux », et qui ferait de la laïcité une obligation pour chaque citoyen.",
+     "citation": "« La France, pays de tradition judéo-chrétienne et république laïque, fait face à la montée du communautarisme religieux… »",
+     "direction": 2,
+     "justification": "Référence identitaire et religieuse inscrite dans le bloc de constitutionnalité : marqueur fort du pôle national.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+      "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-14"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
      "id": "bruno-retailleau-europe-01",
      "axe": "europe",
      "theme": "Primauté du droit",
@@ -8142,6 +8718,26 @@
      },
      "verification": "source_lue",
      "note_verification": "La préférence européenne y est décrite pour les secteurs critiques de la défense reposant sur l'IA.",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "bruno-retailleau-europe-05",
+     "axe": "europe",
+     "theme": "CEDH et traités",
+     "resume": "Réformer l'article 55 de la Constitution pour qu'une loi organique puisse désigner, « de façon chirurgicale », les dispositions d'une loi française soustraites à un traité ou à une jurisprudence, comme celle de la CEDH ; pas de sortie de la Convention.",
+     "citation": "Je propose un mécanisme de type laser. Par une loi organique, sous une forme solennelle, on pourra indiquer très précisément quelle disposition sortira du cadre de tel ou tel traité, comme la CEDH.",
+     "direction": -1,
+     "justification": "Dérogations ciblées au droit international, sans sortie : -1.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+      "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-14"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
      "prudence": null,
      "comptee": true
     },
@@ -8237,6 +8833,46 @@
       "date": "2026-09-02"
      },
      "verification": "source_lue",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "bruno-retailleau-institutions-03",
+     "axe": "institutions",
+     "theme": "Autorités indépendantes",
+     "resume": "Mettre fin au « démembrement de l'État » par les autorités administratives indépendantes, par exemple en supprimant l'ARCEP au profit d'une régulation par voie réglementaire.",
+     "citation": "Il faut la supprimer et passer à une régulation de droit commun, c’est-à-dire par voie réglementaire, et non par une instance séparée comme celle-là.",
+     "direction": -1,
+     "justification": "Retour au gouvernement de compétences confiées à des autorités indépendantes : renforcement de l'exécutif.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+      "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-14"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
+     "prudence": null,
+     "comptee": true
+    },
+    {
+     "id": "bruno-retailleau-institutions-04",
+     "axe": "institutions",
+     "theme": "Ordonnances",
+     "resume": "Ne se priver d'aucun outil de la Constitution et prendre très rapidement une série d'ordonnances pour supprimer les normes jugées absurdes.",
+     "citation": "Je compte notamment prendre très rapidement une série d’ordonnances pour passer à la moulinette les normes les plus absurdes.",
+     "direction": -1,
+     "justification": "Usage assumé des ordonnances : renforcement de l'exécutif.",
+     "source": {
+      "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+      "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+      "editeur": "Le Grand Continent",
+      "type": "declaration",
+      "date": "2026-12-14"
+     },
+     "verification": "source_lue",
+     "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte).",
      "prudence": null,
      "comptee": true
     }
@@ -8406,25 +9042,32 @@
       10.0,
       10.0
      ],
-     "n": 4
+     "n": 5
     },
     "europe": {
      "score": -5.0,
      "ci": [
-      -8.75,
-      -1.25
+      -8.0,
+      -2.0
+     ],
+     "n": 5
+    },
+    "ecologie": null,
+    "institutions": {
+     "score": -2.5,
+     "ci": [
+      -5.0,
+      2.5
      ],
      "n": 4
     },
-    "ecologie": null,
-    "institutions": null,
     "general": {
      "score": 9.59,
      "ci": [
       8.75,
       10.0
      ],
-     "n": 10
+     "n": 11
     }
    },
    "parti_couches": {
@@ -8477,7 +9120,7 @@
     }
    },
    "verification_bilan": {
-    "source_lue": 16,
+    "source_lue": 20,
     "extrait_recherche": 6,
     "non_verifiee": 0
    },

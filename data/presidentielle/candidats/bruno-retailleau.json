@@ -13,7 +13,7 @@
   },
   "statut_note": "Candidature annoncée le 12 février 2026 ; désigné le 19 avril 2026 par un vote des adhérents LR, sans primaire (score rapporté entre 73,4 % et 74 % selon les sources). En décembre 2026, il plaide pour un candidat unique à droite tout en maintenant sa candidature.",
   "programme_officiel": null,
-  "maj": "2026-12-18",
+  "maj": "2026-12-28",
   "mesures": [
     {
       "id": "bruno-retailleau-economie-01",
@@ -243,6 +243,24 @@
       "note_verification": "Précision : les centres seraient situés dans des pays tiers (le premier en Afrique de l'Est) et destinés à Mayotte puis à la Guyane."
     },
     {
+      "id": "bruno-retailleau-societe-08",
+      "axe": "societe",
+      "theme": "Identité et laïcité",
+      "resume": "Adosser à la Constitution une « charte de l'ordre républicain » dont l'article premier dirait que « la France, pays de tradition judéo-chrétienne et république laïque, fait face à la montée du communautarisme religieux », et qui ferait de la laïcité une obligation pour chaque citoyen.",
+      "citation": "« La France, pays de tradition judéo-chrétienne et république laïque, fait face à la montée du communautarisme religieux… »",
+      "direction": 2,
+      "justification": "Référence identitaire et religieuse inscrite dans le bloc de constitutionnalité : marqueur fort du pôle national.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+        "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-14"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
       "id": "bruno-retailleau-europe-01",
       "axe": "europe",
       "theme": "Primauté du droit",
@@ -311,6 +329,24 @@
       },
       "verification": "source_lue",
       "note_verification": "La préférence européenne y est décrite pour les secteurs critiques de la défense reposant sur l'IA."
+    },
+    {
+      "id": "bruno-retailleau-europe-05",
+      "axe": "europe",
+      "theme": "CEDH et traités",
+      "resume": "Réformer l'article 55 de la Constitution pour qu'une loi organique puisse désigner, « de façon chirurgicale », les dispositions d'une loi française soustraites à un traité ou à une jurisprudence, comme celle de la CEDH ; pas de sortie de la Convention.",
+      "citation": "Je propose un mécanisme de type laser. Par une loi organique, sous une forme solennelle, on pourra indiquer très précisément quelle disposition sortira du cadre de tel ou tel traité, comme la CEDH.",
+      "direction": -1,
+      "justification": "Dérogations ciblées au droit international, sans sortie : -1.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+        "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-14"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
     },
     {
       "id": "bruno-retailleau-ecologie-01",
@@ -396,6 +432,42 @@
         "date": "2026-09-02"
       },
       "verification": "source_lue"
+    },
+    {
+      "id": "bruno-retailleau-institutions-03",
+      "axe": "institutions",
+      "theme": "Autorités indépendantes",
+      "resume": "Mettre fin au « démembrement de l'État » par les autorités administratives indépendantes, par exemple en supprimant l'ARCEP au profit d'une régulation par voie réglementaire.",
+      "citation": "Il faut la supprimer et passer à une régulation de droit commun, c’est-à-dire par voie réglementaire, et non par une instance séparée comme celle-là.",
+      "direction": -1,
+      "justification": "Retour au gouvernement de compétences confiées à des autorités indépendantes : renforcement de l'exécutif.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+        "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-14"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
+    },
+    {
+      "id": "bruno-retailleau-institutions-04",
+      "axe": "institutions",
+      "theme": "Ordonnances",
+      "resume": "Ne se priver d'aucun outil de la Constitution et prendre très rapidement une série d'ordonnances pour supprimer les normes jugées absurdes.",
+      "citation": "Je compte notamment prendre très rapidement une série d’ordonnances pour passer à la moulinette les normes les plus absurdes.",
+      "direction": -1,
+      "justification": "Usage assumé des ordonnances : renforcement de l'exécutif.",
+      "source": {
+        "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+        "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+        "editeur": "Le Grand Continent",
+        "type": "declaration",
+        "date": "2026-12-14"
+      },
+      "verification": "source_lue",
+      "note_verification": "Entretien de Benjamin Morel, réservé aux abonnés : texte lu dans la copie PDF de l'article (le site n'est pas joignable depuis l'environnement de collecte)."
     }
   ],
   "antisemitisme": {
