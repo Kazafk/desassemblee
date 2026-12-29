@@ -174,7 +174,7 @@ footer{padding:2rem 0 3rem;color:var(--ink2);font-size:.9rem}footer a{color:inhe
   <section id="methode">
     <h2>Comment les citations sont choisies</h2>
     <div class="regles">
-      <div><b>Trois niveaux, pour tous</b><p>Chaque candidat déclaré, investi ou pressenti a une phrase sérieuse et une petite phrase, sauf quand les sources ne rapportent qu'une phrase de lui. « La pire » est la phrase qui a suscité la réaction la plus documentée : condamnation en justice, excuses de l'auteur, critiques de plusieurs bords. Quand aucune réaction de ce type n'a été retrouvée, le candidat n'en a pas : le jeu n'en invente pas. Les candidats qui se sont retirés ne figurent pas dans le jeu.</p></div>
+      <div><b>Trois niveaux, pour tous</b><p>Chaque candidat déclaré, investi ou pressenti a au moins une phrase sérieuse et une petite phrase, sauf quand les sources ne rapportent qu'une phrase de lui. Certains en ont plusieurs, tirées notamment des entretiens présidentiels du Grand Continent : le jeu en tire une au hasard. « La pire » est la phrase qui a suscité la réaction la plus documentée : condamnation en justice, excuses de l'auteur, critiques de plusieurs bords. Quand aucune réaction de ce type n'a été retrouvée, le candidat n'en a pas : le jeu n'en invente pas. Les candidats qui se sont retirés ne figurent pas dans le jeu.</p></div>
       <div><b>Lue dans la source</b><p>Chaque phrase a été retrouvée mot pour mot dans la page citée, avec sa date. Même règle que pour les fiches des programmes : pas d'agrégateur de citations. Un message posté sur un réseau social n'entre que s'il est rapporté par un média identifié.</p></div>
       <div><b>Ni tronquée, ni sortie de son contexte</b><p>La phrase est donnée entière. La réponse dit à qui elle s'adressait et ce qui l'entourait, quand le sens en dépend.</p></div>
       <div><b>Le jeu ne juge pas</b><p>Pour chaque « pire », la réponse dit qui a réagi, quelle décision de justice a suivi, et ce que l'auteur a répondu. Les propos des registres racisme et antisémitisme n'entrent que s'ils figurent déjà sur la fiche du candidat, avec leur issue judiciaire ; une attribution contestée (comme les écrits de 2013 prêtés à Jordan Bardella) n'entre pas.</p></div>
@@ -190,10 +190,10 @@ footer{padding:2rem 0 3rem;color:var(--ink2);font-size:.9rem}footer a{color:inhe
 <script type="application/json" id="donnees">{
  "meta": {
   "genere_le": "2026-12-29",
-  "n_citations": 69,
+  "n_citations": 82,
   "n_candidats": 25,
   "principaux": "Candidats soutenus par un parti qui a un groupe à l'Assemblée nationale (champ groupe_an des fiches).",
-  "regle": "Par candidat en lice : une citation sérieuse, une petite phrase et, quand elle existe, « la pire » (réaction documentée la plus forte) ; chaque texte lu mot pour mot dans la page source le 2026-12-21."
+  "regle": "Par candidat en lice : au moins une citation sérieuse et une petite phrase et, quand elle existe, « la pire » (réaction documentée la plus forte) ; chaque texte lu mot pour mot dans la page source (date dans verifie_le)."
  },
  "candidats": [
   {
@@ -1884,6 +1884,266 @@ footer{padding:2rem 0 3rem;color:var(--ink2);font-size:.9rem}footer a{color:inhe
    },
    "ton": "pire",
    "id": "francis-lalanne-q03",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "marine-le-pen",
+   "ton": "croustillant",
+   "texte": "S’il se comporte comme une AG de Tolbiac ou comme la Société des journalistes de Mediapart, cela ne peut pas fonctionner.",
+   "date": "2026-12-09",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "À propos du Conseil constitutionnel. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-09"
+   },
+   "id": "marine-le-pen-q02-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "marine-le-pen",
+   "ton": "serieux",
+   "texte": "On n’a jamais vu un peuple choisir de lui-même la dictature. Cela n’existe pas.",
+   "date": "2026-12-09",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "Réponse à la question d'un référendum qui supprimerait des libertés fondamentales. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-09"
+   },
+   "id": "marine-le-pen-q01-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "marine-le-pen",
+   "ton": "croustillant",
+   "texte": "C’est de l’érotomanie. On croit qu’ils nous aiment, mais ils ne nous aiment pas.",
+   "date": "2026-12-09",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "À propos de la relation franco-allemande voulue par Emmanuel Macron. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-09"
+   },
+   "id": "marine-le-pen-q02-3",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "edouard-philippe",
+   "ton": "serieux",
+   "texte": "La souveraineté militaire de la France ne se partage pas. Point.",
+   "date": "2026-12-11",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "Seule exception qu'il pose au respect total du droit européen. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-11"
+   },
+   "id": "edouard-philippe-q01-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "edouard-philippe",
+   "ton": "croustillant",
+   "texte": "Moi, j’ai voté contre, je suis donc très à l’aise. Peu de gens peuvent en dire autant.",
+   "date": "2026-12-11",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "À propos du quinquennat, adopté en 2000. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-11"
+   },
+   "id": "edouard-philippe-q02-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "bruno-retailleau",
+   "ton": "croustillant",
+   "texte": "Ce que propose Mme Le Pen est donc purement démagogique. Elle tuera pour longtemps l’idée même de référendum.",
+   "date": "2026-12-14",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "Sur la révision de la Constitution par l'article 11. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+    "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-14"
+   },
+   "id": "bruno-retailleau-q02-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "bruno-retailleau",
+   "ton": "serieux",
+   "texte": "Tout simplement parce que je ne veux pas que demain on parle de vacances d’hiver plutôt que de vacances de Noël.",
+   "date": "2026-12-14",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "Pour justifier l'inscription de la « tradition judéo-chrétienne » dans une charte constitutionnelle. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+    "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-14"
+   },
+   "id": "bruno-retailleau-q01-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "raphael-glucksmann",
+   "ton": "croustillant",
+   "texte": "La première personne qui dira cela de moi, si je suis élu président de la République, sera immédiatement renvoyée.",
+   "date": "2026-12-18",
+   "annee": "2026",
+   "accord": "m",
+   "cadre": "Entretien de presse",
+   "contexte": "« Cela » : les flatteries de courtisans comme « le roi thaumaturge ». Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-18"
+   },
+   "id": "raphael-glucksmann-q02-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "raphael-glucksmann",
+   "ton": "serieux",
+   "texte": "Je suis convaincu que l’omnipotence conduit au contraire à l’impuissance.",
+   "date": "2026-12-18",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "Sur la concentration du pouvoir à l'Élysée. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-18"
+   },
+   "id": "raphael-glucksmann-q01-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "jean-luc-melenchon",
+   "ton": "croustillant",
+   "texte": "On a vu que Caligula était possible.",
+   "date": "2026-12-21",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "À propos de la Constitution de la Ve République sous Emmanuel Macron. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-21"
+   },
+   "id": "jean-luc-melenchon-q02-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "jean-luc-melenchon",
+   "ton": "serieux",
+   "texte": "Je suis un républicain basique : j’obéis au peuple.",
+   "date": "2026-12-21",
+   "annee": "2026",
+   "accord": "m",
+   "cadre": "Entretien de presse",
+   "contexte": "Sur le conflit possible entre un vote des Français et le droit européen. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-21"
+   },
+   "id": "jean-luc-melenchon-q01-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "david-lisnard",
+   "ton": "croustillant",
+   "texte": "Il n’est pas une version humaine de ChatGPT, et j’en finirai avec le mythe du technocrate omniscient.",
+   "date": "2026-12-28",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "« Il » : le président de la République. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-28"
+   },
+   "id": "david-lisnard-q02-2",
+   "verification": "source_lue",
+   "verifie_le": "2026-12-29"
+  },
+  {
+   "slug": "david-lisnard",
+   "ton": "serieux",
+   "texte": "La France doit rester Une, et un statut particulier n’a jamais rempli un caddie.",
+   "date": "2026-12-28",
+   "annee": "2026",
+   "accord": null,
+   "cadre": "Entretien de presse",
+   "contexte": "Sur les outre-mer et les statuts particuliers. Entretien avec le constitutionnaliste Benjamin Morel, publié par Le Grand Continent.",
+   "source": {
+    "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+    "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+    "editeur": "Le Grand Continent",
+    "type": "presse",
+    "date": "2026-12-28"
+   },
+   "id": "david-lisnard-q01-2",
    "verification": "source_lue",
    "verifie_le": "2026-12-29"
   }
