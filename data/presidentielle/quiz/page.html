@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qui l'a dit ? Le jeu des citations de la présidentielle 2027 · La Désassemblée</title>
+<meta name="description" content="Une phrase prononcée par un candidat à la présidentielle 2027 : retrouvez qui l'a dite. Chaque citation est réelle, datée, remise dans son contexte et sourcée.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FAFAF7,#14161C);--ink:light-dark(#1A1A1A,#F2EEE6);--ink2:light-dark(#5A5A5A,#A7A29A);
+--rule:light-dark(#CCBBA0,#4a463f);--rule2:light-dark(#E8E0D4,#2a2b31);--acc:light-dark(#8B0B00,#ff7a66);
+--card:light-dark(#fff,#1b1d24);--ok:light-dark(#1d5c3a,#7fd3a5);--ko:light-dark(#8B0B00,#ff7a66);
+--serif:'Playfair Display',Georgia,serif;--body:'Source Serif 4',Georgia,serif;--mono:'JetBrains Mono',monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip}
+.w{width:min(1100px,100% - 2.5rem);margin:0 auto}
+.bandeau{background:var(--acc);color:#fff;font:500 13px/1.4 var(--mono);text-align:center;padding:.55rem 1rem}
+header{border-top:6px solid var(--ink);padding:2.2rem 0 1.4rem;border-bottom:1px solid var(--rule)}
+.label{font:500 13px/1.3 var(--mono);color:var(--ink2);margin-bottom:.5rem}
+.label a{color:inherit}
+header h1{font:900 clamp(2.2rem,6vw,3.4rem)/1.02 var(--serif)}
+header p{color:var(--ink2);max-width:60ch;margin-top:.6rem;font-size:1.08rem}
+main section{padding:2.6rem 0;border-bottom:1px solid var(--rule)}
+h2{font:700 clamp(1.6rem,3.4vw,2.2rem)/1.1 var(--serif);margin-bottom:.8rem}
+.jeu{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2.5rem;align-items:start}
+@media(max-width:820px){.jeu{grid-template-columns:minmax(0,1fr);gap:1.6rem}}
+.avance{display:flex;justify-content:space-between;gap:1rem;font:500 13px/1.3 var(--mono);color:var(--ink2);margin-bottom:1rem}
+.barre{height:3px;background:var(--rule2);margin-bottom:1.6rem}.barre i{display:block;height:100%;background:var(--ink);transition:width .3s}
+blockquote{font:italic 400 clamp(1.45rem,3.3vw,2.15rem)/1.3 var(--serif);position:relative;padding-left:1.4rem;border-left:3px solid var(--acc)}
+.tag{display:inline-block;font:600 13px/1 var(--body);color:var(--bg);background:var(--acc);padding:.35rem .6rem;margin-bottom:.9rem}
+.tag.pire{background:var(--ink)}
+.indice{margin-top:1.1rem;font-size:.98rem;color:var(--ink2)}
+.indice button{font:inherit;color:var(--acc);background:none;border:0;border-bottom:1px dashed currentColor;cursor:pointer;padding:0}
+.choix{display:grid;gap:.6rem;margin-top:1.6rem}
+.choix button{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:52px;text-align:left;font:600 1.05rem/1.25 var(--body);color:var(--ink);background:var(--card);border:1px solid var(--rule);padding:.7rem 1rem;cursor:pointer}
+.choix button small{font:500 12px/1 var(--mono);color:var(--ink2)}
+.choix button:hover:not(:disabled){border-color:var(--ink)}
+.choix button:focus-visible,.btn:focus-visible,.indice button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.choix button:disabled{cursor:default}
+.choix .bon{border:2px solid var(--ok);background:light-dark(#eef6f0,#18261f)}
+.choix .faux{border:2px solid var(--ko);text-decoration:line-through;text-decoration-thickness:1px}
+.reponse{margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
+.verdict{font:700 1.35rem/1.2 var(--serif)}
+.verdict.ok{color:var(--ok)}.verdict.ko{color:var(--ko)}
+.reponse p{margin-top:.6rem;max-width:62ch}
+.meta{font-size:.92rem;color:var(--ink2)}
+.depuis{border-left:2px solid var(--rule);padding-left:.9rem}
+.reponse a{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;min-height:44px;margin-top:1.2rem;font:600 1rem/1 var(--body);background:var(--ink);color:var(--bg);border:0;padding:.75rem 1.3rem;cursor:pointer}
+.btn.sec{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:.6rem}
+aside{border-top:3px solid var(--ink);padding-top:1rem}
+aside h3{font:700 1.15rem/1.2 var(--serif);margin-bottom:.5rem}
+aside p,aside li{font-size:.95rem;color:var(--ink2)}
+aside ul{list-style:none;margin-top:.4rem}aside li{padding:.45rem 0;border-top:1px solid var(--rule2)}
+.score{font:900 3.2rem/1 var(--serif)}
+.recap{list-style:none;margin-top:1.2rem}
+.recap li{display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.6rem;padding:.8rem 0;border-top:1px solid var(--rule2)}
+.recap .m{font-weight:700}.recap .m.ok{color:var(--ok)}.recap .m.ko{color:var(--ko)}
+.recap q{font-style:italic}.recap a{color:var(--acc)}
+.regles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.4rem 2.4rem;margin-top:1rem}
+.regles div{border-top:1px solid var(--rule);padding-top:.7rem}
+.regles b{display:block;font:700 1.05rem/1.25 var(--serif);margin-bottom:.25rem}
+.regles p{font-size:.96rem;color:var(--ink2)}
+details{margin-top:1rem}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.table{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:.6rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .6rem;border-top:1px solid var(--rule2)}
+th{font-weight:600;border-top:2px solid var(--ink)}
+td a{color:var(--acc)}
+footer{padding:2rem 0 3rem;color:var(--ink2);font-size:.9rem}footer a{color:inherit}
+@media(prefers-reduced-motion:reduce){.barre i{transition:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;font-weight:600}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <p class="label"><a href="../../">La Désassemblée</a> · <a href="../">Présidentielle 2027</a> · le jeu</p>
+  <h1>Qui l'a dit ?</h1>
+  <p>Une phrase, prononcée un jour par l'un des candidats à la présidentielle. À vous de retrouver qui. La réponse dit quand, où, dans quel contexte, et renvoie à la source.</p>
+</div></header>
+<main class="w">
+  <section id="jouer">
+    <div class="jeu">
+      <div id="scene" aria-live="polite"></div>
+      <aside>
+        <h3>Règle du jeu</h3>
+        <p>Dix citations par partie, chacune d'un candidat différent : trois phrases sérieuses, trois « petites phrases », piques qui ont fait parler, et quatre « pires », les propos qui ont valu à leur auteur le plus de reproches. Pour chacune, plusieurs noms ; un seul est le bon. L'indice donne l'année et le cadre, et ne coûte rien.</p>
+        <ul>
+          <li>Chaque candidat a une phrase sérieuse et une petite phrase ; « la pire » seulement quand une réaction documentée existe.</li>
+          <li>Les citations sont complètes ; une coupe faite par la source est montrée « (...) » ou « […] ».</li>
+          <li>Quand une phrase dit « elle » ou « il », les autres noms proposés ont le même genre, pour que la grammaire ne trahisse pas la réponse.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+  <section id="methode">
+    <h2>Comment les citations sont choisies</h2>
+    <div class="regles">
+      <div><b>Trois niveaux, pour tous</b><p>Chaque candidat déclaré, investi ou pressenti a une phrase sérieuse et une petite phrase. « La pire » est la phrase qui a suscité la réaction la plus documentée : condamnation en justice, excuses de l'auteur, critiques de plusieurs bords. Quand aucune réaction de ce type n'a été retrouvée, le candidat n'en a pas : le jeu n'en invente pas. Les candidats qui se sont retirés ne figurent pas dans le jeu.</p></div>
+      <div><b>Lue dans la source</b><p>Chaque phrase a été retrouvée mot pour mot dans la page citée, avec sa date. Même règle que pour les fiches des programmes : pas d'agrégateur de citations. Un message posté sur un réseau social n'entre que s'il est rapporté par un média identifié.</p></div>
+      <div><b>Ni tronquée, ni sortie de son contexte</b><p>La phrase est donnée entière. La réponse dit à qui elle s'adressait et ce qui l'entourait, quand le sens en dépend.</p></div>
+      <div><b>Le jeu ne juge pas</b><p>Pour chaque « pire », la réponse dit qui a réagi, quelle décision de justice a suivi, et ce que l'auteur a répondu. Les propos des registres racisme et antisémitisme n'entrent que s'ils figurent déjà sur la fiche du candidat, avec leur issue judiciaire ; une attribution contestée (comme les écrits de 2013 prêtés à Jordan Bardella) n'entre pas.</p></div>
+    </div>
+    <details>
+      <summary>Voir toutes les citations et leurs sources (révèle les réponses)</summary>
+      <div class="table"><table class="stack"><thead><tr><th>Candidat</th><th>Citation</th><th>Date et cadre</th><th>Source</th></tr></thead><tbody id="toutes"></tbody></table></div>
+    </details>
+  </section>
+</main>
+<footer class="w"><span id="pied"></span> · <a href="../">Les programmes sur la carte</a> · <a href="../../">La Désassemblée</a> · Données : <a href="../data/quiz.json">quiz.json</a> · Code : <a href="https://github.com/Kazafk/desassemblee/tree/main/data/presidentielle/quiz" rel="noopener">github.com/Kazafk/desassemblee</a> · Une erreur : <a href="https://github.com/Kazafk/desassemblee/issues" rel="noopener">signalez-la</a></footer>
+
+<script type="application/json" id="donnees">__DONNEES__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('donnees').textContent);
+const C = Object.fromEntries(D.candidats.map(c => [c.slug, c]));
+const N = 10;
+const FICHE = '../#c=';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const mois = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+const dateFr = iso => { if (!iso) return null;  const [a,m,j] = iso.split('-').map(Number); return `${j === 1 ? '1er' : j} ${mois[m-1]} ${a}`; };
+const quand = q => q.date ? dateFr(q.date) : 'en ' + q.annee;
+const melange = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const vus = () => { try { return JSON.parse(localStorage.getItem('qld-vus') || '[]'); } catch { return []; } };
+const noter = ids => { try { localStorage.setItem('qld-vus', JSON.stringify([...new Set([...vus(), ...ids])].slice(-60))); } catch {} };
+
+const NB = { pire: 4, croustillant: 3, serieux: 3 }; // citations par partie et par niveau
+function tirer() {
+  const deja = new Set(vus());
+  const ordre = l => { const n = melange(l.filter(q => !deja.has(q.id))), v = melange(l.filter(q => deja.has(q.id))); return n.concat(v); };
+  const pris = new Set(), out = [];
+  for (const [ton, k] of Object.entries(NB)) {
+    for (const q of ordre(D.citations.filter(q => q.ton === ton))) {
+      if (out.filter(x => x.ton === ton).length >= k) break;
+      if (!pris.has(q.slug)) { pris.add(q.slug); out.push(q); }
+    }
+  }
+  return melange(out).map(q => ({ id: q.id, choix: options(q), rep: null, indice: false }));
+}
+function options(q) {
+  const bon = C[q.slug];
+  let pool = D.candidats.filter(c => c.slug !== q.slug && (!q.accord || c.genre === q.accord));
+  const meme = melange(pool.filter(c => c.famille === bon.famille)).slice(0, 1);
+  const autres = melange(pool.filter(c => !meme.includes(c))).slice(0, 3 - meme.length);
+  return melange([bon, ...meme, ...autres]).map(c => c.slug);
+}
+
+let S = { parties: tirer(), i: 0 };
+const scene = document.getElementById('scene');
+const Q = id => D.citations.find(q => q.id === id);
+
+function source(q) {
+  const s = q.source;
+  let h = `<a href="${esc(s.url)}" rel="noopener">${esc(s.editeur)}, ${esc(dateFr(s.date))}</a>`;
+  if (q.source2) h += ` · <a href="${esc(q.source2.url)}" rel="noopener">${esc(q.source2.editeur)}</a>`;
+  return h;
+}
+function rendre() {
+  if (S.i >= S.parties.length) return fin();
+  const p = S.parties[S.i], q = Q(p.id), bon = C[q.slug];
+  const points = S.parties.filter(x => x.rep && x.rep === Q(x.id).slug).length;
+  let h = `<div class="avance"><span>Citation ${S.i + 1} sur ${S.parties.length}</span><span>${points} bonne${points > 1 ? 's' : ''} réponse${points > 1 ? 's' : ''}</span></div>
+  <div class="barre"><i style="width:${(S.i / S.parties.length) * 100}%"></i></div>
+  ${q.ton === 'croustillant' ? '<p class="tag">Petite phrase</p>' : q.ton === 'pire' ? '<p class="tag pire">La pire</p>' : ''}<blockquote>${esc(q.texte)}</blockquote>
+  <p class="indice">${p.indice || p.rep ? `Indice : ${esc(q.annee)}, ${esc(q.cadre.charAt(0).toLowerCase() + q.cadre.slice(1))}.` : `<button type="button" id="ind">Afficher un indice</button>`}</p>
+  <div class="choix" role="group" aria-label="Qui l'a dit ?">` +
+  p.choix.map((s, k) => {
+    const c = C[s], cl = p.rep ? (s === q.slug ? 'bon' : s === p.rep ? 'faux' : '') : '';
+    return `<button type="button" data-s="${esc(s)}" class="${cl}" ${p.rep ? 'disabled' : ''}><span>${esc(c.nom)}</span><small>${esc(c.parti_court)}</small></button>`;
+  }).join('') + `</div>`;
+  if (p.rep) {
+    const ok = p.rep === q.slug;
+    h += `<div class="reponse"><p class="verdict ${ok ? 'ok' : 'ko'}">${ok ? 'Bien vu.' : 'Non.'} C'est ${esc(bon.nom)}, ${esc(quand(q))}.</p>
+    <p>${esc(q.contexte)}</p>
+    ${q.reaction ? `<p class="depuis"><b>La réaction :</b> ${esc(q.reaction)}</p>` : ''}
+    ${q.depuis ? `<p class="depuis"><b>Et depuis ?</b> ${esc(q.depuis)}</p>` : ''}
+    ${q.note ? `<p class="meta">${esc(q.note)}</p>` : ''}
+    <p class="meta">Source : ${source(q)} · <a href="${FICHE}${esc(q.slug)}" rel="noopener">sa fiche dans « Les programmes sur la carte »</a></p>
+    <button type="button" class="btn" id="suite">${S.i + 1 < S.parties.length ? 'Citation suivante' : 'Voir mon score'}</button></div>`;
+  }
+  scene.innerHTML = h;
+}
+function fin() {
+  const ok = S.parties.filter(x => x.rep === Q(x.id).slug).length;
+  noter(S.parties.map(x => x.id));
+  scene.innerHTML = `<p class="avance"><span>Partie terminée</span></p>
+  <p class="score">${ok} sur ${S.parties.length}</p>
+  <p class="meta">${ok >= 8 ? 'Vous suivez la campagne de près.' : ok >= 5 ? 'Un bon tour de piste.' : 'Les phrases voyagent, leurs auteurs moins : la prochaine partie vous en montre d\'autres.'}</p>
+  <ol class="recap">` + S.parties.map(x => { const q = Q(x.id), b = x.rep === q.slug;
+    return `<li><span class="m ${b ? 'ok' : 'ko'}">${b ? '✓' : '✗'}</span><div><q>${esc(q.texte)}</q><br><span class="meta">${esc(C[q.slug].nom)}, ${esc(quand(q))} · ${source(q)}</span></div></li>`; }).join('') +
+  `</ol><button type="button" class="btn" id="rejouer">Nouvelle partie</button>`;
+}
+scene.addEventListener('click', e => {
+  const p = S.parties[S.i];
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.id === 'ind') { p.indice = true; rendre(); return; }
+  if (b.id === 'suite') { S.i++; rendre(); scene.scrollIntoView({ block: 'nearest' }); return; }
+  if (b.id === 'rejouer') { S = { parties: tirer(), i: 0 }; rendre(); return; }
+  if (b.dataset.s && !p.rep) { p.rep = b.dataset.s; rendre(); document.getElementById('suite')?.focus(); }
+});
+document.addEventListener('keydown', e => {
+  const p = S.parties[S.i]; if (!p || e.target.closest('input,textarea,summary')) return;
+  const k = Number(e.key);
+  if (!p.rep && k >= 1 && k <= p.choix.length) { p.rep = p.choix[k - 1]; rendre(); document.getElementById('suite')?.focus(); }
+});
+
+document.getElementById('toutes').innerHTML = D.citations.slice().sort((a, b) => C[a.slug].nom.localeCompare(C[b.slug].nom, 'fr')).map(q =>
+  `<tr><td>${esc(C[q.slug].nom)} <span class="meta">(${esc(C[q.slug].parti_court)})</span></td><td><q>${esc(q.texte)}</q></td><td>${esc(quand(q))}<br><span class="meta">${esc(q.cadre)}${q.ton === 'croustillant' ? ' · petite phrase' : q.ton === 'pire' ? ' · la pire' : ''}</span></td><td>${source(q)}${q.reaction ? `<br><span class="meta">${esc(q.reaction)}</span>` : ''}${q.note ? `<br><span class="meta">${esc(q.note)}</span>` : ''}</td></tr>`).join('');
+document.getElementById('pied').textContent = `${D.citations.length} citations, ${D.candidats.length} candidats en lice, mises à jour le ${dateFr(D.meta.genere_le)}`;
+rendre();
+}
+</script>
+</body>
+</html>
